@@ -35,8 +35,8 @@
   <MinchoCandyWars.ChiefCommand.ChatDesc>与 {0} 交谈。</MinchoCandyWars.ChiefCommand.ChatDesc>
   <!-- EN: Gift -->
   <MinchoCandyWars.ChiefCommand.Gift>赠送</MinchoCandyWars.ChiefCommand.Gift>
-  <!-- EN: Give a gift to improve relations. -->
-  <MinchoCandyWars.ChiefCommand.GiftDesc>送出一份礼物来提升关系。</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <!-- EN: Donate supplies to increase Alliance goodwill. -->
+  <MinchoCandyWars.ChiefCommand.GiftDesc>赠送物资，提升同盟友好度。</MinchoCandyWars.ChiefCommand.GiftDesc>
   <!-- EN: Switch to {0} -->
   <MinchoCandyWars.ChiefCommand.Switch>切换为 {0}</MinchoCandyWars.ChiefCommand.Switch>
   <!-- EN: Let Qinxintang change her current candy ornament. -->
@@ -47,18 +47,18 @@
   <MinchoCandyWars.Gift.Title>赠送礼物</MinchoCandyWars.Gift.Title>
   <!-- EN: Gifts are not unlocked yet. -->
   <MinchoCandyWars.Gift.Locked>尚未解锁赠送。</MinchoCandyWars.Gift.Locked>
-  <!-- EN: Relations are already at maximum. -->
-  <MinchoCandyWars.Gift.Max>关系已达到上限。</MinchoCandyWars.Gift.Max>
+  <!-- EN: Alliance goodwill is already at its maximum. -->
+  <MinchoCandyWars.Gift.Max>同盟友好度已达到上限。</MinchoCandyWars.Gift.Max>
   <!-- EN: Gifting is unavailable right now. -->
   <MinchoCandyWars.Gift.Unavailable>现在无法赠送。</MinchoCandyWars.Gift.Unavailable>
-  <!-- EN: {0} -->
-  <MinchoCandyWars.Gift.Option>{0}</MinchoCandyWars.Gift.Option>
-  <!-- EN: {0} will send {1}, raising relations by {2}. -->
-  <MinchoCandyWars.Gift.Preview>{0} 将送出 {1}，关系 +{2}。</MinchoCandyWars.Gift.Preview>
+  <!-- EN: {0} (up to +{1} Alliance goodwill) -->
+  <MinchoCandyWars.Gift.Option>{0}（同盟友好度最多 +{1}）</MinchoCandyWars.Gift.Option>
+  <!-- EN: Donate to {0}:\n{1}\n\nThis gift increases Alliance goodwill by {2}. -->
+  <MinchoCandyWars.Gift.Preview>赠给{0}的物资：\n{1}\n\n本次同盟友好度 +{2}。</MinchoCandyWars.Gift.Preview>
   <!-- EN: {0} accepted your gift. -->
   <MinchoCandyWars.Gift.Accepted>{0} 收下了你的礼物。</MinchoCandyWars.Gift.Accepted>
-  <!-- EN: Relations +{0} -->
-  <MinchoCandyWars.Gift.Goodwill>关系 +{0}</MinchoCandyWars.Gift.Goodwill>
+  <!-- EN: Alliance goodwill after this gift: {0}/100 -->
+  <MinchoCandyWars.Gift.Goodwill>赠礼后同盟友好度 {0}/100</MinchoCandyWars.Gift.Goodwill>
 
   <!-- 邀请 -->
   <!-- EN: Invite -->
@@ -69,8 +69,8 @@
   <MinchoCandyWars.Invite.Unavailable>现在无法邀请。</MinchoCandyWars.Invite.Unavailable>
   <!-- EN: Joined. -->
   <MinchoCandyWars.Invite.Joined>已加入。</MinchoCandyWars.Invite.Joined>
-  <!-- EN: , affinity {0} -->
-  <MinchoCandyWars.Invite.Affinity>，好感度 {0}</MinchoCandyWars.Invite.Affinity>
+  <!-- EN:  (personal affinity {0}/100) -->
+  <MinchoCandyWars.Invite.Affinity>（个人好感度 {0}/100）</MinchoCandyWars.Invite.Affinity>
   <!-- EN: Invite {0}? -->
   <MinchoCandyWars.Invite.Confirm>要邀请 {0} 吗？</MinchoCandyWars.Invite.Confirm>
   <!-- EN: {0} accepted the invitation. -->

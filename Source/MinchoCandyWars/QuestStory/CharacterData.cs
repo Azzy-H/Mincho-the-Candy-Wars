@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using RimWorld;
+using UnityEngine;
 using Verse;
 
 namespace MinchoCandyWars.QuestStory;
@@ -18,6 +19,8 @@ public static class CharacterData
     public static readonly string[] Names =
         ["沁心糖", "琥珀糖", "甘露糖", "千机糖", "琉璃糖", "玲珑糖"];
 
+    internal const string PrismPortrait = "MCWQ/Portraits/Prism101";
+
     /// <summary>六位角色的立绘路径（按 role 索引）。</summary>
     public static readonly string[] Portraits =
     [
@@ -25,9 +28,28 @@ public static class CharacterData
         "Events/Portraits/MCW_AmberonCandy",
         "MCWQ/Portraits/NectarClean100",
         "Events/Portraits/MCW_MechaCandy",
-        "MCWQ/Portraits/Prism101",
+        PrismPortrait,
         "Events/Portraits/MCW_LinglonCandy",
     ];
+
+    // 左下原点的 UV 边界，保留原图轮廓及边缘辉光。沁心糖的几种表情共用一个画布。
+    private static readonly Dictionary<string, Rect> DialoguePortraitRegions = new()
+    {
+        [Portraits[0]] = Rect.MinMaxRect(.205f, .033f, .858f, .940f),
+        [Portraits[1]] = Rect.MinMaxRect(.054f, .032f, .926f, .939f),
+        [Portraits[2]] = Rect.MinMaxRect(.170f, .004f, .908f, .985f),
+        [Portraits[3]] = Rect.MinMaxRect(.106f, .066f, .916f, .936f),
+        [Portraits[4]] = Rect.MinMaxRect(.098f, .005f, .828f, .998f),
+        [Portraits[5]] = Rect.MinMaxRect(.128f, .049f, .965f, .943f),
+    };
+
+    internal static Rect DialoguePortraitRegion(string? path)
+    {
+        if (path == null) return default;
+        if (path.StartsWith("Events/Portraits/MCW_Qinxintang_", StringComparison.Ordinal))
+            path = Portraits[0];
+        return DialoguePortraitRegions.TryGetValue(path, out var region) ? region : default;
+    }
 
     /// <summary>各阶段任务在发起时使用的说话人（按 kind 索引）。</summary>
     public static readonly string[] Speakers =

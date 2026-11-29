@@ -67,8 +67,7 @@ public sealed class RewardPlan : IExposable
     }
     public void Pay(bool progress = true)
     {
-        var alliance = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
-        if (alliance != null && alliance.HasGoodwill) alliance.TryAffectGoodwillWith(Faction.OfPlayer, Goodwill);
+        Relations.Adjust(Goodwill);
         float old = StellarisEventFlagManager.GetFlag("MCW_EndgameProgress")?.floatValue ?? 0f;
         if (progress && !Story.Current.Victory) StellarisEventFlagManager.SetFlag("MCW_EndgameProgress", old + 1);
         var map = Find.AnyPlayerHomeMap;

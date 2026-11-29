@@ -10,7 +10,7 @@
 
     选项：
       是   → 触发 questB2（IncidentDef MCW_GiveQuest_QuestB2）
-      否   → 沁心糖好感度 -10，记下"已拒绝"标记
+      否   → 同盟友好度 -10，记下"已拒绝"标记
              （后续 3~5 天后随机出现其它任务）
     ============================================================================
   -->
@@ -59,8 +59,7 @@
         <desc>Decline the request. Qinxintang opinion of you will drop.</desc>
         <action>
           <effects>
-            <li Class="MinchoCandyWars.StellarisEvent.Effect_AdjustFactionGoodwill">
-              <factionDef>MCW_Alliance_Faction</factionDef>
+            <li Class="MinchoCandyWars.QuestStory.Effect_AdjustAllianceFriendship">
               <goodwillDelta>-10</goodwillDelta>
             </li>
             <li Class="MinchoCandyWars.StellarisEvent.Effect_SetFlag">

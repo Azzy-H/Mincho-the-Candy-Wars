@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   <MinchoCandyWars.Alliance.Issuer>Word from {0}</MinchoCandyWars.Alliance.Issuer>
-  <MinchoCandyWars.Alliance.Reward>Relations +{0} ({1})</MinchoCandyWars.Alliance.Reward>
+  <MinchoCandyWars.Alliance.Reward>On success, Alliance goodwill +{0} and personal affinity with {1} +5.</MinchoCandyWars.Alliance.Reward>
   <MinchoCandyWars.AllianceContact.ConsoleTooltip>Contact the alliance, take on work, or give gifts.</MinchoCandyWars.AllianceContact.ConsoleTooltip>
-  <MinchoCandyWars.AllianceContact.GoodwillSummary>Current relations: {0}</MinchoCandyWars.AllianceContact.GoodwillSummary>
+  <MinchoCandyWars.AllianceContact.GoodwillSummary>Alliance goodwill {0}/100</MinchoCandyWars.AllianceContact.GoodwillSummary>
   <MinchoCandyWars.AllianceContact.Greeting>{0}: What can I do for you?</MinchoCandyWars.AllianceContact.Greeting>
   <MinchoCandyWars.AllianceContact.Label>Alliance contact</MinchoCandyWars.AllianceContact.Label>
-  <MinchoCandyWars.AllianceContact.OfferTitle>Work from {0}</MinchoCandyWars.AllianceContact.OfferTitle>
+  <MinchoCandyWars.AllianceContact.OfferTitle>{0} (Alliance goodwill {1} · Personal affinity {2})</MinchoCandyWars.AllianceContact.OfferTitle>
   <MinchoCandyWars.AllianceContact.ShopGreeting>{0}: Care to look at some blueprints?</MinchoCandyWars.AllianceContact.ShopGreeting>
   <MinchoCandyWars.AllianceContact.Unavailable>The alliance cannot be reached right now.</MinchoCandyWars.AllianceContact.Unavailable>
   <MinchoCandyWars.Campaign.GenerationBody>Generating the finale map, please wait.</MinchoCandyWars.Campaign.GenerationBody>
@@ -35,8 +35,8 @@
   <MinchoCandyWars.Finale.CounterattackArrived>The reclamation force counterattack has arrived.</MinchoCandyWars.Finale.CounterattackArrived>
   <MinchoCandyWars.Finale.CounterattackTitle>Reclamation force counterattack</MinchoCandyWars.Finale.CounterattackTitle>
   <MinchoCandyWars.Finale.CounterattackWarning>The reclamation force is massing and may counterattack at any moment.</MinchoCandyWars.Finale.CounterattackWarning>
-  <MinchoCandyWars.Hospitality.Description>The visiting Mincho stays for another {0}.</MinchoCandyWars.Hospitality.Description>
-  <MinchoCandyWars.Hospitality.Issuer>{0} arrives with {1} Mincho.</MinchoCandyWars.Hospitality.Issuer>
+  <MinchoCandyWars.Hospitality.Description>Time remaining: {0}.\n\nOn success, Alliance goodwill +40. These supplies will arrive by drop pod:\n{1}</MinchoCandyWars.Hospitality.Description>
+  <MinchoCandyWars.Hospitality.Issuer>{0} asks you to host {1} Mincho. On success, personal affinity with {0} increases by 5.</MinchoCandyWars.Hospitality.Issuer>
   <MinchoCandyWars.Hospitality.SeriesDescription>Mincho from the alliance drop by for a while.</MinchoCandyWars.Hospitality.SeriesDescription>
   <MinchoCandyWars.Hospitality.SeriesTitle>Mincho lodging</MinchoCandyWars.Hospitality.SeriesTitle>
   <MinchoCandyWars.Hospitality.Title>Lodging Mincho</MinchoCandyWars.Hospitality.Title>

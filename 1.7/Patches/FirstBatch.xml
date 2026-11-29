@@ -620,8 +620,7 @@
             <label>MinchoCandyWars.AllianceMenu.Option10</label>
             <desc>MinchoCandyWars.AllianceMenu.Option22</desc>
             <triggers>
-              <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-                <factionDef>MCW_Alliance_Faction</factionDef>
+              <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
                 <minGoodwill>30</minGoodwill>
               </li>
               <li Class="MinchoCandyWars.StellarisEvent.Trigger_FlagExist">
@@ -643,8 +642,7 @@
             <label>MinchoCandyWars.AllianceMenu.Option11</label>
             <desc>MinchoCandyWars.AllianceMenu.Option23</desc>
             <triggers>
-              <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-                <factionDef>MCW_Alliance_Faction</factionDef>
+              <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
                 <minGoodwill>50</minGoodwill>
               </li>
             </triggers>
@@ -661,8 +659,7 @@
             <label>MinchoCandyWars.AllianceMenu.Option12</label>
             <desc>MinchoCandyWars.AllianceMenu.Option24</desc>
             <triggers>
-              <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-                <factionDef>MCW_Alliance_Faction</factionDef>
+              <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
                 <minGoodwill>50</minGoodwill>
               </li>
             </triggers>
