@@ -1,5 +1,7 @@
 #nullable disable
 using System.Collections.Generic;
+using System.Linq;
+using MinchoCandyWars.Buildings;
 using UnityEngine;
 using Verse;
 
@@ -27,6 +29,8 @@ namespace MinchoCandyWars.StellarisEvent
         // ──────────────────── 数据 ────────────────────
         private StellarisEventDef eventDef;
         private readonly StellarisEventDef rootEvent;
+        private readonly Building_MintIceCreamCommsConsole contactConsole;
+        private bool LostContact => rootEvent == MCW_EventDefOf.MCW_Event_AllianceGreeting && contactConsole?.CanUseCommsNow != true;
         private int pageVersion;
         private readonly Dictionary<StellarisEventOption, System.Action> pageActions = new();
         private List<OptionDrawInfo> optionDrawInfos = new List<OptionDrawInfo>();
@@ -62,6 +66,13 @@ namespace MinchoCandyWars.StellarisEvent
         public StellarisEventWindow(StellarisEventDef def)
         {
             rootEvent = eventDef = def;
+            if (def == MCW_EventDefOf.MCW_Event_AllianceGreeting)
+            {
+                // A restored contact window can open before its console is selected.
+                contactConsole = Find.Selector.SingleSelectedThing as Building_MintIceCreamCommsConsole
+                    ?? Find.CurrentMap?.listerBuildings.AllBuildingsColonistOfClass<Building_MintIceCreamCommsConsole>()
+                        .FirstOrDefault(console => console.CanUseCommsNow);
+            }
             doCloseX = !def.forceChoose;
             closeOnCancel = !def.forceChoose;
             closeOnClickedOutside = false;
@@ -303,6 +314,12 @@ namespace MinchoCandyWars.StellarisEvent
 
         // ──────────────────── 窗口关闭 ────────────────────
 
+        public override void WindowUpdate()
+        {
+            base.WindowUpdate();
+            if (LostContact) Close(false);
+        }
+
         public override void Close(bool doCloseSound = true)
         {
             StellarisEventManager.PendingWindowEventDefName = null;
@@ -353,6 +370,7 @@ namespace MinchoCandyWars.StellarisEvent
 
         private void OnOptionSelected(StellarisEventOption option)
         {
+            if (LostContact) { Close(false); return; }
             // 对话页选项：只做页面跳转，不关闭窗口、不执行 after
             if (pageActions.TryGetValue(option, out var navigate)) { navigate(); return; }
 

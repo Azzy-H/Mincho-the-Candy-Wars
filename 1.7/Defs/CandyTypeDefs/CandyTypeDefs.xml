@@ -16,20 +16,20 @@
     <coreStages>
       <li>
         <statOffsets>
-          <PsychicSensitivityOffset>0.1</PsychicSensitivityOffset>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
           <MechBandwidth>6</MechBandwidth>
         </statOffsets>
       </li>
       <li>
         <statOffsets>
-          <PsychicSensitivityOffset>0.1</PsychicSensitivityOffset>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
           <MechBandwidth>12</MechBandwidth>
           <MCW_CraftingLearningFactor>0.2</MCW_CraftingLearningFactor>
         </statOffsets>
       </li>
       <li>
         <statOffsets>
-          <PsychicSensitivityOffset>0.1</PsychicSensitivityOffset>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
           <MechBandwidth>18</MechBandwidth>
           <MCW_CraftingLearningFactor>0.2</MCW_CraftingLearningFactor>
           <MCW_ConstructionLearningFactor>0.2</MCW_ConstructionLearningFactor>
@@ -37,7 +37,7 @@
       </li>
       <li>
         <statOffsets>
-          <PsychicSensitivityOffset>0.1</PsychicSensitivityOffset>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
           <MechBandwidth>24</MechBandwidth>
           <MCW_CraftingLearningFactor>0.2</MCW_CraftingLearningFactor>
           <MCW_ConstructionLearningFactor>0.2</MCW_ConstructionLearningFactor>
@@ -48,7 +48,7 @@
           <li>MCW_ProductionQualityBoost</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>0.1</PsychicSensitivityOffset>
+          <PsychicSensitivity>0.1</PsychicSensitivity>
           <MechBandwidth>30</MechBandwidth>
           <MCW_CraftingLearningFactor>0.2</MCW_CraftingLearningFactor>
           <MCW_ConstructionLearningFactor>0.2</MCW_ConstructionLearningFactor>
@@ -412,7 +412,7 @@
           <li>MCW_LinglonAllFocus</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>1.5</PsychicSensitivityOffset>
+          <PsychicSensitivity>1.5</PsychicSensitivity>
         </statOffsets>
       </li>
       <li>
@@ -420,7 +420,7 @@
           <li>MCW_LinglonAllFocus</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>1.5</PsychicSensitivityOffset>
+          <PsychicSensitivity>1.5</PsychicSensitivity>
         </statOffsets>
         <statFactors>
           <MeditationFocusGain MayRequire="Ludeon.RimWorld.Royalty">1.5</MeditationFocusGain>
@@ -431,7 +431,7 @@
           <li>MCW_LinglonAllFocus</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>1.5</PsychicSensitivityOffset>
+          <PsychicSensitivity>1.5</PsychicSensitivity>
         </statOffsets>
         <statFactors>
           <MeditationFocusGain MayRequire="Ludeon.RimWorld.Royalty">1.5</MeditationFocusGain>
@@ -443,7 +443,7 @@
           <li>MCW_LinglonAllFocus</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>1.5</PsychicSensitivityOffset>
+          <PsychicSensitivity>1.5</PsychicSensitivity>
         </statOffsets>
         <statFactors>
           <MeditationFocusGain MayRequire="Ludeon.RimWorld.Royalty">1.5</MeditationFocusGain>
@@ -456,7 +456,7 @@
           <li>MCW_LinglonAllFocus</li>
         </gainHediffs>
         <statOffsets>
-          <PsychicSensitivityOffset>3.0</PsychicSensitivityOffset>
+          <PsychicSensitivity>3.0</PsychicSensitivity>
         </statOffsets>
         <statFactors>
           <MeditationFocusGain MayRequire="Ludeon.RimWorld.Royalty">1.5</MeditationFocusGain>

@@ -134,7 +134,7 @@ public sealed partial class Story
         {
             quest.name = $"MinchoCandyWars.DeliveryQuestLog.{kind}.Title".Translate().RawText;
             quest.description = $"MinchoCandyWars.DeliveryQuestLog.{kind}.Description".Translate().RawText
-                + "\n\n" + "MinchoCandyWars.DeliveryQuestLog.Instructions".Translate().RawText;
+                + "\n\n" + "MinchoCandyWars.Quest.Delivery".Translate().RawText;
         }
         else if (kind is 12 or 13)
         {

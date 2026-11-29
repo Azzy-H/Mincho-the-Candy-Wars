@@ -1,0 +1,90 @@
+[img]https://images.steamusercontent.com/ugc/15661924270802639538/CB8DE7F98BC6484EB7BE681C55E8EB9BA57777E5/[/img]
+[h1]《민초 캔디 워즈》에 오신 걸 환영해요![/h1]
+[b]원본 《Mincho, The Mint Choco Slime ~ HAR ver.》 대형 확장 모드 (RimWorld 1.7 지원 · 원본 민초 및 아래 선행 모드 필요).[/b]
+
+5가지 사탕 장식 육성, 여섯 동료와 최종 결전까지 이어지는 동맹 스토리, 새 '지성 민초' 시나리오에 무기·의상·꼬마 메카 부하·민트초코 가구까지 잔뜩 담았습니다. 스토리를 즐기려면 시작 시 '민초 동맹'을 켜서 회수 회사를 혼내 주면 되고, 조용히 꾸미고 싶다면 끄고 옷 짓고 코코아 목욕만 즐겨도 OK예요.
+
+[h2]업데이트 내역[/h2]
+[b]2026-11-29[/b]
+• 오디세이 셔틀의 화물칸이나 탑승자 소지품으로 유적의 베타 시료를 회수할 수 있습니다.
+• 동맹 거점 지원 시 적대 판정과 수비대 인원 누락을 수정했습니다.
+• 시식회 등 납품 기한은 수락 후 5일입니다. 남은 시간에 단위를 표시하며 동맹 연락 메뉴에서 납품합니다.
+• 링룽과 첸지 사탕의 정신 민감도 보너스를 수정했습니다. 통신기 전력이 끊기면 동맹과의 통화도 종료됩니다.
+• 동맹 우정 점수를 분리했습니다. 간호사복 색상을 고정하고 연락 초상화 6종을 조정했으며 류리의 초상화를 확대했습니다.
+[b]2026-11-25[/b]
+• 이전 저장에서 동맹 진행도, 결전까지 남은 시간과 승리 기록이 사라지던 문제를 수정하고 의뢰 번역을 보완했습니다.
+
+[img]https://images.steamusercontent.com/ugc/15776138690336470325/C3B0FE5B2125C7FD2B09075A8BF6D7CECE754715/[/img]
+[img]https://images.steamusercontent.com/ugc/11973490303525245474/5C8D7BC10B0F9A75F0E5D69F5EDB054FF5E56E86/[/img]
+[h1]사탕 장식과 성장[/h1]
+새 시나리오 [b]'지성 민초'[/b] 추가! 코어·신체 강화, 청량 수치와 5종 사탕 장식으로 전용 패시브·스킬을 키웁니다:
+[list]
+[*][b]첸지 (메카/제작)[/b]: 대역폭·제작 효율 강화, 배양 가속·적 메카 탈취·융합. 새 6종 '민초 하위 개체'(꼬마 아이스크림 기사들!)와 달콤한 메카 부대 편성.
+[*][b]만나 (의료/요리)[/b]: 치료·식중독 걱정 없는 요리·아이스크림 증산, '아이스크림 재형성'과 고단계 요정 지원.
+[*][b]앰버론 (전위/보호막)[/b]: 튼튼한 탱커. '내 뒤에 서'로 아군을 지키고 기분도 챙깁니다.
+[*][b]류리 (근접/기동)[/b]: 빠른 회피 검객. '천 개의 칼날', '서리 검영', 적을 느리게 만드는 거대한 '초콜릿 대검'.
+[*][b]링룽 (초능력)[/b]: 모든 명상 유형 호환, 높은 감응도와 열기 한계. 정신 제압, 나노 아메바 변이, 민초 감염까지.
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/11939580147888722885/DFE95C685CFAEE956D53F21353F784BD856D588B/[/img]
+[img]https://images.steamusercontent.com/ugc/13854477866638558749/24B593FC6BBFF4A9F8B82822D233CDE736DBFB97/[/img]
+[h1]민초 동맹[/h1]
+도망친 민초를 쫓는 [b]회수 회사[/b]. 동맹 스토리를 켜고 피신한 민초를 받아 주면 친신이 '민트 아이스크림 통신 콘솔'을 보내 줍니다.
+
+[b]친신, 앰버론, 만나, 첸지, 류리, 링룽[/b] 6명과 대화하고 숙박·구조·탐사·보급 의뢰로 호감도를 쌓아 보세요. 상단과 지원군을 거쳐 최종 결전까지 이어지며, 승리 후에도 의뢰는 계속되고 조건이 맞으면 동맹원을 정착지로 초대할 수 있어요.
+
+[img]https://images.steamusercontent.com/ugc/12517343465851652509/14A7EFDCFB5BD05B3310AA608CC368E802A9EFEA/[/img]
+[img]https://images.steamusercontent.com/ugc/10437905852046918377/2538CB2647AB1831C655B83E29A43473FE5FB066/[/img]
+[h1]무기와 의상[/h1]
+밖에서 만나는 민초들도 새 장비를 갈아입고 등장해요:
+[list]
+[*][b]무기·방패[/b]: 민트 지팡이 사탕, 돌진기 달린 민트 초콜릿 장검, 터보 막대사탕 발사기, 대형 방패, 쿠키 방패.
+[*][b]의상[/b]: 치파오, 간호복·간호모, 민초 예복, 메카니터 갑옷·홀로 바이저·도약 날개, 티아라와 소왕관—그리고 금속 민초 비키니 2종(아시죠? 덜 입을수록 고방어).
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/16384978294611734474/F8B23E56F0889C5C3A6EFEEAA38973E6C7B3D87D/[/img]
+[img]https://images.steamusercontent.com/ugc/18164268280009322383/E5915BDAE80AF575D4F2A37C297CEAC45F37A988/[/img]
+[h1]정착지 일상[/h1]
+[list]
+[*][b]코코아 욕조[/b]: 거품 목욕으로 오락 회복 + 기분 보너스.
+[*][b]사이킥 민트초코 변환 신호기[/b]: 습격 뒤 널브러진 시체 옷과 잡동사니를 신선한 민트 아이스크림으로 바로 변환!
+[*][b]건축·가구·작물[/b]: 튼튼한 민트초코강과 벽, 민초 가구 풀세트·아이스크림 냉장고, 얼음 민트·초콜릿 관목·냉동 벼·극저온 악마가닥버섯, 코코아 초콜릿 밀크티.
+[*][b]선택 DLC[/b]: [b]Odyssey[/b]는 '아이스크림 통 셔틀', [b]Anomaly[/b]는 수상한 '끝없는 민트 아이스크림 통' 추가 (없어도 플레이 가능).
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/9542616402007600924/AE9CCC1DA3E31AEFB236DFFE9E8C1D81004BD363/[/img]
+[img]https://images.steamusercontent.com/ugc/11982544194317656855/AFAE19AF353D4919AC9B5F385802E10807DE9814/[/img]
+[h1]새 이야기꾼: 차오밍 (CiaoMin)[/h1]
+카산드라처럼 정석 템포로 억까 없이 진행하면서 민초를 훨씬 자주 데려옵니다. 북적이는 민초 정착지에 딱이에요.
+
+[img]https://images.steamusercontent.com/ugc/12897183378346758002/14FF3BB1ABA58D72D97F52F80F7187198638DDE8/[/img]
+[h1]선행 모드와 호환[/h1]
+[list]
+[*][b]필수[/b]: Harmony, Royalty, Biotech, 원본 민초 HAR, Marilyn 마녀 HAR 및 각 선행(HAR 포함). 선행 뒤에 배치.
+[*][b]선택 DLC[/b]: Anomaly, Odyssey. 5개 언어(중·영·일·한·러) 자동 지원.
+[*][b]참고[/b]: 별도 도색 모드는 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841231006]차오밍의 민초 컬렉션[/url]에서 구독할 수 있어요.
+[/list]
+
+[h1]저장과 버그 제보[/h1]
+중도 추가 전 백업 권장, 요소 생성 후 중도 제거 비권장. 구버전 업데이트 시 동맹 의뢰·최종전·대기 보상이 유지됩니다. 제보 시 게임 버전·모드 목록·재현 방법·로그를 함께 보내 주세요.
+
+[h1]제작진[/h1]
+마스코트·총괄: 巧茗艾斯梅尔可莉姆金 ([url=https://space.bilibili.com/629027729]Bilibili[/url] · [url=https://afdian.com/a/ciaomin]Afdian[/url])
+프로그래밍: Azzy、鲨雕（Tourswen）、极光薄荷糖 | 미술: 深海水母灯、盒子CSH、易青
+[b]珉巧同盟阵线 — 버그 제보 QQ: 179498239[/b]
+원작: SutSutMan. 테스트·번역에 감사드립니다! (이미지는 원화·게임 텍스처 사용, 장식 배경 AI 보조.)
+
+[h1]CE 호환?[/h1]
+네! [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3797954892]CiaoMin's Mincho CE Patch[/url]를 별도로 구독하세요.
+
+[h1][url=https://afdian.com/a/ciaomin]아이파뎬(Afdian)에서 제작진 후원하기[/url][/h1]
+[url=https://afdian.com/a/ciaomin][img]https://images.steamusercontent.com/ugc/15020289018451229479/0DC311366301B914738EEDBB7ADEFC037970480D/[/img][/url]
+[b]Steam 창작마당[/b]  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668]https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668[/url]
+
+[h2]다음 디저트 메뉴 (향후 계획)[/h2]
+• 민트초코와 디저트를 본뜬 건물
+• 민트 아이스크림 생물군계
+• 사탕 무기와 기지 방어용 무기
+• 정착민으로 만나는 지금의 차오밍과 700년 전 모습의 차오밍
+• 더 많은 귀여운 민트초코 동물
+• 오디세이용 민트초코 우주선
