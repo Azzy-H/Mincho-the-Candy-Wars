@@ -1,0 +1,15 @@
+<LanguageData>
+  <MinchoCandyWars.Invite.Title>Пригласить членов Альянса</MinchoCandyWars.Invite.Title>
+  <MinchoCandyWars.Invite.Locked>После успешного завершения финальной операции можно пригласить членов Альянса с личной симпатией 100.</MinchoCandyWars.Invite.Locked>
+  <MinchoCandyWars.Invite.Affinity> (личная симпатия: {0}/100)</MinchoCandyWars.Invite.Affinity>
+  <MinchoCandyWars.Invite.Joined> (уже в колонии)</MinchoCandyWars.Invite.Joined>
+  <MinchoCandyWars.Invite.Unavailable> (пока недоступно)</MinchoCandyWars.Invite.Unavailable>
+  <MinchoCandyWars.Invite.Confirm>Пригласить {0} в колонию?\nПриглашение не даёт дополнительных припасов или репутации. Закройте окно, чтобы решить позже.</MinchoCandyWars.Invite.Confirm>
+  <MinchoCandyWars.Invite.Accepted>{0} принимает приглашение</MinchoCandyWars.Invite.Accepted>
+  <MinchoCandyWars.Invite.Reply.0>Хорошо. Хочу сама всё увидеть и жить здесь вместе с вами. Оставьте мне место, где можно сесть и поговорить.</MinchoCandyWars.Invite.Reply.0>
+  <MinchoCandyWars.Invite.Reply.1>Хорошо. Теперь я буду защищать и здешних товарищей. Сперва познакомьте меня со всеми.</MinchoCandyWars.Invite.Reply.1>
+  <MinchoCandyWars.Invite.Reply.2>С радостью. Покажите, где я буду жить и кому нужен уход. Когда закончим, посидим вместе.</MinchoCandyWars.Invite.Reply.2>
+  <MinchoCandyWars.Invite.Reply.3>Согласна. Сперва осмотрю мастерскую. Если инструментов не хватает, подождите с покупками, пока я не составлю список.</MinchoCandyWars.Invite.Reply.3>
+  <MinchoCandyWars.Invite.Reply.4>Хорошо. Оставьте мне место. Что бы ни случилось дальше, справимся вместе.</MinchoCandyWars.Invite.Reply.4>
+  <MinchoCandyWars.Invite.Reply.5>Меня? Тогда согласна! Голос из переговорника станет вашей соседкой. Покажете, что у вас тут?</MinchoCandyWars.Invite.Reply.5>
+</LanguageData>

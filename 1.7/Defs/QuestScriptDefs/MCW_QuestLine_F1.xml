@@ -66,9 +66,7 @@ Here is the plan: we will harass and raid them without pause to buy you time; yo
     <defName>MCW_Event_QuestFF1_AllianceContact</defName>
     <label>Thanks</label>
     <title>Qinxintang</title>
-    <desc>Thank you! My ally! We have finally beaten them, and I think my mission is complete. We paid a great price, but it was worth it!
-
-We are free of them at last and can hand out ice cream across this world as much as we like! I think I should visit you first. May I?</desc>
+    <desc>MinchoCandyWars.AllianceVisit.Greeting</desc>
     <backgroundPath>Events/tile_large_bg</backgroundPath>
     <pictures>
       <li>
@@ -78,8 +76,8 @@ We are free of them at last and can hand out ice cream across this world as much
 
     <options>
       <li>
-        <label>Yes - welcome! I have wanted you to visit for a long time!</label>
-        <desc>Qinxintang will come to your colony.</desc>
+        <label>MinchoCandyWars.AllianceVisit.Accept</label>
+        <desc>MinchoCandyWars.AllianceVisit.AcceptTip</desc>
         <action>
           <effects>
             <li Class="MinchoCandyWars.Effect_DropQinxintang" />
@@ -94,8 +92,8 @@ We are free of them at last and can hand out ice cream across this world as much
         </action>
       </li>
       <li>
-        <label>Later - wait! Let me tidy the room first!</label>
-        <desc>Decide later and close the window. You can contact the Mincho Alliance again afterwards.</desc>
+        <label>MinchoCandyWars.AllianceVisit.Later</label>
+        <desc>MinchoCandyWars.AllianceVisit.LaterTip</desc>
         <action>
           <effects />
         </action>

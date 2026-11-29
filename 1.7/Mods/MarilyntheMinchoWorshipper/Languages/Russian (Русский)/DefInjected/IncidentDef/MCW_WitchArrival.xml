@@ -1,0 +1,5 @@
+<LanguageData>
+  <WandererJoin_MinchoWitch.label>странствующая ведьма минчо</WandererJoin_MinchoWitch.label>
+  <WandererJoin_MinchoWitch.letterLabel>Странствующая ведьма минчо присоединилась: {PAWN_nameDef}</WandererJoin_MinchoWitch.letterLabel>
+  <WandererJoin_MinchoWitch.letterText>Вместе с ведьмой минчо в колонию пришёл зловещий холод. Возможно, её привели сюда дела минчо, но никто не знает её намерений.</WandererJoin_MinchoWitch.letterText>
+</LanguageData>

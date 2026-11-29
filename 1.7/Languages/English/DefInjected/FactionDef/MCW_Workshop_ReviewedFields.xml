@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_Alliance_Faction.messageDefendersAttacking>{0} from {1} are attacking your {2}.</MCW_Alliance_Faction.messageDefendersAttacking>
+  <MCW_Alliance_Faction.pawnSingular>Mincho</MCW_Alliance_Faction.pawnSingular>
+  <MCW_Alliance_Faction.pawnsPlural>Mincho</MCW_Alliance_Faction.pawnsPlural>
+</LanguageData>

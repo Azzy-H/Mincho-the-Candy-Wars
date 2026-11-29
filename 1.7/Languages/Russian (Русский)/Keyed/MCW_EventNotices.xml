@@ -1,0 +1,12 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Label>Минчо прибыли</MinchoCandyWars.UI.Letter.RecruitMincho.Label>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Text>Минчо прибыли и готовы помочь.</MinchoCandyWars.UI.Letter.RecruitMincho.Text>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>Минчо прибыли и готовы помочь.\n\nУ одной из них есть ядро разума!</MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>Связь с Альянсом Минчо</MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>Циньсинь: Чтобы связаться с Альянсом Минчо, воспользуйтесь нашим пультом связи из мороженого. Постройте и выберите его, а затем нажмите «Связаться с альянсом».</MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Label>Прибыло подкрепление Минчо</MinchoCandyWars.UI.Letter.Reinforcements.Label>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Text>Подкрепление Альянса Минчо прибыло на поле боя и будет сражаться на вашей стороне.</MinchoCandyWars.UI.Letter.Reinforcements.Text>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Label>Визит Циньсинь</MinchoCandyWars.UI.Letter.QinxintangVisit.Label>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Text>Циньсинь прибыла в ваше поселение. Она говорит, что останется ненадолго.</MinchoCandyWars.UI.Letter.QinxintangVisit.Text>
+  <MinchoCandyWars.UI.Message.RecycleDefeated>Силы Корпорации по возврату разгромлены. Они больше не смогут связаться с вашим поселением или напасть на него.</MinchoCandyWars.UI.Message.RecycleDefeated>
+</LanguageData>

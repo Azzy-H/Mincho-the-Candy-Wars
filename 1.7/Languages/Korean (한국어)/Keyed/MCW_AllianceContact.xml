@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.AllianceContact.Label>동맹에 연락</MinchoCandyWars.AllianceContact.Label>
+  <MinchoCandyWars.AllianceContact.Description>민초 동맹에 연락</MinchoCandyWars.AllianceContact.Description>
+  <MinchoCandyWars.AllianceContact.Unavailable>아직 결성되지 않음</MinchoCandyWars.AllianceContact.Unavailable>
+  <MinchoCandyWars.AllianceContact.GoodwillSummary>동맹 우호도: {0}\n우호도 50부터 연구 설계도를 살 수 있습니다.</MinchoCandyWars.AllianceContact.GoodwillSummary>
+  <MinchoCandyWars.AllianceContact.OfferTitle>{0} (동맹 우호도: {1} · 개인 호감도: {2})</MinchoCandyWars.AllianceContact.OfferTitle>
+  <MinchoCandyWars.AllianceContact.Greeting>{0}: 안녕하세요, 동맹 여러분. 오늘은 어떤 일로 연락하셨나요?</MinchoCandyWars.AllianceContact.Greeting>
+  <MinchoCandyWars.AllianceContact.ShopGreeting>{0}: 여기 연구 설계도가 있어요. 구매한 설계도를 사용하고 연구를 마치면 직접 제작할 수 있어요.</MinchoCandyWars.AllianceContact.ShopGreeting>
+  <MinchoCandyWars.AllianceContact.ConsoleTooltip>민초 동맹에 연락해 친신과 대화합니다.</MinchoCandyWars.AllianceContact.ConsoleTooltip>
+</LanguageData>

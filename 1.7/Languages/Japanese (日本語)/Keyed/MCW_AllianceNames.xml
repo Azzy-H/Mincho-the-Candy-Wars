@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Alliance.Name.0>チンシン</MinchoCandyWars.Alliance.Name.0>
+  <MinchoCandyWars.Alliance.Name.1>アンバー</MinchoCandyWars.Alliance.Name.1>
+  <MinchoCandyWars.Alliance.Name.2>マンナ</MinchoCandyWars.Alliance.Name.2>
+  <MinchoCandyWars.Alliance.Name.3>チェンジー</MinchoCandyWars.Alliance.Name.3>
+  <MinchoCandyWars.Alliance.Name.4>リウリ</MinchoCandyWars.Alliance.Name.4>
+  <MinchoCandyWars.Alliance.Name.5>リンロン</MinchoCandyWars.Alliance.Name.5>
+  <MinchoCandyWars.Alliance.Issuer>依頼者：{0}</MinchoCandyWars.Alliance.Issuer>
+  <MinchoCandyWars.Alliance.Reward>報酬：同盟の友好度 +{0}、{1}の個人好感度 +5。物資は輸送ポッドで届きます。</MinchoCandyWars.Alliance.Reward>
+</LanguageData>

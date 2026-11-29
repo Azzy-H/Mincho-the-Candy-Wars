@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.Quest.Goal.1>接待需要暂住的珉巧</MinchoCandyWars.Quest.Goal.1>
+  <MinchoCandyWars.Quest.Goal.2>救出被关押的智慧珉巧</MinchoCandyWars.Quest.Goal.2>
+  <MinchoCandyWars.Quest.Goal.3>协助袭击回收前哨</MinchoCandyWars.Quest.Goal.3>
+  <MinchoCandyWars.Quest.Goal.4>探索遗迹并带回β型纳米塑形液</MinchoCandyWars.Quest.Goal.4>
+  <MinchoCandyWars.Quest.Goal.5>在2天内增援同盟据点</MinchoCandyWars.Quest.Goal.5>
+  <MinchoCandyWars.Quest.Goal.6>摧毁回收公司总部的联络电脑</MinchoCandyWars.Quest.Goal.6>
+  <MinchoCandyWars.Quest.Goal.7>交付200份巧克力棒</MinchoCandyWars.Quest.Goal.7>
+  <MinchoCandyWars.Quest.Goal.8>交付100份美味曲奇饼</MinchoCandyWars.Quest.Goal.8>
+  <MinchoCandyWars.Quest.Goal.9>清除残留营地的战斗守军</MinchoCandyWars.Quest.Goal.9>
+  <MinchoCandyWars.Quest.Goal.10>为口味会交付100份美味曲奇饼</MinchoCandyWars.Quest.Goal.10>
+  <MinchoCandyWars.Quest.Goal.11>为装配工作交付24个零部件</MinchoCandyWars.Quest.Goal.11>
+  <MinchoCandyWars.Quest.Goal.12>保护迫降乘员并护送登上接应飞行器</MinchoCandyWars.Quest.Goal.12>
+  <MinchoCandyWars.Quest.Goal.13>接收并保管一桶来历不明的薄荷冰淇淋</MinchoCandyWars.Quest.Goal.13>
+  <MinchoCandyWars.Quest.FirstStay>首次暂住15天。</MinchoCandyWars.Quest.FirstStay>
+  <MinchoCandyWars.Quest.LaterStay>本次暂住期限会在接受后显示。</MinchoCandyWars.Quest.LaterStay>
+  <MinchoCandyWars.Quest.Delivery>接受后5天内从同盟联络菜单确认交付；物品不足不会扣除。</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Details>具体地点、人员和成功奖励会显示在任务页。</MinchoCandyWars.Quest.Details>
+</LanguageData>

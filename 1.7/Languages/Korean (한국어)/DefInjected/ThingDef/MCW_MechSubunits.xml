@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_Mech_I_Maid.label>민초 하위 개체: 메이드 I형</MCW_Mech_I_Maid.label>
+  <MCW_Mech_I_Maid.description>언니들의 집안 살림을 돌보는 작은 아이스크림 메이드입니다.</MCW_Mech_I_Maid.description>
+  <MCW_Mech_II_Maid.label>민초 하위 개체: 메이드 II형</MCW_Mech_II_Maid.label>
+  <MCW_Mech_II_Maid.description>언니들의 바깥일을 돕는 작은 아이스크림 메이드입니다.</MCW_Mech_II_Maid.description>
+  <MCW_Mech_Battle.label>민초 하위 개체: 전투형</MCW_Mech_Battle.label>
+  <MCW_Mech_Battle.description>민트 철퇴로 언니들의 적을 혼내 주는 작은 아이스크림 기사입니다!</MCW_Mech_Battle.description>
+  <MCW_Mech_Defender.label>민초 하위 개체: 방어 I형</MCW_Mech_Defender.label>
+  <MCW_Mech_Defender.description>커다란 방패로 언니들을 지키는 작은 아이스크림 기사입니다.</MCW_Mech_Defender.description>
+  <MCW_Mech_Defender_II.label>민초 하위 개체: 방어 II형</MCW_Mech_Defender_II.label>
+  <MCW_Mech_Defender_II.description>도리깨를 휘둘러 언니들을 지키는 작은 아이스크림 기사입니다.</MCW_Mech_Defender_II.description>
+  <MCW_Mech_Gunner.label>민초 하위 개체: 사격형</MCW_Mech_Gunner.label>
+  <MCW_Mech_Gunner.description>언니들의 뒤를 든든히 지키는 작은 아이스크림 사수입니다. 손님에게 막대사탕을 건네는 방식은 대개 상냥하지 않습니다.</MCW_Mech_Gunner.description>
+</LanguageData>

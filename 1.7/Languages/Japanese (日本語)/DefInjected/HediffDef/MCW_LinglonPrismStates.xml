@@ -1,0 +1,18 @@
+<LanguageData>
+  <MCW_LinglonAllFocus.label>すべての瞑想フォーカス</MCW_LinglonAllFocus.label>
+  <MCW_LinglonAllFocus.description>すべての瞑想フォーカスの種類が解放されます。</MCW_LinglonAllFocus.description>
+  <MCW_LinglonAmoebaBoon.label>ナノアメーバの恩恵</MCW_LinglonAmoebaBoon.label>
+  <MCW_LinglonAmoebaBoon.description>マップ上のすべてのミンチョの意識が20%上昇します。ゲーム内で1時間ごとに清涼値を消費します。</MCW_LinglonAmoebaBoon.description>
+  <MCW_LinglonAmoebaBoonBuff.label>ナノアメーバの恩恵</MCW_LinglonAmoebaBoonBuff.label>
+  <MCW_LinglonAmoebaBoonBuff.description>ナノアメーバ増幅器によって意識が強化されています。</MCW_LinglonAmoebaBoonBuff.description>
+  <MCW_LinglonAura.label>精神オーラ</MCW_LinglonAura.label>
+  <MCW_LinglonAura.description>マップ上の敵の精神を抑えます。</MCW_LinglonAura.description>
+  <MCW_LinglonAuraDebuff.label>精神抑制</MCW_LinglonAuraDebuff.label>
+  <MCW_LinglonAuraDebuff.description>意識が抑えられています。</MCW_LinglonAuraDebuff.description>
+  <MCW_PrismGlowMoveSpeed.label>瑠璃の輝き・迅速</MCW_PrismGlowMoveSpeed.label>
+  <MCW_PrismGlowMoveSpeed.description>瑠璃の輝きで突いた後、しばらく移動速度が上がります。</MCW_PrismGlowMoveSpeed.description>
+  <MCW_PrismSwordSlowHediff.label>大剣の粘着物</MCW_PrismSwordSlowHediff.label>
+  <MCW_PrismSwordSlowHediff.description>チョコアイスの大剣が残した粘着物により、移動速度が下がります。</MCW_PrismSwordSlowHediff.description>
+  <MCW_PrismTerrainIgnore.label>地形無視</MCW_PrismTerrainIgnore.label>
+  <MCW_PrismTerrainIgnore.description>地形による移動速度の低下を無視します。</MCW_PrismTerrainIgnore.description>
+</LanguageData>

@@ -1,0 +1,14 @@
+<LanguageData>
+  <MinchoCandyWars.Chat.ReturnAlliance>Вернуться к связи с Альянсом</MinchoCandyWars.Chat.ReturnAlliance>
+  <MinchoCandyWars.Chat.EndCall>Завершить разговор</MinchoCandyWars.Chat.EndCall>
+  <MinchoCandyWars.Chat.Hub>Беседа с Альянсом</MinchoCandyWars.Chat.Hub>
+  <MinchoCandyWars.Chat.Available>На связи. Тем на сегодня осталось: {0}</MinchoCandyWars.Chat.Available>
+  <MinchoCandyWars.Chat.Back>Вернуться к беседам</MinchoCandyWars.Chat.Back>
+  <MinchoCandyWars.Chat.Switch>Поговорить с кем-нибудь ещё</MinchoCandyWars.Chat.Switch>
+  <MinchoCandyWars.Chat.Another>Обсудить другую тему</MinchoCandyWars.Chat.Another>
+  <MinchoCandyWars.Chat.Continue>Продолжить разговор</MinchoCandyWars.Chat.Continue>
+  <MinchoCandyWars.Chat.Unavailable>Сейчас не на связи</MinchoCandyWars.Chat.Unavailable>
+  <MinchoCandyWars.Chat.Away>Сегодня её нет у консоли связи</MinchoCandyWars.Chat.Away>
+  <MinchoCandyWars.Chat.DailyLimit>Сегодня вы уже поговорили. Свяжитесь снова завтра.</MinchoCandyWars.Chat.DailyLimit>
+  <MinchoCandyWars.Chat.Later>Поговорим в другой раз.</MinchoCandyWars.Chat.Later>
+</LanguageData>

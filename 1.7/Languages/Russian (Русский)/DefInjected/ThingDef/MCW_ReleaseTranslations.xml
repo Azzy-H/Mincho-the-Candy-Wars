@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_CandyCane_ForMech.tools.0.label>рукоять</MCW_CandyCane_ForMech.tools.0.label>
+  <MCW_CandyCane_ForMech.tools.1.label>навершие</MCW_CandyCane_ForMech.tools.1.label>
+  <MCW_Mech_Defender_II.tools.0.label>голова</MCW_Mech_Defender_II.tools.0.label>
+  <MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>прыжок</MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>
+  <MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>перезаряжается</MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_MintChocolateLongsword.tools.0.label>рукоять</MCW_MintChocolateLongsword.tools.0.label>
+  <MCW_MintChocolateLongsword.tools.1.label>остриё</MCW_MintChocolateLongsword.tools.1.label>
+  <MCW_MintChocolateLongsword.tools.2.label>лезвие</MCW_MintChocolateLongsword.tools.2.label>
+  <MCW_MintchocoPunch_ForMech.tools.0.label>рукоять</MCW_MintchocoPunch_ForMech.tools.0.label>
+  <MCW_MintchocoPunch_ForMech.tools.1.label>ударная часть</MCW_MintchocoPunch_ForMech.tools.1.label>
+  <MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>заряд</MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>
+  <MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>перезаряжается</MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_RW_VrocanGatling.verbs.0.label>турбопускатель леденцов</MCW_RW_VrocanGatling.verbs.0.label>
+  <MCW_RW_VrocanGatling_Formech.verbs.0.label>пускатель леденцов для меха</MCW_RW_VrocanGatling_Formech.verbs.0.label>
+  <MCW_TowerShield_ForMech.tools.0.label>плоскость щита</MCW_TowerShield_ForMech.tools.0.label>
+</LanguageData>

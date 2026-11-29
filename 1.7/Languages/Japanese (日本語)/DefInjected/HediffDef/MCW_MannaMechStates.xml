@@ -1,0 +1,13 @@
+<LanguageData>
+  <MCW_MannaConnection.label>マナの絆</MCW_MannaConnection.label>
+  <MCW_MannaConnection.description>深い絆が二人のミンチョの魂を結びます。</MCW_MannaConnection.description>
+  <MCW_MannaFairy.label>マナの妖精</MCW_MannaFairy.label>
+  <MCW_MannaFairy.description>小さなミンチョの妖精が宿主を守り、癒やします。</MCW_MannaFairy.description>
+  <MCW_MannaFairyBuff.label>マナの妖精の加護</MCW_MannaFairyBuff.label>
+  <MCW_MannaFairyBuff.description>妖精の加護で傷が再生し、攻撃を回避しやすくなります。</MCW_MannaFairyBuff.description>
+  <MCW_MannaHeart.label>マナの心</MCW_MannaHeart.label>
+  <MCW_MannaHeart.description>マナの穏やかな存在がコロニーに安らぎをもたらします。</MCW_MannaHeart.description>
+  <MCW_MechBoost.label>メカ増幅</MCW_MechBoost.label>
+  <MCW_MechBoost.description>チェンジーが内部から操縦を補助し、メカノイドを強化します。</MCW_MechBoost.description>
+  <MCW_MannaConnection.stages.1.label>有効</MCW_MannaConnection.stages.1.label>
+</LanguageData>

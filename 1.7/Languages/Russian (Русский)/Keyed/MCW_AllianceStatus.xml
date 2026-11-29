@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceStatus.Report>Ход кампании Альянса\n\n{0}\nМинчо под защитой: {1}\nПереговоры с корпорацией: {2}\nПрибытие: {3}\nНомер задания о приюте: {4}\nЖивых гостей: {5}\nПланируемый отъезд: {6}\nСледующая связь: {7}\nХод финальной операции: {8}\nТекущая просьба: {9}\nФинальная операция: {10}\nОжидание финала: {11}</MinchoCandyWars.AllianceStatus.Report>
+  <MinchoCandyWars.AllianceStatus.None>Нет</MinchoCandyWars.AllianceStatus.None>
+  <MinchoCandyWars.AllianceStatus.Unknown>Неизвестно</MinchoCandyWars.AllianceStatus.Unknown>
+  <MinchoCandyWars.AllianceStatus.Dead>Гибель подтверждена</MinchoCandyWars.AllianceStatus.Dead>
+  <MinchoCandyWars.AllianceStatus.Guest>Гостит в колонии</MinchoCandyWars.AllianceStatus.Guest>
+  <MinchoCandyWars.AllianceStatus.OnMap>На карте</MinchoCandyWars.AllianceStatus.OnMap>
+  <MinchoCandyWars.AllianceStatus.OffMap>За пределами карты</MinchoCandyWars.AllianceStatus.OffMap>
+  <MinchoCandyWars.AllianceStatus.Complete>Завершена</MinchoCandyWars.AllianceStatus.Complete>
+  <MinchoCandyWars.AllianceStatus.Pending>Не завершена</MinchoCandyWars.AllianceStatus.Pending>
+</LanguageData>

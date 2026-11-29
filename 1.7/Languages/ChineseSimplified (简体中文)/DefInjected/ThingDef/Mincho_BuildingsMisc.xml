@@ -19,12 +19,6 @@
   <MCW_EndTable.description>睁眼就能见到美味的薄荷冰淇淋，天下还有比这更幸福的事情吗？</MCW_EndTable.description>
   <!-- EN: Mint ice cream end table -->
   <MCW_EndTable.label>薄荷冰淇淋床头柜</MCW_EndTable.label>
-  <!-- EN: Firefoam charge -->
-  <MCW_FirefoamPopper.comps.4.fuelGizmoLabel>灭火剂储量</MCW_FirefoamPopper.comps.4.fuelGizmoLabel>
-  <!-- EN: Mint ice cream -->
-  <MCW_FirefoamPopper.comps.4.fuelLabel>薄荷冰淇淋</MCW_FirefoamPopper.comps.4.fuelLabel>
-  <!-- EN: Requires 50 mint ice cream to refill -->
-  <MCW_FirefoamPopper.comps.4.outOfFuelMessage>需要补充50份薄荷冰淇淋</MCW_FirefoamPopper.comps.4.outOfFuelMessage>
   <!-- EN: 灭火剂储量 -->
   <MCW_FirefoamPopper.comps.CompRefuelable.fuelGizmoLabel>灭火剂储量</MCW_FirefoamPopper.comps.CompRefuelable.fuelGizmoLabel>
   <!-- EN: 薄荷冰淇淋 -->

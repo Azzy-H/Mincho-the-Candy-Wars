@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>Расход запаса прохлады за игровой час — {0}.</MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>
+  <MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>Нет пси-способностей, доступных для изучения.</MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>
+  <MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>Требуется запас прохлады не менее {VALUE}.</MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>
+  <MinchoCandyWars.Abilities.CandyValueConsume>Расход запаса прохлады: {VALUE}</MinchoCandyWars.Abilities.CandyValueConsume>
+  <MinchoCandyWars.Abilities.MinchoCandyValueTips>Запас прохлады: {VALUE}/{MAXVALUE}</MinchoCandyWars.Abilities.MinchoCandyValueTips>
+  <MinchoCandyWars.Abilities.CandyValueRecovery>{RATE} в сутки</MinchoCandyWars.Abilities.CandyValueRecovery>
+  <MinchoCandyWars.UI.HealthTips.Shield>Щит: {SHIELD} / {SHIELDMAX}\nПоглощение урона: {CAPACITY} / {CAPACITYMAX}. Блокирует дальний и взрывной урон. ЭМИ не отключает янтарный щит.</MinchoCandyWars.UI.HealthTips.Shield>
+  <MinchoCandyWars.Buff.CoreFactor>Множитель улучшения ядра</MinchoCandyWars.Buff.CoreFactor>
+  <MinchoCandyWars.Abilities.MannaConnectionFormed>Связь Манны установлена.</MinchoCandyWars.Abilities.MannaConnectionFormed>
+  <MannaFairyRecall>Отозвать фею</MannaFairyRecall>
+  <MannaFairyRecallDesc>Отзовите фею от {0}, чтобы восстановить свою защиту.</MannaFairyRecallDesc>
+  <MinchoCandyWarsName>Минчо: Конфетные войны</MinchoCandyWarsName>
+  <MinchoCandyWars.UI.Term.IceCream>мороженое</MinchoCandyWars.UI.Term.IceCream>
+  <MCW_Wings_CantWear>Требуется гуманоид минчо в броне механитора или скафандре минчо.</MCW_Wings_CantWear>
+  <MCW_Wings_ForceDrop>Крылья сняты, так как условия их ношения больше не выполняются.</MCW_Wings_ForceDrop>
+</LanguageData>

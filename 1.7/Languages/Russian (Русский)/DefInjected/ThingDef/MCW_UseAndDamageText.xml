@@ -1,0 +1,9 @@
+<LanguageData>
+  <MCW_MechaCandyChangeItem.comps.CompUsable.useLabel>Имплантировать {0_label}</MCW_MechaCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_NectarCandyChangeItem.comps.CompUsable.useLabel>Имплантировать {0_label}</MCW_NectarCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_AmberonCandyChangeItem.comps.CompUsable.useLabel>Имплантировать {0_label}</MCW_AmberonCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_PrismCandyChangeItem.comps.CompUsable.useLabel>Имплантировать {0_label}</MCW_PrismCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_LinglonCandyChangeItem.comps.CompUsable.useLabel>Имплантировать {0_label}</MCW_LinglonCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_FirefoamPopper.comps.CompUsable.useLabel>Активировать {0_label}</MCW_FirefoamPopper.comps.CompUsable.useLabel>
+  <MCW_Chocolate_Console.comps.CompUsable.useLabel>Вызвать Диаболуса</MCW_Chocolate_Console.comps.CompUsable.useLabel>
+</LanguageData>

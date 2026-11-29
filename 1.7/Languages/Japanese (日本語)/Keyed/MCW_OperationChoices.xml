@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.OperationChoice.Rescue>すぐに彼女を助けに行きます。</MinchoCandyWars.OperationChoice.Rescue>
+  <MinchoCandyWars.OperationChoice.Decline10>今回は引き受けられません。（同盟友好度 −10）</MinchoCandyWars.OperationChoice.Decline10>
+  <MinchoCandyWars.OperationChoice.Raid>一緒に行きましょう。私たちも彼らを止めたいです。</MinchoCandyWars.OperationChoice.Raid>
+  <MinchoCandyWars.OperationChoice.Defer>少し待ってください。先に準備します。</MinchoCandyWars.OperationChoice.Defer>
+  <MinchoCandyWars.OperationChoice.Explore>座標を送ってください。見に行きます。</MinchoCandyWars.OperationChoice.Explore>
+  <MinchoCandyWars.OperationChoice.Reinforce>すぐに出発します。</MinchoCandyWars.OperationChoice.Reinforce>
+  <MinchoCandyWars.OperationChoice.Decline30>今回は引き受けられません。（同盟友好度 −30）</MinchoCandyWars.OperationChoice.Decline30>
+  <MinchoCandyWars.OperationChoice.Finale>ここでの回収作戦を一緒に終わらせましょう。</MinchoCandyWars.OperationChoice.Finale>
+</LanguageData>

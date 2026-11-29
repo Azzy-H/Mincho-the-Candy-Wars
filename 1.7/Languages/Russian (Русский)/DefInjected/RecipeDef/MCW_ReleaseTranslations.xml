@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_Defender_II_Recipe.jobString>Выращивает механоида</MCW_Mech_Defender_II_Recipe.jobString>
+  <MCW_Mech_Golem_Recipe.jobString>Выращивает механоида</MCW_Mech_Golem_Recipe.jobString>
+  <MCW_ResurrectGolem.jobString>Восстанавливает механоида</MCW_ResurrectGolem.jobString>
+  <MCW_ResurrectMinchoMech.jobString>Восстанавливает механоида</MCW_ResurrectMinchoMech.jobString>
+</LanguageData>

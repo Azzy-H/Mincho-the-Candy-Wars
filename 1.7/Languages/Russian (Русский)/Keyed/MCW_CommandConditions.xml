@@ -1,0 +1,9 @@
+<LanguageData>
+  <MCW_NotMincho>Доступно только Минчо</MCW_NotMincho>
+  <MCW_MinchoCoreNotActive>Ядро Минчо неактивно</MCW_MinchoCoreNotActive>
+  <MCW_StellarisEventGizmo_CannotTrigger>Условия не выполнены</MCW_StellarisEventGizmo_CannotTrigger>
+  <MCW_StellarisEventGizmo_CooldownPermanent>Недоступно бессрочно</MCW_StellarisEventGizmo_CooldownPermanent>
+  <MCW_StellarisEventGizmo_CooldownRemaining>До окончания перезарядки: {HOURS} ч</MCW_StellarisEventGizmo_CooldownRemaining>
+  <MinchoCandyWars.MechBoostExitLabel>Покинуть меха</MinchoCandyWars.MechBoostExitLabel>
+  <MinchoCandyWars.MechBoostExitDesc>Выйти из меха и вернуть управление собственным телом.</MinchoCandyWars.MechBoostExitDesc>
+</LanguageData>

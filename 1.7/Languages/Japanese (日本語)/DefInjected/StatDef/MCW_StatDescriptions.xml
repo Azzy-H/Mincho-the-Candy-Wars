@@ -1,0 +1,30 @@
+<LanguageData>
+  <MCW_ArtisticLearningFactor.label>芸術の学習倍率</MCW_ArtisticLearningFactor.label>
+  <MCW_ArtisticLearningFactor.description>芸術スキルで得られる経験値の倍率です。</MCW_ArtisticLearningFactor.description>
+  <MCW_ConstructionLearningFactor.label>建築の学習倍率</MCW_ConstructionLearningFactor.label>
+  <MCW_ConstructionLearningFactor.description>建築スキルで得られる経験値の倍率です。</MCW_ConstructionLearningFactor.description>
+  <MCW_CookingLearningFactor.label>料理の学習倍率</MCW_CookingLearningFactor.label>
+  <MCW_CookingLearningFactor.description>料理スキルで得られる経験値の倍率です。</MCW_CookingLearningFactor.description>
+  <MCW_CraftingLearningFactor.label>工芸の学習倍率</MCW_CraftingLearningFactor.label>
+  <MCW_CraftingLearningFactor.description>工芸スキルで得られる経験値の倍率です。</MCW_CraftingLearningFactor.description>
+  <MCW_IntellectualLearningFactor.label>知力の学習倍率</MCW_IntellectualLearningFactor.label>
+  <MCW_IntellectualLearningFactor.description>知力スキルで得られる経験値の倍率です。</MCW_IntellectualLearningFactor.description>
+  <MCW_MedicalLearningFactor.label>医術の学習倍率</MCW_MedicalLearningFactor.label>
+  <MCW_MedicalLearningFactor.description>医術スキルで得られる経験値の倍率です。</MCW_MedicalLearningFactor.description>
+  <MCW_MeleeLearningFactor.label>格闘の学習倍率</MCW_MeleeLearningFactor.label>
+  <MCW_MeleeLearningFactor.description>格闘スキルで得られる経験値の倍率です。</MCW_MeleeLearningFactor.description>
+  <MCW_MiningLearningFactor.label>採掘の学習倍率</MCW_MiningLearningFactor.label>
+  <MCW_MiningLearningFactor.description>採掘スキルで得られる経験値の倍率です。</MCW_MiningLearningFactor.description>
+  <MCW_PlantsLearningFactor.label>栽培の学習倍率</MCW_PlantsLearningFactor.label>
+  <MCW_PlantsLearningFactor.description>栽培スキルで得られる経験値の倍率です。</MCW_PlantsLearningFactor.description>
+  <MCW_ShootingLearningFactor.label>射撃の学習倍率</MCW_ShootingLearningFactor.label>
+  <MCW_ShootingLearningFactor.description>射撃スキルで得られる経験値の倍率です。</MCW_ShootingLearningFactor.description>
+  <MCW_SocialLearningFactor.label>社交の学習倍率</MCW_SocialLearningFactor.label>
+  <MCW_SocialLearningFactor.description>社交スキルで得られる経験値の倍率です。</MCW_SocialLearningFactor.description>
+  <MCW_IceCreamOutput.label>アイスクリーム収穫量</MCW_IceCreamOutput.label>
+  <MCW_IceCreamOutput.description>収穫時に得られるアイスクリームの量の倍率です。</MCW_IceCreamOutput.description>
+  <MCW_MoveSpeedGlobalFactorMech.label>メカノイド移動速度倍率</MCW_MoveSpeedGlobalFactorMech.label>
+  <MCW_MoveSpeedGlobalFactorMech.description>メカニターが制御するメカノイドの移動速度に適用される倍率です。</MCW_MoveSpeedGlobalFactorMech.description>
+  <MCW_WorkSpeedGlobalFactorMech.label>メカノイド作業速度倍率</MCW_WorkSpeedGlobalFactorMech.label>
+  <MCW_WorkSpeedGlobalFactorMech.description>メカニターが制御するメカノイドの作業速度に適用される倍率です。</MCW_WorkSpeedGlobalFactorMech.description>
+</LanguageData>

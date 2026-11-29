@@ -1,0 +1,14 @@
+<LanguageData>
+  <MinchoCandyWars.Abilities.CookieToggleTips>Нажмите, чтобы показать или скрыть значки способностей.</MinchoCandyWars.Abilities.CookieToggleTips>
+  <MinchoCandyWars.Abilities.CurrentCandyType>Текущее украшение: {CANDY}</MinchoCandyWars.Abilities.CurrentCandyType>
+  <MinchoCandyWars.Abilities.MinchoBodyGradeTips>Уровень тела: {GRADE}</MinchoCandyWars.Abilities.MinchoBodyGradeTips>
+  <MinchoCandyWars.Abilities.MinchoCoreGradeTips>Уровень ядра: {GRADE}</MinchoCandyWars.Abilities.MinchoCoreGradeTips>
+  <MinchoCandyWars.Abilities.GuardianNameNotFriendly>Выберите союзника.</MinchoCandyWars.Abilities.GuardianNameNotFriendly>
+  <MinchoCandyWars.Abilities.StandBehindMeInvalidCell>Недопустимая клетка.</MinchoCandyWars.Abilities.StandBehindMeInvalidCell>
+  <MinchoCandyWars.Abilities.StandBehindMeBlocked>Здесь нельзя установить щит.</MinchoCandyWars.Abilities.StandBehindMeBlocked>
+  <MinchoCandyWars.Abilities.PrismGlowInvalidTarget>Призматическое сияние действует только на врагов.</MinchoCandyWars.Abilities.PrismGlowInvalidTarget>
+  <MCW_CandyChangeExhaustion>В состоянии истощения нельзя менять украшение.</MCW_CandyChangeExhaustion>
+  <MCW_Nuzzle_Cooldown>До следующей ласки: {HOURS} ч.</MCW_Nuzzle_Cooldown>
+  <MinchoCandyWars.Abilities.WorkbenchAcceleration.Inspect>Бонус к скорости изготовления: {0}\nОсталось времени: {1}</MinchoCandyWars.Abilities.WorkbenchAcceleration.Inspect>
+  <MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>Ускорение верстака от Цяньцзи</MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>
+</LanguageData>

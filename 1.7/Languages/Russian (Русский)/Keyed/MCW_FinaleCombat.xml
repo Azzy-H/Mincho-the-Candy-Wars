@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.Finale.CounterattackTitle>Корпорация отслеживает вашу колонию</MinchoCandyWars.Finale.CounterattackTitle>
+  <MinchoCandyWars.Finale.CounterattackWarning>Корпорация утилизации обнаружила штурм своей штаб-квартиры и отслеживает вашу базу. Через 4 часа враги высадятся у вас дома в рассредоточенных десантных капсулах, затем новые волны будут прибывать каждые 8 часов. Уничтожьте компьютер связи в штаб-квартире, чтобы прекратить подкрепления. Союзные отряды также продолжат прибывать к штаб-квартире с краёв карты.</MinchoCandyWars.Finale.CounterattackWarning>
+  <MinchoCandyWars.Finale.CounterattackArrived>Штурмовой отряд Корпорации утилизации высаживается в разных частях вашей базы. Следующая волна прибудет через 8 часов. Уничтожение компьютера связи в штаб-квартире остановит дальнейшие контратаки.</MinchoCandyWars.Finale.CounterattackArrived>
+</LanguageData>

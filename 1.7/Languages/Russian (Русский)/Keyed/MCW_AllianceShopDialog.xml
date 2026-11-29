@@ -1,0 +1,19 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceShop.Speaker>Циньсинь</MinchoCandyWars.AllianceShop.Speaker>
+  <MinchoCandyWars.AllianceShop.AidBody>Спасибо за помощь! Пожалуйста, примите эти припасы от Альянса.</MinchoCandyWars.AllianceShop.AidBody>
+  <MinchoCandyWars.AllianceShop.AidAccept>Спасибо, мы их примем.</MinchoCandyWars.AllianceShop.AidAccept>
+  <MinchoCandyWars.AllianceShop.AidTerms>Альянс сбросит два вида припасов в вашей колонии. Помощь можно получить раз в 15 дней.</MinchoCandyWars.AllianceShop.AidTerms>
+  <MinchoCandyWars.AllianceShop.AidDecline>Пока нам ничего не нужно. Оставьте припасы у себя.</MinchoCandyWars.AllianceShop.AidDecline>
+  <MinchoCandyWars.AllianceShop.EndCall>Завершить разговор.</MinchoCandyWars.AllianceShop.EndCall>
+  <MinchoCandyWars.AllianceShop.ShopBody>Примените купленный чертёж и завершите исследование, чтобы изготовить предмет.</MinchoCandyWars.AllianceShop.ShopBody>
+  <MinchoCandyWars.AllianceShop.BrowseOnly>Я только смотрю.</MinchoCandyWars.AllianceShop.BrowseOnly>
+  <MinchoCandyWars.AllianceShop.Qianji>Купить чертёж Цяньцзи (1 200 серебра)</MinchoCandyWars.AllianceShop.Qianji>
+  <MinchoCandyWars.AllianceShop.Manna>Купить чертёж Манны (1 200 серебра)</MinchoCandyWars.AllianceShop.Manna>
+  <MinchoCandyWars.AllianceShop.Amberon>Купить чертёж Амберона (1 200 серебра)</MinchoCandyWars.AllianceShop.Amberon>
+  <MinchoCandyWars.AllianceShop.Liuli>Купить чертёж Люли (1 200 серебра)</MinchoCandyWars.AllianceShop.Liuli>
+  <MinchoCandyWars.AllianceShop.Linglon>Купить чертёж Линлона (1 200 серебра)</MinchoCandyWars.AllianceShop.Linglon>
+  <MinchoCandyWars.AllianceShop.IntelKit>Купить чертёж комплекта улучшения разума минчо (1 200 серебра)</MinchoCandyWars.AllianceShop.IntelKit>
+  <MinchoCandyWars.AllianceShop.BasicCoreKit>Купить чертёж базового комплекта улучшения ядра (1 200 серебра)</MinchoCandyWars.AllianceShop.BasicCoreKit>
+  <MinchoCandyWars.AllianceShop.AdvancedCoreKit>Купить чертёж продвинутого комплекта улучшения ядра (1 200 серебра)</MinchoCandyWars.AllianceShop.AdvancedCoreKit>
+  <MinchoCandyWars.AllianceShop.BodyKit>Купить чертёж комплекта улучшения тела (1 200 серебра)</MinchoCandyWars.AllianceShop.BodyKit>
+</LanguageData>

@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Ability.ConditionNotMet>장식, 개조 단계 또는 청량치 조건을 충족하지 못했습니다</MinchoCandyWars.UI.Ability.ConditionNotMet>
+  <MinchoCandyWars.UI.HealthTips.GradeLabel>{CANDY} 코어 {CORE} · 신체 {BODY}</MinchoCandyWars.UI.HealthTips.GradeLabel>
+  <MinchoCandyWars.UI.HealthTips.Title>{CANDY}: 코어 {CORE}/5 · 신체 {BODY}/5</MinchoCandyWars.UI.HealthTips.Title>
+  <MinchoCandyWars.UI.HealthTips.MaxCandyValue>최대 청량치: {MAX} (코어 또는 신체 단계당 +50)</MinchoCandyWars.UI.HealthTips.MaxCandyValue>
+  <MinchoCandyWars.UI.HealthTips.CoreStage>현재 코어 개조:</MinchoCandyWars.UI.HealthTips.CoreStage>
+  <MinchoCandyWars.UI.HealthTips.BodyStage>현재 신체 개조:</MinchoCandyWars.UI.HealthTips.BodyStage>
+  <MinchoCandyWars.UI.HealthTips.Abilities>해금된 능력: {LIST}</MinchoCandyWars.UI.HealthTips.Abilities>
+  <MinchoCandyWars.UI.HealthTips.None>없음</MinchoCandyWars.UI.HealthTips.None>
+  <MinchoCandyWars.UI.HealthTips.NoExtraStats>추가 능력치 없음</MinchoCandyWars.UI.HealthTips.NoExtraStats>
+</LanguageData>

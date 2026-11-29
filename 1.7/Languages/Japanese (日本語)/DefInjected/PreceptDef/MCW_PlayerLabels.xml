@@ -1,0 +1,6 @@
+<LanguageData>
+  <MCW_IceCreamYield_Normal.label>通常</MCW_IceCreamYield_Normal.label>
+  <MCW_IceCreamYield_Normal.description>ミンチョのアイスクリーム生産量を変える必要はありません。</MCW_IceCreamYield_Normal.description>
+  <MCW_IceCreamYield_Boosted.label>増産</MCW_IceCreamYield_Boosted.label>
+  <MCW_IceCreamYield_Boosted.description>アイスクリームを多く作れば仲間が飢えずにすみます。ミンチョは生産量を増やすべきです。\n\nミンチョのアイスクリーム採取量：+100%。\n採取に失敗しても生産物の50%が残ります。</MCW_IceCreamYield_Boosted.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_BucketShuttle.label>민초 아이스크림 통 셔틀</MCW_BucketShuttle.label>
+  <MCW_BucketShuttle.description>알록달록한 아이스크림을 담은 거대한 통입니다. 민트빛 분사 불꽃이 승객과 짐, 달콤한 향기를 하늘로 띄웁니다.</MCW_BucketShuttle.description>
+  <MCW_BucketShuttle_Incoming.label>아이스크림 통 (착륙 중)</MCW_BucketShuttle_Incoming.label>
+  <MCW_BucketShuttle_Incoming.description>민트빛 불꽃이 잦아들고 둥근 아이스크림 통이 천천히 내려옵니다.</MCW_BucketShuttle_Incoming.description>
+  <MCW_BucketShuttle_Leaving.label>아이스크림 통 (이륙 중)</MCW_BucketShuttle_Leaving.label>
+  <MCW_BucketShuttle_Leaving.description>엔진이 달콤한 향이 밴 통을 띄웁니다. 지면이 멀어지며 새 여정이 시작됩니다.</MCW_BucketShuttle_Leaving.description>
+</LanguageData>

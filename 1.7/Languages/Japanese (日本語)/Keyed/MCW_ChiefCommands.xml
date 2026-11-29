@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.ChiefCommand.Chat>雑談する</MinchoCandyWars.ChiefCommand.Chat>
+  <MinchoCandyWars.ChiefCommand.ChatDesc>{0}と近況を話します。</MinchoCandyWars.ChiefCommand.ChatDesc>
+  <MinchoCandyWars.ChiefCommand.Gift>同盟への贈り物</MinchoCandyWars.ChiefCommand.Gift>
+  <MinchoCandyWars.ChiefCommand.GiftDesc>同盟に物資を贈ります。友好度と贈り物の上限は共有です。</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <MinchoCandyWars.ChiefCommand.Switch>{0}に切り替える</MinchoCandyWars.ChiefCommand.Switch>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>チンシンは自由に飾りを切り替えられます。新しい飾りの最大レベル効果が適用され、清涼値が全回復します。</MinchoCandyWars.ChiefCommand.SwitchDesc>
+</LanguageData>

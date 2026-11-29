@@ -1,0 +1,19 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceShop.Speaker>チンシン</MinchoCandyWars.AllianceShop.Speaker>
+  <MinchoCandyWars.AllianceShop.AidBody>先日は助けてくれてありがとう！同盟からの物資です。どうぞ受け取ってください。</MinchoCandyWars.AllianceShop.AidBody>
+  <MinchoCandyWars.AllianceShop.AidAccept>ありがとうございます。受け取ります。</MinchoCandyWars.AllianceShop.AidAccept>
+  <MinchoCandyWars.AllianceShop.AidTerms>同盟が2種類の物資を入植地へ空輸します。15日に一度受け取れます。</MinchoCandyWars.AllianceShop.AidTerms>
+  <MinchoCandyWars.AllianceShop.AidDecline>今は必要ないので、取っておいてください。</MinchoCandyWars.AllianceShop.AidDecline>
+  <MinchoCandyWars.AllianceShop.EndCall>通話を終了する。</MinchoCandyWars.AllianceShop.EndCall>
+  <MinchoCandyWars.AllianceShop.ShopBody>購入した設計図を適用し、研究を完了すると製作できます。</MinchoCandyWars.AllianceShop.ShopBody>
+  <MinchoCandyWars.AllianceShop.BrowseOnly>今回は見るだけにします。</MinchoCandyWars.AllianceShop.BrowseOnly>
+  <MinchoCandyWars.AllianceShop.Qianji>チェンジーの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.Qianji>
+  <MinchoCandyWars.AllianceShop.Manna>マンナの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.Manna>
+  <MinchoCandyWars.AllianceShop.Amberon>アンベロンの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.Amberon>
+  <MinchoCandyWars.AllianceShop.Liuli>リウリの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.Liuli>
+  <MinchoCandyWars.AllianceShop.Linglon>リンロンの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.Linglon>
+  <MinchoCandyWars.AllianceShop.IntelKit>知性ミンチョ改造キットの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.IntelKit>
+  <MinchoCandyWars.AllianceShop.BasicCoreKit>初級コア改造キットの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.BasicCoreKit>
+  <MinchoCandyWars.AllianceShop.AdvancedCoreKit>上級コア改造キットの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.AdvancedCoreKit>
+  <MinchoCandyWars.AllianceShop.BodyKit>ボディ改造キットの設計図を購入（銀1,200）</MinchoCandyWars.AllianceShop.BodyKit>
+</LanguageData>

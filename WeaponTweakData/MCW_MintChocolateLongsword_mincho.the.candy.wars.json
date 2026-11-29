@@ -1,0 +1,15 @@
+{
+  "TextureModID": "mincho.the.candy.wars",
+  "ItemDefName": "MCW_MintChocolateLongsword",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.49,
+  "OffY": 0,
+  "ScaleX": 1.08,
+  "ScaleY": 1.08,
+  "BladeStart": 0.15,
+  "BladeEnd": 1.04,
+  "MeleeWeaponType": 6,
+  "HandsMode": 1,
+  "Rotation": 45
+}

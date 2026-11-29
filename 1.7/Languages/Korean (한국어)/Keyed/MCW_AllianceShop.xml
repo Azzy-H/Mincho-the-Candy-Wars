@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>민초 동맹: 은이 부족합니다 ({SILVER} 필요).</MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>
+  <MinchoCandyWars.UI.Message.Alliance.Bought>민초 동맹: {ITEM} ×{COUNT} 구매 완료.</MinchoCandyWars.UI.Message.Alliance.Bought>
+  <MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>민초 동맹: {RESEARCH} 연구를 이미 완료했습니다.</MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>
+  <MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>민초 동맹: 연구 설계도를 획득해 {RESEARCH} 연구가 해금되었습니다.</MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>
+  <MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>동맹 우호도가 50에 도달하면 연구 설계도를 구매할 수 있습니다.</MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>
+</LanguageData>

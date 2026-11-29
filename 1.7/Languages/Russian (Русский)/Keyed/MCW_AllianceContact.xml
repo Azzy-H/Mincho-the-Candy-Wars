@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.AllianceContact.Label>Связаться с альянсом</MinchoCandyWars.AllianceContact.Label>
+  <MinchoCandyWars.AllianceContact.Description>Связаться с Альянсом Минчо</MinchoCandyWars.AllianceContact.Description>
+  <MinchoCandyWars.AllianceContact.Unavailable>Ещё не создан</MinchoCandyWars.AllianceContact.Unavailable>
+  <MinchoCandyWars.AllianceContact.GoodwillSummary>Отношения с альянсом: {0}\nЧертежи доступны при отношениях от 50.</MinchoCandyWars.AllianceContact.GoodwillSummary>
+  <MinchoCandyWars.AllianceContact.OfferTitle>{0} (Отношения с альянсом: {1} · Личная симпатия: {2})</MinchoCandyWars.AllianceContact.OfferTitle>
+  <MinchoCandyWars.AllianceContact.Greeting>{0}: Привет, союзники! Чем могу помочь сегодня?</MinchoCandyWars.AllianceContact.Greeting>
+  <MinchoCandyWars.AllianceContact.ShopGreeting>{0}: Вот наши исследовательские чертежи. Купите и примените чертёж, а когда закончите исследование, сможете изготовить предмет сами.</MinchoCandyWars.AllianceContact.ShopGreeting>
+  <MinchoCandyWars.AllianceContact.ConsoleTooltip>Свяжитесь с Альянсом минчо, чтобы поговорить с Циньсинь.</MinchoCandyWars.AllianceContact.ConsoleTooltip>
+</LanguageData>

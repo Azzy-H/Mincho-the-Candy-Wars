@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_QuestB2_SmartMinchoRescue.questNameRules.rulesStrings.0>questName-&gt;知性あるミンチョを救出</MCW_QuestB2_SmartMinchoRescue.questNameRules.rulesStrings.0>
+  <MCW_QuestB2_SmartMinchoRescue.questDescriptionRules.rulesStrings.0>questDescription-&gt;回収企業が近くで知性あるミンチョを拘束しています。無事に救出すれば入植地に加わります。</MCW_QuestB2_SmartMinchoRescue.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB3_RecycleOutpost.questNameRules.rulesStrings.0>questName-&gt;回収部隊の前哨基地を襲撃</MCW_QuestB3_RecycleOutpost.questNameRules.rulesStrings.0>
+  <MCW_QuestB3_RecycleOutpost.questDescriptionRules.rulesStrings.0>questDescription-&gt;指定された前哨基地へ向かい、守備隊を撃退してください。同盟部隊が襲撃を支援します。</MCW_QuestB3_RecycleOutpost.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB4_BetaFluidRuin.questNameRules.rulesStrings.0>questName-&gt;ベータ型ナノ成形液の回収</MCW_QuestB4_BetaFluidRuin.questNameRules.rulesStrings.0>
+  <MCW_QuestB4_BetaFluidRuin.questDescriptionRules.rulesStrings.0>questDescription-&gt;同盟が示した遺跡を探索し、ベータ型ナノ成形液の試料を持ち帰ってください。\n\n試料を遺跡の外へ運び出すか、拠点へ持ち帰れば依頼完了です。</MCW_QuestB4_BetaFluidRuin.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB5_AllianceOutpostDefense.questNameRules.rulesStrings.0>questName-&gt;同盟の前哨基地を援護</MCW_QuestB5_AllianceOutpostDefense.questNameRules.rulesStrings.0>
+  <MCW_QuestB5_AllianceOutpostDefense.questDescriptionRules.rulesStrings.0>questDescription-&gt;近くの同盟前哨基地が攻撃されています。2日以内に到着し、防衛を助けてください。</MCW_QuestB5_AllianceOutpostDefense.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestFF1_RecycleHQ.questNameRules.rulesStrings.0>questName-&gt;回収企業本部を襲撃</MCW_QuestFF1_RecycleHQ.questNameRules.rulesStrings.0>
+  <MCW_QuestFF1_RecycleHQ.questDescriptionRules.rulesStrings.0>questDescription-&gt;ミンチョたちが時間を稼ぎます。企業の通信コンピューターを破壊し、撤退してください。</MCW_QuestFF1_RecycleHQ.questDescriptionRules.rulesStrings.0>
+</LanguageData>

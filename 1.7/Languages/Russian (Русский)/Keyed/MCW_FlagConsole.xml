@@ -1,0 +1,36 @@
+<LanguageData>
+  <MinchoCandyWars.Dev.Flags.Title>Консоль флагов</MinchoCandyWars.Dev.Flags.Title>
+  <MinchoCandyWars.Dev.Flags.Filter>Фильтр</MinchoCandyWars.Dev.Flags.Filter>
+  <MinchoCandyWars.Dev.Flags.Clear>Сброс</MinchoCandyWars.Dev.Flags.Clear>
+  <MinchoCandyWars.Dev.Flags.Add>Добавить</MinchoCandyWars.Dev.Flags.Add>
+  <MinchoCandyWars.Dev.Flags.Cancel>Отмена</MinchoCandyWars.Dev.Flags.Cancel>
+  <MinchoCandyWars.Dev.Flags.ClearAll>Удалить всё</MinchoCandyWars.Dev.Flags.ClearAll>
+  <MinchoCandyWars.Dev.Flags.Cleared>Все флаги удалены.</MinchoCandyWars.Dev.Flags.Cleared>
+  <MinchoCandyWars.Dev.Flags.Name>Имя</MinchoCandyWars.Dev.Flags.Name>
+  <MinchoCandyWars.Dev.Flags.Type>Тип</MinchoCandyWars.Dev.Flags.Type>
+  <MinchoCandyWars.Dev.Flags.Value>Значение</MinchoCandyWars.Dev.Flags.Value>
+  <MinchoCandyWars.Dev.Flags.Ticks>Такты</MinchoCandyWars.Dev.Flags.Ticks>
+  <MinchoCandyWars.Dev.Flags.Confirm>Подтвердить</MinchoCandyWars.Dev.Flags.Confirm>
+  <MinchoCandyWars.Dev.Flags.NoFlags>Флагов нет. Добавьте флаг или сбросьте фильтр.</MinchoCandyWars.Dev.Flags.NoFlags>
+  <MinchoCandyWars.Dev.Flags.Permanent>∞ (постоянно)</MinchoCandyWars.Dev.Flags.Permanent>
+  <MinchoCandyWars.Dev.Flags.EmptyPermanent>(пусто — постоянно)</MinchoCandyWars.Dev.Flags.EmptyPermanent>
+  <MinchoCandyWars.Dev.Flags.EmptyName>Введите имя флага.</MinchoCandyWars.Dev.Flags.EmptyName>
+  <MinchoCandyWars.Dev.Flags.InvalidTicks>Число тактов должно быть целым и положительным.</MinchoCandyWars.Dev.Flags.InvalidTicks>
+  <MinchoCandyWars.Dev.Flags.InvalidFloat>Недопустимое вещественное число.</MinchoCandyWars.Dev.Flags.InvalidFloat>
+  <MinchoCandyWars.Dev.Flags.TotalActive>Всего флагов: {0} (активно)</MinchoCandyWars.Dev.Flags.TotalActive>
+  <MinchoCandyWars.Dev.Flags.TotalInactive>Всего флагов: {0} (вне игры)</MinchoCandyWars.Dev.Flags.TotalInactive>
+  <MinchoCandyWars.Dev.Flags.Updated>Флаг «{0}» добавлен или обновлён.</MinchoCandyWars.Dev.Flags.Updated>
+  <MinchoCandyWars.Dev.Flags.Removed>Флаг «{0}» удалён.</MinchoCandyWars.Dev.Flags.Removed>
+  <MinchoCandyWars.Dev.Flags.Bool>Логический</MinchoCandyWars.Dev.Flags.Bool>
+  <MinchoCandyWars.Dev.Flags.Float>Число</MinchoCandyWars.Dev.Flags.Float>
+  <MinchoCandyWars.Dev.Flags.String>Строка</MinchoCandyWars.Dev.Flags.String>
+  <MinchoCandyWars.Dev.Flags.Thing>Объект</MinchoCandyWars.Dev.Flags.Thing>
+  <MinchoCandyWars.Dev.Flags.True>Истина</MinchoCandyWars.Dev.Flags.True>
+  <MinchoCandyWars.Dev.Flags.False>Ложь</MinchoCandyWars.Dev.Flags.False>
+  <MinchoCandyWars.Dev.Flags.Null>(нет значения)</MinchoCandyWars.Dev.Flags.Null>
+  <MinchoCandyWars.Dev.Flags.UseEffect>(через эффект)</MinchoCandyWars.Dev.Flags.UseEffect>
+  <MinchoCandyWars.Dev.Flags.ThingWarning>Создайте флаг объекта через Effect_SpawnPawnFromFlag или SetFlag(Thing).</MinchoCandyWars.Dev.Flags.ThingWarning>
+  <MinchoCandyWars.Dev.Flags.Normal>На карте</MinchoCandyWars.Dev.Flags.Normal>
+  <MinchoCandyWars.Dev.Flags.Despawn>Вне карты</MinchoCandyWars.Dev.Flags.Despawn>
+  <MinchoCandyWars.Dev.Flags.DiedOrDisappeared>Исчез</MinchoCandyWars.Dev.Flags.DiedOrDisappeared>
+</LanguageData>

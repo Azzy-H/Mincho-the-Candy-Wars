@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.label>培養加速</MCW_MechaCandyAbility_MechGestatorAcceleration.label>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.description>メカノイド培養器で進行中の培養を即座に完了させます。</MCW_MechaCandyAbility_MechGestatorAcceleration.description>
+  <MCW_MechaCandyAbility_EMPBolt.label>EMP弾</MCW_MechaCandyAbility_EMPBolt.label>
+  <MCW_MechaCandyAbility_EMPBolt.description>指定範囲の敵メカノイドを停止させます。改造レベルの合計が高いほど、停止時間が延びます。</MCW_MechaCandyAbility_EMPBolt.description>
+  <MCW_MechaCandyAbility_MechHack.label>メカ接続遮断</MCW_MechaCandyAbility_MechHack.label>
+  <MCW_MechaCandyAbility_MechHack.description>敵メカノイドの接続を切り、味方のメカニターが制御できるようにします。</MCW_MechaCandyAbility_MechHack.description>
+  <MCW_MechaCandyAbility_MechBoost.label>メカ融合</MCW_MechaCandyAbility_MechBoost.label>
+  <MCW_MechaCandyAbility_MechBoost.description>味方のメカノイドに乗り込んで強化し、メカ制御の中心にします。ミンチョゴーレムに乗るとゴーレム跳躍を使えます。</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_AmberonCandyAbility_GuardianName.label>守護者の呼び声</MCW_AmberonCandyAbility_GuardianName.label>
+  <MCW_AmberonCandyAbility_GuardianName.description>屋根を越えて味方へ跳躍し、着地点の周囲に4時間だけアイスクリームの壁を作ります。味方を担いだままでも使えます。</MCW_AmberonCandyAbility_GuardianName.description>
+</LanguageData>

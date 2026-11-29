@@ -1,0 +1,19 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceShop.Speaker>친신</MinchoCandyWars.AllianceShop.Speaker>
+  <MinchoCandyWars.AllianceShop.AidBody>도와주셔서 고마워요! 동맹이 마련한 물자이니 받아 주세요.</MinchoCandyWars.AllianceShop.AidBody>
+  <MinchoCandyWars.AllianceShop.AidAccept>고맙습니다. 받겠습니다.</MinchoCandyWars.AllianceShop.AidAccept>
+  <MinchoCandyWars.AllianceShop.AidTerms>동맹이 두 종류의 물자를 정착지에 공중 투하합니다. 15일마다 한 번 받을 수 있습니다.</MinchoCandyWars.AllianceShop.AidTerms>
+  <MinchoCandyWars.AllianceShop.AidDecline>지금은 필요 없으니 남겨 두세요.</MinchoCandyWars.AllianceShop.AidDecline>
+  <MinchoCandyWars.AllianceShop.EndCall>통화 종료.</MinchoCandyWars.AllianceShop.EndCall>
+  <MinchoCandyWars.AllianceShop.ShopBody>구매한 설계도를 적용하고 연구를 끝내면 제작할 수 있습니다.</MinchoCandyWars.AllianceShop.ShopBody>
+  <MinchoCandyWars.AllianceShop.BrowseOnly>구경만 할게요.</MinchoCandyWars.AllianceShop.BrowseOnly>
+  <MinchoCandyWars.AllianceShop.Qianji>첸지 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.Qianji>
+  <MinchoCandyWars.AllianceShop.Manna>만나 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.Manna>
+  <MinchoCandyWars.AllianceShop.Amberon>앰버론 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.Amberon>
+  <MinchoCandyWars.AllianceShop.Liuli>류리 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.Liuli>
+  <MinchoCandyWars.AllianceShop.Linglon>링론 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.Linglon>
+  <MinchoCandyWars.AllianceShop.IntelKit>지성 민초 개조 키트 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.IntelKit>
+  <MinchoCandyWars.AllianceShop.BasicCoreKit>기초 코어 개조 키트 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.BasicCoreKit>
+  <MinchoCandyWars.AllianceShop.AdvancedCoreKit>고급 코어 개조 키트 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.AdvancedCoreKit>
+  <MinchoCandyWars.AllianceShop.BodyKit>신체 개조 키트 설계도 구매 (은 1,200)</MinchoCandyWars.AllianceShop.BodyKit>
+</LanguageData>

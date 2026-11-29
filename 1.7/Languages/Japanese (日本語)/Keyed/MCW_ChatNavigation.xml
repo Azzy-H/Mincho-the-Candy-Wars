@@ -1,0 +1,14 @@
+<LanguageData>
+  <MinchoCandyWars.Chat.ReturnAlliance>同盟との連絡に戻る</MinchoCandyWars.Chat.ReturnAlliance>
+  <MinchoCandyWars.Chat.EndCall>通話を終える</MinchoCandyWars.Chat.EndCall>
+  <MinchoCandyWars.Chat.Hub>同盟との雑談</MinchoCandyWars.Chat.Hub>
+  <MinchoCandyWars.Chat.Available>連絡可能。本日話せる残りの話題：{0}</MinchoCandyWars.Chat.Available>
+  <MinchoCandyWars.Chat.Back>雑談の一覧に戻る</MinchoCandyWars.Chat.Back>
+  <MinchoCandyWars.Chat.Switch>別の相手と話す</MinchoCandyWars.Chat.Switch>
+  <MinchoCandyWars.Chat.Another>別の話題について話す</MinchoCandyWars.Chat.Another>
+  <MinchoCandyWars.Chat.Continue>話を続ける</MinchoCandyWars.Chat.Continue>
+  <MinchoCandyWars.Chat.Unavailable>現在は連絡できません</MinchoCandyWars.Chat.Unavailable>
+  <MinchoCandyWars.Chat.Away>今日は外出中で、通信機のそばにいません</MinchoCandyWars.Chat.Away>
+  <MinchoCandyWars.Chat.DailyLimit>今日はもう話しました。また明日連絡してください。</MinchoCandyWars.Chat.DailyLimit>
+  <MinchoCandyWars.Chat.Later>また今度話そう。</MinchoCandyWars.Chat.Later>
+</LanguageData>

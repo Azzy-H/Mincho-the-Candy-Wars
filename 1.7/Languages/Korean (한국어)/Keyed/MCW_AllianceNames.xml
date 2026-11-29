@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Alliance.Name.0>친신</MinchoCandyWars.Alliance.Name.0>
+  <MinchoCandyWars.Alliance.Name.1>앰버론</MinchoCandyWars.Alliance.Name.1>
+  <MinchoCandyWars.Alliance.Name.2>만나</MinchoCandyWars.Alliance.Name.2>
+  <MinchoCandyWars.Alliance.Name.3>첸지</MinchoCandyWars.Alliance.Name.3>
+  <MinchoCandyWars.Alliance.Name.4>류리</MinchoCandyWars.Alliance.Name.4>
+  <MinchoCandyWars.Alliance.Name.5>링룽</MinchoCandyWars.Alliance.Name.5>
+  <MinchoCandyWars.Alliance.Issuer>의뢰인: {0}</MinchoCandyWars.Alliance.Issuer>
+  <MinchoCandyWars.Alliance.Reward>보상: 동맹 우호도 +{0}, {1} 개인 호감도 +5. 물자는 수송 포드로 도착합니다.</MinchoCandyWars.Alliance.Reward>
+</LanguageData>

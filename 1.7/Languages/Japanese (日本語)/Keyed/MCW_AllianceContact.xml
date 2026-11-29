@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.AllianceContact.Label>同盟に連絡</MinchoCandyWars.AllianceContact.Label>
+  <MinchoCandyWars.AllianceContact.Description>ミンチョ同盟に連絡</MinchoCandyWars.AllianceContact.Description>
+  <MinchoCandyWars.AllianceContact.Unavailable>未結成</MinchoCandyWars.AllianceContact.Unavailable>
+  <MinchoCandyWars.AllianceContact.GoodwillSummary>同盟友好度：{0}\n友好度50から研究設計図を購入できます。</MinchoCandyWars.AllianceContact.GoodwillSummary>
+  <MinchoCandyWars.AllianceContact.OfferTitle>{0}（同盟友好度：{1}・個人好感度：{2}）</MinchoCandyWars.AllianceContact.OfferTitle>
+  <MinchoCandyWars.AllianceContact.Greeting>{0}：こんにちは、同盟のみなさん。今日はどんなご用ですか？</MinchoCandyWars.AllianceContact.Greeting>
+  <MinchoCandyWars.AllianceContact.ShopGreeting>{0}：こちらが研究設計図です。購入した設計図を使い、研究を終えれば、自分たちで作れるようになります。</MinchoCandyWars.AllianceContact.ShopGreeting>
+  <MinchoCandyWars.AllianceContact.ConsoleTooltip>ミンチョ同盟に連絡して、沁心糖と話します。</MinchoCandyWars.AllianceContact.ConsoleTooltip>
+</LanguageData>

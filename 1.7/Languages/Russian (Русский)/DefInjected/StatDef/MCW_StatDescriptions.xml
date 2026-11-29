@@ -1,0 +1,30 @@
+<LanguageData>
+  <MCW_ArtisticLearningFactor.label>Темп обучения — искусство</MCW_ArtisticLearningFactor.label>
+  <MCW_ArtisticLearningFactor.description>Множитель получаемого опыта для навыка «искусство».</MCW_ArtisticLearningFactor.description>
+  <MCW_ConstructionLearningFactor.label>Темп обучения — строительство</MCW_ConstructionLearningFactor.label>
+  <MCW_ConstructionLearningFactor.description>Множитель получаемого опыта для навыка «строительство».</MCW_ConstructionLearningFactor.description>
+  <MCW_CookingLearningFactor.label>Темп обучения — кулинария</MCW_CookingLearningFactor.label>
+  <MCW_CookingLearningFactor.description>Множитель получаемого опыта для навыка «кулинария».</MCW_CookingLearningFactor.description>
+  <MCW_CraftingLearningFactor.label>Темп обучения — ремесло</MCW_CraftingLearningFactor.label>
+  <MCW_CraftingLearningFactor.description>Множитель получаемого опыта для навыка «ремесло».</MCW_CraftingLearningFactor.description>
+  <MCW_IntellectualLearningFactor.label>Темп обучения — интеллект</MCW_IntellectualLearningFactor.label>
+  <MCW_IntellectualLearningFactor.description>Множитель получаемого опыта для навыка «интеллект».</MCW_IntellectualLearningFactor.description>
+  <MCW_MedicalLearningFactor.label>Темп обучения — медицина</MCW_MedicalLearningFactor.label>
+  <MCW_MedicalLearningFactor.description>Множитель получаемого опыта для навыка «медицина».</MCW_MedicalLearningFactor.description>
+  <MCW_MeleeLearningFactor.label>Темп обучения — ближний бой</MCW_MeleeLearningFactor.label>
+  <MCW_MeleeLearningFactor.description>Множитель получаемого опыта для навыка «ближний бой».</MCW_MeleeLearningFactor.description>
+  <MCW_MiningLearningFactor.label>Темп обучения — горное дело</MCW_MiningLearningFactor.label>
+  <MCW_MiningLearningFactor.description>Множитель получаемого опыта для навыка «горное дело».</MCW_MiningLearningFactor.description>
+  <MCW_PlantsLearningFactor.label>Темп обучения — растениеводство</MCW_PlantsLearningFactor.label>
+  <MCW_PlantsLearningFactor.description>Множитель получаемого опыта для навыка «растениеводство».</MCW_PlantsLearningFactor.description>
+  <MCW_ShootingLearningFactor.label>Темп обучения — стрельба</MCW_ShootingLearningFactor.label>
+  <MCW_ShootingLearningFactor.description>Множитель получаемого опыта для навыка «стрельба».</MCW_ShootingLearningFactor.description>
+  <MCW_SocialLearningFactor.label>Темп обучения — общение</MCW_SocialLearningFactor.label>
+  <MCW_SocialLearningFactor.description>Множитель получаемого опыта для навыка «общение».</MCW_SocialLearningFactor.description>
+  <MCW_IceCreamOutput.label>Выход мороженого</MCW_IceCreamOutput.label>
+  <MCW_IceCreamOutput.description>Множитель количества мороженого при сборе.</MCW_IceCreamOutput.description>
+  <MCW_MoveSpeedGlobalFactorMech.label>Множитель скорости механоидов</MCW_MoveSpeedGlobalFactorMech.label>
+  <MCW_MoveSpeedGlobalFactorMech.description>Множитель скорости передвижения механоидов механитора.</MCW_MoveSpeedGlobalFactorMech.description>
+  <MCW_WorkSpeedGlobalFactorMech.label>Множитель скорости работы механоидов</MCW_WorkSpeedGlobalFactorMech.label>
+  <MCW_WorkSpeedGlobalFactorMech.description>Множитель скорости работы механоидов механитора.</MCW_WorkSpeedGlobalFactorMech.description>
+</LanguageData>

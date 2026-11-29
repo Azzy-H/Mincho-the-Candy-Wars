@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_CandyChangeExhaustion.label>飴の交換による疲労</MCW_CandyChangeExhaustion.label>
+  <MCW_CandyChangeExhaustion.description>飴の種類を交換した後に起こる疲労です。</MCW_CandyChangeExhaustion.description>
+  <MCW_Intel.label>知力強化</MCW_Intel.label>
+  <MCW_Intel.description>知的能力が強化されています。</MCW_Intel.description>
+  <MCW_MinchoBodyStorageImplant.label>ミンチョ収納インプラント</MCW_MinchoBodyStorageImplant.label>
+  <MCW_MinchoBodyStorageImplant.description>ミンチョの体内に埋め込む機械式の収納器官です。運搬容量が20増えます。</MCW_MinchoBodyStorageImplant.description>
+</LanguageData>

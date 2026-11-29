@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.Campaign.GenerationTitle>Задание не создано</MinchoCandyWars.Campaign.GenerationTitle>
+  <MinchoCandyWars.Campaign.GenerationBody>Не удалось создать место задания. Задание не принято, предметы и репутация не списаны. Сохраните Player.log для диагностики.</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.ReplyTitle>Ответ от {0}</MinchoCandyWars.Campaign.ReplyTitle>
+  <MinchoCandyWars.Campaign.VictoryTitle>Благодарность Альянса минчо</MinchoCandyWars.Campaign.VictoryTitle>
+  <MinchoCandyWars.Campaign.VictoryBody>Циньсинь: На этот раз отряд не нужен. Мы оборвали их связь и наконец можем строить планы на будущее. Спасибо, что были рядом.\n\nКогда личная симпатия участницы достигнет 100, с ней можно связаться и пригласить её в колонию. Мы по-прежнему будем обращаться по поводу жилья, разведки и припасов.</MinchoCandyWars.Campaign.VictoryBody>
+  <MinchoCandyWars.Campaign.RetryTitle>Подготовка к повторной финальной операции</MinchoCandyWars.Campaign.RetryTitle>
+  <MinchoCandyWars.Campaign.RetryBody>Циньсинь: На этот раз цель не достигнута. Отдохните. Через 10 дней мы снова свяжемся с вами, и вы решите, выступать ли.\n\nКорпорация остаётся активной. Повторная попытка не создаёт поле боя автоматически.</MinchoCandyWars.Campaign.RetryBody>
+  <MinchoCandyWars.Campaign.PrepareTitle>Предложение Циньсинь</MinchoCandyWars.Campaign.PrepareTitle>
+  <MinchoCandyWars.Campaign.PrepareBody>Циньсинь: Благодаря вашей помощи с убежищем для наших товарищей и сбором припасов мы наконец можем дать отпор. Я хочу обсудить операцию против Корпорации утилизации.\n\nИх штаб связи на этой планете всё ещё координирует преследование. Нужно прорваться внутрь и уничтожить компьютер связи, отрезав отряд от компании. Победы над внешней охраной или простого ухода с места недостаточно.\n\nАльянс направит минчо и механические подкрепления для поддержки наступления с флангов. Подготовьте отряд для прорыва на базу, оружие, лекарства и припасы для дороги.\n\nНа согласование подкреплений и маршрутов нам нужно ещё 10 дней. Это предложение, а не приказ отправляться сейчас. Когда всё будет готово, я пришлю официальное приглашение через консоль связи. После принятия задания вы получите местоположение штаба и цель операции.</MinchoCandyWars.Campaign.PrepareBody>
+</LanguageData>

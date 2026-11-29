@@ -1,0 +1,15 @@
+<LanguageData>
+  <MinchoCandyWars.Invite.Title>同盟の仲間を招待</MinchoCandyWars.Invite.Title>
+  <MinchoCandyWars.Invite.Locked>最終作戦に成功すると、個人好感度が100の同盟メンバーを招待できます。</MinchoCandyWars.Invite.Locked>
+  <MinchoCandyWars.Invite.Affinity>（個人好感度：{0}/100）</MinchoCandyWars.Invite.Affinity>
+  <MinchoCandyWars.Invite.Joined>（加入済み）</MinchoCandyWars.Invite.Joined>
+  <MinchoCandyWars.Invite.Unavailable>（現在は招待不可）</MinchoCandyWars.Invite.Unavailable>
+  <MinchoCandyWars.Invite.Confirm>{0}をコロニーに招待しますか？\n追加の物資や友好度は得られません。後で決める場合はこのウィンドウを閉じてください。</MinchoCandyWars.Invite.Confirm>
+  <MinchoCandyWars.Invite.Accepted>{0}が招待を受け入れました</MinchoCandyWars.Invite.Accepted>
+  <MinchoCandyWars.Invite.Reply.0>いいですよ。自分の目で見て、みなさんとここで暮らしたいです。まずは座って話せる場所を取っておいてくださいね。</MinchoCandyWars.Invite.Reply.0>
+  <MinchoCandyWars.Invite.Reply.1>了解しました。これからはここの仲間も私が守ります。まずみんなに紹介してください。</MinchoCandyWars.Invite.Reply.1>
+  <MinchoCandyWars.Invite.Reply.2>喜んで。住む場所と、世話が必要な人を先に見せてください。ひと段落したら、一緒に座って話しましょう。</MinchoCandyWars.Invite.Reply.2>
+  <MinchoCandyWars.Invite.Reply.3>いいですよ。まず工房を見ます。道具が足りなくても急いで買わず、私が一覧を作るまで待ってください。</MinchoCandyWars.Invite.Reply.3>
+  <MinchoCandyWars.Invite.Reply.4>わかった。住む場所を空けておいて。これからのことは一緒に背負う。</MinchoCandyWars.Invite.Reply.4>
+  <MinchoCandyWars.Invite.Reply.5>私を？ じゃあ行く！ 通信機の声が、今度はお隣さんになるんだね。案内してくれる？</MinchoCandyWars.Invite.Reply.5>
+</LanguageData>

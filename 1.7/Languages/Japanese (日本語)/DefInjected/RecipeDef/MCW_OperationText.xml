@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_InstallMinchoBodyStorage.label>ミンチョ収納インプラントを埋め込む</MCW_InstallMinchoBodyStorage.label>
+  <MCW_InstallMinchoBodyStorage.description>コンポーネント5個を使って胴体に収納装置を埋め込み、運搬容量を20増やします。</MCW_InstallMinchoBodyStorage.description>
+  <MCW_InstallMinchoBodyStorage.jobString>収納インプラントを埋め込み中。</MCW_InstallMinchoBodyStorage.jobString>
+  <MCW_Mech_Battle_Recipe.jobString>メカノイドを培養中。</MCW_Mech_Battle_Recipe.jobString>
+  <MCW_Mech_Defender_Recipe.jobString>メカノイドを培養中。</MCW_Mech_Defender_Recipe.jobString>
+  <MCW_Mech_Gunner_Recipe.jobString>メカノイドを培養中。</MCW_Mech_Gunner_Recipe.jobString>
+  <MCW_Mech_I_Maid_Recipe.jobString>メカノイドを培養中。</MCW_Mech_I_Maid_Recipe.jobString>
+  <MCW_Mech_II_Maid_Recipe.jobString>メカノイドを培養中。</MCW_Mech_II_Maid_Recipe.jobString>
+</LanguageData>

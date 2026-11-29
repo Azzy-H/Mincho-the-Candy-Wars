@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_FirefoamPopper.comps.4.fuelLabel>Мятное мороженое</MCW_FirefoamPopper.comps.4.fuelLabel>
+  <MCW_FirefoamPopper.comps.4.fuelGizmoLabel>Запас огнетушащего состава</MCW_FirefoamPopper.comps.4.fuelGizmoLabel>
+  <MCW_FirefoamPopper.comps.4.outOfFuelMessage>Нужно пополнить запас: 50 порций мятного мороженого</MCW_FirefoamPopper.comps.4.outOfFuelMessage>
+  <MCW_IceCreamCabinetFueled.comps.1.fuelLabel>Мятное мороженое</MCW_IceCreamCabinetFueled.comps.1.fuelLabel>
+  <MCW_IceCreamCabinetFueled.comps.1.fuelGizmoLabel>Мятное мороженое</MCW_IceCreamCabinetFueled.comps.1.fuelGizmoLabel>
+  <MCW_IceCreamCabinetFueled.comps.1.outOfFuelMessage>Нужно пополнить запас мятного мороженого</MCW_IceCreamCabinetFueled.comps.1.outOfFuelMessage>
+</LanguageData>

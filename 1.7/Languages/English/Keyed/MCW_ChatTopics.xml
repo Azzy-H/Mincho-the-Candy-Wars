@@ -1,0 +1,142 @@
+<LanguageData>
+  <MinchoCandyWars.Chat.Topic.0.0.Label>Did you lose your sword again?</MinchoCandyWars.Chat.Topic.0.0.Label>
+  <MinchoCandyWars.Chat.Topic.0.0.Text>Qinxin: Where’s my sword? Something that big can’t have walked off on its own.\nYou: Last time you left it beside the snack cabinet.\nQinxin: Oh, right. I put it there when I went for a snack. Don’t tell Amberon yet. She’s already asked me twice today if I put everything away.</MinchoCandyWars.Chat.Topic.0.0.Text>
+  <MinchoCandyWars.Chat.Topic.0.0.Question>Did she already know?</MinchoCandyWars.Chat.Topic.0.0.Question>
+  <MinchoCandyWars.Chat.Topic.0.0.Reply>Qinxin: She just walked past the door and said ‘left of the cabinet’ without even looking at me.\nYou: Why didn’t she just bring it to you?\nQinxin: Probably so I’d remember next time. Fine, I’ll put everything back tonight. Sword first. I’ll look for the notebook later.</MinchoCandyWars.Chat.Topic.0.0.Reply>
+  <MinchoCandyWars.Chat.Topic.0.1.Label>Who gets the last snack?</MinchoCandyWars.Chat.Topic.0.1.Label>
+  <MinchoCandyWars.Chat.Topic.0.1.Text>Qinxin: I say we compete fairly for the last one.\nYou: Even the leader gets to compete?\nQinxin: Why can’t the leader be hungry? Linglon offered to defer to her elders. As soon as I agreed, she calculated that she was especially young.</MinchoCandyWars.Chat.Topic.0.1.Text>
+  <MinchoCandyWars.Chat.Topic.0.1.Question>Did you get it in the end?</MinchoCandyWars.Chat.Topic.0.1.Question>
+  <MinchoCandyWars.Chat.Topic.0.1.Reply>Qinxin: Amberon split it six ways. A little for everyone, including Manna on duty.\nQinxin: I was about to complain that it took the fun out of competing. Then I took a bite and decided to finish my piece first.</MinchoCandyWars.Chat.Topic.0.1.Reply>
+  <MinchoCandyWars.Chat.Topic.0.2.Label>Do you remember everyone’s assignments?</MinchoCandyWars.Chat.Topic.0.2.Label>
+  <MinchoCandyWars.Chat.Topic.0.2.Text>Qinxin: Liuli and Linglon return at dusk, Qianji is still in the workshop, and Manna isn’t making rounds today.\nYou: You didn’t even check your notes.\nQinxin: I can lose the notebook, but I can’t lose track of people. If someone’s late, I need to know who to look for first.</MinchoCandyWars.Chat.Topic.0.2.Text>
+  <MinchoCandyWars.Chat.Topic.0.2.Question>What about getting some rest yourself?</MinchoCandyWars.Chat.Topic.0.2.Question>
+  <MinchoCandyWars.Chat.Topic.0.2.Reply>Qinxin: You sound just like Amberon.\nShe twirls her pen once and finally puts it down.\nQinxin: All right. Once they report back safely, I’ll hand over the comms. People can’t come to me for everything.</MinchoCandyWars.Chat.Topic.0.2.Reply>
+  <MinchoCandyWars.Chat.Topic.0.3.Label>Do you ever hesitate over a decision?</MinchoCandyWars.Chat.Topic.0.3.Label>
+  <MinchoCandyWars.Chat.Topic.0.3.Text>Qinxin: I do, especially when other people have to take risks because of my decision.\nYou: You always seem to know what to do.\nQinxin: In an emergency, people need a plan they can act on. I can’t leave my doubts to the ones waiting at the exit for orders.</MinchoCandyWars.Chat.Topic.0.3.Text>
+  <MinchoCandyWars.Chat.Topic.0.3.Question>What if you make the wrong call?</MinchoCandyWars.Chat.Topic.0.3.Question>
+  <MinchoCandyWars.Chat.Topic.0.3.Reply>Qinxin: Get everyone back first, then work out what went wrong. If I gave the order, I can’t hide behind ‘everyone agreed.’\nQinxin: But don’t make me sound infallible. I already clipped two forms in backwards today.</MinchoCandyWars.Chat.Topic.0.3.Reply>
+  <MinchoCandyWars.Chat.Topic.0.4.Label>How do we eat tonight without a table?</MinchoCandyWars.Chat.Topic.0.4.Label>
+  <MinchoCandyWars.Chat.Topic.0.4.Text>Qinxin: We’ll make do today. I’ll make one tomorrow, I promise.\nAmberon’s voice comes over the comms: ‘You said that yesterday.’\nQianji: The materials are ready. Construction is queued after the decorative statue.\nLinglon: So the leader’s statue is more important than dinner?\nQinxin: It’s public art!</MinchoCandyWars.Chat.Topic.0.4.Text>
+  <MinchoCandyWars.Chat.Topic.0.4.Question>What should we do first, then?</MinchoCandyWars.Chat.Topic.0.4.Question>
+  <MinchoCandyWars.Chat.Topic.0.4.Reply>Qinxin: Move the table to the front of the queue. Yes, right now.\nLiuli: I’ll cut some wood.\nManna: Your rest is ahead of everything else today.\nQinxin lowers her voice: Looks like they’ve taken away even our excuse to run off tonight.</MinchoCandyWars.Chat.Topic.0.4.Reply>
+  <MinchoCandyWars.Chat.Topic.0.5.Label>What does the Alliance want to do next?</MinchoCandyWars.Chat.Topic.0.5.Label>
+  <MinchoCandyWars.Chat.Topic.0.5.Text>Qinxin: First, let everyone who comes here get a good night’s sleep. Then we need workshops, classrooms, and somewhere to sit down and eat.\nYou: That all sounds ordinary.\nQinxin: Yes. A corporation that chases people down to reclaim its ‘products’ probably wouldn’t put any of that in its plans.</MinchoCandyWars.Chat.Topic.0.5.Text>
+  <MinchoCandyWars.Chat.Topic.0.5.Question>Is that why you research intelligence upgrades?</MinchoCandyWars.Chat.Topic.0.5.Question>
+  <MinchoCandyWars.Chat.Topic.0.5.Reply>Qinxin: When people have choices, they don’t have to wait for someone else to decide for them.\nQinxin: Qianji would say my requirements aren’t specific enough. Once she’s here, we can turn them into something we can actually make.</MinchoCandyWars.Chat.Topic.0.5.Reply>
+  <MinchoCandyWars.Chat.Topic.1.0.Label>You packed another spare?</MinchoCandyWars.Chat.Topic.1.0.Label>
+  <MinchoCandyWars.Chat.Topic.1.0.Text>Amberon: I put it aside while checking the gear. Do you want it or not?\nYou: You checked mine too?\nAmberon: Better than finding a loose strap after we set out and making the whole team wait.</MinchoCandyWars.Chat.Topic.1.0.Text>
+  <MinchoCandyWars.Chat.Topic.1.0.Question>Thanks. You thought of everything.</MinchoCandyWars.Chat.Topic.1.0.Question>
+  <MinchoCandyWars.Chat.Topic.1.0.Reply>Amberon: …It’s nothing worth praising.\nShe nudges the spare strap closer to you.\nAmberon: Don’t throw away the old one. Bring it to the workshop when we get back. It can still be mended.</MinchoCandyWars.Chat.Topic.1.0.Reply>
+  <MinchoCandyWars.Chat.Topic.1.1.Label>When are you going to rest?</MinchoCandyWars.Chat.Topic.1.1.Label>
+  <MinchoCandyWars.Chat.Topic.1.1.Text>Amberon: At the change of watch.\nYou: But even after that, you sit by the exit.\nAmberon: There’s a breeze there. I can hear if anything moves outside, too.\nYou: So you’re still on watch.</MinchoCandyWars.Chat.Topic.1.1.Text>
+  <MinchoCandyWars.Chat.Topic.1.1.Question>You’re someone worth protecting, too.</MinchoCandyWars.Chat.Topic.1.1.Question>
+  <MinchoCandyWars.Chat.Topic.1.1.Reply>Amberon is silent for a moment. ‘Did Qinxin send you to say that?’\nYou: Does it matter who said it?\nAmberon: …No. I’ll sit inside. Tell me when someone takes over at the door.</MinchoCandyWars.Chat.Topic.1.1.Reply>
+  <MinchoCandyWars.Chat.Topic.1.2.Label>Did you ever use that little gift?</MinchoCandyWars.Chat.Topic.1.2.Label>
+  <MinchoCandyWars.Chat.Topic.1.2.Text>Amberon: What gift? Oh, that. I don’t have much use for it. I put it away.\nYou: But I just saw it in your pouch.\nAmberon: So it won’t get lost when someone tidies up. Don’t read into everything I do.</MinchoCandyWars.Chat.Topic.1.2.Text>
+  <MinchoCandyWars.Chat.Topic.1.2.Question>I just wanted to know if you liked it.</MinchoCandyWars.Chat.Topic.1.2.Question>
+  <MinchoCandyWars.Chat.Topic.1.2.Reply>Amberon: It’s nice.\nShe pauses, then adds: I mean, it’s well made.\nAmberon: You don’t have to bring anything next time. I’d rather you came back safe.</MinchoCandyWars.Chat.Topic.1.2.Reply>
+  <MinchoCandyWars.Chat.Topic.1.3.Label>Do you ever worry you won’t be able to hold the line?</MinchoCandyWars.Chat.Topic.1.3.Label>
+  <MinchoCandyWars.Chat.Topic.1.3.Text>Amberon: Yes. That’s why I check the exits first and find out who can walk and who needs help.\nYou: Before raising your shield?\nAmberon: A shield buys time. It can’t decide where everyone should go. I can stay behind once everyone knows their next move.</MinchoCandyWars.Chat.Topic.1.3.Text>
+  <MinchoCandyWars.Chat.Topic.1.3.Question>Will you tell everyone when you can’t hold any longer?</MinchoCandyWars.Chat.Topic.1.3.Question>
+  <MinchoCandyWars.Chat.Topic.1.3.Reply>Amberon: Yes. Keeping quiet then is what really causes trouble.\nAmberon: Promise me you won’t hide an injury, either. Get behind me so I can keep an eye on you.</MinchoCandyWars.Chat.Topic.1.3.Reply>
+  <MinchoCandyWars.Chat.Topic.1.4.Label>Is Qinxin getting everyone into trouble again?</MinchoCandyWars.Chat.Topic.1.4.Label>
+  <MinchoCandyWars.Chat.Topic.1.4.Text>Amberon: She agreed to try one of Linglon’s ‘perfectly safe’ games and wanted Liuli to join.\nYou: Did you stop them?\nAmberon: I asked for the rules. They changed their minds halfway through explaining them.</MinchoCandyWars.Chat.Topic.1.4.Text>
+  <MinchoCandyWars.Chat.Topic.1.4.Question>Did you want to join, too?</MinchoCandyWars.Chat.Topic.1.4.Question>
+  <MinchoCandyWars.Chat.Topic.1.4.Reply>Amberon: …If it really is safe, I might.\nAmberon: But the people who sit out can’t always be the ones who clean up. Put that in the rules and I’ll think about it.</MinchoCandyWars.Chat.Topic.1.4.Reply>
+  <MinchoCandyWars.Chat.Topic.1.5.Label>Do you remember who’s afraid of the dark?</MinchoCandyWars.Chat.Topic.1.5.Label>
+  <MinchoCandyWars.Chat.Topic.1.5.Text>Amberon: I do. I didn’t choose where to leave the camp lanterns at random.\nYou: How do you know she’s afraid?\nAmberon: She always waits until everyone’s left, then tags along as if she happened to have somewhere to go.</MinchoCandyWars.Chat.Topic.1.5.Text>
+  <MinchoCandyWars.Chat.Topic.1.5.Question>Have you asked her directly?</MinchoCandyWars.Chat.Topic.1.5.Question>
+  <MinchoCandyWars.Chat.Topic.1.5.Reply>Amberon: No. Keeping the lights on is enough.\nAmberon: She can talk when she’s ready. If she never wants to, that’s fine. She can just call me when she has to walk at night.</MinchoCandyWars.Chat.Topic.1.5.Reply>
+  <MinchoCandyWars.Chat.Topic.2.0.Label>Does it really not hurt at all?</MinchoCandyWars.Chat.Topic.2.0.Label>
+  <MinchoCandyWars.Chat.Topic.2.0.Text>Manna: It really doesn’t hurt? Then why did you just go around the infirmary?\nYou: Maybe I was taking a shortcut.\nManna smiles: That way has two extra turns. I walked it today.</MinchoCandyWars.Chat.Topic.2.0.Text>
+  <MinchoCandyWars.Chat.Topic.2.0.Question>I guess I can’t fool you.</MinchoCandyWars.Chat.Topic.2.0.Question>
+  <MinchoCandyWars.Chat.Topic.2.0.Reply>Manna: Sit down and let me take a look, all right? I won’t make it hurt just because you waited this long.\nManna: Come sooner next time, though. I’d rather hear where it hurts than guess from your footprints.</MinchoCandyWars.Chat.Topic.2.0.Reply>
+  <MinchoCandyWars.Chat.Topic.2.1.Label>Where are you planning to go?</MinchoCandyWars.Chat.Topic.2.1.Label>
+  <MinchoCandyWars.Chat.Topic.2.1.Text>Manna: Liuli said she was just going to look around the training grounds. I checked with them. They won’t lend her a sword today.\nYou: What if she goes somewhere else?\nManna: The people at the exit know she needs to rest, too.</MinchoCandyWars.Chat.Topic.2.1.Text>
+  <MinchoCandyWars.Chat.Topic.2.1.Question>You planned for that as well?</MinchoCandyWars.Chat.Topic.2.1.Question>
+  <MinchoCandyWars.Chat.Topic.2.1.Reply>Manna: She agreed to it herself.\nManna: When she’s healed, I’ll tell her right away. I won’t change my mind just to keep her here a few more days. For today, let’s finish this bowl of food first.</MinchoCandyWars.Chat.Topic.2.1.Reply>
+  <MinchoCandyWars.Chat.Topic.2.2.Label>Did you fall for Linglon’s joke again?</MinchoCandyWars.Chat.Topic.2.2.Label>
+  <MinchoCandyWars.Chat.Topic.2.2.Text>Manna: She said holding the spoon backwards would bring out a different flavor. I tried it.\nYou: And?\nManna: It tasted like a spoon handle. She laughed, and I was a little… upset.</MinchoCandyWars.Chat.Topic.2.2.Text>
+  <MinchoCandyWars.Chat.Topic.2.2.Question>Did she apologize?</MinchoCandyWars.Chat.Topic.2.2.Question>
+  <MinchoCandyWars.Chat.Topic.2.2.Reply>Manna: She did, and washed the spoon for me.\nManna: I told her she could just invite me to join in. She doesn’t have to trick me every time. She promised to explain the rules next time.</MinchoCandyWars.Chat.Topic.2.2.Reply>
+  <MinchoCandyWars.Chat.Topic.2.3.Label>What if the patient was an enemy a moment ago?</MinchoCandyWars.Chat.Topic.2.3.Label>
+  <MinchoCandyWars.Chat.Topic.2.3.Text>Manna: Stop the bleeding first. Once they’re stable, ask someone to watch them. Dressing a wound doesn’t mean we can forget about safety.\nYou: Aren’t you afraid?\nManna: I am. I ask someone to stay with me so I can focus on the injury.</MinchoCandyWars.Chat.Topic.2.3.Text>
+  <MinchoCandyWars.Chat.Topic.2.3.Question>Do you blame yourself if you lose someone?</MinchoCandyWars.Chat.Topic.2.3.Question>
+  <MinchoCandyWars.Chat.Topic.2.3.Reply>Manna: Sometimes. That’s why I need someone to go over what happened with me.\nManna: We have to tell what we still had time to do from what was already too late. Blaming myself won’t help the next patient heal any faster.</MinchoCandyWars.Chat.Topic.2.3.Reply>
+  <MinchoCandyWars.Chat.Topic.2.4.Label>Have you been taking your breaks?</MinchoCandyWars.Chat.Topic.2.4.Label>
+  <MinchoCandyWars.Chat.Topic.2.4.Text>Manna: I was just about to…\nYou: You said that a minute ago.\nManna looks at her notes, then at the door. All right. Let me hand this page over to whoever’s on duty.</MinchoCandyWars.Chat.Topic.2.4.Text>
+  <MinchoCandyWars.Chat.Topic.2.4.Question>Who’s taking care of you this time?</MinchoCandyWars.Chat.Topic.2.4.Question>
+  <MinchoCandyWars.Chat.Topic.2.4.Reply>Manna: Amberon saved me some food, and Qinxin said I’m not allowed to bring my notebook to dinner today.\nManna: They actually took my usual notebook away. It’s reassuring to have someone remember these things for me.</MinchoCandyWars.Chat.Topic.2.4.Reply>
+  <MinchoCandyWars.Chat.Topic.2.5.Label>Why do humans say ‘Let’s have dinner sometime’?</MinchoCandyWars.Chat.Topic.2.5.Label>
+  <MinchoCandyWars.Chat.Topic.2.5.Text>Manna: Some people say that and never come back to pick a day. Should I get something ready anyway?\nYou: Sometimes they’re just being polite.\nManna: I see. I’d actually been wondering if he disliked mint.</MinchoCandyWars.Chat.Topic.2.5.Text>
+  <MinchoCandyWars.Chat.Topic.2.5.Question>If you want to eat together, pick a time.</MinchoCandyWars.Chat.Topic.2.5.Question>
+  <MinchoCandyWars.Chat.Topic.2.5.Reply>Manna: I’ll remember that.\nManna: Once we’re done today, let’s find a day to sit down and eat. I mean it. Tell me when you’re free and I’ll keep that evening open.</MinchoCandyWars.Chat.Topic.2.5.Reply>
+  <MinchoCandyWars.Chat.Topic.3.0.Label>What is the smoke supposed to do?</MinchoCandyWars.Chat.Topic.3.0.Label>
+  <MinchoCandyWars.Chat.Topic.3.0.Text>Qianji: You said it wasn’t broken. Then what’s the smoke for?\nYou: Maybe it’s just a bit hot.\nShe puts down her tools and looks at you.\nQianji: Cut the power. We’ll discuss that once it cools.</MinchoCandyWars.Chat.Topic.3.0.Text>
+  <MinchoCandyWars.Chat.Topic.3.0.Question>Will it be hard to fix?</MinchoCandyWars.Chat.Topic.3.0.Question>
+  <MinchoCandyWars.Chat.Topic.3.0.Reply>Qianji: I don’t know yet. If I open it now, I can see what happened. If I wait for it to stop on its own, I may have to guess.\nShe slides a stool over.\nQianji: Sit while you wait. You kept rubbing your lower back yesterday.</MinchoCandyWars.Chat.Topic.3.0.Reply>
+  <MinchoCandyWars.Chat.Topic.3.1.Label>Did you modify the helmet again?</MinchoCandyWars.Chat.Topic.3.1.Label>
+  <MinchoCandyWars.Chat.Topic.3.1.Text>Qianji: Improved it.\nYou: There was nothing wrong with how you used it before?\nQianji: No. The human helmet’s interface didn’t account for my needs.\nShe turns the new connector toward you and pauses.\nQianji: Now it does.</MinchoCandyWars.Chat.Topic.3.1.Text>
+  <MinchoCandyWars.Chat.Topic.3.1.Question>Did you stay up all night again?</MinchoCandyWars.Chat.Topic.3.1.Question>
+  <MinchoCandyWars.Chat.Topic.3.1.Reply>Qianji: I slept.\nYou: How long?\nShe puts the helmet down. ‘That has nothing to do with the interface.’\nAfter a moment, she closes the unfinished drawing.\nQianji: I’m going to rest. Don’t take it apart while I’m gone.</MinchoCandyWars.Chat.Topic.3.1.Reply>
+  <MinchoCandyWars.Chat.Topic.3.2.Label>Which comes first, the prototype or your companion?</MinchoCandyWars.Chat.Topic.3.2.Label>
+  <MinchoCandyWars.Chat.Topic.3.2.Text>Qianji: My companion.\nYou: You decided that quickly.\nQianji: We have drawings for the prototype. We can work out what’s missing again.\nHer eyes stay on the much-erased sketch.</MinchoCandyWars.Chat.Topic.3.2.Text>
+  <MinchoCandyWars.Chat.Topic.3.2.Question>You’d still hate to lose it, though?</MinchoCandyWars.Chat.Topic.3.2.Question>
+  <MinchoCandyWars.Chat.Topic.3.2.Reply>Qianji: Yes.\nShe is quiet for a moment.\nQianji: That’s why I’ll ask everyone to help recover my notes once we’re back. I can care about the prototype and still get people out first.</MinchoCandyWars.Chat.Topic.3.2.Reply>
+  <MinchoCandyWars.Chat.Topic.3.3.Label>Did Linglon stop by the workshop again?</MinchoCandyWars.Chat.Topic.3.3.Label>
+  <MinchoCandyWars.Chat.Topic.3.3.Text>Qianji: She asked who the smartest person in the workshop was.\nYou: What did you say?\nQianji: Whoever knows to keep their fingers out of the door when it closes. She happened to be in the doorway.</MinchoCandyWars.Chat.Topic.3.3.Text>
+  <MinchoCandyWars.Chat.Topic.3.3.Question>Did that leave her speechless?</MinchoCandyWars.Chat.Topic.3.3.Question>
+  <MinchoCandyWars.Chat.Topic.3.3.Reply>Qianji: She pulled her hand back.\nYou: And then?\nQianji: She laughed and said I could count that answer as a win.\nQianji: We weren’t competing. …But I’ll count it.</MinchoCandyWars.Chat.Topic.3.3.Reply>
+  <MinchoCandyWars.Chat.Topic.3.4.Label>Can we leave the repairs aside for now?</MinchoCandyWars.Chat.Topic.3.4.Label>
+  <MinchoCandyWars.Chat.Topic.3.4.Text>Qianji: All right.\nYou: I just wanted to say I’m exhausted after today.\nShe puts her tools back in their case, clearing a spot for you at the table.\nQianji: I’m listening.</MinchoCandyWars.Chat.Topic.3.4.Text>
+  <MinchoCandyWars.Chat.Topic.3.4.Question>You’re not used to talking like this, are you?</MinchoCandyWars.Chat.Topic.3.4.Question>
+  <MinchoCandyWars.Chat.Topic.3.4.Reply>Qianji: No. I usually hear a problem and start looking for a solution.\nShe nudges a cup of water toward you.\nQianji: This time I’ll wait. When you’re done, I’ll ask whether you want one.</MinchoCandyWars.Chat.Topic.3.4.Reply>
+  <MinchoCandyWars.Chat.Topic.4.0.Label>What did you mean by ‘just cut it’?</MinchoCandyWars.Chat.Topic.4.0.Label>
+  <MinchoCandyWars.Chat.Topic.4.0.Text>Liuli: You said to just cut it. I cut it neatly.\nYou: I meant bite-sized pieces. They didn’t all have to be the same size.\nLiuli looks down. ‘…They’re still edible, right?’</MinchoCandyWars.Chat.Topic.4.0.Text>
+  <MinchoCandyWars.Chat.Topic.4.0.Question>Of course. You did a good job.</MinchoCandyWars.Chat.Topic.4.0.Question>
+  <MinchoCandyWars.Chat.Topic.4.0.Reply>Liuli: Good.\nYou: Next time, you can leave the ruler out of it.\nLiuli puts the ruler away and pushes the plate toward you. ‘Eat while it’s hot.’</MinchoCandyWars.Chat.Topic.4.0.Reply>
+  <MinchoCandyWars.Chat.Topic.4.1.Label>Another round of sparring?</MinchoCandyWars.Chat.Topic.4.1.Label>
+  <MinchoCandyWars.Chat.Topic.4.1.Text>Liuli: One more. I saw what you did this time.\nYou: You just lost.\nLiuli: I know. Your turn was faster than mine. I practiced it after we fought. Again.</MinchoCandyWars.Chat.Topic.4.1.Text>
+  <MinchoCandyWars.Chat.Topic.4.1.Question>You’re willing to admit you lost?</MinchoCandyWars.Chat.Topic.4.1.Question>
+  <MinchoCandyWars.Chat.Topic.4.1.Reply>Liuli: A loss is a loss.\nShe puts her sword away.\nLiuli: I respect your skill. But fight seriously next time, too. Don’t hold back because you beat me once.</MinchoCandyWars.Chat.Topic.4.1.Reply>
+  <MinchoCandyWars.Chat.Topic.4.2.Label>Linglon says you need to ‘get the point.’</MinchoCandyWars.Chat.Topic.4.2.Label>
+  <MinchoCandyWars.Chat.Topic.4.2.Text>Liuli: The point of what?\nYou: She’s teasing. She doesn’t mean a sharp point.\nLiuli thinks for a while. ‘Then why doesn’t she just say so?’</MinchoCandyWars.Chat.Topic.4.2.Text>
+  <MinchoCandyWars.Chat.Topic.4.2.Question>She wants to see you think it through that seriously.</MinchoCandyWars.Chat.Topic.4.2.Question>
+  <MinchoCandyWars.Chat.Topic.4.2.Reply>Liuli: …I see.\nA moment later she looks up.\nLiuli: Whenever she teases me, she checks to see if anyone else is laughing. Maybe she’s more nervous than I am?</MinchoCandyWars.Chat.Topic.4.2.Reply>
+  <MinchoCandyWars.Chat.Topic.4.3.Label>Can you still look after the team against a strong foe?</MinchoCandyWars.Chat.Topic.4.3.Label>
+  <MinchoCandyWars.Chat.Topic.4.3.Text>Liuli: First I see who needs to be fought. If someone needs rescuing, I clear a path.\nYou: Don’t you want to chase them down for another fight?\nLiuli: I do. But my companions can’t stand there waiting until I’ve had enough.</MinchoCandyWars.Chat.Topic.4.3.Text>
+  <MinchoCandyWars.Chat.Topic.4.3.Question>You sound different when a joke has you stumped.</MinchoCandyWars.Chat.Topic.4.3.Question>
+  <MinchoCandyWars.Chat.Topic.4.3.Reply>Liuli: I can see where a sword comes from and where people are headed.\nShe frowns.\nLiuli: Sometimes you say things you clearly don’t mean. That’s harder.</MinchoCandyWars.Chat.Topic.4.3.Reply>
+  <MinchoCandyWars.Chat.Topic.4.4.Label>Why won’t Manna let you practice?</MinchoCandyWars.Chat.Topic.4.4.Label>
+  <MinchoCandyWars.Chat.Topic.4.4.Text>Liuli: The wound doesn’t hurt anymore.\nYou: She says you’re still not ready to practice.\nLiuli: I know. I was just going to watch.\nManna’s voice comes over the comms. ‘I’ve put the practice swords away, too!’</MinchoCandyWars.Chat.Topic.4.4.Text>
+  <MinchoCandyWars.Chat.Topic.4.4.Question>How about doing something else today?</MinchoCandyWars.Chat.Topic.4.4.Question>
+  <MinchoCandyWars.Chat.Topic.4.4.Reply>Liuli: …Fine.\nYou: You could eat with everyone and talk.\nLiuli: Can I treat recovery as training? Eat on time, rest on time, and pick up a sword when she says I can.</MinchoCandyWars.Chat.Topic.4.4.Reply>
+  <MinchoCandyWars.Chat.Topic.4.5.Label>Do you haggle when you buy things?</MinchoCandyWars.Chat.Topic.4.5.Label>
+  <MinchoCandyWars.Chat.Topic.4.5.Text>Liuli: I ask how much it costs.\nYou: And then?\nLiuli: I pay.\nYou: You don’t try offering less?\nLiuli: That’s the number on the sign.</MinchoCandyWars.Chat.Topic.4.5.Text>
+  <MinchoCandyWars.Chat.Topic.4.5.Question>Ask Linglon to go with you next time?</MinchoCandyWars.Chat.Topic.4.5.Question>
+  <MinchoCandyWars.Chat.Topic.4.5.Reply>Liuli: She said she would. I have to hear the whole story afterwards and can’t slip off to practice halfway through.\nLiuli: …If it helps everyone spend a little less, I can do that.</MinchoCandyWars.Chat.Topic.4.5.Reply>
+  <MinchoCandyWars.Chat.Topic.5.0.Label>Who are you pranking today?</MinchoCandyWars.Chat.Topic.5.0.Label>
+  <MinchoCandyWars.Chat.Topic.5.0.Text>Linglon: Hey, if I tell you first, that’s one less person I can fool!\nYou: Now I’ll be even more careful.\nLinglon: Then when you see me put a cup at the edge of the table, don’t look like you knew all along!</MinchoCandyWars.Chat.Topic.5.0.Text>
+  <MinchoCandyWars.Chat.Topic.5.0.Question>There’s nothing under the cup?</MinchoCandyWars.Chat.Topic.5.0.Question>
+  <MinchoCandyWars.Chat.Topic.5.0.Reply>Linglon: …How did you guess that too?\nYou: Qianji warned me yesterday.\nLinglon: She tipped you off! Fine, you win this one. Help me put the cup away before someone actually trips.</MinchoCandyWars.Chat.Topic.5.0.Reply>
+  <MinchoCandyWars.Chat.Topic.5.1.Label>Does Qianji play along with your jokes?</MinchoCandyWars.Chat.Topic.5.1.Label>
+  <MinchoCandyWars.Chat.Topic.5.1.Text>Linglon: I just asked her to pretend to be startled. She nodded very seriously, then waited for me to say go.\nYou: Isn’t that good?\nLinglon: She was too serious! When it was my turn, I had no idea how to scare her!</MinchoCandyWars.Chat.Topic.5.1.Text>
+  <MinchoCandyWars.Chat.Topic.5.1.Question>So who laughed first?</MinchoCandyWars.Chat.Topic.5.1.Question>
+  <MinchoCandyWars.Chat.Topic.5.1.Reply>Linglon: Me, me.\nShe lowers her voice.\nLinglon: I was happy she stopped working to spend a little time with me, though. Don’t tease her with that.</MinchoCandyWars.Chat.Topic.5.1.Reply>
+  <MinchoCandyWars.Chat.Topic.5.2.Label>You’re good at putting people at ease.</MinchoCandyWars.Chat.Topic.5.2.Label>
+  <MinchoCandyWars.Chat.Topic.5.2.Text>Linglon: Of course! I do more than make trouble.\nYou: You stopped teasing her when you saw she was upset.\nLinglon: It stops being fun when someone’s really hurting. I said I was hungry and asked her to sit with me.</MinchoCandyWars.Chat.Topic.5.2.Text>
+  <MinchoCandyWars.Chat.Topic.5.2.Question>You could just say you want to keep her company.</MinchoCandyWars.Chat.Topic.5.2.Question>
+  <MinchoCandyWars.Chat.Topic.5.2.Reply>Linglon: …I know. Ask me along next time, too.\nYou: For what?\nLinglon: Dinner, a walk, anything. You can think of me even when nothing’s wrong. I can sit quietly for a while, too.</MinchoCandyWars.Chat.Topic.5.2.Reply>
+  <MinchoCandyWars.Chat.Topic.5.3.Label>What if a joke goes too far?</MinchoCandyWars.Chat.Topic.5.3.Label>
+  <MinchoCandyWars.Chat.Topic.5.3.Text>Linglon: Apologize first. Don’t make them laugh it off and tell you it’s fine.\nYou: Has that happened to you?\nLinglon twirls a lock of hair.\nLinglon: It has. That’s how I learned to stop trying to get the last word.</MinchoCandyWars.Chat.Topic.5.3.Text>
+  <MinchoCandyWars.Chat.Topic.5.3.Question>How do you make it up to them?</MinchoCandyWars.Chat.Topic.5.3.Question>
+  <MinchoCandyWars.Chat.Topic.5.3.Reply>Linglon: Ask what would help, then do it.\nLinglon: I’ll say I’m sorry and clean up whatever mess I made. I can’t just hand them a box of snacks and call it settled.</MinchoCandyWars.Chat.Topic.5.3.Reply>
+  <MinchoCandyWars.Chat.Topic.5.4.Label>Ever worry people think all you do is cause trouble?</MinchoCandyWars.Chat.Topic.5.4.Label>
+  <MinchoCandyWars.Chat.Topic.5.4.Text>Linglon: Who says that? I can do plenty…\nShe trails off.\nLinglon: Sometimes I do. The harder I try to prove myself, the more I rush.</MinchoCandyWars.Chat.Topic.5.4.Text>
+  <MinchoCandyWars.Chat.Topic.5.4.Question>Then ask us to help this time.</MinchoCandyWars.Chat.Topic.5.4.Question>
+  <MinchoCandyWars.Chat.Topic.5.4.Reply>Linglon: You said it. When I ask next time, don’t hide.\nYou: I won’t.\nLinglon: …All right. Help me now, then. I’ve made a mess of the list for the tasting.</MinchoCandyWars.Chat.Topic.5.4.Reply>
+  <MinchoCandyWars.Chat.Topic.5.5.Label>Would you joke around if there were real danger?</MinchoCandyWars.Chat.Topic.5.5.Label>
+  <MinchoCandyWars.Chat.Topic.5.5.Text>Linglon: Depends. If it distracts the other side, sure. If it slows our people down, no.\nYou: You always look so relaxed.\nLinglon: If I went around scowling, everyone would know I was nervous. I can still hear orders when it matters.</MinchoCandyWars.Chat.Topic.5.5.Text>
+  <MinchoCandyWars.Chat.Topic.5.5.Question>Can we count on you when it matters?</MinchoCandyWars.Chat.Topic.5.5.Question>
+  <MinchoCandyWars.Chat.Topic.5.5.Reply>Linglon: Yes.\nShe doesn’t draw the word out.\nLinglon: When I give the signal, get everyone out. I’ll follow. I won’t stay behind just to get the last word.</MinchoCandyWars.Chat.Topic.5.5.Reply>
+</LanguageData>

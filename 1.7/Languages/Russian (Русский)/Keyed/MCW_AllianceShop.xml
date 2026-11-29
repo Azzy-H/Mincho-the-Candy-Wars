@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>Альянс минчо: недостаточно серебра (нужно {SILVER}).</MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>
+  <MinchoCandyWars.UI.Message.Alliance.Bought>Альянс минчо: куплено {ITEM} ×{COUNT}.</MinchoCandyWars.UI.Message.Alliance.Bought>
+  <MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>Альянс минчо: исследование «{RESEARCH}» уже завершено.</MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>
+  <MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>Альянс минчо: получены чертежи, открыто исследование «{RESEARCH}».</MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>
+  <MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>Исследовательские чертежи можно купить, когда репутация у Альянса достигнет 50.</MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>
+</LanguageData>

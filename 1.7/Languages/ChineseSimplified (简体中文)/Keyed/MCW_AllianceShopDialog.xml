@@ -1,0 +1,19 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceShop.Speaker>沁心糖</MinchoCandyWars.AllianceShop.Speaker>
+  <MinchoCandyWars.AllianceShop.AidBody>感谢之前的帮助！这是我们能提供的一点资助，请务必收下。</MinchoCandyWars.AllianceShop.AidBody>
+  <MinchoCandyWars.AllianceShop.AidAccept>那就谢谢了</MinchoCandyWars.AllianceShop.AidAccept>
+  <MinchoCandyWars.AllianceShop.AidTerms>同盟会把两种物资空投到家园。每15天可领取一次。</MinchoCandyWars.AllianceShop.AidTerms>
+  <MinchoCandyWars.AllianceShop.AidDecline>现在不需要，先留着吧</MinchoCandyWars.AllianceShop.AidDecline>
+  <MinchoCandyWars.AllianceShop.EndCall>结束通话。</MinchoCandyWars.AllianceShop.EndCall>
+  <MinchoCandyWars.AllianceShop.ShopBody>购买图纸后，使用图纸并完成研究即可制作。</MinchoCandyWars.AllianceShop.ShopBody>
+  <MinchoCandyWars.AllianceShop.BrowseOnly>先看看，不买了</MinchoCandyWars.AllianceShop.BrowseOnly>
+  <MinchoCandyWars.AllianceShop.Qianji>购买千机糖研究图纸（1200 银）</MinchoCandyWars.AllianceShop.Qianji>
+  <MinchoCandyWars.AllianceShop.Manna>购买甘露糖研究图纸（1200 银）</MinchoCandyWars.AllianceShop.Manna>
+  <MinchoCandyWars.AllianceShop.Amberon>购买琥珀糖研究图纸（1200 银）</MinchoCandyWars.AllianceShop.Amberon>
+  <MinchoCandyWars.AllianceShop.Liuli>购买琉璃糖研究图纸（1200 银）</MinchoCandyWars.AllianceShop.Liuli>
+  <MinchoCandyWars.AllianceShop.Linglon>购买玲珑糖研究图纸（1200 银）</MinchoCandyWars.AllianceShop.Linglon>
+  <MinchoCandyWars.AllianceShop.IntelKit>购买智慧珉巧改造包蓝图（1200 银）</MinchoCandyWars.AllianceShop.IntelKit>
+  <MinchoCandyWars.AllianceShop.BasicCoreKit>购买初级核心改造包蓝图（1200 银）</MinchoCandyWars.AllianceShop.BasicCoreKit>
+  <MinchoCandyWars.AllianceShop.AdvancedCoreKit>购买高级核心改造包蓝图（1200 银）</MinchoCandyWars.AllianceShop.AdvancedCoreKit>
+  <MinchoCandyWars.AllianceShop.BodyKit>购买躯体改造包蓝图（1200 银）</MinchoCandyWars.AllianceShop.BodyKit>
+</LanguageData>

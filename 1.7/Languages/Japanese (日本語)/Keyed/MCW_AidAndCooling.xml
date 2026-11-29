@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.ColdStorage.Cooling>冷却中（−5°C）</MinchoCandyWars.UI.ColdStorage.Cooling>
+  <MinchoCandyWars.UI.ColdStorage.NotCooling>冷却停止中</MinchoCandyWars.UI.ColdStorage.NotCooling>
+  <MinchoCandyWars.UI.Letter.Subsidy.Label>ミンチョ同盟からの援助</MinchoCandyWars.UI.Letter.Subsidy.Label>
+  <MinchoCandyWars.UI.Letter.Subsidy.Text>チンシンからの物資が拠点の近くに空から届けられました。</MinchoCandyWars.UI.Letter.Subsidy.Text>
+  <MinchoCandyWars.UI.Subsidy.Cooldown>同盟の援助を再び受け取れるまで、あと{0}です。</MinchoCandyWars.UI.Subsidy.Cooldown>
+</LanguageData>

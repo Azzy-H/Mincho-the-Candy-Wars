@@ -1,0 +1,6 @@
+<LanguageData>
+  <MinchoCandyWars.HospitalityChoice.Accept>来てもらいましょう。ベッドを用意します。</MinchoCandyWars.HospitalityChoice.Accept>
+  <MinchoCandyWars.HospitalityChoice.Decline>今回はお世話できそうにありません。（同盟友好度 −10）</MinchoCandyWars.HospitalityChoice.Decline>
+  <MinchoCandyWars.HospitalityChoice.Defer>座標はまだ送らないでください。部屋を片付けます。</MinchoCandyWars.HospitalityChoice.Defer>
+  <MinchoCandyWars.HospitalityChoice.DeferDesc>いったん通話を終えます。あとで同盟に連絡できます。</MinchoCandyWars.HospitalityChoice.DeferDesc>
+</LanguageData>

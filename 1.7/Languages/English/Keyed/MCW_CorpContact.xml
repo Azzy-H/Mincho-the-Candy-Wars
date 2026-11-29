@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CorpContact.Title>Recovery Corporation team leader</MinchoCandyWars.CorpContact.Title>
+  <MinchoCandyWars.CorpContact.Accept>All right. She’s yours.</MinchoCandyWars.CorpContact.Accept>
+  <MinchoCandyWars.CorpContact.AcceptHint>Hand over the Mincho. The Mincho Alliance becomes permanently hostile. The Corporation pays two sets of masterwork marine armor and two excellent charge lances.</MinchoCandyWars.CorpContact.AcceptHint>
+  <MinchoCandyWars.CorpContact.Refuse>Absolutely not!</MinchoCandyWars.CorpContact.Refuse>
+  <MinchoCandyWars.CorpContact.RefuseHint>Protect the Mincho. The Recovery Corporation becomes permanently hostile, and three members of its delegation attack immediately.</MinchoCandyWars.CorpContact.RefuseHint>
+</LanguageData>

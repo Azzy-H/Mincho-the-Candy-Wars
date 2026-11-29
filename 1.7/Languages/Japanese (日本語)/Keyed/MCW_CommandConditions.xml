@@ -1,0 +1,9 @@
+<LanguageData>
+  <MCW_NotMincho>ミンチョのみ使用できます</MCW_NotMincho>
+  <MCW_MinchoCoreNotActive>ミンチョコアが無効です</MCW_MinchoCoreNotActive>
+  <MCW_StellarisEventGizmo_CannotTrigger>条件を満たしていません</MCW_StellarisEventGizmo_CannotTrigger>
+  <MCW_StellarisEventGizmo_CooldownPermanent>クールダウン中（無期限）</MCW_StellarisEventGizmo_CooldownPermanent>
+  <MCW_StellarisEventGizmo_CooldownRemaining>クールダウン残り{HOURS}時間</MCW_StellarisEventGizmo_CooldownRemaining>
+  <MinchoCandyWars.MechBoostExitLabel>メカから降りる</MinchoCandyWars.MechBoostExitLabel>
+  <MinchoCandyWars.MechBoostExitDesc>メカを降り、自分の身体の操作に戻ります。</MinchoCandyWars.MechBoostExitDesc>
+</LanguageData>

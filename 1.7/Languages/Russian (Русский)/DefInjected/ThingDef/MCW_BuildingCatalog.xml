@@ -1,0 +1,38 @@
+<LanguageData>
+  <MCW_AmberonPositionShield.label>янтарный заслон</MCW_AmberonPositionShield.label>
+  <MCW_AmberonPositionShield.description>По краям заслона, созданного Амберон, струится золотой свет. Он прочно стоит перед её товарищами, словно обещание, которое не нужно повторять.</MCW_AmberonPositionShield.description>
+  <MCW_IceCreamCabinetElectric.label>шкаф из мятного мороженого (электрический)</MCW_IceCreamCabinetElectric.label>
+  <MCW_IceCreamCabinetElectric.description>Холодильный шкаф из блоков мятного мороженого. Тихое гудение компрессора сопровождает хранение ценных продуктов и десертов.</MCW_IceCreamCabinetElectric.description>
+  <MCW_IceCreamCabinetFueled.label>шкаф из мятного мороженого (на мороженом)</MCW_IceCreamCabinetFueled.label>
+  <MCW_IceCreamCabinetFueled.description>Холодильный шкаф из блоков мятного мороженого. Внутри медленно тает мороженое, поддерживая прохладу.</MCW_IceCreamCabinetFueled.description>
+  <MCW_RecyclePortal.label>портал Корпорации утилизации</MCW_RecyclePortal.label>
+  <MCW_RecyclePortal.description>Телепорт Корпорации утилизации, через который непрерывно прибывает подкрепление.</MCW_RecyclePortal.description>
+  <MCW_MinchoBeacon.label>маяк подкреплений минчо</MCW_MinchoBeacon.label>
+  <MCW_MinchoBeacon.description>Сигнальное устройство Альянса минчо, которое постоянно вызывает подкрепление на поле боя.</MCW_MinchoBeacon.description>
+  <MCW_MinchoBed.label>кровать минчо</MCW_MinchoBed.label>
+  <MCW_MinchoBed.description>Мягкий матрас в каркасе, похожем на десерт. После хлопотного дня минчо наконец может развалиться на нём поудобнее.</MCW_MinchoBed.description>
+  <MCW_MinchoDoubleBed.label>двуспальная кровать минчо</MCW_MinchoDoubleBed.label>
+  <MCW_MinchoDoubleBed.description>Мягкая кровать для двух минчо. У подушек витает сладкий аромат мяты, и долгую холодную ночь не придётся проводить в одиночестве.</MCW_MinchoDoubleBed.description>
+  <MCW_MinchoLuxuryBed.label>роскошная кровать минчо</MCW_MinchoLuxuryBed.label>
+  <MCW_MinchoLuxuryBed.description>Изящная отделка обрамляет пышный матрас, как украшение на десерте. Лёжа здесь, минчо не спешит закрывать глаза.</MCW_MinchoLuxuryBed.description>
+  <MCW_MinchoLuxuryDoubleBed.label>роскошная двуспальная кровать минчо</MCW_MinchoLuxuryDoubleBed.label>
+  <MCW_MinchoLuxuryDoubleBed.description>Широкий матрас с изящной отделкой. Хватит места двум минчо, а ночи — на долгий разговор шёпотом.</MCW_MinchoLuxuryDoubleBed.description>
+  <MCW_FirefoamPopper.label>многоразовый огнетушитель из мятного шоколада</MCW_FirefoamPopper.label>
+  <MCW_FirefoamPopper.description>Пенный огнетушитель в оболочке из мятного шоколада. Выглядит скромным десертом, пока не приблизится огонь. Тогда он заливает всё вокруг пеной.</MCW_FirefoamPopper.description>
+  <MCW_EndTable.label>прикроватный столик из мятного мороженого</MCW_EndTable.label>
+  <MCW_EndTable.description>Открываешь глаза, а рядом уже вкусное мятное мороженое. Что может быть лучше?</MCW_EndTable.description>
+  <MCW_Cabinet.label>шоколадный шкафчик</MCW_Cabinet.label>
+  <MCW_Cabinet.description>Говорят, одну минчо зовут Конфетной ведьмой и весь её дом сделан из шоколада!</MCW_Cabinet.description>
+  <MCW_Table2x4c.label>большой стол из шоколадного печенья (2x4)</MCW_Table2x4c.label>
+  <MCW_Table2x4c.description>Пожалуйста, не ешьте стол во время обеда!</MCW_Table2x4c.description>
+  <MCW_MinchoTable2x2c.label>стол минчо (2x2)</MCW_MinchoTable2x2c.label>
+  <MCW_MinchoTable2x2c.description>Квадратный шоколадный стол с изящными кондитерскими узорами по углам. За ним всегда хочется ещё поговорить, прежде чем убирать посуду.</MCW_MinchoTable2x2c.description>
+  <MCW_MinchoStool.label>табурет минчо</MCW_MinchoStool.label>
+  <MCW_MinchoStool.description>Небольшой устойчивый табурет для отдыха. Подвиньте его к другу, и получится весёлый полдень.</MCW_MinchoStool.description>
+  <MCW_MinchoCouch.label>диван минчо</MCW_MinchoCouch.label>
+  <MCW_MinchoCouch.description>Длинный шоколадный диван с плавными изгибами, словно только что разгладили крем. Минчо любят усесться на нём вплотную и потом не хотят вставать.</MCW_MinchoCouch.description>
+  <MCW_RoboticArm.label>роборука из печенья</MCW_RoboticArm.label>
+  <MCW_RoboticArm.description>Изящный манипулятор из печенья. При движении суставы тихо щёлкают, а работа за верстаком идёт плавно даже в лютый холод.</MCW_RoboticArm.description>
+  <MCW_Chocolate_Console.label>консоль связи из мятного мороженого</MCW_Chocolate_Console.label>
+  <MCW_Chocolate_Console.description>Консоль из мятного мороженого и шоколада со знакомой эмблемой Альянса на экране. Голоса далёких друзей оживляют даже самую тихую комнату.</MCW_Chocolate_Console.description>
+</LanguageData>

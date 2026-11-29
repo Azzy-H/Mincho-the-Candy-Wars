@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Ability.ConditionNotMet>飾り、改造レベル、または清涼値の条件を満たしていません</MinchoCandyWars.UI.Ability.ConditionNotMet>
+  <MinchoCandyWars.UI.HealthTips.GradeLabel>{CANDY} コア{CORE}・身体{BODY}</MinchoCandyWars.UI.HealthTips.GradeLabel>
+  <MinchoCandyWars.UI.HealthTips.Title>{CANDY}：コア{CORE}/5・身体{BODY}/5</MinchoCandyWars.UI.HealthTips.Title>
+  <MinchoCandyWars.UI.HealthTips.MaxCandyValue>清涼値上限：{MAX}（コアまたは身体のレベルごとに+50）</MinchoCandyWars.UI.HealthTips.MaxCandyValue>
+  <MinchoCandyWars.UI.HealthTips.CoreStage>現在のコア強化：</MinchoCandyWars.UI.HealthTips.CoreStage>
+  <MinchoCandyWars.UI.HealthTips.BodyStage>現在の身体強化：</MinchoCandyWars.UI.HealthTips.BodyStage>
+  <MinchoCandyWars.UI.HealthTips.Abilities>解放済みの能力：{LIST}</MinchoCandyWars.UI.HealthTips.Abilities>
+  <MinchoCandyWars.UI.HealthTips.None>なし</MinchoCandyWars.UI.HealthTips.None>
+  <MinchoCandyWars.UI.HealthTips.NoExtraStats>追加の能力値なし</MinchoCandyWars.UI.HealthTips.NoExtraStats>
+</LanguageData>

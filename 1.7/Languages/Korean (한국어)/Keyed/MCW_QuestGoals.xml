@@ -1,0 +1,22 @@
+<LanguageData>
+  <MinchoCandyWars.Quest.Goal.1>임시 거처가 필요한 민초를 맞이하기</MinchoCandyWars.Quest.Goal.1>
+  <MinchoCandyWars.Quest.Goal.2>갇힌 지성 민초 구출하기</MinchoCandyWars.Quest.Goal.2>
+  <MinchoCandyWars.Quest.Goal.3>회수 회사 전초기지 습격 지원하기</MinchoCandyWars.Quest.Goal.3>
+  <MinchoCandyWars.Quest.Goal.4>유적을 탐사하고 베타 나노성형액 가져오기</MinchoCandyWars.Quest.Goal.4>
+  <MinchoCandyWars.Quest.Goal.5>2일 안에 동맹 전초기지 지원하기</MinchoCandyWars.Quest.Goal.5>
+  <MinchoCandyWars.Quest.Goal.6>회수 회사 본부의 통신 컴퓨터 파괴하기</MinchoCandyWars.Quest.Goal.6>
+  <MinchoCandyWars.Quest.Goal.7>초콜릿 바 200개 납품하기</MinchoCandyWars.Quest.Goal.7>
+  <MinchoCandyWars.Quest.Goal.8>고급 쿠키 100개 납품하기</MinchoCandyWars.Quest.Goal.8>
+  <MinchoCandyWars.Quest.Goal.9>잔존 야영지의 전투 병력 소탕하기</MinchoCandyWars.Quest.Goal.9>
+  <MinchoCandyWars.Quest.Goal.10>시식회에 고급 쿠키 100개 납품하기</MinchoCandyWars.Quest.Goal.10>
+  <MinchoCandyWars.Quest.Goal.11>조립에 필요한 부품 24개 납품하기</MinchoCandyWars.Quest.Goal.11>
+  <MinchoCandyWars.Quest.Goal.12>불시착 생존자를 지키고 구조 셔틀까지 호위하기</MinchoCandyWars.Quest.Goal.12>
+  <MinchoCandyWars.Quest.Goal.13>출처를 알 수 없는 민트 아이스크림 통을 받아 보관하기</MinchoCandyWars.Quest.Goal.13>
+  <MinchoCandyWars.Quest.FirstStay>첫 체류는 15일입니다.</MinchoCandyWars.Quest.FirstStay>
+  <MinchoCandyWars.Quest.LaterStay>수락하면 이번 체류 기간을 확인할 수 있습니다.</MinchoCandyWars.Quest.LaterStay>
+  <MinchoCandyWars.Quest.Repeat>{0}: 지난번과 비슷한 부탁이 하나 더 있어요.</MinchoCandyWars.Quest.Repeat>
+  <MinchoCandyWars.Quest.Routine>이번에는 정착이나 지원을 위한 일반 의뢰입니다.</MinchoCandyWars.Quest.Routine>
+  <MinchoCandyWars.Quest.Objective>목표: {0}</MinchoCandyWars.Quest.Objective>
+  <MinchoCandyWars.Quest.Delivery>수락 후 5일 안에 동맹 연락 메뉴에서 납품을 확인하세요. 물자가 부족하면 차감되지 않습니다.</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Details>장소, 관련 인원, 보상은 퀘스트 탭에서 확인할 수 있습니다.</MinchoCandyWars.Quest.Details>
+</LanguageData>

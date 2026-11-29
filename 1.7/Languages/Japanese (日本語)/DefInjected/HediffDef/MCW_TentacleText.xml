@@ -1,0 +1,7 @@
+<LanguageData>
+  <MCW_MinchoTentacle.label>ミンチョの触手</MCW_MinchoTentacle.label>
+  <MCW_MinchoTentacle.description>不安定なアイスクリームの再形成から生まれた、ねじれた触手。自らの意思があるようです。</MCW_MinchoTentacle.description>
+  <MCW_MinchoTentacle.labelNoun>ミンチョの触手</MCW_MinchoTentacle.labelNoun>
+  <MCW_MinchoTentacle.comps.0.letterLabel>ミンチョの触手の切除</MCW_MinchoTentacle.comps.0.letterLabel>
+  <MCW_MinchoTentacle.comps.0.letterText>{PAWN_nameDef}の触手を切除しようとしたところ、ねじれたミンチョの肉塊が暴れ出しました。肉塊は{PAWN_nameDef}から離れ、肉獣に変貌しました！</MCW_MinchoTentacle.comps.0.letterText>
+</LanguageData>

@@ -1,0 +1,32 @@
+<LanguageData>
+  <MCW_Make_MechaCandyChangeItem.label>チェンジーのキャンディ飾りを作る</MCW_Make_MechaCandyChangeItem.label>
+  <MCW_Make_MechaCandyChangeItem.description>知性あるミンチョがチェンジーの飾りを解放するためのキャンディ飾りを作ります。</MCW_Make_MechaCandyChangeItem.description>
+  <MCW_Make_MechaCandyChangeItem.jobString>チェンジーのキャンディ飾りを製作中。</MCW_Make_MechaCandyChangeItem.jobString>
+  <MCW_Implant_MechaCandyChangeItem.label>チェンジーのキャンディ飾りを移植</MCW_Implant_MechaCandyChangeItem.label>
+  <MCW_Implant_MechaCandyChangeItem.description>知性あるミンチョに移植してチェンジーの飾りを解放します。成功率100%。</MCW_Implant_MechaCandyChangeItem.description>
+  <MCW_Implant_MechaCandyChangeItem.jobString>チェンジーのキャンディ飾りを移植中。</MCW_Implant_MechaCandyChangeItem.jobString>
+  <MCW_Make_NectarCandyChangeItem.label>マンナのキャンディ飾りを作る</MCW_Make_NectarCandyChangeItem.label>
+  <MCW_Make_NectarCandyChangeItem.description>知性あるミンチョがマンナの飾りを解放するためのキャンディ飾りを作ります。</MCW_Make_NectarCandyChangeItem.description>
+  <MCW_Make_NectarCandyChangeItem.jobString>マンナのキャンディ飾りを製作中。</MCW_Make_NectarCandyChangeItem.jobString>
+  <MCW_Implant_NectarCandyChangeItem.label>マンナのキャンディ飾りを移植</MCW_Implant_NectarCandyChangeItem.label>
+  <MCW_Implant_NectarCandyChangeItem.description>知性あるミンチョに移植してマンナの飾りを解放します。成功率100%。</MCW_Implant_NectarCandyChangeItem.description>
+  <MCW_Implant_NectarCandyChangeItem.jobString>マンナのキャンディ飾りを移植中。</MCW_Implant_NectarCandyChangeItem.jobString>
+  <MCW_Make_AmberonCandyChangeItem.label>アンバーのキャンディ飾りを作る</MCW_Make_AmberonCandyChangeItem.label>
+  <MCW_Make_AmberonCandyChangeItem.description>知性あるミンチョがアンバーの飾りを解放するためのキャンディ飾りを作ります。</MCW_Make_AmberonCandyChangeItem.description>
+  <MCW_Make_AmberonCandyChangeItem.jobString>アンバーのキャンディ飾りを製作中。</MCW_Make_AmberonCandyChangeItem.jobString>
+  <MCW_Implant_AmberonCandyChangeItem.label>アンバーのキャンディ飾りを移植</MCW_Implant_AmberonCandyChangeItem.label>
+  <MCW_Implant_AmberonCandyChangeItem.description>知性あるミンチョに移植してアンバーの飾りを解放します。成功率100%。</MCW_Implant_AmberonCandyChangeItem.description>
+  <MCW_Implant_AmberonCandyChangeItem.jobString>アンバーのキャンディ飾りを移植中。</MCW_Implant_AmberonCandyChangeItem.jobString>
+  <MCW_Make_PrismCandyChangeItem.label>リウリのキャンディ飾りを作る</MCW_Make_PrismCandyChangeItem.label>
+  <MCW_Make_PrismCandyChangeItem.description>知性あるミンチョがリウリの飾りを解放するためのキャンディ飾りを作ります。</MCW_Make_PrismCandyChangeItem.description>
+  <MCW_Make_PrismCandyChangeItem.jobString>リウリのキャンディ飾りを製作中。</MCW_Make_PrismCandyChangeItem.jobString>
+  <MCW_Implant_PrismCandyChangeItem.label>リウリのキャンディ飾りを移植</MCW_Implant_PrismCandyChangeItem.label>
+  <MCW_Implant_PrismCandyChangeItem.description>知性あるミンチョに移植してリウリの飾りを解放します。成功率100%。</MCW_Implant_PrismCandyChangeItem.description>
+  <MCW_Implant_PrismCandyChangeItem.jobString>リウリのキャンディ飾りを移植中。</MCW_Implant_PrismCandyChangeItem.jobString>
+  <MCW_Make_LinglonCandyChangeItem.label>リンロンのキャンディ飾りを作る</MCW_Make_LinglonCandyChangeItem.label>
+  <MCW_Make_LinglonCandyChangeItem.description>知性あるミンチョがリンロンの飾りを解放するためのキャンディ飾りを作ります。</MCW_Make_LinglonCandyChangeItem.description>
+  <MCW_Make_LinglonCandyChangeItem.jobString>リンロンのキャンディ飾りを製作中。</MCW_Make_LinglonCandyChangeItem.jobString>
+  <MCW_Implant_LinglonCandyChangeItem.label>リンロンのキャンディ飾りを移植</MCW_Implant_LinglonCandyChangeItem.label>
+  <MCW_Implant_LinglonCandyChangeItem.description>知性あるミンチョに移植してリンロンの飾りを解放します。成功率100%。</MCW_Implant_LinglonCandyChangeItem.description>
+  <MCW_Implant_LinglonCandyChangeItem.jobString>リンロンのキャンディ飾りを移植中。</MCW_Implant_LinglonCandyChangeItem.jobString>
+</LanguageData>

@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_AmberonHeart.label>Сердце Амберон</MCW_AmberonHeart.label>
+  <MCW_AmberonHeart.description>На 30 секунд даёт неуязвимость. Враги в радиусе 3,9 клетки движутся вдвое медленнее.</MCW_AmberonHeart.description>
+  <MCW_AmberonSlow.label>Янтарное замедление</MCW_AmberonSlow.label>
+  <MCW_AmberonSlow.description>Янтарный свет вдвое снижает скорость передвижения.</MCW_AmberonSlow.description>
+  <MCW_AmberonShield.label>Щит Амберон</MCW_AmberonShield.label>
+  <MCW_AmberonShield.description>Янтарная преграда поглощает урон, прежде чем он достигнет тела.</MCW_AmberonShield.description>
+  <MCW_HardCandy.label>Твёрдая карамель</MCW_HardCandy.label>
+  <MCW_HardCandy.description>Карамельный панцирь снижает получаемый урон и повышает скорость и точность атак в ближнем бою, но замедляет движение.</MCW_HardCandy.description>
+  <MCW_SplashedIceCream.label>Мороженое в глазах</MCW_SplashedIceCream.label>
+  <MCW_SplashedIceCream.description>Брызги мороженого сильно ухудшают зрение.</MCW_SplashedIceCream.description>
+  <MCW_AmberonHeartMood.label>Сплочённость Амберон</MCW_AmberonHeartMood.label>
+  <MCW_AmberonHeartMood.description>Чем больше на этой карте минчо и слизней минчо из той же фракции, тем выше прибавка к настроению.</MCW_AmberonHeartMood.description>
+</LanguageData>

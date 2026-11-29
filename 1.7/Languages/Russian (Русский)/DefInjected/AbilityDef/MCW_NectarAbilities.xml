@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_NectarCandyAbility_MannaConnection.label>Связь манны</MCW_NectarCandyAbility_MannaConnection.label>
+  <MCW_NectarCandyAbility_MannaConnection.description>Связывает с одним другим минчо. Пока оба на одной карте, каждый получает +20% к сознанию и +12 к настроению. Смена связи имеет долгую перезарядку.</MCW_NectarCandyAbility_MannaConnection.description>
+  <MCW_NectarCandyAbility_MinchoBandage.label>Повязка минчо</MCW_NectarCandyAbility_MinchoBandage.label>
+  <MCW_NectarCandyAbility_MinchoBandage.description>Мгновенно перевязывает все раны цели.</MCW_NectarCandyAbility_MinchoBandage.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.label>Перестройка мороженого</MCW_NectarCandyAbility_IceCreamReshape.label>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>Перестраивает плоть из мороженого и исцеляет раны. При неудаче вместо плотского щупальца вырастает щупальце минчо.</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_MannaFairy.label>Отправить фею</MCW_NectarCandyAbility_MannaFairy.label>
+  <MCW_NectarCandyAbility_MannaFairy.description>Посылает фею к связанному минчо, даруя регенерацию, уклонение и щит. Ваша защита вернётся после отзыва феи.</MCW_NectarCandyAbility_MannaFairy.description>
+</LanguageData>

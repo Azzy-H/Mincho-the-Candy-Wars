@@ -1,0 +1,12 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Label>ミンチョが到着</MinchoCandyWars.UI.Letter.RecruitMincho.Label>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Text>ミンチョたちが到着しました。みんな手伝う気でいます。</MinchoCandyWars.UI.Letter.RecruitMincho.Text>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>ミンチョたちが到着しました。みんな手伝う気でいます。\n\nそのうち一人は知性コアを持っています！</MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>ミンチョ同盟への連絡方法</MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>チンシン：ミンチョ同盟に連絡するときは、私たちのアイスクリーム通信機を使ってください。建てて選択し、「同盟に連絡」を押せば私と話せます。</MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Label>ミンチョの援軍が到着</MinchoCandyWars.UI.Letter.Reinforcements.Label>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Text>ミンチョ同盟の援軍が戦場に到着し、あなたと共に戦います。</MinchoCandyWars.UI.Letter.Reinforcements.Text>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Label>チンシンの訪問</MinchoCandyWars.UI.Letter.QinxintangVisit.Label>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Text>チンシンが入植地に到着しました。しばらくここに滞在するそうです。</MinchoCandyWars.UI.Letter.QinxintangVisit.Text>
+  <MinchoCandyWars.UI.Message.RecycleDefeated>回収部隊は壊滅しました。今後、入植地への連絡や襲撃は行えません。</MinchoCandyWars.UI.Message.RecycleDefeated>
+</LanguageData>

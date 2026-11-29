@@ -1,0 +1,6 @@
+<LanguageData>
+  <MCW_IceCreamYield_Normal.label>보통</MCW_IceCreamYield_Normal.label>
+  <MCW_IceCreamYield_Normal.description>민초의 아이스크림 생산량을 바꿀 필요가 없습니다.</MCW_IceCreamYield_Normal.description>
+  <MCW_IceCreamYield_Boosted.label>증산</MCW_IceCreamYield_Boosted.label>
+  <MCW_IceCreamYield_Boosted.description>아이스크림을 더 많이 생산하면 동료들이 굶지 않습니다. 민초는 생산량을 늘려야 합니다.\n\n민초 아이스크림 채취량: +100%.\n채취 실패 시 생산물의 50%를 얻습니다.</MCW_IceCreamYield_Boosted.description>
+</LanguageData>

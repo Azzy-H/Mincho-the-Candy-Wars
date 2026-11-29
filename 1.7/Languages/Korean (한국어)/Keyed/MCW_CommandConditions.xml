@@ -1,0 +1,9 @@
+<LanguageData>
+  <MCW_NotMincho>민초만 사용할 수 있습니다</MCW_NotMincho>
+  <MCW_MinchoCoreNotActive>민초 코어가 비활성 상태입니다</MCW_MinchoCoreNotActive>
+  <MCW_StellarisEventGizmo_CannotTrigger>조건을 충족하지 못했습니다</MCW_StellarisEventGizmo_CannotTrigger>
+  <MCW_StellarisEventGizmo_CooldownPermanent>영구 재사용 대기</MCW_StellarisEventGizmo_CooldownPermanent>
+  <MCW_StellarisEventGizmo_CooldownRemaining>남은 재사용 대기 시간: {HOURS}시간</MCW_StellarisEventGizmo_CooldownRemaining>
+  <MinchoCandyWars.MechBoostExitLabel>메카노이드에서 내리기</MinchoCandyWars.MechBoostExitLabel>
+  <MinchoCandyWars.MechBoostExitDesc>메카노이드에서 내려 자신의 몸을 다시 조종합니다.</MinchoCandyWars.MechBoostExitDesc>
+</LanguageData>

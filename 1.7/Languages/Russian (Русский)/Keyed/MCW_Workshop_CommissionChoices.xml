@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CommissionChoice.PrepareSupplies>Мы всё подготовим.</MinchoCandyWars.CommissionChoice.PrepareSupplies>
+  <MinchoCandyWars.CommissionChoice.Decline>В этот раз мы не сможем помочь.</MinchoCandyWars.CommissionChoice.Decline>
+  <MinchoCandyWars.CommissionChoice.CheckFirst>Дайте нам сначала всё проверить.</MinchoCandyWars.CommissionChoice.CheckFirst>
+  <MinchoCandyWars.CommissionChoice.SendCoordinates>Присылайте координаты. Мы выдвигаемся.</MinchoCandyWars.CommissionChoice.SendCoordinates>
+  <MinchoCandyWars.CommissionChoice.DeclineGoodwill10>Мы не можем взяться за это. (Отношения с Альянсом −10)</MinchoCandyWars.CommissionChoice.DeclineGoodwill10>
+  <MinchoCandyWars.CommissionChoice.PickUpCrew>Мы их заберём.</MinchoCandyWars.CommissionChoice.PickUpCrew>
+  <MinchoCandyWars.CommissionChoice.PrepareFirst>Дайте нам немного времени на подготовку.</MinchoCandyWars.CommissionChoice.PrepareFirst>
+  <MinchoCandyWars.CommissionChoice.AcceptCargo>Мы понимаем риск и готовы принять груз.</MinchoCandyWars.CommissionChoice.AcceptCargo>
+</LanguageData>

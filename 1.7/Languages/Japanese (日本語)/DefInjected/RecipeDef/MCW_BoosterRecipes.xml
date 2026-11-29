@@ -1,0 +1,26 @@
+<LanguageData>
+  <MCW_Make_MinchoIntelBooster.label>ミンチョ知性改造キットを作る</MCW_Make_MinchoIntelBooster.label>
+  <MCW_Make_MinchoIntelBooster.description>ミンチョ知性改造キットを作ります。</MCW_Make_MinchoIntelBooster.description>
+  <MCW_Make_MinchoIntelBooster.jobString>ミンチョ知性改造キットを製作中。</MCW_Make_MinchoIntelBooster.jobString>
+  <MCW_Implant_MinchoIntelBooster.label>ミンチョ知性改造キットを移植</MCW_Implant_MinchoIntelBooster.label>
+  <MCW_Implant_MinchoIntelBooster.description>通常のミンチョに知性を与えます。成功率100%。</MCW_Implant_MinchoIntelBooster.description>
+  <MCW_Implant_MinchoIntelBooster.jobString>ミンチョ知性改造キットを移植中。</MCW_Implant_MinchoIntelBooster.jobString>
+  <MCW_Make_MinchoCoreBoosterBasic.label>ミンチョ基本コア改造キットを作る</MCW_Make_MinchoCoreBoosterBasic.label>
+  <MCW_Make_MinchoCoreBoosterBasic.description>ミンチョ基本コア改造キットを作ります。</MCW_Make_MinchoCoreBoosterBasic.description>
+  <MCW_Make_MinchoCoreBoosterBasic.jobString>ミンチョ基本コア改造キットを製作中。</MCW_Make_MinchoCoreBoosterBasic.jobString>
+  <MCW_Implant_MinchoCoreBoosterBasic.label>ミンチョ基本コア改造キットを移植</MCW_Implant_MinchoCoreBoosterBasic.label>
+  <MCW_Implant_MinchoCoreBoosterBasic.description>コアレベル1～2の知性あるミンチョのコアレベルを上げます。成功率100%。</MCW_Implant_MinchoCoreBoosterBasic.description>
+  <MCW_Implant_MinchoCoreBoosterBasic.jobString>ミンチョ基本コア改造キットを移植中。</MCW_Implant_MinchoCoreBoosterBasic.jobString>
+  <MCW_Make_MinchoCoreBoosterAdvanced.label>ミンチョ上級コア改造キットを作る</MCW_Make_MinchoCoreBoosterAdvanced.label>
+  <MCW_Make_MinchoCoreBoosterAdvanced.description>ミンチョ上級コア改造キットを作ります。</MCW_Make_MinchoCoreBoosterAdvanced.description>
+  <MCW_Make_MinchoCoreBoosterAdvanced.jobString>ミンチョ上級コア改造キットを製作中。</MCW_Make_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.label>ミンチョ上級コア改造キットを移植</MCW_Implant_MinchoCoreBoosterAdvanced.label>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.description>コアレベル3～4の知性あるミンチョのコアレベルを上げます。成功率100%。</MCW_Implant_MinchoCoreBoosterAdvanced.description>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.jobString>ミンチョ上級コア改造キットを移植中。</MCW_Implant_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Make_MinchoBodyBooster.label>ミンチョ身体改造キットを作る</MCW_Make_MinchoBodyBooster.label>
+  <MCW_Make_MinchoBodyBooster.description>ミンチョ身体改造キットを作ります。</MCW_Make_MinchoBodyBooster.description>
+  <MCW_Make_MinchoBodyBooster.jobString>ミンチョ身体改造キットを製作中。</MCW_Make_MinchoBodyBooster.jobString>
+  <MCW_Implant_MinchoBodyBooster.label>ミンチョ身体改造キットを移植</MCW_Implant_MinchoBodyBooster.label>
+  <MCW_Implant_MinchoBodyBooster.description>身体レベル1～4の知性あるミンチョの身体レベルを上げます。成功率100%。</MCW_Implant_MinchoBodyBooster.description>
+  <MCW_Implant_MinchoBodyBooster.jobString>ミンチョ身体改造キットを移植中。</MCW_Implant_MinchoBodyBooster.jobString>
+</LanguageData>

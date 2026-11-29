@@ -1,0 +1,15 @@
+<LanguageData>
+  <MinchoCandyWars.Invite.Title>동맹 구성원 초대</MinchoCandyWars.Invite.Title>
+  <MinchoCandyWars.Invite.Locked>최종 작전에 성공하면 개인 호감도가 100인 동맹 구성원을 초대할 수 있습니다.</MinchoCandyWars.Invite.Locked>
+  <MinchoCandyWars.Invite.Affinity> (개인 호감도: {0}/100)</MinchoCandyWars.Invite.Affinity>
+  <MinchoCandyWars.Invite.Joined> (합류함)</MinchoCandyWars.Invite.Joined>
+  <MinchoCandyWars.Invite.Unavailable> (현재 초대 불가)</MinchoCandyWars.Invite.Unavailable>
+  <MinchoCandyWars.Invite.Confirm>{0} 님을 정착지에 초대할까요?\n추가 물자나 우호도는 지급되지 않습니다. 나중에 결정하려면 창을 닫으세요.</MinchoCandyWars.Invite.Confirm>
+  <MinchoCandyWars.Invite.Accepted>{0} 님이 초대를 수락했습니다</MinchoCandyWars.Invite.Accepted>
+  <MinchoCandyWars.Invite.Reply.0>좋아요. 직접 가서 보고, 여러분과 함께 여기서 살고 싶어요. 우선 앉아서 이야기할 자리 하나만 남겨 주세요.</MinchoCandyWars.Invite.Reply.0>
+  <MinchoCandyWars.Invite.Reply.1>좋습니다. 앞으로는 이곳의 동료들도 제가 지키겠습니다. 먼저 모두에게 소개해 주세요.</MinchoCandyWars.Invite.Reply.1>
+  <MinchoCandyWars.Invite.Reply.2>물론이죠. 지낼 곳과 돌봐야 할 분들부터 보여 주세요. 일이 끝나면 같이 앉아 쉬어요.</MinchoCandyWars.Invite.Reply.2>
+  <MinchoCandyWars.Invite.Reply.3>좋습니다. 먼저 작업장을 살펴보겠습니다. 공구가 부족해도 바로 사지 말고 제가 목록을 만들 때까지 기다리세요.</MinchoCandyWars.Invite.Reply.3>
+  <MinchoCandyWars.Invite.Reply.4>좋아요. 지낼 곳 하나 남겨 줘요. 앞으로의 일은 함께 감당해요.</MinchoCandyWars.Invite.Reply.4>
+  <MinchoCandyWars.Invite.Reply.5>저를요? 그럼 갈래요! 통신기 너머 목소리가 이제 이웃이 되는 거예요. 구경시켜 줄래요?</MinchoCandyWars.Invite.Reply.5>
+</LanguageData>

@@ -53,13 +53,5 @@
   <MCW_VrocanGatling_Bullet.description>一颗高速飞来的棒棒糖。它的甜味，大概只有发射它的人才有心情欣赏。</MCW_VrocanGatling_Bullet.description>
   <!-- EN: Lollipop -->
   <MCW_VrocanGatling_Bullet.label>棒棒糖</MCW_VrocanGatling_Bullet.label>
-  <!-- EN: A very powerful candy cane made by triple enriched of mint candy. It boasts a fresher taste and more refreshing violence.\n\nIt does not look like a cane? You will say otherwise after a beating. -->
-  <Mincho_CandyCane_ForMech.description>由三重浓缩薄荷糖制成的强力拐杖糖。口感更清爽，暴力也更提神。\n\n它看起来不像拐杖？挨上一顿之后你就不这么说了。</Mincho_CandyCane_ForMech.description>
-  <!-- EN: candy cane -->
-  <Mincho_CandyCane_ForMech.label>薄荷拐杖糖</Mincho_CandyCane_ForMech.label>
-  <!-- EN: handle -->
-  <Mincho_CandyCane_ForMech.tools.handle.label>握柄</Mincho_CandyCane_ForMech.tools.handle.label>
-  <!-- EN: head -->
-  <Mincho_CandyCane_ForMech.tools.head.label>杖头</Mincho_CandyCane_ForMech.tools.head.label>
 
 </LanguageData>

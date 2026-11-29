@@ -9,10 +9,6 @@
   <!-- EN: Mincho paralyzer -->
   <MCW_Paralyzer.label>珉巧瘫痪器</MCW_Paralyzer.label>
   <!-- EN: Can only be used on Mincho without ornament -->
-  <MCW_Paralyzer.verbs.0.invalidTargetPawn>只能对没有糖饰的珉巧使用</MCW_Paralyzer.verbs.0.invalidTargetPawn>
-  <!-- EN: Paralyze Mincho -->
-  <MCW_Paralyzer.verbs.0.label>瘫痪珉巧</MCW_Paralyzer.verbs.0.label>
-  <!-- EN: Can only be used on Mincho without ornament -->
   <MCW_Paralyzer.verbs.Paralyze_Mincho.invalidTargetPawn>只能对没有糖饰的珉巧使用</MCW_Paralyzer.verbs.Paralyze_Mincho.invalidTargetPawn>
   <!-- EN: Paralyze Mincho -->
   <MCW_Paralyzer.verbs.Paralyze_Mincho.label>瘫痪珉巧</MCW_Paralyzer.verbs.Paralyze_Mincho.label>

@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_ShredMinchoMechs.label>Разобрать субъединицу или голема минчо</MCW_ShredMinchoMechs.label>
+  <MCW_ShredMinchoMechs.description>Извлечь материалы из останков субъединицы или голема минчо. Подойдут и останки союзников. При переработке останки уничтожаются, и восстановить механоид уже нельзя.</MCW_ShredMinchoMechs.description>
+  <MCW_ShredMinchoMechs.jobString>Разбирает механоида минчо.</MCW_ShredMinchoMechs.jobString>
+  <MCW_SmashMinchoMechs.label>Раздробить субъединицу или голема минчо</MCW_SmashMinchoMechs.label>
+  <MCW_SmashMinchoMechs.description>Извлечь материалы из останков субъединицы или голема минчо. Подойдут и останки союзников. При переработке останки уничтожаются, и восстановить механоид уже нельзя.</MCW_SmashMinchoMechs.description>
+  <MCW_SmashMinchoMechs.jobString>Разбирает механоида минчо.</MCW_SmashMinchoMechs.jobString>
+  <MCW_ResurrectMinchoMech.label>Восстановить механоида минчо</MCW_ResurrectMinchoMech.label>
+  <MCW_ResurrectMinchoMech.description>Вернуть к жизни уничтоженную механическую субъединицу минчо.</MCW_ResurrectMinchoMech.description>
+  <MCW_Mech_Golem_Recipe.label>Вырастить голема минчо</MCW_Mech_Golem_Recipe.label>
+  <MCW_Mech_Golem_Recipe.description>Вырастить механического голема минчо.</MCW_Mech_Golem_Recipe.description>
+  <MCW_ResurrectGolem.label>Восстановить голема минчо</MCW_ResurrectGolem.label>
+  <MCW_ResurrectGolem.description>Вернуть к жизни союзного голема минчо, если его останки ещё сохранились.</MCW_ResurrectGolem.description>
+</LanguageData>

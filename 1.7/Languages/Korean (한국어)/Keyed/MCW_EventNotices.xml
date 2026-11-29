@@ -1,0 +1,12 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Label>민초 도착</MinchoCandyWars.UI.Letter.RecruitMincho.Label>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.Text>민초들이 도착했습니다. 모두 도울 준비가 되어 있습니다.</MinchoCandyWars.UI.Letter.RecruitMincho.Text>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>민초들이 도착했습니다. 모두 도울 준비가 되어 있습니다.\n\n그중 한 명은 지능 코어를 갖고 있습니다!</MinchoCandyWars.UI.Letter.RecruitMincho.TextSmart>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>민초 동맹에 연락하는 법</MinchoCandyWars.UI.Letter.RecruitMincho.CommsLabel>
+  <MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>친신: 민초 동맹에 연락할 때는 아이스크림 통신기를 써 주세요. 통신기를 지어 선택한 뒤 ‘동맹에 연락’을 누르면 저와 통화할 수 있어요.</MinchoCandyWars.UI.Letter.RecruitMincho.CommsText>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Label>민초 증원군 도착</MinchoCandyWars.UI.Letter.Reinforcements.Label>
+  <MinchoCandyWars.UI.Letter.Reinforcements.Text>민초 동맹의 증원군이 전장에 도착해 함께 싸웁니다.</MinchoCandyWars.UI.Letter.Reinforcements.Text>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Label>친신의 방문</MinchoCandyWars.UI.Letter.QinxintangVisit.Label>
+  <MinchoCandyWars.UI.Letter.QinxintangVisit.Text>친신이 정착지에 도착했습니다. 한동안 이곳에 머물겠다고 합니다.</MinchoCandyWars.UI.Letter.QinxintangVisit.Text>
+  <MinchoCandyWars.UI.Message.RecycleDefeated>회수 부대가 패배했습니다. 이제 정착지에 연락하거나 습격할 수 없습니다.</MinchoCandyWars.UI.Message.RecycleDefeated>
+</LanguageData>

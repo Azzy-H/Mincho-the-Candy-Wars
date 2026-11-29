@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.IntelSummary.Ornament>현재 장식: {0}</MinchoCandyWars.IntelSummary.Ornament>
+  <MinchoCandyWars.IntelSummary.NoOrnament>없음</MinchoCandyWars.IntelSummary.NoOrnament>
+  <MinchoCandyWars.IntelSummary.Grades>코어 {0}/5 · 신체 {1}/5</MinchoCandyWars.IntelSummary.Grades>
+  <MinchoCandyWars.IntelSummary.Chill>최대 시원함: {0}</MinchoCandyWars.IntelSummary.Chill>
+  <MinchoCandyWars.IntelSummary.Abilities>해금된 능력: {0}</MinchoCandyWars.IntelSummary.Abilities>
+  <MinchoCandyWars.IntelSummary.Suffix> ({0}, 코어 {1} · 신체 {2})</MinchoCandyWars.IntelSummary.Suffix>
+</LanguageData>

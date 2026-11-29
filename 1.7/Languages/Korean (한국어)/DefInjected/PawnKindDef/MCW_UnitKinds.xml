@@ -1,0 +1,13 @@
+<LanguageData>
+  <MCW_RecycleCorp_Leader.label>회수 회사 지휘관</MCW_RecycleCorp_Leader.label>
+  <MCW_RecycleCorp_Member.label>회수 회사 대원</MCW_RecycleCorp_Member.label>
+  <MCW_HuntedMincho_QS1.label>추적당하는 민초</MCW_HuntedMincho_QS1.label>
+  <MCW_Mech_I_Maid.label>민초 하위 개체: 메이드 I형</MCW_Mech_I_Maid.label>
+  <MCW_Mech_II_Maid.label>민초 하위 개체: 메이드 II형</MCW_Mech_II_Maid.label>
+  <MCW_Mech_Battle.label>민초 하위 개체: 전투형</MCW_Mech_Battle.label>
+  <MCW_Mech_Defender.label>민초 하위 개체: 방어 I형</MCW_Mech_Defender.label>
+  <MCW_Mech_Defender_II.label>민초 하위 개체: 방어 II형</MCW_Mech_Defender_II.label>
+  <MCW_Mech_Gunner.label>민초 하위 개체: 사격형</MCW_Mech_Gunner.label>
+  <MCW_Mech_Golem.label>민초 골렘</MCW_Mech_Golem.label>
+  <MCW_MinchoSlime.label>민초 슬라임</MCW_MinchoSlime.label>
+</LanguageData>

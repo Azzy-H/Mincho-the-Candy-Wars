@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CommissionChoice.PrepareSupplies>We will prepare it.</MinchoCandyWars.CommissionChoice.PrepareSupplies>
+  <MinchoCandyWars.CommissionChoice.Decline>We cannot arrange it this time.</MinchoCandyWars.CommissionChoice.Decline>
+  <MinchoCandyWars.CommissionChoice.CheckFirst>Wait until we have checked.</MinchoCandyWars.CommissionChoice.CheckFirst>
+  <MinchoCandyWars.CommissionChoice.SendCoordinates>Send the coordinates; we are moving out.</MinchoCandyWars.CommissionChoice.SendCoordinates>
+  <MinchoCandyWars.CommissionChoice.DeclineGoodwill10>We cannot arrange it this time. (Alliance goodwill -10)</MinchoCandyWars.CommissionChoice.DeclineGoodwill10>
+  <MinchoCandyWars.CommissionChoice.PickUpCrew>We will pick them up.</MinchoCandyWars.CommissionChoice.PickUpCrew>
+  <MinchoCandyWars.CommissionChoice.PrepareFirst>Wait until we have prepared.</MinchoCandyWars.CommissionChoice.PrepareFirst>
+  <MinchoCandyWars.CommissionChoice.AcceptCargo>We will take it, knowing the risk.</MinchoCandyWars.CommissionChoice.AcceptCargo>
+</LanguageData>

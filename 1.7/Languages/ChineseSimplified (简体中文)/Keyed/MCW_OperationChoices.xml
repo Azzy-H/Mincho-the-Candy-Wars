@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.OperationChoice.Rescue>我们马上去救她。</MinchoCandyWars.OperationChoice.Rescue>
+  <MinchoCandyWars.OperationChoice.Decline10>这次没法安排。（同盟友好度-10）</MinchoCandyWars.OperationChoice.Decline10>
+  <MinchoCandyWars.OperationChoice.Raid>一起去，我们也想收拾他们。</MinchoCandyWars.OperationChoice.Raid>
+  <MinchoCandyWars.OperationChoice.Defer>稍等，我们先准备一下。</MinchoCandyWars.OperationChoice.Defer>
+  <MinchoCandyWars.OperationChoice.Explore>发来坐标，我们去看看。</MinchoCandyWars.OperationChoice.Explore>
+  <MinchoCandyWars.OperationChoice.Reinforce>我们立刻出发。</MinchoCandyWars.OperationChoice.Reinforce>
+  <MinchoCandyWars.OperationChoice.Decline30>这次没法安排。（同盟友好度-30）</MinchoCandyWars.OperationChoice.Decline30>
+  <MinchoCandyWars.OperationChoice.Finale>一起结束这里的回收行动。</MinchoCandyWars.OperationChoice.Finale>
+</LanguageData>

@@ -1,0 +1,19 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceShop.Speaker>Qinxin</MinchoCandyWars.AllianceShop.Speaker>
+  <MinchoCandyWars.AllianceShop.AidBody>Thank you for your help. Please accept these supplies from the Alliance.</MinchoCandyWars.AllianceShop.AidBody>
+  <MinchoCandyWars.AllianceShop.AidAccept>Thank you, we’ll take it.</MinchoCandyWars.AllianceShop.AidAccept>
+  <MinchoCandyWars.AllianceShop.AidTerms>The Alliance will airdrop two kinds of supplies to your home. You can claim aid once every 15 days.</MinchoCandyWars.AllianceShop.AidTerms>
+  <MinchoCandyWars.AllianceShop.AidDecline>We don’t need it right now. Keep it for later.</MinchoCandyWars.AllianceShop.AidDecline>
+  <MinchoCandyWars.AllianceShop.EndCall>End the call.</MinchoCandyWars.AllianceShop.EndCall>
+  <MinchoCandyWars.AllianceShop.ShopBody>Apply a purchased blueprint and complete its research to craft the item.</MinchoCandyWars.AllianceShop.ShopBody>
+  <MinchoCandyWars.AllianceShop.BrowseOnly>Just browsing.</MinchoCandyWars.AllianceShop.BrowseOnly>
+  <MinchoCandyWars.AllianceShop.Qianji>Buy Qianji blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.Qianji>
+  <MinchoCandyWars.AllianceShop.Manna>Buy Manna blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.Manna>
+  <MinchoCandyWars.AllianceShop.Amberon>Buy Amberon blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.Amberon>
+  <MinchoCandyWars.AllianceShop.Liuli>Buy Liuli blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.Liuli>
+  <MinchoCandyWars.AllianceShop.Linglon>Buy Linglon blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.Linglon>
+  <MinchoCandyWars.AllianceShop.IntelKit>Buy sapient Mincho upgrade kit blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.IntelKit>
+  <MinchoCandyWars.AllianceShop.BasicCoreKit>Buy basic core upgrade kit blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.BasicCoreKit>
+  <MinchoCandyWars.AllianceShop.AdvancedCoreKit>Buy advanced core upgrade kit blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.AdvancedCoreKit>
+  <MinchoCandyWars.AllianceShop.BodyKit>Buy body upgrade kit blueprint (1,200 silver)</MinchoCandyWars.AllianceShop.BodyKit>
+</LanguageData>

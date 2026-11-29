@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Dev.Core.ChangeOrnament>開発：砂糖飾りを変更</MinchoCandyWars.Dev.Core.ChangeOrnament>
+  <MinchoCandyWars.Dev.Core.CoreLevel>開発：コアレベル +1</MinchoCandyWars.Dev.Core.CoreLevel>
+  <MinchoCandyWars.Dev.Core.BodyLevel>開発：ボディレベル +1</MinchoCandyWars.Dev.Core.BodyLevel>
+  <MinchoCandyWars.Dev.Core.AddChill>開発：清涼値を100追加</MinchoCandyWars.Dev.Core.AddChill>
+  <MinchoCandyWars.Dev.Core.MaxOut>開発：コアを最大まで強化</MinchoCandyWars.Dev.Core.MaxOut>
+  <MinchoCandyWars.Dev.Core.Reset>開発：コアを初期化</MinchoCandyWars.Dev.Core.Reset>
+  <MinchoCandyWars.Dev.Core.ToggleActive>開発：有効状態を切り替え</MinchoCandyWars.Dev.Core.ToggleActive>
+  <MinchoCandyWars.Dev.Core.Current>（現在）</MinchoCandyWars.Dev.Core.Current>
+</LanguageData>

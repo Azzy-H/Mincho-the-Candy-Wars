@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.ChiefCommand.Chat>Поговорить</MinchoCandyWars.ChiefCommand.Chat>
+  <MinchoCandyWars.ChiefCommand.ChatDesc>Обсудить последние события с персонажем {0}.</MinchoCandyWars.ChiefCommand.ChatDesc>
+  <MinchoCandyWars.ChiefCommand.Gift>Подарок альянсу</MinchoCandyWars.ChiefCommand.Gift>
+  <MinchoCandyWars.ChiefCommand.GiftDesc>Передать припасы альянсу. Отношения и лимит подарков общие.</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <MinchoCandyWars.ChiefCommand.Switch>Сменить на {0}</MinchoCandyWars.ChiefCommand.Switch>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>Циньсинь свободно меняет украшения. При смене действуют эффекты максимального уровня, а запас прохлады восполняется.</MinchoCandyWars.ChiefCommand.SwitchDesc>
+</LanguageData>

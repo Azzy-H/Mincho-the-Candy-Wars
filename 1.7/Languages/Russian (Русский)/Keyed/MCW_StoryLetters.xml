@@ -1,0 +1,12 @@
+<LanguageData>
+  <MinchoCandyWars.StoryLetter.RewardPendingTitle>Награда альянса ожидает доставки</MinchoCandyWars.StoryLetter.RewardPendingTitle>
+  <MinchoCandyWars.StoryLetter.RewardPendingBody>Альянс сбросит припасы с воздуха, как только у вас будет поселение, способное их принять.</MinchoCandyWars.StoryLetter.RewardPendingBody>
+  <MinchoCandyWars.StoryLetter.CorpDeadlineTitle>Срок переговоров истёк</MinchoCandyWars.StoryLetter.CorpDeadlineTitle>
+  <MinchoCandyWars.StoryLetter.CorpDeadlineBody>За сутки вы не согласились выдать свою спутницу. Корпорация по возврату сочла это отказом. Её делегация стала враждебной, и история продолжится по пути защиты Минчо.</MinchoCandyWars.StoryLetter.CorpDeadlineBody>
+  <MinchoCandyWars.StoryLetter.AllianceDeclinedTitle>Ответ Циньсинь</MinchoCandyWars.StoryLetter.AllianceDeclinedTitle>
+  <MinchoCandyWars.StoryLetter.AllianceDeclinedBody>Понимаю. Сначала позаботьтесь о себе. И спасибо, что дали ей приют.</MinchoCandyWars.StoryLetter.AllianceDeclinedBody>
+  <MinchoCandyWars.StoryLetter.GuestsArrivedTitle>Гостьи Минчо прибыли</MinchoCandyWars.StoryLetter.GuestsArrivedTitle>
+  <MinchoCandyWars.StoryLetter.GuestsArrivedBody>Вещей у них немного. Одна из них спрашивает, куда поставить сумки.</MinchoCandyWars.StoryLetter.GuestsArrivedBody>
+  <MinchoCandyWars.StoryLetter.FirstJoinedTitle>Она решила остаться</MinchoCandyWars.StoryLetter.FirstJoinedTitle>
+  <MinchoCandyWars.StoryLetter.FirstJoinedBody>{0}: Спасибо, что не выдали меня. Я хочу остаться и жить здесь со всеми.\n\nОна присоединилась к поселению.</MinchoCandyWars.StoryLetter.FirstJoinedBody>
+</LanguageData>

@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_MechaWings_Visual.label>기계 날개</MCW_MechaWings_Visual.label>
+  <MCW_MechaWings_Visual.description>장갑의 기계 날개가 펼쳐졌습니다.</MCW_MechaWings_Visual.description>
+  <MCW_MechaArmor_AddonHediff.label>기계조종사 장갑 부속품</MCW_MechaArmor_AddonHediff.label>
+  <MCW_MechaArmor_AddonHediff.description>기계조종사 장갑에 붙은 머리 장식과 날개입니다.</MCW_MechaArmor_AddonHediff.description>
+  <MCW_CookiesShield_UndraftedHediff.label>방패를 등에 멤</MCW_CookiesShield_UndraftedHediff.label>
+  <MCW_CookiesShield_UndraftedHediff.description>쿠키 방패를 등에 메어 자유롭게 움직일 수 있습니다.</MCW_CookiesShield_UndraftedHediff.description>
+  <MCW_TowerShield_DraftedHediff.label>방패 방어</MCW_TowerShield_DraftedHediff.label>
+  <MCW_TowerShield_DraftedHediff.description>방패를 들면 보호를 받지만 사격 명중률이 80% 감소합니다. 근접 명중률은 그대로입니다. 주 손의 원거리 무기는 조준 시간이 네 배가 됩니다. 방패를 등에 메면 보호와 불이익이 사라집니다.</MCW_TowerShield_DraftedHediff.description>
+  <MCW_TowerShield_UndraftedHediff.label>방패를 등에 멤</MCW_TowerShield_UndraftedHediff.label>
+  <MCW_TowerShield_UndraftedHediff.description>타워 방패를 등에 메어 자유롭게 움직일 수 있습니다.</MCW_TowerShield_UndraftedHediff.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_NectarCandyAbility_MannaConnection.label>マナの絆</MCW_NectarCandyAbility_MannaConnection.label>
+  <MCW_NectarCandyAbility_MannaConnection.description>別のミンチョ1人と絆を結びます。同じマップにいる間、双方の意識が20%上がり、心情が12上昇します。絆の結び直しには長いクールダウンがあります。</MCW_NectarCandyAbility_MannaConnection.description>
+  <MCW_NectarCandyAbility_MinchoBandage.label>ミンチョの包帯</MCW_NectarCandyAbility_MinchoBandage.label>
+  <MCW_NectarCandyAbility_MinchoBandage.description>対象のすべての傷を即座に手当てします。</MCW_NectarCandyAbility_MinchoBandage.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.label>アイスクリームの再形成</MCW_NectarCandyAbility_IceCreamReshape.label>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>対象のアイスクリームの肉体を作り変えて傷を癒やします。失敗すると、肉の触手の代わりにミンチョの触手が生えます。</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_MannaFairy.label>妖精の派遣</MCW_NectarCandyAbility_MannaFairy.label>
+  <MCW_NectarCandyAbility_MannaFairy.description>絆を結んだミンチョに妖精を送り、再生・回避・シールドを付与します。呼び戻すまで自分はその加護を失います。</MCW_NectarCandyAbility_MannaFairy.description>
+</LanguageData>

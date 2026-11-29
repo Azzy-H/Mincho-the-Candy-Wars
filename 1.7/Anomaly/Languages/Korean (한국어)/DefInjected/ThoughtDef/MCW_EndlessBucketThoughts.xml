@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_MintWithdrawal.stages.0.label>민트 아이스크림이 먹고 싶음</MCW_MintWithdrawal.stages.0.label>
+  <MCW_MintWithdrawal.stages.0.description>민트 아이스크림이 먹고 싶어. 다른 건 맛이 이상해.</MCW_MintWithdrawal.stages.0.description>
+  <MCW_MintWithdrawal.stages.1.label>민트 아이스크림 금단</MCW_MintWithdrawal.stages.1.label>
+  <MCW_MintWithdrawal.stages.1.description>더는 못 참겠어. 지금 당장 민트 아이스크림이 필요해.</MCW_MintWithdrawal.stages.1.description>
+  <MCW_MintDelight.stages.0.label>민트 아이스크림의 맛</MCW_MintDelight.stages.0.label>
+  <MCW_MintDelight.stages.0.description>차갑고 달콤해. 정말 맛있어.</MCW_MintDelight.stages.0.description>
+  <MCW_MintDisgust.stages.0.label>삼키기 힘듦</MCW_MintDisgust.stages.0.label>
+  <MCW_MintDisgust.stages.0.description>내가 먹고 싶은 건 이게 아니야. 민트 아이스크림만 먹고 싶어.</MCW_MintDisgust.stages.0.description>
+</LanguageData>

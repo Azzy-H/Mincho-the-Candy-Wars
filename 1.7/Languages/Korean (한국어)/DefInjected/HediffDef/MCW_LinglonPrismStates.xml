@@ -1,0 +1,18 @@
+<LanguageData>
+  <MCW_LinglonAllFocus.label>모든 명상 집중 유형</MCW_LinglonAllFocus.label>
+  <MCW_LinglonAllFocus.description>모든 명상 집중 유형을 해금합니다.</MCW_LinglonAllFocus.description>
+  <MCW_LinglonAmoebaBoon.label>나노 아메바의 축복</MCW_LinglonAmoebaBoon.label>
+  <MCW_LinglonAmoebaBoon.description>지도에 있는 모든 민초의 의식이 20% 증가합니다. 게임 내 매시간 청량치를 소모합니다.</MCW_LinglonAmoebaBoon.description>
+  <MCW_LinglonAmoebaBoonBuff.label>나노 아메바의 축복</MCW_LinglonAmoebaBoonBuff.label>
+  <MCW_LinglonAmoebaBoonBuff.description>나노 아메바 증폭기가 의식을 강화합니다.</MCW_LinglonAmoebaBoonBuff.description>
+  <MCW_LinglonAura.label>초능력 오라</MCW_LinglonAura.label>
+  <MCW_LinglonAura.description>지도에 있는 적의 정신을 억누릅니다.</MCW_LinglonAura.description>
+  <MCW_LinglonAuraDebuff.label>정신 억제</MCW_LinglonAuraDebuff.label>
+  <MCW_LinglonAuraDebuff.description>의식이 억제되고 있습니다.</MCW_LinglonAuraDebuff.description>
+  <MCW_PrismGlowMoveSpeed.label>유리의 빛: 신속</MCW_PrismGlowMoveSpeed.label>
+  <MCW_PrismGlowMoveSpeed.description>유리의 빛으로 찌른 뒤 잠시 이동 속도가 증가합니다.</MCW_PrismGlowMoveSpeed.description>
+  <MCW_PrismSwordSlowHediff.label>대검의 끈적한 흔적</MCW_PrismSwordSlowHediff.label>
+  <MCW_PrismSwordSlowHediff.description>초콜릿 아이스크림 대검이 남긴 끈적한 물질이 이동을 늦춥니다.</MCW_PrismSwordSlowHediff.description>
+  <MCW_PrismTerrainIgnore.label>지형 무시</MCW_PrismTerrainIgnore.label>
+  <MCW_PrismTerrainIgnore.description>지형으로 인한 이동 속도 저하를 무시합니다.</MCW_PrismTerrainIgnore.description>
+</LanguageData>

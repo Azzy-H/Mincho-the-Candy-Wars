@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Delivery.Summary>Доставьте {0}. Осталось часов: {1}. Для поставки воспользуйтесь меню связи с Альянсом.</MinchoCandyWars.Delivery.Summary>
+  <MinchoCandyWars.Delivery.Title>Поставка припасов</MinchoCandyWars.Delivery.Title>
+  <MinchoCandyWars.Delivery.NoQuest>У Альянса нет заданий, ожидающих поставки.</MinchoCandyWars.Delivery.NoQuest>
+  <MinchoCandyWars.Delivery.CannotDeliver>Поставка невозможна</MinchoCandyWars.Delivery.CannotDeliver>
+  <MinchoCandyWars.Delivery.NoHome>Требуется карта вашей колонии.</MinchoCandyWars.Delivery.NoHome>
+  <MinchoCandyWars.Delivery.ShortageTitle>Недостаточно припасов</MinchoCandyWars.Delivery.ShortageTitle>
+  <MinchoCandyWars.Delivery.Shortage>Требуется: {0}\nДоступно: {1}. Не хватает: {2}.</MinchoCandyWars.Delivery.Shortage>
+  <MinchoCandyWars.Delivery.Confirm>Подтвердить поставку {0}?</MinchoCandyWars.Delivery.Confirm>
+</LanguageData>
