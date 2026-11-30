@@ -315,6 +315,15 @@ namespace MinchoCandyWars.StellarisEvent
             StellarisEventManager.NotifyNewGameStarted();
         }
 
+        public override void LoadedGame()
+        {
+            base.LoadedGame();
+            // StellarisEventFlagManager 的 ExposeData 已恢复 flag / 吐司 / 周期触发状态，
+            // 这里不能调用 ResetPeriodicTriggers / ResetToastState（会破坏恢复结果）。
+            // 只清理同样例读档残留的 onAction 统计计数（纯统计，不参与逻辑）。
+            StellarisEventManager.ResetOnActionCounts();
+        }
+
         // ── 窗口恢复 ──
 
         /// <summary>

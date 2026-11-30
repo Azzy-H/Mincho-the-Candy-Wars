@@ -12,10 +12,12 @@ public sealed partial class Story
 
     void ReadLegacySave()
     {
-        if (Scribe.mode == LoadSaveMode.LoadingVars &&
-            LegacySave.HasData(Scribe.loader.curXmlParent))
+        if (Scribe.mode == LoadSaveMode.LoadingVars)
         {
-            legacySave = new LegacySave();
+            // GameComponent 实例在同会话读档时会被复用：本次存档若没有旧格式数据，
+            // 必须清掉缓存的 legacySave，否则上一个存档的旧值会被 RestoreLegacyFlags
+            // 写回本次存档（跨实例污染）。
+            legacySave = LegacySave.HasData(Scribe.loader.curXmlParent) ? new LegacySave() : null;
         }
         legacySave?.Read();
     }
