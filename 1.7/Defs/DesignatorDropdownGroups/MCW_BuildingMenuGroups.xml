@@ -28,6 +28,12 @@
     <defName>MCW_LargeCandles</defName>
     <label>Mincho large candlesticks</label>
   </DesignatorDropdownGroupDef>
-  <DesignatorDropdownGroupDef><defName>MCW_PlantMolds</defName><label>Mincho plant molds</label></DesignatorDropdownGroupDef>
-  <DesignatorDropdownGroupDef><defName>MCW_Floors</defName><label>Mincho floors</label></DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>MCW_PlantMolds</defName>
+    <label>Mincho plant molds</label>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>MCW_Floors</defName>
+    <label>Mincho floors</label>
+  </DesignatorDropdownGroupDef>
 </Defs>

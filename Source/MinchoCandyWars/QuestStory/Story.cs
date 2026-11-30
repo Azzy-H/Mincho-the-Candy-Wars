@@ -90,6 +90,24 @@ public sealed partial class Story : GameComponent
 
     public override void ExposeData()
     {
+        // GameComponent 实例在同会话内"存档 → 读档"时会被复用（不重建）。
+        // Scribe_Collections 在存档缺失对应节点时不会清空集合，会保留上一个存档的值，
+        // 造成跨实例污染（例如角色 Affinity 残留 100）。这里在 LoadingVars 阶段显式重置。
+        if (Scribe.mode == LoadSaveMode.LoadingVars)
+        {
+            Affinities = new List<int>();
+            Guests = new List<Pawn>();
+            ChatUsed = new List<int>();
+            ChatTopicsRead = new List<int>();
+            Chiefs = new List<Pawn>();
+            ChiefCreated = new List<bool>();
+            chiefDefaultNames = new List<string>();
+            PendingRewards = new List<RewardPlan>();
+            GiftTicks = new List<int>();
+            GiftPoints = new List<int>();
+            State = new StoryState();
+        }
+
         CampaignExpose();
         ReadLegacySave();
         // 标量与引用状态由 flag 自行持久化，这里只处理集合与 StoryState。
