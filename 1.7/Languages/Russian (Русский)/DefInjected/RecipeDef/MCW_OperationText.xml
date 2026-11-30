@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_InstallMinchoBodyStorage.label>Установить имплантат-хранилище минчо</MCW_InstallMinchoBodyStorage.label>
+  <MCW_InstallMinchoBodyStorage.description>Устанавливает хранилище в торс минчо за 5 компонентов. Грузоподъёмность увеличивается на 20.</MCW_InstallMinchoBodyStorage.description>
+  <MCW_InstallMinchoBodyStorage.jobString>Устанавливает имплантат-хранилище.</MCW_InstallMinchoBodyStorage.jobString>
+  <MCW_Mech_Battle_Recipe.jobString>Выращивает механоида.</MCW_Mech_Battle_Recipe.jobString>
+  <MCW_Mech_Defender_Recipe.jobString>Выращивает механоида.</MCW_Mech_Defender_Recipe.jobString>
+  <MCW_Mech_Gunner_Recipe.jobString>Выращивает механоида.</MCW_Mech_Gunner_Recipe.jobString>
+  <MCW_Mech_I_Maid_Recipe.jobString>Выращивает механоида.</MCW_Mech_I_Maid_Recipe.jobString>
+  <MCW_Mech_II_Maid_Recipe.jobString>Выращивает механоида.</MCW_Mech_II_Maid_Recipe.jobString>
+</LanguageData>

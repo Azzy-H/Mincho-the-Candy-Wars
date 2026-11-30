@@ -1,0 +1,16 @@
+<LanguageData>
+  <MinchoCandyWars.Gift.Title>Припасы для Альянса</MinchoCandyWars.Gift.Title>
+  <MinchoCandyWars.Gift.Locked>Прежде чем отправлять подарки, свяжитесь с Альянсом минчо и заключите союз.</MinchoCandyWars.Gift.Locked>
+  <MinchoCandyWars.Gift.Max>Репутация у Альянса уже максимальна. Подарок не нужен, предметы останутся у вас.</MinchoCandyWars.Gift.Max>
+  <MinchoCandyWars.Gift.Option>{0}: репутация у Альянса +{1}</MinchoCandyWars.Gift.Option>
+  <MinchoCandyWars.Gift.Unavailable>Проверьте количество, качество и состояние предметов, а также суточный лимит подарков Альянсу. Предметы и репутация не изменились.</MinchoCandyWars.Gift.Unavailable>
+  <MinchoCandyWars.Gift.Preview>Передать {0}:\n{1}\n\nПрирост репутации у Альянса: {2}. Пожертвованные предметы нельзя вернуть.</MinchoCandyWars.Gift.Preview>
+  <MinchoCandyWars.Gift.Accepted>{0} принимает припасы</MinchoCandyWars.Gift.Accepted>
+  <MinchoCandyWars.Gift.Goodwill>Репутация у Альянса: {0}</MinchoCandyWars.Gift.Goodwill>
+  <MinchoCandyWars.Gift.Reply.0>Получила. Отправлю туда, где они нужны. Спасибо, что думаете обо всех.</MinchoCandyWars.Gift.Reply.0>
+  <MinchoCandyWars.Gift.Reply.1>Я приняла припасы. Хорошо, что нашим людям будет чуть легче. Спасибо.</MinchoCandyWars.Gift.Reply.1>
+  <MinchoCandyWars.Gift.Reply.2>Спасибо, я записала количество. Раздадим тем, кому нужнее. Только и себе оставьте достаточно.</MinchoCandyWars.Gift.Reply.2>
+  <MinchoCandyWars.Gift.Reply.3>Количество сходится. Принимаю на склад. На этот раз составлю список так, чтобы его все поняли. Спасибо.</MinchoCandyWars.Gift.Reply.3>
+  <MinchoCandyWars.Gift.Reply.4>Получила. Припасы дойдут куда нужно. Спасибо.</MinchoCandyWars.Gift.Reply.4>
+  <MinchoCandyWars.Gift.Reply.5>Ой, вы ещё и подарки принесли! Сначала пересчитаю, а то от радости пропущу один. Спасибо, я их сберегу для всех.</MinchoCandyWars.Gift.Reply.5>
+</LanguageData>

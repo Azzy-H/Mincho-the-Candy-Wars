@@ -1,0 +1,26 @@
+<LanguageData>
+  <MCW_Make_MinchoIntelBooster.label>изготовить набор развития разума Минчо</MCW_Make_MinchoIntelBooster.label>
+  <MCW_Make_MinchoIntelBooster.description>Изготовить набор развития разума Минчо.</MCW_Make_MinchoIntelBooster.description>
+  <MCW_Make_MinchoIntelBooster.jobString>Изготавливает набор развития разума Минчо.</MCW_Make_MinchoIntelBooster.jobString>
+  <MCW_Implant_MinchoIntelBooster.label>установить набор развития разума Минчо</MCW_Implant_MinchoIntelBooster.label>
+  <MCW_Implant_MinchoIntelBooster.description>Превращает обычную Минчо в разумную. Шанс успеха — 100%.</MCW_Implant_MinchoIntelBooster.description>
+  <MCW_Implant_MinchoIntelBooster.jobString>Устанавливает набор развития разума Минчо.</MCW_Implant_MinchoIntelBooster.jobString>
+  <MCW_Make_MinchoCoreBoosterBasic.label>изготовить базовый набор улучшения ядра Минчо</MCW_Make_MinchoCoreBoosterBasic.label>
+  <MCW_Make_MinchoCoreBoosterBasic.description>Изготовить базовый набор улучшения ядра Минчо.</MCW_Make_MinchoCoreBoosterBasic.description>
+  <MCW_Make_MinchoCoreBoosterBasic.jobString>Изготавливает базовый набор улучшения ядра Минчо.</MCW_Make_MinchoCoreBoosterBasic.jobString>
+  <MCW_Implant_MinchoCoreBoosterBasic.label>установить базовый набор улучшения ядра Минчо</MCW_Implant_MinchoCoreBoosterBasic.label>
+  <MCW_Implant_MinchoCoreBoosterBasic.description>Повышает уровень ядра разумной Минчо с ядром 1-го или 2-го уровня. Шанс успеха — 100%.</MCW_Implant_MinchoCoreBoosterBasic.description>
+  <MCW_Implant_MinchoCoreBoosterBasic.jobString>Устанавливает базовый набор улучшения ядра Минчо.</MCW_Implant_MinchoCoreBoosterBasic.jobString>
+  <MCW_Make_MinchoCoreBoosterAdvanced.label>изготовить продвинутый набор улучшения ядра Минчо</MCW_Make_MinchoCoreBoosterAdvanced.label>
+  <MCW_Make_MinchoCoreBoosterAdvanced.description>Изготовить продвинутый набор улучшения ядра Минчо.</MCW_Make_MinchoCoreBoosterAdvanced.description>
+  <MCW_Make_MinchoCoreBoosterAdvanced.jobString>Изготавливает продвинутый набор улучшения ядра Минчо.</MCW_Make_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.label>установить продвинутый набор улучшения ядра Минчо</MCW_Implant_MinchoCoreBoosterAdvanced.label>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.description>Повышает уровень ядра разумной Минчо с ядром 3-го или 4-го уровня. Шанс успеха — 100%.</MCW_Implant_MinchoCoreBoosterAdvanced.description>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.jobString>Устанавливает продвинутый набор улучшения ядра Минчо.</MCW_Implant_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Make_MinchoBodyBooster.label>изготовить набор улучшения тела Минчо</MCW_Make_MinchoBodyBooster.label>
+  <MCW_Make_MinchoBodyBooster.description>Изготовить набор улучшения тела Минчо.</MCW_Make_MinchoBodyBooster.description>
+  <MCW_Make_MinchoBodyBooster.jobString>Изготавливает набор улучшения тела Минчо.</MCW_Make_MinchoBodyBooster.jobString>
+  <MCW_Implant_MinchoBodyBooster.label>установить набор улучшения тела Минчо</MCW_Implant_MinchoBodyBooster.label>
+  <MCW_Implant_MinchoBodyBooster.description>Повышает уровень тела разумной Минчо с телом 1–4-го уровня. Шанс успеха — 100%.</MCW_Implant_MinchoBodyBooster.description>
+  <MCW_Implant_MinchoBodyBooster.jobString>Устанавливает набор улучшения тела Минчо.</MCW_Implant_MinchoBodyBooster.jobString>
+</LanguageData>

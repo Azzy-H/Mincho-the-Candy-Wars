@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.ColdStorage.Cooling>냉각 중 (−5°C)</MinchoCandyWars.UI.ColdStorage.Cooling>
+  <MinchoCandyWars.UI.ColdStorage.NotCooling>냉각 꺼짐</MinchoCandyWars.UI.ColdStorage.NotCooling>
+  <MinchoCandyWars.UI.Letter.Subsidy.Label>민초 동맹의 지원</MinchoCandyWars.UI.Letter.Subsidy.Label>
+  <MinchoCandyWars.UI.Letter.Subsidy.Text>친신이 보낸 보급품이 정착지 근처에 공중 투하되었습니다.</MinchoCandyWars.UI.Letter.Subsidy.Text>
+  <MinchoCandyWars.UI.Subsidy.Cooldown>동맹 지원을 다시 받으려면 {0} 기다려야 합니다.</MinchoCandyWars.UI.Subsidy.Cooldown>
+</LanguageData>

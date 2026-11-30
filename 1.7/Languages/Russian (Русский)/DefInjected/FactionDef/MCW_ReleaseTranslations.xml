@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_RecycleCorp_Faction.messageDefendersAttacking>{0} из фракции {1} атакуют ваших {lookup: {2}; Case; 3}.</MCW_RecycleCorp_Faction.messageDefendersAttacking>
+</LanguageData>

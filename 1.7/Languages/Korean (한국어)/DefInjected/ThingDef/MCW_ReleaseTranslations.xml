@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_CandyCane_ForMech.tools.0.label>손잡이</MCW_CandyCane_ForMech.tools.0.label>
+  <MCW_CandyCane_ForMech.tools.1.label>지팡이 머리</MCW_CandyCane_ForMech.tools.1.label>
+  <MCW_Mech_Defender_II.tools.0.label>머리</MCW_Mech_Defender_II.tools.0.label>
+  <MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>도약</MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>
+  <MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>재사용 대기 중</MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_MintChocolateLongsword.tools.0.label>손잡이</MCW_MintChocolateLongsword.tools.0.label>
+  <MCW_MintChocolateLongsword.tools.1.label>칼끝</MCW_MintChocolateLongsword.tools.1.label>
+  <MCW_MintChocolateLongsword.tools.2.label>칼날</MCW_MintChocolateLongsword.tools.2.label>
+  <MCW_MintchocoPunch_ForMech.tools.0.label>손잡이</MCW_MintchocoPunch_ForMech.tools.0.label>
+  <MCW_MintchocoPunch_ForMech.tools.1.label>타격부</MCW_MintchocoPunch_ForMech.tools.1.label>
+  <MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>충전</MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>
+  <MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>재사용 대기 중</MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_RW_VrocanGatling.verbs.0.label>터보 막대사탕 발사기</MCW_RW_VrocanGatling.verbs.0.label>
+  <MCW_RW_VrocanGatling_Formech.verbs.0.label>메카노이드용 막대사탕 발사기</MCW_RW_VrocanGatling_Formech.verbs.0.label>
+  <MCW_TowerShield_ForMech.tools.0.label>방패면</MCW_TowerShield_ForMech.tools.0.label>
+</LanguageData>

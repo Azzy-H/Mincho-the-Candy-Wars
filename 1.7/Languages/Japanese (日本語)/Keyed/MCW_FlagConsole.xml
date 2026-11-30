@@ -1,0 +1,36 @@
+<LanguageData>
+  <MinchoCandyWars.Dev.Flags.Title>フラグコンソール</MinchoCandyWars.Dev.Flags.Title>
+  <MinchoCandyWars.Dev.Flags.Filter>絞り込み</MinchoCandyWars.Dev.Flags.Filter>
+  <MinchoCandyWars.Dev.Flags.Clear>クリア</MinchoCandyWars.Dev.Flags.Clear>
+  <MinchoCandyWars.Dev.Flags.Add>追加</MinchoCandyWars.Dev.Flags.Add>
+  <MinchoCandyWars.Dev.Flags.Cancel>キャンセル</MinchoCandyWars.Dev.Flags.Cancel>
+  <MinchoCandyWars.Dev.Flags.ClearAll>すべて削除</MinchoCandyWars.Dev.Flags.ClearAll>
+  <MinchoCandyWars.Dev.Flags.Cleared>すべてのフラグを削除しました。</MinchoCandyWars.Dev.Flags.Cleared>
+  <MinchoCandyWars.Dev.Flags.Name>名前</MinchoCandyWars.Dev.Flags.Name>
+  <MinchoCandyWars.Dev.Flags.Type>種類</MinchoCandyWars.Dev.Flags.Type>
+  <MinchoCandyWars.Dev.Flags.Value>値</MinchoCandyWars.Dev.Flags.Value>
+  <MinchoCandyWars.Dev.Flags.Ticks>ティック</MinchoCandyWars.Dev.Flags.Ticks>
+  <MinchoCandyWars.Dev.Flags.Confirm>確定</MinchoCandyWars.Dev.Flags.Confirm>
+  <MinchoCandyWars.Dev.Flags.NoFlags>フラグがありません。追加するか、絞り込みを解除してください。</MinchoCandyWars.Dev.Flags.NoFlags>
+  <MinchoCandyWars.Dev.Flags.Permanent>∞（永続）</MinchoCandyWars.Dev.Flags.Permanent>
+  <MinchoCandyWars.Dev.Flags.EmptyPermanent>（空欄で永続）</MinchoCandyWars.Dev.Flags.EmptyPermanent>
+  <MinchoCandyWars.Dev.Flags.EmptyName>フラグ名を入力してください。</MinchoCandyWars.Dev.Flags.EmptyName>
+  <MinchoCandyWars.Dev.Flags.InvalidTicks>ティック数には正の整数を入力してください。</MinchoCandyWars.Dev.Flags.InvalidTicks>
+  <MinchoCandyWars.Dev.Flags.InvalidFloat>実数値が無効です。</MinchoCandyWars.Dev.Flags.InvalidFloat>
+  <MinchoCandyWars.Dev.Flags.TotalActive>フラグ {0} 件（有効）</MinchoCandyWars.Dev.Flags.TotalActive>
+  <MinchoCandyWars.Dev.Flags.TotalInactive>フラグ {0} 件（ゲーム外）</MinchoCandyWars.Dev.Flags.TotalInactive>
+  <MinchoCandyWars.Dev.Flags.Updated>フラグ「{0}」を追加または更新しました。</MinchoCandyWars.Dev.Flags.Updated>
+  <MinchoCandyWars.Dev.Flags.Removed>フラグ「{0}」を削除しました。</MinchoCandyWars.Dev.Flags.Removed>
+  <MinchoCandyWars.Dev.Flags.Bool>真偽値</MinchoCandyWars.Dev.Flags.Bool>
+  <MinchoCandyWars.Dev.Flags.Float>実数</MinchoCandyWars.Dev.Flags.Float>
+  <MinchoCandyWars.Dev.Flags.String>文字列</MinchoCandyWars.Dev.Flags.String>
+  <MinchoCandyWars.Dev.Flags.Thing>オブジェクト</MinchoCandyWars.Dev.Flags.Thing>
+  <MinchoCandyWars.Dev.Flags.True>真</MinchoCandyWars.Dev.Flags.True>
+  <MinchoCandyWars.Dev.Flags.False>偽</MinchoCandyWars.Dev.Flags.False>
+  <MinchoCandyWars.Dev.Flags.Null>（値なし）</MinchoCandyWars.Dev.Flags.Null>
+  <MinchoCandyWars.Dev.Flags.UseEffect>（エフェクトを使用）</MinchoCandyWars.Dev.Flags.UseEffect>
+  <MinchoCandyWars.Dev.Flags.ThingWarning>オブジェクトフラグは Effect_SpawnPawnFromFlag または SetFlag(Thing) で作成してください。</MinchoCandyWars.Dev.Flags.ThingWarning>
+  <MinchoCandyWars.Dev.Flags.Normal>マップ上</MinchoCandyWars.Dev.Flags.Normal>
+  <MinchoCandyWars.Dev.Flags.Despawn>マップ外</MinchoCandyWars.Dev.Flags.Despawn>
+  <MinchoCandyWars.Dev.Flags.DiedOrDisappeared>消失</MinchoCandyWars.Dev.Flags.DiedOrDisappeared>
+</LanguageData>

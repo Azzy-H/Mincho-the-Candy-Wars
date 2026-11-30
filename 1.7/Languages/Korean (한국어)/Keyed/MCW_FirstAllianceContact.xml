@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.FirstAlliance.Title>친신</MinchoCandyWars.FirstAlliance.Title>
+  <MinchoCandyWars.FirstAlliance.Body>안녕하세요. 민초 동맹을 이끄는 친신입니다. 동료 한 명이 그곳에 도착했다고 들었어요. 머물게 해 주셔서 고마워요.\n\n저희는 회수 위기에 놓인 민초를 받아들이고 스스로를 지키는 법을 가르칩니다. 동맹을 맺고 싶어요. 다만 그 때문에 회사가 여러분을 찾아올 수 있다는 점은 먼저 말씀드려야겠네요.\n\n받아 주시면 건축 자재와 식량, 개조 키트와 통신기를 보내 드릴게요. 사람을 받아들이는 곳이라면 적어도 침대는 충분해야죠.</MinchoCandyWars.FirstAlliance.Body>
+  <MinchoCandyWars.FirstAlliance.Accept>기꺼이 동맹을 맺겠습니다!</MinchoCandyWars.FirstAlliance.Accept>
+  <MinchoCandyWars.FirstAlliance.AcceptDesc>민초 동맹과 동맹을 맺고 공중 투하 물자를 받습니다.</MinchoCandyWars.FirstAlliance.AcceptDesc>
+  <MinchoCandyWars.FirstAlliance.Decline>위험해 보이니 이번에는 사양하겠습니다.</MinchoCandyWars.FirstAlliance.Decline>
+  <MinchoCandyWars.FirstAlliance.DeclineDesc>동맹을 거절합니다. 민초 동맹은 적대 관계가 되지 않습니다.</MinchoCandyWars.FirstAlliance.DeclineDesc>
+</LanguageData>

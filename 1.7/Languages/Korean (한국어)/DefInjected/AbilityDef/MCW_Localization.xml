@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_LinglonCandyAbility_AmoebaBoon.label>나노 아메바 강화</MCW_LinglonCandyAbility_AmoebaBoon.label>
+  <MCW_LinglonCandyAbility_AmoebaBoon.description>활성화 중에는 지도에 있는 모든 민초의 의식이 20% 증가하며, 게임 내 시간으로 한 시간마다 냉기 비축량을 소모합니다.</MCW_LinglonCandyAbility_AmoebaBoon.description>
+  <MCW_LinglonCandyAbility_AmoebaMutation.label>나노 아메바 변이</MCW_LinglonCandyAbility_AmoebaMutation.label>
+  <MCW_LinglonCandyAbility_AmoebaMutation.description>현재 습득 가능한 초능력 하나를 무작위로 배웁니다.</MCW_LinglonCandyAbility_AmoebaMutation.description>
+</LanguageData>

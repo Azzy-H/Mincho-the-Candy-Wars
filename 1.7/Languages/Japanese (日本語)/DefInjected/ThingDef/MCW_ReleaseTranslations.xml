@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_CandyCane_ForMech.tools.0.label>柄</MCW_CandyCane_ForMech.tools.0.label>
+  <MCW_CandyCane_ForMech.tools.1.label>杖頭</MCW_CandyCane_ForMech.tools.1.label>
+  <MCW_Mech_Defender_II.tools.0.label>頭部</MCW_Mech_Defender_II.tools.0.label>
+  <MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>ジャンプ</MCW_MechaWings.comps.CompApparelReloadable.chargeNoun>
+  <MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>クールダウン</MCW_MechaWings.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_MintChocolateLongsword.tools.0.label>柄</MCW_MintChocolateLongsword.tools.0.label>
+  <MCW_MintChocolateLongsword.tools.1.label>先端</MCW_MintChocolateLongsword.tools.1.label>
+  <MCW_MintChocolateLongsword.tools.2.label>刃</MCW_MintChocolateLongsword.tools.2.label>
+  <MCW_MintchocoPunch_ForMech.tools.0.label>柄</MCW_MintchocoPunch_ForMech.tools.0.label>
+  <MCW_MintchocoPunch_ForMech.tools.1.label>打撃部</MCW_MintchocoPunch_ForMech.tools.1.label>
+  <MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>チャージ</MCW_Paralyzer.comps.CompApparelReloadable.chargeNoun>
+  <MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>クールダウン</MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>
+  <MCW_RW_VrocanGatling.verbs.0.label>ターボ棒付きキャンディ発射機</MCW_RW_VrocanGatling.verbs.0.label>
+  <MCW_RW_VrocanGatling_Formech.verbs.0.label>メカ用棒付きキャンディ発射機</MCW_RW_VrocanGatling_Formech.verbs.0.label>
+  <MCW_TowerShield_ForMech.tools.0.label>盾面</MCW_TowerShield_ForMech.tools.0.label>
+</LanguageData>

@@ -23,7 +23,17 @@ public class DeliveryPart : QuestPart, ITickableQuestPart
     public string RequiredDef => Kind==11 ? "ComponentIndustrial" : Kind==7 ? "Mincho_ChocoStick" : "MCW_Delicious_Cookies";
     public int Count => RequiredCount > 0 ? RequiredCount : Kind==11 ? 12 : Kind==7 ? 100 : 50;
     public string RequiredLabel => $"{DefDatabase<ThingDef>.GetNamed(RequiredDef).LabelCap} ×{Count}";
-    public override string DescriptionPart => "MinchoCandyWars.Delivery.Summary".Translate(RequiredLabel, Math.Max(0, (Deadline - Find.TickManager.TicksGame) / 2500f).ToString("0.#"));
+    public override string DescriptionPart
+    {
+        get
+        {
+            int ticksLeft = Math.Max(0, Deadline - Find.TickManager.TicksGame);
+            string timeLeft = ticksLeft >= GenDate.TicksPerDay
+                ? ticksLeft.ToStringTicksToPeriodVerbose()
+                : ticksLeft.ToStringTicksToPeriod();
+            return RequiredLabel + "\n" + "WorldObjectTimeout".Translate(timeLeft);
+        }
+    }
     public override void ExposeData() { base.ExposeData();Scribe_Values.Look(ref Kind,"kind");Scribe_Values.Look(ref Deadline,"deadline");Scribe_Values.Look(ref RequiredCount,"requiredCount"); }
     public void Check() { if(quest.State==QuestState.Ongoing && Find.TickManager.TicksGame>=Deadline)quest.End(QuestEndOutcome.Fail); }
     public void Tick() => Check();

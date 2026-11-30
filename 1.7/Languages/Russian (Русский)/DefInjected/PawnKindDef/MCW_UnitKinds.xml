@@ -1,0 +1,13 @@
+<LanguageData>
+  <MCW_RecycleCorp_Leader.label>командир Корпорации по утилизации</MCW_RecycleCorp_Leader.label>
+  <MCW_RecycleCorp_Member.label>боец Корпорации по утилизации</MCW_RecycleCorp_Member.label>
+  <MCW_HuntedMincho_QS1.label>преследуемая минчо</MCW_HuntedMincho_QS1.label>
+  <MCW_Mech_I_Maid.label>субъединица минчо: горничная I</MCW_Mech_I_Maid.label>
+  <MCW_Mech_II_Maid.label>субъединица минчо: горничная II</MCW_Mech_II_Maid.label>
+  <MCW_Mech_Battle.label>субъединица минчо: боец</MCW_Mech_Battle.label>
+  <MCW_Mech_Defender.label>субъединица минчо: защитница I</MCW_Mech_Defender.label>
+  <MCW_Mech_Defender_II.label>субъединица минчо: защитница II</MCW_Mech_Defender_II.label>
+  <MCW_Mech_Gunner.label>субъединица минчо: стрелок</MCW_Mech_Gunner.label>
+  <MCW_Mech_Golem.label>голем минчо</MCW_Mech_Golem.label>
+  <MCW_MinchoSlime.label>слизь минчо</MCW_MinchoSlime.label>
+</LanguageData>

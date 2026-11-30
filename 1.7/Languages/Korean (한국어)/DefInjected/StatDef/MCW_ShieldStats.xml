@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_ShieldArmor_Sharp.label>방패 방어력 — 날카로움</MCW_ShieldArmor_Sharp.label>
+  <MCW_ShieldArmor_Sharp.description>들고 있는 방패가 제공하는 날카로운 피해 방어력입니다.</MCW_ShieldArmor_Sharp.description>
+  <MCW_ShieldArmor_Blunt.label>방패 방어력 — 둔탁함</MCW_ShieldArmor_Blunt.label>
+  <MCW_ShieldArmor_Blunt.description>들고 있는 방패가 제공하는 둔탁한 피해 방어력입니다.</MCW_ShieldArmor_Blunt.description>
+  <MCW_ShieldArmor_Heat.label>방패 방어력 — 열</MCW_ShieldArmor_Heat.label>
+  <MCW_ShieldArmor_Heat.description>들고 있는 방패가 제공하는 열 피해 방어력입니다.</MCW_ShieldArmor_Heat.description>
+  <MCW_ShieldCoef_Sharp.label>방패 재료 계수 — 날카로움 및 둔탁함</MCW_ShieldCoef_Sharp.label>
+  <MCW_ShieldCoef_Sharp.description>방패 재료가 날카로운 피해와 둔탁한 피해 방어력에 기여하는 정도입니다.</MCW_ShieldCoef_Sharp.description>
+  <MCW_ShieldCoef_Heat.label>방패 재료 계수 — 열</MCW_ShieldCoef_Heat.label>
+  <MCW_ShieldCoef_Heat.description>방패 재료가 열 피해 방어력에 기여하는 정도입니다.</MCW_ShieldCoef_Heat.description>
+</LanguageData>

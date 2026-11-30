@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.OperationChoice.Rescue>지금 바로 구하러 가겠습니다.</MinchoCandyWars.OperationChoice.Rescue>
+  <MinchoCandyWars.OperationChoice.Decline10>이번에는 맡기 어렵습니다. (동맹 우호도 −10)</MinchoCandyWars.OperationChoice.Decline10>
+  <MinchoCandyWars.OperationChoice.Raid>함께 가죠. 우리도 그들을 막고 싶습니다.</MinchoCandyWars.OperationChoice.Raid>
+  <MinchoCandyWars.OperationChoice.Defer>잠시만요. 먼저 준비하겠습니다.</MinchoCandyWars.OperationChoice.Defer>
+  <MinchoCandyWars.OperationChoice.Explore>좌표를 보내 주세요. 확인하러 가겠습니다.</MinchoCandyWars.OperationChoice.Explore>
+  <MinchoCandyWars.OperationChoice.Reinforce>즉시 출발하겠습니다.</MinchoCandyWars.OperationChoice.Reinforce>
+  <MinchoCandyWars.OperationChoice.Decline30>이번에는 맡기 어렵습니다. (동맹 우호도 −30)</MinchoCandyWars.OperationChoice.Decline30>
+  <MinchoCandyWars.OperationChoice.Finale>이곳의 회수 작전을 함께 끝냅시다.</MinchoCandyWars.OperationChoice.Finale>
+</LanguageData>

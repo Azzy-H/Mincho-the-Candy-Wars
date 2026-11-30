@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.Finale.CounterattackTitle>回収会社がコロニーを追跡中</MinchoCandyWars.Finale.CounterattackTitle>
+  <MinchoCandyWars.Finale.CounterattackWarning>回収会社は本部への攻撃を察知し、あなたの拠点を追跡しています。4時間後に敵部隊が分散した降下ポッドで拠点を襲撃し、その後も8時間ごとに増援が到着します。本部の通信コンピューターを破壊すれば、この増援を止められます。同盟の援軍もマップの端から本部へ継続的に進入します。</MinchoCandyWars.Finale.CounterattackWarning>
+  <MinchoCandyWars.Finale.CounterattackArrived>回収会社の突撃部隊が拠点の各所に降下しています。次の部隊は8時間後に到着します。本部の通信コンピューターを破壊すると、以降の反撃は停止します。</MinchoCandyWars.Finale.CounterattackArrived>
+</LanguageData>

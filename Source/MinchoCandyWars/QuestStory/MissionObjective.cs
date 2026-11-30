@@ -3,6 +3,7 @@ using RimWorld;
 using RimWorld.Planet;
 using RimWorld.QuestGen;
 using Verse;
+using Verse.AI.Group;
 
 namespace MinchoCandyWars.QuestStory;
 
@@ -37,6 +38,7 @@ public class MissionObjective : QuestPart, ITickableQuestPart
     public Thing Sample, Computer;
     public List<Pawn> OutpostResidents = new();
     public bool OutpostResidentsRecorded;
+    bool outpostGarrisonChecked;
     public bool Entered, ComputerKilled, ReinforcementsSent;
     public int NextWave = -1, FinalScale;
     public override string DescriptionPart => Kind switch
@@ -58,6 +60,7 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         Scribe_References.Look(ref Sample, "sample"); Scribe_References.Look(ref Computer, "computer");
         Scribe_Collections.Look(ref OutpostResidents, "outpostResidents", LookMode.Reference);
         Scribe_Values.Look(ref OutpostResidentsRecorded, "outpostResidentsRecorded");
+        Scribe_Values.Look(ref outpostGarrisonChecked, "outpostGarrisonChecked");
         if (Scribe.mode == LoadSaveMode.PostLoadInit) OutpostResidents ??= new List<Pawn>();
     }
     public override void Cleanup()
@@ -68,6 +71,7 @@ public class MissionObjective : QuestPart, ITickableQuestPart
     {
         if (quest.State != QuestState.Ongoing) return;
         var map = Site?.Map;
+        if (Kind == 5 && map != null) CheckOutpostGarrison(map);
         if (map != null && !Entered) { Entered = true; EnteredAt = Find.TickManager.TicksGame; StoryUtility.Letter("MinchoCandyWars.Mission.Title".Translate().RawText, DescriptionPart); }
         if (map != null && Entered) Reinforce(map);
         bool success = Kind switch
@@ -86,6 +90,22 @@ public class MissionObjective : QuestPart, ITickableQuestPart
             quest.End(QuestEndOutcome.Fail);
     }
     public void Tick() => Check();
+    internal void CheckOutpostGarrison(Map map)
+    {
+        if (outpostGarrisonChecked || !OutpostResidentsRecorded || quest.State != QuestState.Ongoing) return;
+        // 旧容器只留下一人。保留已记录的居民和伤亡，战斗结束后不再补员。
+        if (OutpostResidents.Count == 1 && OutpostResidents[0] is { Dead: false, Destroyed: false } &&
+            map.mapPawns.AllPawnsSpawned.Any(p => !p.Dead && !p.Downed && !p.IsPrisoner && p.Faction?.def == MCW_DefOf.MCW_RecycleCorp_Faction))
+        {
+            var alliance = Site.Faction;
+            if (alliance?.def != MCW_DefOf.MCW_Alliance_Faction || alliance.HostileTo(Faction.OfPlayer)) return;
+            var missing = SitePartWorker_MCWAllianceOutpost.GenerateMissingResidents(alliance, OutpostResidents).ToList();
+            foreach (var pawn in missing) GenStep_MCWAllianceOutpost.SpawnResident(map, this, pawn);
+            if (missing.Count > 0) LordMaker.MakeNewLord(alliance, new LordJob_DefendPoint(map.Center), map, missing);
+        }
+        outpostGarrisonChecked = true;
+    }
+
     bool HasLivingOutpostResident(Map map)
     {
         if (OutpostResidentsRecorded || OutpostResidents.Count > 0)
@@ -133,6 +153,14 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         {
             if (holder is Pawn pawn && pawn.Faction == Faction.OfPlayer && pawn.MapHeld?.Parent != Site && (pawn.Spawned || pawn.IsCaravanMember())) return true;
             if (holder is TravellingTransporters transport && transport.Faction == Faction.OfPlayer) return true;
+            if (holder is ActiveTransporterInfo { ParentHolder: null })
+            {
+                // Odyssey clears the cargo's parent during takeoff. The world flight still lists that same container.
+                var flightCargo = new List<IThingHolder>();
+                foreach (var flight in Find.WorldObjects.TravellingTransporters)
+                    if (flight.Faction == Faction.OfPlayer) flight.GetChildHolders(flightCargo);
+                if (flightCargo.Contains(holder)) return true;
+            }
             holder = holder.ParentHolder;
         }
         return item.MapHeld?.IsPlayerHome == true ||

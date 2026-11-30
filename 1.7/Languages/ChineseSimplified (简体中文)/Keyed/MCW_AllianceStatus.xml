@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceStatus.Report>同盟剧情进度\n\n{0}\n受庇护的珉巧：{1}\n公司交涉剩余：{2}\n抵达剩余：{3}\n庇护任务 ID：{4}\n存活暂住者：{5}\n计划离开剩余：{6}\n下次联络剩余：{7}\n终局进度：{8}\n当前联络：{9}\n终局：{10}\n终局等待：{11}</MinchoCandyWars.AllianceStatus.Report>
+  <MinchoCandyWars.AllianceStatus.None>无</MinchoCandyWars.AllianceStatus.None>
+  <MinchoCandyWars.AllianceStatus.Unknown>未追踪或未知</MinchoCandyWars.AllianceStatus.Unknown>
+  <MinchoCandyWars.AllianceStatus.Dead>确认死亡</MinchoCandyWars.AllianceStatus.Dead>
+  <MinchoCandyWars.AllianceStatus.Guest>暂住中</MinchoCandyWars.AllianceStatus.Guest>
+  <MinchoCandyWars.AllianceStatus.OnMap>在地图上</MinchoCandyWars.AllianceStatus.OnMap>
+  <MinchoCandyWars.AllianceStatus.OffMap>已离开地图</MinchoCandyWars.AllianceStatus.OffMap>
+  <MinchoCandyWars.AllianceStatus.Complete>已完成</MinchoCandyWars.AllianceStatus.Complete>
+  <MinchoCandyWars.AllianceStatus.Pending>未完成</MinchoCandyWars.AllianceStatus.Pending>
+</LanguageData>

@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.label>배양 가속</MCW_MechaCandyAbility_MechGestatorAcceleration.label>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.description>기계체 배양기의 현재 배양 주기를 즉시 완료합니다.</MCW_MechaCandyAbility_MechGestatorAcceleration.description>
+  <MCW_MechaCandyAbility_EMPBolt.label>EMP 탄</MCW_MechaCandyAbility_EMPBolt.label>
+  <MCW_MechaCandyAbility_EMPBolt.description>지정한 범위의 적대 기계체를 마비시킵니다. 개조 등급의 합이 높을수록 마비가 오래 지속됩니다.</MCW_MechaCandyAbility_EMPBolt.description>
+  <MCW_MechaCandyAbility_MechHack.label>기계체 연결 차단</MCW_MechaCandyAbility_MechHack.label>
+  <MCW_MechaCandyAbility_MechHack.description>적대 기계체의 연결을 끊어 아군 기계술사가 제어할 수 있게 합니다.</MCW_MechaCandyAbility_MechHack.description>
+  <MCW_MechaCandyAbility_MechBoost.label>기계체 융합</MCW_MechaCandyAbility_MechBoost.label>
+  <MCW_MechaCandyAbility_MechBoost.description>아군 기계체에 탑승해 강화하고 기계체 제어의 중심으로 삼습니다. 민초 골렘에 탑승하면 골렘 도약을 사용할 수 있습니다.</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_AmberonCandyAbility_GuardianName.label>수호자의 부름</MCW_AmberonCandyAbility_GuardianName.label>
+  <MCW_AmberonCandyAbility_GuardianName.description>지붕 아래에서도 아군에게 도약하고 착지점에 4시간 동안 아이스크림 벽을 세웁니다. 아군을 안고도 사용할 수 있습니다.</MCW_AmberonCandyAbility_GuardianName.description>
+</LanguageData>

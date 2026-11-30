@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CommissionChoice.PrepareSupplies>こちらで用意します。</MinchoCandyWars.CommissionChoice.PrepareSupplies>
+  <MinchoCandyWars.CommissionChoice.Decline>今回は引き受けられません。</MinchoCandyWars.CommissionChoice.Decline>
+  <MinchoCandyWars.CommissionChoice.CheckFirst>まずこちらで確認させてください。</MinchoCandyWars.CommissionChoice.CheckFirst>
+  <MinchoCandyWars.CommissionChoice.SendCoordinates>座標を送ってください。すぐに出発します。</MinchoCandyWars.CommissionChoice.SendCoordinates>
+  <MinchoCandyWars.CommissionChoice.DeclineGoodwill10>今回は引き受けられません。（同盟友好度 −10）</MinchoCandyWars.CommissionChoice.DeclineGoodwill10>
+  <MinchoCandyWars.CommissionChoice.PickUpCrew>私たちが迎えに行きます。</MinchoCandyWars.CommissionChoice.PickUpCrew>
+  <MinchoCandyWars.CommissionChoice.PrepareFirst>少し待ってください。先に準備します。</MinchoCandyWars.CommissionChoice.PrepareFirst>
+  <MinchoCandyWars.CommissionChoice.AcceptCargo>危険は承知です。こちらで預かります。</MinchoCandyWars.CommissionChoice.AcceptCargo>
+</LanguageData>

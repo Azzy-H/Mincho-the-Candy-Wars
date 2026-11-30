@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_LetterLabelMinchoSlimePasses>Странствующие слизни Минчо</MCW_LetterLabelMinchoSlimePasses>
+  <MCW_LetterMinchoSlimePasses>Мимо проходит группа слизней Минчо. При хорошем уходе эти создания кондитерской компании дают мятное мороженое. При гибели они делятся на более мелких слизней, а через несколько дней уйдут.</MCW_LetterMinchoSlimePasses>
+  <MCW_ScenPart_StartWithSmartMincho>У одной из начальных Минчо есть ядро разума</MCW_ScenPart_StartWithSmartMincho>
+  <MinchoCandyWars.Abilities.IceCreamReshapeLetter>{CASTER}: восстановлена форма тела персонажа {PAWN}.</MinchoCandyWars.Abilities.IceCreamReshapeLetter>
+  <MinchoCandyWars.Ability.Inteled>Руководство по улучшению разумных Минчо</MinchoCandyWars.Ability.Inteled>
+  <MinchoCandyWars.Ability.InteledDesc>Ядро и тело можно улучшать до 5-го уровня. Они влияют на характеристики и способности, а украшения меняют набор способностей. Для ядра 1–2-го уровня нужен базовый набор, для 3–4-го — продвинутый. Тело 1–4-го уровня улучшается набором для тела. Назначьте соответствующую операцию. Установка всегда успешна. Наборы можно изготовить на верстаке Минчо или получить за задания.</MinchoCandyWars.Ability.InteledDesc>
+</LanguageData>

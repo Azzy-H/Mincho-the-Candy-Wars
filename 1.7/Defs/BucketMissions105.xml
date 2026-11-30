@@ -136,7 +136,7 @@
     </triggers>
     <options>
       <li>
-        <label>We will pick them up.</label>
+        <label>MinchoCandyWars.CommissionChoice.PickUpCrew</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -147,7 +147,7 @@
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time.</label>
+        <label>MinchoCandyWars.CommissionChoice.Decline</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -158,7 +158,7 @@
         </action>
       </li>
       <li>
-        <label>Wait until we have prepared.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareFirst</label>
         <action>
           <effects />
         </action>
@@ -201,7 +201,7 @@
     </triggers>
     <options>
       <li>
-        <label>We will take it, knowing the risk.</label>
+        <label>MinchoCandyWars.CommissionChoice.AcceptCargo</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -212,7 +212,7 @@
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time.</label>
+        <label>MinchoCandyWars.CommissionChoice.Decline</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -223,7 +223,7 @@
         </action>
       </li>
       <li>
-        <label>Wait until we have prepared.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareFirst</label>
         <action>
           <effects />
         </action>

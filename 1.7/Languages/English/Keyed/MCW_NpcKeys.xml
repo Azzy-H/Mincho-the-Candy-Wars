@@ -16,22 +16,22 @@
   <MinchoCandyWars.ChiefCommand.Chat>Chat</MinchoCandyWars.ChiefCommand.Chat>
   <MinchoCandyWars.ChiefCommand.ChatDesc>Talk with {0}.</MinchoCandyWars.ChiefCommand.ChatDesc>
   <MinchoCandyWars.ChiefCommand.Gift>Gift</MinchoCandyWars.ChiefCommand.Gift>
-  <MinchoCandyWars.ChiefCommand.GiftDesc>Give a gift to improve relations.</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <MinchoCandyWars.ChiefCommand.GiftDesc>Donate supplies to increase Alliance goodwill.</MinchoCandyWars.ChiefCommand.GiftDesc>
   <MinchoCandyWars.ChiefCommand.Switch>Switch to {0}</MinchoCandyWars.ChiefCommand.Switch>
   <MinchoCandyWars.ChiefCommand.SwitchDesc>Let Qinxintang change her current candy ornament.</MinchoCandyWars.ChiefCommand.SwitchDesc>
   <MinchoCandyWars.Gift.Title>Give a gift</MinchoCandyWars.Gift.Title>
   <MinchoCandyWars.Gift.Locked>Gifts are not unlocked yet.</MinchoCandyWars.Gift.Locked>
-  <MinchoCandyWars.Gift.Max>Relations are already at maximum.</MinchoCandyWars.Gift.Max>
+  <MinchoCandyWars.Gift.Max>Alliance goodwill is already at its maximum.</MinchoCandyWars.Gift.Max>
   <MinchoCandyWars.Gift.Unavailable>Gifting is unavailable right now.</MinchoCandyWars.Gift.Unavailable>
-  <MinchoCandyWars.Gift.Option>{0}</MinchoCandyWars.Gift.Option>
-  <MinchoCandyWars.Gift.Preview>{0} will send {1}, raising relations by {2}.</MinchoCandyWars.Gift.Preview>
+  <MinchoCandyWars.Gift.Option>{0} (up to +{1} Alliance goodwill)</MinchoCandyWars.Gift.Option>
+  <MinchoCandyWars.Gift.Preview>Donate to {0}:\n{1}\n\nThis gift increases Alliance goodwill by {2}.</MinchoCandyWars.Gift.Preview>
   <MinchoCandyWars.Gift.Accepted>{0} accepted your gift.</MinchoCandyWars.Gift.Accepted>
-  <MinchoCandyWars.Gift.Goodwill>Relations +{0}</MinchoCandyWars.Gift.Goodwill>
+  <MinchoCandyWars.Gift.Goodwill>Alliance goodwill after this gift: {0}/100</MinchoCandyWars.Gift.Goodwill>
   <MinchoCandyWars.Invite.Title>Invite</MinchoCandyWars.Invite.Title>
   <MinchoCandyWars.Invite.Locked>Inviting is not unlocked yet.</MinchoCandyWars.Invite.Locked>
   <MinchoCandyWars.Invite.Unavailable>Inviting is unavailable right now.</MinchoCandyWars.Invite.Unavailable>
   <MinchoCandyWars.Invite.Joined>Joined.</MinchoCandyWars.Invite.Joined>
-  <MinchoCandyWars.Invite.Affinity>, affinity {0}</MinchoCandyWars.Invite.Affinity>
+  <MinchoCandyWars.Invite.Affinity> (personal affinity {0}/100)</MinchoCandyWars.Invite.Affinity>
   <MinchoCandyWars.Invite.Confirm>Invite {0}?</MinchoCandyWars.Invite.Confirm>
   <MinchoCandyWars.Invite.Accepted>{0} accepted the invitation.</MinchoCandyWars.Invite.Accepted>
   <MinchoCandyWars.Kitchen.Title>Kitchen topic</MinchoCandyWars.Kitchen.Title>

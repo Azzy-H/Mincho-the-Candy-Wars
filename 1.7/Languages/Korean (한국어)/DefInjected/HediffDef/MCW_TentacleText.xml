@@ -1,0 +1,7 @@
+<LanguageData>
+  <MCW_MinchoTentacle.label>민초 촉수</MCW_MinchoTentacle.label>
+  <MCW_MinchoTentacle.description>불안정한 아이스크림 재형성으로 생긴 뒤틀린 촉수입니다. 스스로 의지가 있는 듯합니다.</MCW_MinchoTentacle.description>
+  <MCW_MinchoTentacle.labelNoun>민초 촉수</MCW_MinchoTentacle.labelNoun>
+  <MCW_MinchoTentacle.comps.0.letterLabel>민초 촉수 제거 수술</MCW_MinchoTentacle.comps.0.letterLabel>
+  <MCW_MinchoTentacle.comps.0.letterText>{PAWN_nameDef}의 촉수를 제거하려 하자 뒤틀린 민초 살덩이가 날뛰었습니다. 살덩이는 {PAWN_nameDef}의 몸에서 떨어져 나와 살점괴물이 되었습니다!</MCW_MinchoTentacle.comps.0.letterText>
+</LanguageData>

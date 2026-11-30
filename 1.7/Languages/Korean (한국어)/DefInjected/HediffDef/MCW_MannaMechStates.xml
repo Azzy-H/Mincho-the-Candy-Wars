@@ -1,0 +1,13 @@
+<LanguageData>
+  <MCW_MannaConnection.label>만나 연결</MCW_MannaConnection.label>
+  <MCW_MannaConnection.description>두 민초의 영혼을 깊은 유대로 잇습니다.</MCW_MannaConnection.description>
+  <MCW_MannaFairy.label>만나 요정</MCW_MannaFairy.label>
+  <MCW_MannaFairy.description>작은 민초 요정이 숙주를 지키고 치유합니다.</MCW_MannaFairy.description>
+  <MCW_MannaFairyBuff.label>만나 요정의 보호</MCW_MannaFairyBuff.label>
+  <MCW_MannaFairyBuff.description>요정이 상처를 재생시키고 공격을 피할 수 있도록 돕습니다.</MCW_MannaFairyBuff.description>
+  <MCW_MannaHeart.label>만나의 마음</MCW_MannaHeart.label>
+  <MCW_MannaHeart.description>만나의 온화한 기운이 정착지에 평온을 가져다줍니다.</MCW_MannaHeart.description>
+  <MCW_MechBoost.label>기계체 증폭</MCW_MechBoost.label>
+  <MCW_MechBoost.description>첸지가 내부에서 조종을 돕고 이 기계체를 강화합니다.</MCW_MechBoost.description>
+  <MCW_MannaConnection.stages.1.label>활성화</MCW_MannaConnection.stages.1.label>
+</LanguageData>

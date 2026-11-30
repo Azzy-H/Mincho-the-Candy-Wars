@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>ゲーム内の1時間ごとに冷涼値を{0}消費します。</MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>
+  <MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>習得可能なサイキャストがありません。</MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>
+  <MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>冷涼値が{VALUE}以上必要です。</MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>
+  <MinchoCandyWars.Abilities.CandyValueConsume>冷涼値消費: {VALUE}</MinchoCandyWars.Abilities.CandyValueConsume>
+  <MinchoCandyWars.Abilities.MinchoCandyValueTips>冷涼値: {VALUE}/{MAXVALUE}</MinchoCandyWars.Abilities.MinchoCandyValueTips>
+  <MinchoCandyWars.Abilities.CandyValueRecovery>{RATE}/日</MinchoCandyWars.Abilities.CandyValueRecovery>
+  <MinchoCandyWars.UI.HealthTips.Shield>シールド: {SHIELD} / {SHIELDMAX}\nダメージ吸収量: {CAPACITY} / {CAPACITYMAX}。射撃と爆発のダメージを防ぎます。EMPでアンバーシールドは無効化されません。</MinchoCandyWars.UI.HealthTips.Shield>
+  <MinchoCandyWars.Buff.CoreFactor>コア改造倍率</MinchoCandyWars.Buff.CoreFactor>
+  <MinchoCandyWars.Abilities.MannaConnectionFormed>マンナのリンクが確立しました。</MinchoCandyWars.Abilities.MannaConnectionFormed>
+  <MannaFairyRecall>妖精を呼び戻す</MannaFairyRecall>
+  <MannaFairyRecallDesc>{0}のそばから妖精を呼び戻し、自分への加護を取り戻します。</MannaFairyRecallDesc>
+  <MinchoCandyWarsName>ミンチョ：キャンディ大作戦</MinchoCandyWarsName>
+  <MinchoCandyWars.UI.Term.IceCream>アイスクリーム</MinchoCandyWars.UI.Term.IceCream>
+  <MCW_Wings_CantWear>メカニター用アーマーかミンチョ用宇宙服を着た人型ミンチョのみ装備できます。</MCW_Wings_CantWear>
+  <MCW_Wings_ForceDrop>装備条件を満たさなくなったため、翼を取り外しました。</MCW_Wings_ForceDrop>
+</LanguageData>

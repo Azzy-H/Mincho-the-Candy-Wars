@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Delivery.Summary>納品：{0}。残り{1}時間。同盟の連絡メニューから納品してください。</MinchoCandyWars.Delivery.Summary>
+  <MinchoCandyWars.Delivery.Title>物資の納品</MinchoCandyWars.Delivery.Title>
+  <MinchoCandyWars.Delivery.NoQuest>納品待ちの同盟依頼はありません。</MinchoCandyWars.Delivery.NoQuest>
+  <MinchoCandyWars.Delivery.CannotDeliver>納品できません</MinchoCandyWars.Delivery.CannotDeliver>
+  <MinchoCandyWars.Delivery.NoHome>プレイヤーの拠点マップが必要です。</MinchoCandyWars.Delivery.NoHome>
+  <MinchoCandyWars.Delivery.ShortageTitle>物資が足りません</MinchoCandyWars.Delivery.ShortageTitle>
+  <MinchoCandyWars.Delivery.Shortage>必要：{0}\n納品可能：{1}、不足：{2}。</MinchoCandyWars.Delivery.Shortage>
+  <MinchoCandyWars.Delivery.Confirm>{0}を納品しますか？</MinchoCandyWars.Delivery.Confirm>
+</LanguageData>

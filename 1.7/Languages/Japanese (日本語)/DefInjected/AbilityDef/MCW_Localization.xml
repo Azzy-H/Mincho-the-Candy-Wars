@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_LinglonCandyAbility_AmoebaBoon.label>ナノアメーバ強化</MCW_LinglonCandyAbility_AmoebaBoon.label>
+  <MCW_LinglonCandyAbility_AmoebaBoon.description>有効中はマップ上の全ミンチョの意識が20%上昇し、ゲーム内の1時間ごとに冷涼値を消費します。</MCW_LinglonCandyAbility_AmoebaBoon.description>
+  <MCW_LinglonCandyAbility_AmoebaMutation.label>ナノアメーバ変異</MCW_LinglonCandyAbility_AmoebaMutation.label>
+  <MCW_LinglonCandyAbility_AmoebaMutation.description>習得可能なサイキャストをランダムに1つ覚えます。</MCW_LinglonCandyAbility_AmoebaMutation.description>
+</LanguageData>

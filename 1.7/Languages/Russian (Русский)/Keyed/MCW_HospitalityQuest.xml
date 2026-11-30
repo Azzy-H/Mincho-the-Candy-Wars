@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.Hospitality.Description>Задание Альянса Минчо: принять гостей\n\nСрок пребывания: {0}. Гостьи могут помогать с работой и делиться мороженым. Когда срок истечёт, они уйдут или предложат присоединиться по обычным правилам.\n\nПодтверждённая награда будет сброшена с воздуха:\n{1}\n\nОтношения с альянсом +40 в пределах обычного максимума. Прогресс финала +1.</MinchoCandyWars.Hospitality.Description>
+  <MinchoCandyWars.Hospitality.Issuer>Поручение от {0}. При успехе личная симпатия +5.\n\nЧисло гостей Минчо: {1}.</MinchoCandyWars.Hospitality.Issuer>
+  <MinchoCandyWars.Hospitality.Title>Принять гостей Минчо</MinchoCandyWars.Hospitality.Title>
+  <MinchoCandyWars.Hospitality.SeriesTitle>Альянс Минчо</MinchoCandyWars.Hospitality.SeriesTitle>
+  <MinchoCandyWars.Hospitality.SeriesDescription>Свяжитесь с альянсом, примите его подопечных и помогайте в спасательных и исследовательских заданиях, чтобы подготовить операцию в штабе. После победы можно продолжить помогать с расселением, исследованиями и обычными поручениями.</MinchoCandyWars.Hospitality.SeriesDescription>
+</LanguageData>

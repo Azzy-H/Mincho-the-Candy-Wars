@@ -17,9 +17,9 @@
         玩家看到的永远是「当前真正该做的事」。
 
     除任务外，以下 5 个事件也并入了本对话树（原来是通讯台上各自独立的 gizmo 按钮）：
-      · MCW_Event_AllianceSubsidy      好感度 ≥30 且不在 10 天冷却中
-      · MCW_Event_AllianceCandyShop    好感度 ≥50
-      · MCW_Event_AllianceBoosterShop  好感度 ≥100
+      · MCW_Event_AllianceSubsidy      同盟友好度 ≥30 且不在 15 天冷却中
+      · MCW_Event_AllianceCandyShop    同盟友好度 ≥50
+      · MCW_Event_AllianceBoosterShop  同盟友好度 ≥50
       · MCW_Event_QuestF1_AllianceContact   终局进度 ≥10 且未接受过
       · MCW_Event_QuestFF1_AllianceContact  终局进度 ≥11 且未完成
     现在通讯台上只剩「联络珉巧同盟」一个按钮，全部内容都从这棵树进入。
@@ -168,15 +168,14 @@
       </li>
 
       <!-- ═══════════ 以下 5 项原先是通讯台上独立的 gizmo 按钮，
-           现已并入本对话树，靠好感度 / 终局进度 / 冷却 flag 决定是否显示 ═══════════ -->
+           现已并入本对话树，靠同盟友好度 / 终局进度 / 冷却 flag 决定是否显示 ═══════════ -->
 
-      <!-- 领取资助：沁心糖好感度 ≥ 30，且不在 10 天冷却中 -->
+      <!-- 领取资助：同盟友好度 ≥ 30，且不在 15 天冷却中 -->
       <li>
         <label>Claim the Mincho Alliance subsidy</label>
-        <desc>A subsidy you can claim at 30 goodwill, once every 10 days.</desc>
+        <desc>A subsidy you can claim at 30 Alliance goodwill, once every 15 days.</desc>
         <triggers>
-          <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-            <factionDef>MCW_Alliance_Faction</factionDef>
+          <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
             <minGoodwill>30</minGoodwill>
           </li>
           <li Class="MinchoCandyWars.StellarisEvent.Trigger_FlagExist">
@@ -195,13 +194,12 @@
         </action>
       </li>
 
-      <!-- 糖饰商店：好感度 ≥ 50 -->
+      <!-- 糖饰商店：同盟友好度 ≥ 50 -->
       <li>
         <label>Look at the candy ornament research blueprints.</label>
-        <desc>At 50 goodwill you can buy candy ornament research blueprints with silver.</desc>
+        <desc>At 50 Alliance goodwill you can buy candy ornament research blueprints with silver.</desc>
         <triggers>
-          <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-            <factionDef>MCW_Alliance_Faction</factionDef>
+          <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
             <minGoodwill>50</minGoodwill>
           </li>
         </triggers>
@@ -215,13 +213,12 @@
         </action>
       </li>
 
-      <!-- 改造包商店：好感度 ≥ 100 -->
+      <!-- 改造包商店：同盟友好度 ≥ 50 -->
       <li>
         <label>Look at the booster research blueprints.</label>
-        <desc>At 50 goodwill you can buy booster research blueprints with silver.</desc>
+        <desc>At 50 Alliance goodwill you can buy booster research blueprints with silver.</desc>
         <triggers>
-          <li Class="MinchoCandyWars.StellarisEvent.Trigger_FactionGoodwill">
-            <factionDef>MCW_Alliance_Faction</factionDef>
+          <li Class="MinchoCandyWars.QuestStory.Trigger_AllianceFriendship">
             <minGoodwill>50</minGoodwill>
           </li>
         </triggers>

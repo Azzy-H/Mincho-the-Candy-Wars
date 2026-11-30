@@ -16,6 +16,17 @@ namespace MinchoCandyWars
     /// </summary>
     public class SitePartWorker_MCWAllianceOutpost : SitePartWorker
     {
+        public override void PostMapGenerate(Map map)
+        {
+            base.PostMapGenerate(map);
+            if (map.Parent is Site site && site.MainSitePartDef == def)
+            {
+                // 地图生成后已可见实际敌人。远行队会把残留的未知威胁占位也算作攻击据点。
+                site.parts.RemoveAll(part => part.def == SitePartDefOf.PossibleUnknownThreatMarker);
+                QuestStory.MissionObjective.For(map)?.CheckOutpostGarrison(map);
+            }
+        }
+
         /// <summary>要生成到据点里的珉巧（kindDefName, 最小数量, 最大数量）。</summary>
         private static readonly (string defName, int min, int max)[] Guards =
         {
@@ -35,10 +46,17 @@ namespace MinchoCandyWars
         {
             base.Notify_GeneratedByQuestGen(part, slate, outExtraDescriptionRules, outExtraDescriptionConstants);
 
-            part.things = new ThingOwner<Pawn>(part, oneStackOnly: true);
+            part.things = new ThingOwner<Pawn>(part, oneStackOnly: false);
+            var faction = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
+            foreach (var pawn in GenerateMissingResidents(faction, Array.Empty<Pawn>()))
+                part.things.TryAdd(pawn);
 
-            Faction faction = Faction.OfPlayer;
+            var first = part.things.OfType<Pawn>().FirstOrDefault();
+            if (first != null) slate.Set("outpostMincho", first);
+        }
 
+        internal static IEnumerable<Pawn> GenerateMissingResidents(Faction faction, IReadOnlyCollection<Pawn> existing)
+        {
             foreach ((string defName, int min, int max) in Guards)
             {
                 PawnKindDef kind = DefDatabase<PawnKindDef>.GetNamed(defName, errorOnFail: false);
@@ -48,31 +66,13 @@ namespace MinchoCandyWars
                     continue;
                 }
 
-                int count = Rand.RangeInclusive(min, max);
+                int count = Rand.RangeInclusive(min, max) - existing.Count(p => p?.kindDef == kind);
                 for (int i = 0; i < count; i++)
                 {
                     Pawn pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(
                         kind, faction, PawnGenerationContext.NonPlayer, forceGenerateNewPawn: true));
-                    if (pawn != null)
-                    {
-                        part.things.TryAdd(pawn);
-                    }
+                    if (pawn != null) yield return pawn;
                 }
-            }
-
-            // 让任务文案能引用据点里的一位珉巧
-            Pawn first = null;
-            foreach (Thing t in part.things)
-            {
-                if (t is Pawn p)
-                {
-                    first = p;
-                    break;
-                }
-            }
-            if (first != null)
-            {
-                slate.Set("outpostMincho", first);
             }
         }
     }

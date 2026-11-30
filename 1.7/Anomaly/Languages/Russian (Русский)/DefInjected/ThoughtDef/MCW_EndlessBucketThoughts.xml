@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCW_MintWithdrawal.stages.0.label>Тяга к мятному мороженому</MCW_MintWithdrawal.stages.0.label>
+  <MCW_MintWithdrawal.stages.0.description>Хочу мятного мороженого. У всего остального вкус какой-то неправильный.</MCW_MintWithdrawal.stages.0.description>
+  <MCW_MintWithdrawal.stages.1.label>Ломка без мятного мороженого</MCW_MintWithdrawal.stages.1.label>
+  <MCW_MintWithdrawal.stages.1.description>Больше не могу терпеть. Мне нужно мятное мороженое, прямо сейчас.</MCW_MintWithdrawal.stages.1.description>
+  <MCW_MintDelight.stages.0.label>Вкус мятного мороженого</MCW_MintDelight.stages.0.label>
+  <MCW_MintDelight.stages.0.description>Холодное, сладкое. Как же вкусно.</MCW_MintDelight.stages.0.description>
+  <MCW_MintDisgust.stages.0.label>Трудно проглотить</MCW_MintDisgust.stages.0.label>
+  <MCW_MintDisgust.stages.0.description>Не этого мне хотелось. Хочу только мятного мороженого.</MCW_MintDisgust.stages.0.description>
+</LanguageData>

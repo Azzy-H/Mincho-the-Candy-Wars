@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.IntelSummary.Ornament>現在の飾り：{0}</MinchoCandyWars.IntelSummary.Ornament>
+  <MinchoCandyWars.IntelSummary.NoOrnament>なし</MinchoCandyWars.IntelSummary.NoOrnament>
+  <MinchoCandyWars.IntelSummary.Grades>コア {0}/5・ボディ {1}/5</MinchoCandyWars.IntelSummary.Grades>
+  <MinchoCandyWars.IntelSummary.Chill>清涼値上限：{0}</MinchoCandyWars.IntelSummary.Chill>
+  <MinchoCandyWars.IntelSummary.Abilities>解放済みの能力：{0}</MinchoCandyWars.IntelSummary.Abilities>
+  <MinchoCandyWars.IntelSummary.Suffix>（{0} コア{1}・ボディ{2}）</MinchoCandyWars.IntelSummary.Suffix>
+</LanguageData>

@@ -1,0 +1,9 @@
+<LanguageData>
+  <MCW_MechaCandyChangeItem.comps.CompUsable.useLabel>{0_label}を埋め込む</MCW_MechaCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_NectarCandyChangeItem.comps.CompUsable.useLabel>{0_label}を埋め込む</MCW_NectarCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_AmberonCandyChangeItem.comps.CompUsable.useLabel>{0_label}を埋め込む</MCW_AmberonCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_PrismCandyChangeItem.comps.CompUsable.useLabel>{0_label}を埋め込む</MCW_PrismCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_LinglonCandyChangeItem.comps.CompUsable.useLabel>{0_label}を埋め込む</MCW_LinglonCandyChangeItem.comps.CompUsable.useLabel>
+  <MCW_FirefoamPopper.comps.CompUsable.useLabel>{0_label}を起動する</MCW_FirefoamPopper.comps.CompUsable.useLabel>
+  <MCW_Chocolate_Console.comps.CompUsable.useLabel>ディアボロスを呼び出す</MCW_Chocolate_Console.comps.CompUsable.useLabel>
+</LanguageData>

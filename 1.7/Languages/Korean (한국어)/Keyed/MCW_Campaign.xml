@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.Campaign.GenerationTitle>임무 생성 실패</MinchoCandyWars.Campaign.GenerationTitle>
+  <MinchoCandyWars.Campaign.GenerationBody>임무 장소를 생성하지 못해 임무가 수락되지 않았습니다. 물품과 우호도는 차감되지 않았습니다. 문제 확인을 위해 Player.log를 보관해 주세요.</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.ReplyTitle>{0}의 답장</MinchoCandyWars.Campaign.ReplyTitle>
+  <MinchoCandyWars.Campaign.VictoryTitle>민초 동맹의 감사</MinchoCandyWars.Campaign.VictoryTitle>
+  <MinchoCandyWars.Campaign.VictoryBody>친신: 이번에는 팀을 보낼 필요가 없어요. 그들의 통신을 끊었으니 이제 우리도 앞으로의 삶을 꾸릴 수 있게 됐어요. 함께 싸워 주셔서 고마워요.\n\n개인 호감도가 100이 된 구성원에게 연락해 합류를 제안할 수 있습니다. 임시 거처, 탐사, 물자 의뢰는 계속 연락드릴게요.</MinchoCandyWars.Campaign.VictoryBody>
+  <MinchoCandyWars.Campaign.RetryTitle>최종 작전 재정비</MinchoCandyWars.Campaign.RetryTitle>
+  <MinchoCandyWars.Campaign.RetryBody>친신: 이번에는 목표를 달성하지 못했어요. 우선 쉬세요. 10일 뒤 다시 연락할 테니 그때 출발할지 결정해 주세요.\n\n회사는 계속 활동합니다. 재시도 시 전장이 자동 생성되지는 않습니다.</MinchoCandyWars.Campaign.RetryBody>
+  <MinchoCandyWars.Campaign.PrepareTitle>친신의 작전 제안</MinchoCandyWars.Campaign.PrepareTitle>
+  <MinchoCandyWars.Campaign.PrepareBody>친신: 동료들을 보살피고 물자를 모아 준 덕분에 드디어 반격할 여유가 생겼어요. 회수 회사를 상대로 한 작전을 의논하고 싶어요.\n\n이 행성의 통신 본부가 여전히 추격을 지휘하고 있어요. 본부에 진입해 연락용 컴퓨터를 파괴하고 회수 부대와 회사의 연락을 끊는 것이 목표예요. 외곽 경비병만 물리치거나 현장을 떠나는 것으로는 달성할 수 없어요.\n\n동맹은 민초와 기계 지원군을 보내 주변에서 진격을 도울 거예요. 거점에 돌입할 부대를 준비하고 무기, 의약품, 여행 물자를 챙겨 주세요.\n\n지원군과 이동 경로를 조율하는 데 10일이 더 필요해요. 이 편지는 작전 제안이지 지금 출발하라는 명령이 아니에요. 준비가 끝나면 통신기로 정식 요청을 보낼게요. 수락하면 임무에 본부 위치와 목표가 표시돼요.</MinchoCandyWars.Campaign.PrepareBody>
+</LanguageData>

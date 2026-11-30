@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_ShredMinchoMechs.label>민초 하위 개체 또는 골렘 해체</MCW_ShredMinchoMechs.label>
+  <MCW_ShredMinchoMechs.description>민초 하위 개체나 골렘의 잔해에서 재료를 회수합니다. 아군 잔해도 사용할 수 있습니다. 처리한 잔해는 사라지며 이후 부활시킬 수 없습니다.</MCW_ShredMinchoMechs.description>
+  <MCW_ShredMinchoMechs.jobString>민초 기계체를 해체하는 중.</MCW_ShredMinchoMechs.jobString>
+  <MCW_SmashMinchoMechs.label>민초 하위 개체 또는 골렘 분쇄</MCW_SmashMinchoMechs.label>
+  <MCW_SmashMinchoMechs.description>민초 하위 개체나 골렘의 잔해에서 재료를 회수합니다. 아군 잔해도 사용할 수 있습니다. 처리한 잔해는 사라지며 이후 부활시킬 수 없습니다.</MCW_SmashMinchoMechs.description>
+  <MCW_SmashMinchoMechs.jobString>민초 기계체를 해체하는 중.</MCW_SmashMinchoMechs.jobString>
+  <MCW_ResurrectMinchoMech.label>민초 기계체 부활</MCW_ResurrectMinchoMech.label>
+  <MCW_ResurrectMinchoMech.description>파괴된 민초 하위 개체를 되살립니다.</MCW_ResurrectMinchoMech.description>
+  <MCW_Mech_Golem_Recipe.label>민초 골렘 배양</MCW_Mech_Golem_Recipe.label>
+  <MCW_Mech_Golem_Recipe.description>민초 골렘 기계체를 배양합니다.</MCW_Mech_Golem_Recipe.description>
+  <MCW_ResurrectGolem.label>민초 골렘 부활</MCW_ResurrectGolem.label>
+  <MCW_ResurrectGolem.description>잔해가 남아 있는 아군 민초 골렘을 되살립니다.</MCW_ResurrectGolem.description>
+</LanguageData>

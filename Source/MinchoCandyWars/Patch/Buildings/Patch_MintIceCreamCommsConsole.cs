@@ -28,14 +28,10 @@ namespace MinchoCandyWars.Buildings
             foreach (Building_MintIceCreamCommsConsole item in
                      map.listerBuildings.AllBuildingsColonistOfClass<Building_MintIceCreamCommsConsole>())
             {
-                if (item.Faction == Faction.OfPlayer)
+                if (item.CanUseCommsNow)
                 {
-                    CompPowerTrader comp = item.TryGetComp<CompPowerTrader>();
-                    if (comp == null || comp.PowerOn)
-                    {
-                        __result = true;
-                        return;
-                    }
+                    __result = true;
+                    return;
                 }
             }
         }

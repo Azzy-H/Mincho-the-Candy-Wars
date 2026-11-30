@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>게임 내 시간으로 한 시간마다 냉기 비축량 {0} 소모.</MinchoCandyWars.Abilities.AmoebaBoonHourlyCost>
+  <MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>습득 가능한 초능력이 없습니다.</MinchoCandyWars.Abilities.AmoebaMutationNoAvailable>
+  <MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>냉기 비축량이 {VALUE} 이상 필요합니다.</MinchoCandyWars.Abilities.MinchoCandyValueDontEnough>
+  <MinchoCandyWars.Abilities.CandyValueConsume>냉기 비축량 소모: {VALUE}</MinchoCandyWars.Abilities.CandyValueConsume>
+  <MinchoCandyWars.Abilities.MinchoCandyValueTips>냉기 비축량: {VALUE}/{MAXVALUE}</MinchoCandyWars.Abilities.MinchoCandyValueTips>
+  <MinchoCandyWars.Abilities.CandyValueRecovery>하루 {RATE}</MinchoCandyWars.Abilities.CandyValueRecovery>
+  <MinchoCandyWars.UI.HealthTips.Shield>보호막: {SHIELD} / {SHIELDMAX}\n흡수 가능한 피해: {CAPACITY} / {CAPACITYMAX}. 원거리 및 폭발 피해를 막습니다. EMP로 호박 보호막을 무력화할 수 없습니다.</MinchoCandyWars.UI.HealthTips.Shield>
+  <MinchoCandyWars.Buff.CoreFactor>코어 개조 배율</MinchoCandyWars.Buff.CoreFactor>
+  <MinchoCandyWars.Abilities.MannaConnectionFormed>만나 연결이 형성되었습니다.</MinchoCandyWars.Abilities.MannaConnectionFormed>
+  <MannaFairyRecall>요정 소환 해제</MannaFairyRecall>
+  <MannaFairyRecallDesc>{0}에게 보낸 요정을 불러들여 자신의 보호를 되찾습니다.</MannaFairyRecallDesc>
+  <MinchoCandyWarsName>민초: 사탕 대전</MinchoCandyWarsName>
+  <MinchoCandyWars.UI.Term.IceCream>아이스크림</MinchoCandyWars.UI.Term.IceCream>
+  <MCW_Wings_CantWear>기계조종사 갑옷이나 민초 우주복을 입은 인간형 민초만 착용할 수 있습니다.</MCW_Wings_CantWear>
+  <MCW_Wings_ForceDrop>착용 조건을 충족하지 않아 날개가 해제되었습니다.</MCW_Wings_ForceDrop>
+</LanguageData>

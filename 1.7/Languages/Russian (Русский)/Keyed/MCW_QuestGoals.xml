@@ -1,0 +1,22 @@
+<LanguageData>
+  <MinchoCandyWars.Quest.Goal.1>Приютить минчо на время</MinchoCandyWars.Quest.Goal.1>
+  <MinchoCandyWars.Quest.Goal.2>Освободить пленённую разумную минчо</MinchoCandyWars.Quest.Goal.2>
+  <MinchoCandyWars.Quest.Goal.3>Помочь в налёте на аванпост Корпорации утилизации</MinchoCandyWars.Quest.Goal.3>
+  <MinchoCandyWars.Quest.Goal.4>Исследовать руины и добыть наноформирующую жидкость типа β</MinchoCandyWars.Quest.Goal.4>
+  <MinchoCandyWars.Quest.Goal.5>Подкрепить аванпост Альянса в течение 2 дней</MinchoCandyWars.Quest.Goal.5>
+  <MinchoCandyWars.Quest.Goal.6>Уничтожить компьютер связи в штабе Корпорации утилизации</MinchoCandyWars.Quest.Goal.6>
+  <MinchoCandyWars.Quest.Goal.7>Доставить 200 шоколадных батончиков</MinchoCandyWars.Quest.Goal.7>
+  <MinchoCandyWars.Quest.Goal.8>Доставить 100 изысканных печений</MinchoCandyWars.Quest.Goal.8>
+  <MinchoCandyWars.Quest.Goal.9>Разгромить боевой гарнизон оставшегося лагеря</MinchoCandyWars.Quest.Goal.9>
+  <MinchoCandyWars.Quest.Goal.10>Доставить 100 изысканных печений для дегустации</MinchoCandyWars.Quest.Goal.10>
+  <MinchoCandyWars.Quest.Goal.11>Доставить 24 компонента для сборки</MinchoCandyWars.Quest.Goal.11>
+  <MinchoCandyWars.Quest.Goal.12>Защитить выживших и сопроводить их на спасательный шаттл</MinchoCandyWars.Quest.Goal.12>
+  <MinchoCandyWars.Quest.Goal.13>Принять на хранение ведёрко мятного мороженого неизвестного происхождения</MinchoCandyWars.Quest.Goal.13>
+  <MinchoCandyWars.Quest.FirstStay>Первое пребывание длится 15 дней.</MinchoCandyWars.Quest.FirstStay>
+  <MinchoCandyWars.Quest.LaterStay>Срок пребывания будет указан после принятия задания.</MinchoCandyWars.Quest.LaterStay>
+  <MinchoCandyWars.Quest.Repeat>{0}: У нас ещё одна похожая просьба.</MinchoCandyWars.Quest.Repeat>
+  <MinchoCandyWars.Quest.Routine>Это обычная просьба о размещении или помощи.</MinchoCandyWars.Quest.Routine>
+  <MinchoCandyWars.Quest.Objective>Цель: {0}</MinchoCandyWars.Quest.Objective>
+  <MinchoCandyWars.Quest.Delivery>Подтвердите поставку через меню связи с Альянсом в течение 5 дней. Если припасов не хватает, их не заберут.</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Details>Место, участники и награды указаны на вкладке заданий.</MinchoCandyWars.Quest.Details>
+</LanguageData>

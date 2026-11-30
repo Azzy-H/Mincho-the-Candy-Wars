@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_ShredMinchoMechs.label>ミンチョ子機・ゴーレムを解体</MCW_ShredMinchoMechs.label>
+  <MCW_ShredMinchoMechs.description>ミンチョ子機やゴーレムの残骸から素材を回収します。味方の残骸も使用できます。処理すると残骸は失われ、復活できなくなります。</MCW_ShredMinchoMechs.description>
+  <MCW_ShredMinchoMechs.jobString>ミンチョ機械を解体中。</MCW_ShredMinchoMechs.jobString>
+  <MCW_SmashMinchoMechs.label>ミンチョ子機・ゴーレムを粉砕</MCW_SmashMinchoMechs.label>
+  <MCW_SmashMinchoMechs.description>ミンチョ子機やゴーレムの残骸から素材を回収します。味方の残骸も使用できます。処理すると残骸は失われ、復活できなくなります。</MCW_SmashMinchoMechs.description>
+  <MCW_SmashMinchoMechs.jobString>ミンチョ機械を解体中。</MCW_SmashMinchoMechs.jobString>
+  <MCW_ResurrectMinchoMech.label>ミンチョ機械を復活</MCW_ResurrectMinchoMech.label>
+  <MCW_ResurrectMinchoMech.description>破壊されたミンチョ子機を復活させます。</MCW_ResurrectMinchoMech.description>
+  <MCW_Mech_Golem_Recipe.label>ミンチョゴーレムを培養</MCW_Mech_Golem_Recipe.label>
+  <MCW_Mech_Golem_Recipe.description>ミンチョゴーレムを培養します。</MCW_Mech_Golem_Recipe.description>
+  <MCW_ResurrectGolem.label>ミンチョゴーレムを復活</MCW_ResurrectGolem.label>
+  <MCW_ResurrectGolem.description>残骸が残っている味方のミンチョゴーレムを復活させます。</MCW_ResurrectGolem.description>
+</LanguageData>

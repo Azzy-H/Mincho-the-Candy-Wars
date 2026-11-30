@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CorpContact.Title>回收公司领队</MinchoCandyWars.CorpContact.Title>
+  <MinchoCandyWars.CorpContact.Accept>好吧，她是你的了</MinchoCandyWars.CorpContact.Accept>
+  <MinchoCandyWars.CorpContact.AcceptHint>交出那位珉巧。与珉巧同盟决裂并永久敌对。回收公司支付报酬：两套大师级海军装甲、两把极佳电荷标枪。</MinchoCandyWars.CorpContact.AcceptHint>
+  <MinchoCandyWars.CorpContact.Refuse>不可能！</MinchoCandyWars.CorpContact.Refuse>
+  <MinchoCandyWars.CorpContact.RefuseHint>拒绝交出珉巧。与回收公司永久敌对，三名回收公司成员立即发起进攻。</MinchoCandyWars.CorpContact.RefuseHint>
+</LanguageData>

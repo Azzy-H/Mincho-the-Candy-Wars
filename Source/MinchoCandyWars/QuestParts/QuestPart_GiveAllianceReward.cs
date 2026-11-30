@@ -7,7 +7,7 @@ namespace MinchoCandyWars.QuestParts
 {
     /// <summary>
     /// 珉巧同盟任务完成奖励（B2~B5 通用）：
-    ///   · 沁心糖好感度变化（对应任务的点数奖励：B2 +20 / B3 +10 / B4 +30 / B5 +50）
+    ///   · 同盟友好度变化（对应任务的点数奖励：B2 +20 / B3 +10 / B4 +30 / B5 +50）
     ///   · 终局进度 flag（MCW_EndgameProgress）+1
     ///   · 物品奖励：任务生成时从奖励表里随机抽 4 种，任务结束时发放。
     ///
@@ -29,7 +29,7 @@ namespace MinchoCandyWars.QuestParts
     {
         public const string EndgameProgressFlag = "MCW_EndgameProgress";
 
-        /// <summary>好感度变化的派系（沁心糖所在的珉巧同盟）。</summary>
+        /// <summary>奖励归属。珉巧同盟结算剧情友好度，其他派系结算外交好感度。</summary>
         public FactionDef factionDef;
 
         /// <summary>好感度增减量。</summary>
@@ -67,7 +67,11 @@ namespace MinchoCandyWars.QuestParts
         private void ApplyReward()
         {
             // ── 1. 好感度 ──
-            if (goodwillChange != 0 && factionDef != null)
+            if (factionDef?.defName == "MCW_Alliance_Faction")
+            {
+                QuestStory.Relations.Adjust(goodwillChange);
+            }
+            else if (goodwillChange != 0 && factionDef != null)
             {
                 Faction faction = Find.FactionManager.FirstFactionOfDef(factionDef);
                 if (faction != null && faction != Faction.OfPlayer && faction.HasGoodwill)

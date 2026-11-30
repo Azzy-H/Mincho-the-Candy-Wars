@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_AmberonHeart.label>アンベロンの心</MCW_AmberonHeart.label>
+  <MCW_AmberonHeart.description>30秒間ダメージを受けません。半径3.9マス以内の敵の移動速度が半減します。</MCW_AmberonHeart.description>
+  <MCW_AmberonSlow.label>琥珀の鈍足</MCW_AmberonSlow.label>
+  <MCW_AmberonSlow.description>琥珀色の光に包まれ、移動速度が半減します。</MCW_AmberonSlow.description>
+  <MCW_AmberonShield.label>アンバーのシールド</MCW_AmberonShield.label>
+  <MCW_AmberonShield.description>琥珀色の障壁が、身体に届く前にダメージを吸収します。</MCW_AmberonShield.description>
+  <MCW_HardCandy.label>硬化キャンディ</MCW_HardCandy.label>
+  <MCW_HardCandy.description>身体が飴のように硬くなり、被ダメージが減って近接攻撃の速度と命中率が上がりますが、移動は遅くなります。</MCW_HardCandy.description>
+  <MCW_SplashedIceCream.label>目に入ったアイスクリーム</MCW_SplashedIceCream.label>
+  <MCW_SplashedIceCream.description>飛び散ったアイスクリームが目に入り、視界を大きく妨げます。</MCW_SplashedIceCream.description>
+  <MCW_AmberonHeartMood.label>アンバーの連帯</MCW_AmberonHeartMood.label>
+  <MCW_AmberonHeartMood.description>同じマップに同派閥のミンチョやミンチョスライムが多いほど、心情ボーナスが増えます。</MCW_AmberonHeartMood.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_BucketShuttle.label>шаттл минчо «Ведёрко мороженого»</MCW_BucketShuttle.label>
+  <MCW_BucketShuttle.description>Огромное ведёрко с разноцветным мороженым. Мятное пламя поднимает в небо пассажиров, багаж и сладкий аромат.</MCW_BucketShuttle.description>
+  <MCW_BucketShuttle_Incoming.label>ведёрко мороженого (посадка)</MCW_BucketShuttle_Incoming.label>
+  <MCW_BucketShuttle_Incoming.description>Мятное пламя стихает, и круглое ведёрко медленно опускается на землю.</MCW_BucketShuttle_Incoming.description>
+  <MCW_BucketShuttle_Leaving.label>ведёрко мороженого (взлёт)</MCW_BucketShuttle_Leaving.label>
+  <MCW_BucketShuttle_Leaving.description>Двигатели поднимают ведёрко, пахнущее сладостями. Земля отдаляется, и начинается новое путешествие.</MCW_BucketShuttle_Leaving.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<LanguageData>
+  <MCW_Alliance_Faction.fixedName>민초 동맹</MCW_Alliance_Faction.fixedName>
+  <MCW_Alliance_Faction.leaderTitle>지도자</MCW_Alliance_Faction.leaderTitle>
+  <MCW_Alliance_Faction.messageDefendersAttacking>{1}의 {0}이(가) 당신의 {2}을(를) 공격하고 있습니다.</MCW_Alliance_Faction.messageDefendersAttacking>
+  <MCW_Alliance_Faction.pawnSingular>민초</MCW_Alliance_Faction.pawnSingular>
+  <MCW_Alliance_Faction.pawnsPlural>민초</MCW_Alliance_Faction.pawnsPlural>
+  <MCW_RecycleCorp_Faction.fixedName>회수 회사</MCW_RecycleCorp_Faction.fixedName>
+  <MCW_RecycleCorp_Faction.leaderTitle>회수 팀장</MCW_RecycleCorp_Faction.leaderTitle>
+  <MCW_RecycleCorp_Faction.pawnSingular>회수 요원</MCW_RecycleCorp_Faction.pawnSingular>
+  <MCW_RecycleCorp_Faction.pawnsPlural>회수 요원</MCW_RecycleCorp_Faction.pawnsPlural>
+</LanguageData>

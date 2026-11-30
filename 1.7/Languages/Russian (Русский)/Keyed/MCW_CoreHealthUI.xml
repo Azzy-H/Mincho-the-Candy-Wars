@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Ability.ConditionNotMet>Не выполнено требование к украшению, уровню улучшения или запасу прохлады</MinchoCandyWars.UI.Ability.ConditionNotMet>
+  <MinchoCandyWars.UI.HealthTips.GradeLabel>{CANDY} Ядро {CORE} · Тело {BODY}</MinchoCandyWars.UI.HealthTips.GradeLabel>
+  <MinchoCandyWars.UI.HealthTips.Title>{CANDY}: ядро {CORE}/5 · тело {BODY}/5</MinchoCandyWars.UI.HealthTips.Title>
+  <MinchoCandyWars.UI.HealthTips.MaxCandyValue>Максимум прохлады: {MAX} (+50 за уровень ядра или тела)</MinchoCandyWars.UI.HealthTips.MaxCandyValue>
+  <MinchoCandyWars.UI.HealthTips.CoreStage>Текущие улучшения ядра:</MinchoCandyWars.UI.HealthTips.CoreStage>
+  <MinchoCandyWars.UI.HealthTips.BodyStage>Текущие улучшения тела:</MinchoCandyWars.UI.HealthTips.BodyStage>
+  <MinchoCandyWars.UI.HealthTips.Abilities>Открытые способности: {LIST}</MinchoCandyWars.UI.HealthTips.Abilities>
+  <MinchoCandyWars.UI.HealthTips.None>Нет</MinchoCandyWars.UI.HealthTips.None>
+  <MinchoCandyWars.UI.HealthTips.NoExtraStats>Без дополнительных характеристик</MinchoCandyWars.UI.HealthTips.NoExtraStats>
+</LanguageData>

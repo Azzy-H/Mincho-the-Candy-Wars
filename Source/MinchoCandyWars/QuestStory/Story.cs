@@ -221,7 +221,8 @@ static class DialogText
             int role = StoryCampaign.AvailableContact();
             if (role < 0) return;
             def.pictures = [new StellarisEventPictureDef { path = CharacterData.Portraits[role] }];
-            def.selectedPicture = ContentFinder<UnityEngine.Texture2D>.Get(CharacterData.Portraits[role]);
+            def.selectedPicturePath = CharacterData.Portraits[role];
+            def.selectedPicture = ContentFinder<UnityEngine.Texture2D>.Get(def.selectedPicturePath);
             def.selectedPictureOffsetX = def.selectedPictureOffsetY = 0f;
             def.title = "MinchoCandyWars.AllianceContact.OfferTitle".Translate(CharacterData.DisplayName(role), Relations.Value, StoryCampaign.Affinity(role));
             def.desc = OfferDialogue.Request(s.Offer, role, (s.Viewed & (1 << s.Offer)) != 0, s.Victory);

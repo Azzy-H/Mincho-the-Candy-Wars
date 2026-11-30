@@ -1,0 +1,8 @@
+<LanguageData>
+  <MinchoCandyWars.IntelSummary.Ornament>Текущее украшение: {0}</MinchoCandyWars.IntelSummary.Ornament>
+  <MinchoCandyWars.IntelSummary.NoOrnament>Нет</MinchoCandyWars.IntelSummary.NoOrnament>
+  <MinchoCandyWars.IntelSummary.Grades>Ядро {0}/5 · Тело {1}/5</MinchoCandyWars.IntelSummary.Grades>
+  <MinchoCandyWars.IntelSummary.Chill>Максимум прохлады: {0}</MinchoCandyWars.IntelSummary.Chill>
+  <MinchoCandyWars.IntelSummary.Abilities>Открытые способности: {0}</MinchoCandyWars.IntelSummary.Abilities>
+  <MinchoCandyWars.IntelSummary.Suffix> ({0}, ядро {1} · тело {2})</MinchoCandyWars.IntelSummary.Suffix>
+</LanguageData>

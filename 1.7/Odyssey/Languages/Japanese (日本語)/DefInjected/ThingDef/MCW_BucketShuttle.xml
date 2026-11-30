@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_BucketShuttle.label>ミンチョのアイスクリームバケットシャトル</MCW_BucketShuttle.label>
+  <MCW_BucketShuttle.description>色とりどりのアイスクリームを詰めた巨大なバケット。ミント色の噴射炎が乗客と荷物、甘い香りを空へ運びます。</MCW_BucketShuttle.description>
+  <MCW_BucketShuttle_Incoming.label>アイスクリームバケット（着陸中）</MCW_BucketShuttle_Incoming.label>
+  <MCW_BucketShuttle_Incoming.description>ミント色の噴射炎が細くなり、丸いバケットがゆっくりと地上へ降りていきます。</MCW_BucketShuttle_Incoming.description>
+  <MCW_BucketShuttle_Leaving.label>アイスクリームバケット（離陸中）</MCW_BucketShuttle_Leaving.label>
+  <MCW_BucketShuttle_Leaving.description>エンジンが甘い香りのするバケットを押し上げます。地面が遠ざかり、新たな旅が始まります。</MCW_BucketShuttle_Leaving.description>
+</LanguageData>

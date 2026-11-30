@@ -14,7 +14,7 @@ namespace MinchoCandyWars
     ///   1. 生成 3~7 名珉巧太空难民，直接加入玩家殖民地；
     ///   2. 10% 概率额外生成 1 名智慧珉巧（CompMinchoCore.Active = true）；
     ///   3. 奖励：智慧珉巧改造包或随机糖饰（50% / 50%），落在附近；
-    ///   4. 沁心糖（珉巧同盟）好感度 +40；
+    ///   4. 同盟友好度 +40；
     ///   5. 终局进度 flag +1（MCW_EndgameProgress）。
     ///
     /// TODO（后续）：
@@ -109,13 +109,8 @@ namespace MinchoCandyWars
             // ── 3. 奖励：智慧珉巧改造包或随机糖饰 ──
             GiveReward(map);
 
-            // ── 4. 沁心糖好感度 +40 ──
-            FactionDef allianceDef = MCW_DefOf.MCW_Alliance_Faction;
-            Faction alliance = allianceDef == null ? null : Find.FactionManager.FirstFactionOfDef(allianceDef);
-            if (alliance != null && alliance.HasGoodwill)
-            {
-                alliance.TryAffectGoodwillWith(Faction.OfPlayer, 40);
-            }
+            // ── 4. 同盟友好度 +40 ──
+            QuestStory.Relations.Adjust(40);
 
             // ── 5. 终局进度 +1 ──
             IncrementEndgameProgress();

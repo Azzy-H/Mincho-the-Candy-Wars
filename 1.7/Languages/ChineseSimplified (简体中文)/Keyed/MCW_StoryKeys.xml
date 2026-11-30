@@ -3,18 +3,18 @@
   <!-- 同盟与联络 -->
   <!-- EN: Word from {0} -->
   <MinchoCandyWars.Alliance.Issuer>{0} 发来消息</MinchoCandyWars.Alliance.Issuer>
-  <!-- EN: Relations +{0} from {1} -->
-  <MinchoCandyWars.Alliance.Reward>关系 +{0}（{1}）</MinchoCandyWars.Alliance.Reward>
+  <!-- EN: On success, Alliance goodwill +{0} and personal affinity with {1} +5. -->
+  <MinchoCandyWars.Alliance.Reward>完成后，同盟友好度 +{0}，{1}的个人好感度 +5。</MinchoCandyWars.Alliance.Reward>
   <!-- EN: Contact the alliance, take on work, or give gifts. -->
   <MinchoCandyWars.AllianceContact.ConsoleTooltip>与同盟联络、接受委托或赠送礼物。</MinchoCandyWars.AllianceContact.ConsoleTooltip>
-  <!-- EN: Current relations: {0} -->
-  <MinchoCandyWars.AllianceContact.GoodwillSummary>当前关系：{0}</MinchoCandyWars.AllianceContact.GoodwillSummary>
+  <!-- EN: Alliance goodwill {0}/100 -->
+  <MinchoCandyWars.AllianceContact.GoodwillSummary>同盟友好度 {0}/100</MinchoCandyWars.AllianceContact.GoodwillSummary>
   <!-- EN: {0}: What can I do for you? -->
   <MinchoCandyWars.AllianceContact.Greeting>{0}：有什么事吗？</MinchoCandyWars.AllianceContact.Greeting>
   <!-- EN: Alliance contact -->
   <MinchoCandyWars.AllianceContact.Label>同盟联络</MinchoCandyWars.AllianceContact.Label>
-  <!-- EN: Work from {0} -->
-  <MinchoCandyWars.AllianceContact.OfferTitle>{0} 的委托</MinchoCandyWars.AllianceContact.OfferTitle>
+  <!-- EN: {0} (Alliance goodwill {1} · Personal affinity {2}) -->
+  <MinchoCandyWars.AllianceContact.OfferTitle>{0}（同盟友好度 {1} · 个人好感度 {2}）</MinchoCandyWars.AllianceContact.OfferTitle>
   <!-- EN: {0}: Care to look at some blueprints? -->
   <MinchoCandyWars.AllianceContact.ShopGreeting>{0}：想看看图纸吗？</MinchoCandyWars.AllianceContact.ShopGreeting>
   <!-- EN: The alliance cannot be reached right now. -->
@@ -79,10 +79,10 @@
   <MinchoCandyWars.Finale.CounterattackWarning>回收部队正在集结，随时可能发动反击。</MinchoCandyWars.Finale.CounterattackWarning>
 
   <!-- 暂住 -->
-  <!-- EN: The visiting Mincho stays for another {0}. -->
-  <MinchoCandyWars.Hospitality.Description>暂住的珉巧还会停留 {0}。</MinchoCandyWars.Hospitality.Description>
-  <!-- EN: {0} arrives with {1} Mincho. -->
-  <MinchoCandyWars.Hospitality.Issuer>{0} 带着 {1} 位珉巧前来暂住。</MinchoCandyWars.Hospitality.Issuer>
+  <!-- EN: Time remaining: {0}.\n\nOn success, Alliance goodwill +40. These supplies will arrive by drop pod:\n{1} -->
+  <MinchoCandyWars.Hospitality.Description>暂住剩余 {0}。\n\n完成后，同盟友好度 +40，并空投以下物资：\n{1}</MinchoCandyWars.Hospitality.Description>
+  <!-- EN: {0} asks you to host {1} Mincho. On success, personal affinity with {0} increases by 5. -->
+  <MinchoCandyWars.Hospitality.Issuer>{0}委托你收留 {1} 位珉巧。成功后，{0}的个人好感度 +5。</MinchoCandyWars.Hospitality.Issuer>
   <!-- EN: Mincho from the alliance drop by for a while. -->
   <MinchoCandyWars.Hospitality.SeriesDescription>同盟的珉巧会陆续来家里暂住一段时间。</MinchoCandyWars.Hospitality.SeriesDescription>
   <!-- EN: Mincho lodging -->

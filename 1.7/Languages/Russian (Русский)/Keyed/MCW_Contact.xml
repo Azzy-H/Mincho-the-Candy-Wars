@@ -1,0 +1,5 @@
+<LanguageData>
+  <MinchoCandyWars.Contact.Open>Открыть окно связи</MinchoCandyWars.Contact.Open>
+  <MinchoCandyWars.Contact.Title>Сообщение Альянса от {0}</MinchoCandyWars.Contact.Title>
+  <MinchoCandyWars.Contact.Body>{0} связывается с вами от имени Альянса минчо. Пока решение не принято, окно связи можно снова открыть из этого письма или через консоль связи.</MinchoCandyWars.Contact.Body>
+</LanguageData>

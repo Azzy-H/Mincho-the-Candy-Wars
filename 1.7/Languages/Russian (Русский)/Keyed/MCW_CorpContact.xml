@@ -1,0 +1,9 @@
+<LanguageData>
+  <MinchoCandyWars.CorpContact.Title>Руководитель группы Корпорации по возврату</MinchoCandyWars.CorpContact.Title>
+  <MinchoCandyWars.CorpContact.Demand>Руководитель: Здравствуйте. Мы ищем несколько пропавших роботов-мороженых. Полагаем, что один из них попал в ваше поселение. Передайте его нам, и мы заплатим.\n\nЕсли вы откажетесь, мы применим силу. Надеемся, вам не придётся нести убытки из-за имущества компании.</MinchoCandyWars.CorpContact.Demand>
+  <MinchoCandyWars.CorpContact.Manifest>Они присылают ведомость передачи. Вместо имён там только номера изделий.</MinchoCandyWars.CorpContact.Manifest>
+  <MinchoCandyWars.CorpContact.Accept>Хорошо, забирайте её.</MinchoCandyWars.CorpContact.Accept>
+  <MinchoCandyWars.CorpContact.AcceptHint>Передать Минчо. Альянс Минчо станет враждебным навсегда. Корпорация выдаст два комплекта шедевральной брони морпеха и два отличных зарядовых копья.</MinchoCandyWars.CorpContact.AcceptHint>
+  <MinchoCandyWars.CorpContact.Refuse>Ни за что!</MinchoCandyWars.CorpContact.Refuse>
+  <MinchoCandyWars.CorpContact.RefuseHint>Защитить Минчо. Корпорация по возврату станет враждебной навсегда, и трое членов делегации немедленно нападут.</MinchoCandyWars.CorpContact.RefuseHint>
+</LanguageData>

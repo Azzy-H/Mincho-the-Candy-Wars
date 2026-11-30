@@ -1,0 +1,9 @@
+<LanguageData>
+  <MinchoCandyWars.CorpContact.Title>회수 회사 팀장</MinchoCandyWars.CorpContact.Title>
+  <MinchoCandyWars.CorpContact.Demand>팀장: 안녕하십니까. 분실된 아이스크림 로봇을 찾고 있습니다. 그중 한 대가 귀 정착지에 들어간 것으로 보입니다. 인도해 주시면 보상하겠습니다.\n\n거부하시면 강제 조치를 취하겠습니다. 회사 제품 때문에 귀측이 피해를 입지 않기를 바랍니다.</MinchoCandyWars.CorpContact.Demand>
+  <MinchoCandyWars.CorpContact.Manifest>상대가 인도 명세서를 보내 왔다. 이름 대신 제품 번호만 적혀 있다.</MinchoCandyWars.CorpContact.Manifest>
+  <MinchoCandyWars.CorpContact.Accept>알겠어. 데려가.</MinchoCandyWars.CorpContact.Accept>
+  <MinchoCandyWars.CorpContact.AcceptHint>민초를 넘깁니다. 민초 동맹이 영구적으로 적대합니다. 회수 회사는 걸작 해병대 방어구 두 벌과 우수한 전하 창 두 자루를 지급합니다.</MinchoCandyWars.CorpContact.AcceptHint>
+  <MinchoCandyWars.CorpContact.Refuse>절대 안 돼!</MinchoCandyWars.CorpContact.Refuse>
+  <MinchoCandyWars.CorpContact.RefuseHint>민초를 보호합니다. 회수 회사가 영구적으로 적대하며, 대표단 세 명이 즉시 공격합니다.</MinchoCandyWars.CorpContact.RefuseHint>
+</LanguageData>

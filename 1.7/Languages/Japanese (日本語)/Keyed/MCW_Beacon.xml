@@ -1,0 +1,6 @@
+<LanguageData>
+  <MinchoCandyWars.Beacon.Create>リサイクル原料の備蓄ゾーンを作る</MinchoCandyWars.Beacon.Create>
+  <MinchoCandyWars.Beacon.Description>ビーコンの範囲内の空き地に、死体・衣服・武器の備蓄ゾーンを作ります。フィルターは備蓄設定で変更できます。</MinchoCandyWars.Beacon.Description>
+  <MinchoCandyWars.Beacon.NoSpace>ビーコンの範囲内に利用できる空き地がありません。</MinchoCandyWars.Beacon.NoSpace>
+  <MinchoCandyWars.Beacon.Stockpile>ビーコン用リサイクル原料備蓄ゾーン</MinchoCandyWars.Beacon.Stockpile>
+</LanguageData>

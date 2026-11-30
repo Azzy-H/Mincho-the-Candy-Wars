@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.label>Бездонное ведёрко: ход исследования</MCW_EndlessIceCream.comps.3.studyNotes.0.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.text>{PAWN_nameDef} обнаруживает, что мороженое восполняется и меняет восприятие вкуса. У тех, кто его ест, возникает тяга к мятному мороженому и отвращение к другой еде. Минчо, похоже, устойчивы к этому эффекту.</MCW_EndlessIceCream.comps.3.studyNotes.0.text>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.label>Бездонное ведёрко: исследование завершено</MCW_EndlessIceCream.comps.3.studyNotes.1.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.text>{PAWN_nameDef} находит способ снять влияние одним осколком. Мороженое будет восполняться, но одна порция даст лишь пятую часть прежней питательности.\n\nВыберите ведёрко, чтобы снять влияние.</MCW_EndlessIceCream.comps.3.studyNotes.1.text>
+  <MCW_EndlessIceCream.comps.4.activateLabelString>Снять психическое влияние</MCW_EndlessIceCream.comps.4.activateLabelString>
+  <MCW_EndlessIceCream.comps.4.activateDescString>Использовать один осколок, чтобы снять влияние ведёрка. Порция по-прежнему даёт 0,2 питательности.</MCW_EndlessIceCream.comps.4.activateDescString>
+  <MCW_EndlessIceCream.comps.4.guiLabelString>Выберите исполнителя</MCW_EndlessIceCream.comps.4.guiLabelString>
+  <MCW_EndlessIceCream.comps.4.jobString>Снимает психическое влияние</MCW_EndlessIceCream.comps.4.jobString>
+  <MCW_EndlessIceCream.comps.4.activatingStringPending>Подготовка к снятию влияния: {0}</MCW_EndlessIceCream.comps.4.activatingStringPending>
+  <MCW_EndlessIceCream.comps.4.activatingString>Снятие влияния: {0}, {1} с</MCW_EndlessIceCream.comps.4.activatingString>
+</LanguageData>

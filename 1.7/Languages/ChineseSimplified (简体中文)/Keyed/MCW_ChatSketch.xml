@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.Chat.Sketch.Intro>型号写好了。名字还没定。别太长。</MinchoCandyWars.Chat.Sketch.Intro>
+  <MinchoCandyWars.Chat.Sketch.Recall>上次说的‘{0}’，我还写在草图旁边。</MinchoCandyWars.Chat.Sketch.Recall>
+  <MinchoCandyWars.Chat.Sketch.Cart>叫小推车吧，一听就知道它来帮忙。</MinchoCandyWars.Chat.Sketch.Cart>
+  <MinchoCandyWars.Chat.Sketch.CartName>小推车</MinchoCandyWars.Chat.Sketch.CartName>
+  <MinchoCandyWars.Chat.Sketch.CartReply>小推车。可以。名字写旁边，型号保留。</MinchoCandyWars.Chat.Sketch.CartReply>
+  <MinchoCandyWars.Chat.Sketch.Slow>叫慢一点，提醒大家别把东西堆太高。</MinchoCandyWars.Chat.Sketch.Slow>
+  <MinchoCandyWars.Chat.Sketch.SlowName>慢一点</MinchoCandyWars.Chat.Sketch.SlowName>
+  <MinchoCandyWars.Chat.Sketch.SlowReply>慢一点。……每次叫它，都像在下指令。我记下了。</MinchoCandyWars.Chat.Sketch.SlowReply>
+  <MinchoCandyWars.Chat.Sketch.Later>名字以后再想，你先把图画完。</MinchoCandyWars.Chat.Sketch.Later>
+</LanguageData>

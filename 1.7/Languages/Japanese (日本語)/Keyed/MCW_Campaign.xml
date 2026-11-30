@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.Campaign.GenerationTitle>任務を生成できませんでした</MinchoCandyWars.Campaign.GenerationTitle>
+  <MinchoCandyWars.Campaign.GenerationBody>任務地点を生成できなかったため、任務は受諾されていません。物品や友好度は消費されていません。調査のために Player.log を保管してください。</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.ReplyTitle>{0}からの返事</MinchoCandyWars.Campaign.ReplyTitle>
+  <MinchoCandyWars.Campaign.VictoryTitle>ミンチョ同盟からの感謝</MinchoCandyWars.Campaign.VictoryTitle>
+  <MinchoCandyWars.Campaign.VictoryBody>チンシン：今回は部隊を送る必要はありません。相手の通信を断ったので、ようやくこれからの暮らしを考えられます。ずっと力を貸してくれて、ありがとう。\n\n個人好感度が100に達したメンバーには、連絡して加入を申し込めます。滞在先や探索、物資の依頼については、これからも連絡します。</MinchoCandyWars.Campaign.VictoryBody>
+  <MinchoCandyWars.Campaign.RetryTitle>最終作戦に向けた再編成</MinchoCandyWars.Campaign.RetryTitle>
+  <MinchoCandyWars.Campaign.RetryBody>チンシン：今回は目標を達成できませんでした。まずは休んでください。10日後にまた連絡します。出発するかはそのとき決めてください。\n\n回収会社は活動を続けます。再挑戦で戦場が自動生成されることはありません。</MinchoCandyWars.Campaign.RetryBody>
+  <MinchoCandyWars.Campaign.PrepareTitle>沁心糖からの作戦提案</MinchoCandyWars.Campaign.PrepareTitle>
+  <MinchoCandyWars.Campaign.PrepareBody>沁心糖：仲間の受け入れや物資集めに協力してくれたおかげで、ようやく反撃の余力ができました。回収会社に対する作戦を相談したいんです。\n\nこの惑星の通信本部が、今も追跡を指揮しています。そこへ突入し、連絡用コンピューターを破壊して、回収部隊と会社の連絡を断つのが目標です。外周の守備兵を倒すだけ、あるいは現地から撤退するだけでは達成できません。\n\n同盟はミンチョと機械の援軍を送り、周囲から進攻を支援します。拠点へ突入できる部隊を編成し、武器、医薬品、旅の物資を用意してください。\n\n援軍と経路の調整には、あと10日必要です。この手紙は作戦の提案で、今すぐ出発する必要はありません。準備が整ったら通信機で正式に依頼します。受諾すると、クエストに本部の位置と目標が示されます。</MinchoCandyWars.Campaign.PrepareBody>
+</LanguageData>

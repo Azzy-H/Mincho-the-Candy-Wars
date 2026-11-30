@@ -1,0 +1,12 @@
+<LanguageData>
+  <MinchoCandyWars.StoryLetter.RewardPendingTitle>同盟の報酬は配送待ち</MinchoCandyWars.StoryLetter.RewardPendingTitle>
+  <MinchoCandyWars.StoryLetter.RewardPendingBody>物資を受け取れる拠点ができ次第、同盟が空から届けます。</MinchoCandyWars.StoryLetter.RewardPendingBody>
+  <MinchoCandyWars.StoryLetter.CorpDeadlineTitle>企業との交渉期限が終了</MinchoCandyWars.StoryLetter.CorpDeadlineTitle>
+  <MinchoCandyWars.StoryLetter.CorpDeadlineBody>1日以内に仲間の引き渡しに同意しなかったため、回収企業は拒否と判断しました。現地の使節団は敵対し、物語はミンチョを守る道へ進みます。</MinchoCandyWars.StoryLetter.CorpDeadlineBody>
+  <MinchoCandyWars.StoryLetter.AllianceDeclinedTitle>チンシンからの返事</MinchoCandyWars.StoryLetter.AllianceDeclinedTitle>
+  <MinchoCandyWars.StoryLetter.AllianceDeclinedBody>わかりました。まずは自分たちを大切にしてください。あの子に居場所を与えてくれたことにも感謝しています。</MinchoCandyWars.StoryLetter.AllianceDeclinedBody>
+  <MinchoCandyWars.StoryLetter.GuestsArrivedTitle>滞在客のミンチョが到着</MinchoCandyWars.StoryLetter.GuestsArrivedTitle>
+  <MinchoCandyWars.StoryLetter.GuestsArrivedBody>持ってきた荷物はわずかです。そのうちの一人が、まず荷物をどこに置けばよいか尋ねます。</MinchoCandyWars.StoryLetter.GuestsArrivedBody>
+  <MinchoCandyWars.StoryLetter.FirstJoinedTitle>彼女は残ることにしました</MinchoCandyWars.StoryLetter.FirstJoinedTitle>
+  <MinchoCandyWars.StoryLetter.FirstJoinedBody>{0}：引き渡さないでくれてありがとう。ここに残って、みんなと暮らしたい。\n\n彼女は正式に入植地に加わりました。</MinchoCandyWars.StoryLetter.FirstJoinedBody>
+</LanguageData>

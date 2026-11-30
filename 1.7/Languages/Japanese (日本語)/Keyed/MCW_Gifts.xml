@@ -1,0 +1,16 @@
+<LanguageData>
+  <MinchoCandyWars.Gift.Title>同盟への物資</MinchoCandyWars.Gift.Title>
+  <MinchoCandyWars.Gift.Locked>贈り物を送るには、まずミンチョ同盟に連絡して同盟を結んでください。</MinchoCandyWars.Gift.Locked>
+  <MinchoCandyWars.Gift.Max>同盟との友好度はすでに上限です。追加の贈り物は不要で、物品も消費されません。</MinchoCandyWars.Gift.Max>
+  <MinchoCandyWars.Gift.Option>{0}：同盟の友好度 +{1}</MinchoCandyWars.Gift.Option>
+  <MinchoCandyWars.Gift.Unavailable>品物の数・品質・耐久度と、同盟への24時間あたりの贈り物の上限を確認してください。物品と友好度は変わっていません。</MinchoCandyWars.Gift.Unavailable>
+  <MinchoCandyWars.Gift.Preview>{0}に渡す物資：\n{1}\n\n同盟の友好度上昇：{2}。寄付した物品は取り戻せません。</MinchoCandyWars.Gift.Preview>
+  <MinchoCandyWars.Gift.Accepted>{0}が物資を受け取りました</MinchoCandyWars.Gift.Accepted>
+  <MinchoCandyWars.Gift.Goodwill>同盟との友好度：{0}</MinchoCandyWars.Gift.Goodwill>
+  <MinchoCandyWars.Gift.Reply.0>受け取りました。必要なところへ届けます。みんなのことを気にかけてくれて、ありがとう。</MinchoCandyWars.Gift.Reply.0>
+  <MinchoCandyWars.Gift.Reply.1>物資は受け取りました。仲間の不足が少しでも埋まるなら助かります。感謝します。</MinchoCandyWars.Gift.Reply.1>
+  <MinchoCandyWars.Gift.Reply.2>ありがとう、数は控えました。必要な仲間に分けますね。そちらで使う分もちゃんと残してください。</MinchoCandyWars.Gift.Reply.2>
+  <MinchoCandyWars.Gift.Reply.3>数量一致、入庫します。今回は誰が見てもわかる一覧を書きます。どうも。</MinchoCandyWars.Gift.Reply.3>
+  <MinchoCandyWars.Gift.Reply.4>受け取った。物資は届ける。ありがとう。</MinchoCandyWars.Gift.Reply.4>
+  <MinchoCandyWars.Gift.Reply.5>わあ、贈り物まで！ うれしくて数え忘れる前に、ちゃんと確認しようっと。ありがとう、みんなの分も預かっておくね。</MinchoCandyWars.Gift.Reply.5>
+</LanguageData>

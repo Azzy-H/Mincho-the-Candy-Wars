@@ -1,0 +1,14 @@
+<LanguageData>
+  <MinchoCandyWars.Abilities.CookieToggleTips>クリックで能力アイコンの表示を切り替えます。</MinchoCandyWars.Abilities.CookieToggleTips>
+  <MinchoCandyWars.Abilities.CurrentCandyType>現在の飾り：{CANDY}</MinchoCandyWars.Abilities.CurrentCandyType>
+  <MinchoCandyWars.Abilities.MinchoBodyGradeTips>身体レベル：{GRADE}</MinchoCandyWars.Abilities.MinchoBodyGradeTips>
+  <MinchoCandyWars.Abilities.MinchoCoreGradeTips>コアレベル：{GRADE}</MinchoCandyWars.Abilities.MinchoCoreGradeTips>
+  <MinchoCandyWars.Abilities.GuardianNameNotFriendly>味方を選んでください。</MinchoCandyWars.Abilities.GuardianNameNotFriendly>
+  <MinchoCandyWars.Abilities.StandBehindMeInvalidCell>無効な対象マスです。</MinchoCandyWars.Abilities.StandBehindMeInvalidCell>
+  <MinchoCandyWars.Abilities.StandBehindMeBlocked>ここには盾を設置できません。</MinchoCandyWars.Abilities.StandBehindMeBlocked>
+  <MinchoCandyWars.Abilities.PrismGlowInvalidTarget>琉璃の輝きは敵対する対象にのみ使えます。</MinchoCandyWars.Abilities.PrismGlowInvalidTarget>
+  <MCW_CandyChangeExhaustion>消耗中は飾りを変更できません。</MCW_CandyChangeExhaustion>
+  <MCW_Nuzzle_Cooldown>甘えるまで残り{HOURS}時間。</MCW_Nuzzle_Cooldown>
+  <MinchoCandyWars.Abilities.WorkbenchAcceleration.Inspect>製作速度ボーナス：{0}\n残り時間：{1}</MinchoCandyWars.Abilities.WorkbenchAcceleration.Inspect>
+  <MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>チェンジーの作業台加速</MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>
+</LanguageData>

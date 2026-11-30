@@ -1,0 +1,36 @@
+<LanguageData>
+  <MinchoCandyWars.Dev.Flags.Title>플래그 콘솔</MinchoCandyWars.Dev.Flags.Title>
+  <MinchoCandyWars.Dev.Flags.Filter>필터</MinchoCandyWars.Dev.Flags.Filter>
+  <MinchoCandyWars.Dev.Flags.Clear>지우기</MinchoCandyWars.Dev.Flags.Clear>
+  <MinchoCandyWars.Dev.Flags.Add>추가</MinchoCandyWars.Dev.Flags.Add>
+  <MinchoCandyWars.Dev.Flags.Cancel>취소</MinchoCandyWars.Dev.Flags.Cancel>
+  <MinchoCandyWars.Dev.Flags.ClearAll>모두 지우기</MinchoCandyWars.Dev.Flags.ClearAll>
+  <MinchoCandyWars.Dev.Flags.Cleared>모든 플래그를 지웠습니다.</MinchoCandyWars.Dev.Flags.Cleared>
+  <MinchoCandyWars.Dev.Flags.Name>이름</MinchoCandyWars.Dev.Flags.Name>
+  <MinchoCandyWars.Dev.Flags.Type>유형</MinchoCandyWars.Dev.Flags.Type>
+  <MinchoCandyWars.Dev.Flags.Value>값</MinchoCandyWars.Dev.Flags.Value>
+  <MinchoCandyWars.Dev.Flags.Ticks>틱</MinchoCandyWars.Dev.Flags.Ticks>
+  <MinchoCandyWars.Dev.Flags.Confirm>확인</MinchoCandyWars.Dev.Flags.Confirm>
+  <MinchoCandyWars.Dev.Flags.NoFlags>플래그가 없습니다. 추가를 누르거나 필터를 지우세요.</MinchoCandyWars.Dev.Flags.NoFlags>
+  <MinchoCandyWars.Dev.Flags.Permanent>∞ (영구)</MinchoCandyWars.Dev.Flags.Permanent>
+  <MinchoCandyWars.Dev.Flags.EmptyPermanent>(비워 두면 영구)</MinchoCandyWars.Dev.Flags.EmptyPermanent>
+  <MinchoCandyWars.Dev.Flags.EmptyName>플래그 이름을 입력하세요.</MinchoCandyWars.Dev.Flags.EmptyName>
+  <MinchoCandyWars.Dev.Flags.InvalidTicks>틱은 양의 정수여야 합니다.</MinchoCandyWars.Dev.Flags.InvalidTicks>
+  <MinchoCandyWars.Dev.Flags.InvalidFloat>실수 값이 올바르지 않습니다.</MinchoCandyWars.Dev.Flags.InvalidFloat>
+  <MinchoCandyWars.Dev.Flags.TotalActive>플래그 {0}개 (활성)</MinchoCandyWars.Dev.Flags.TotalActive>
+  <MinchoCandyWars.Dev.Flags.TotalInactive>플래그 {0}개 (게임 없음)</MinchoCandyWars.Dev.Flags.TotalInactive>
+  <MinchoCandyWars.Dev.Flags.Updated>플래그 “{0}”을(를) 추가하거나 갱신했습니다.</MinchoCandyWars.Dev.Flags.Updated>
+  <MinchoCandyWars.Dev.Flags.Removed>플래그 “{0}”을(를) 제거했습니다.</MinchoCandyWars.Dev.Flags.Removed>
+  <MinchoCandyWars.Dev.Flags.Bool>불리언</MinchoCandyWars.Dev.Flags.Bool>
+  <MinchoCandyWars.Dev.Flags.Float>실수</MinchoCandyWars.Dev.Flags.Float>
+  <MinchoCandyWars.Dev.Flags.String>문자열</MinchoCandyWars.Dev.Flags.String>
+  <MinchoCandyWars.Dev.Flags.Thing>개체</MinchoCandyWars.Dev.Flags.Thing>
+  <MinchoCandyWars.Dev.Flags.True>참</MinchoCandyWars.Dev.Flags.True>
+  <MinchoCandyWars.Dev.Flags.False>거짓</MinchoCandyWars.Dev.Flags.False>
+  <MinchoCandyWars.Dev.Flags.Null>(없음)</MinchoCandyWars.Dev.Flags.Null>
+  <MinchoCandyWars.Dev.Flags.UseEffect>(효과 사용)</MinchoCandyWars.Dev.Flags.UseEffect>
+  <MinchoCandyWars.Dev.Flags.ThingWarning>개체 플래그는 Effect_SpawnPawnFromFlag 또는 SetFlag(Thing)으로 만드세요.</MinchoCandyWars.Dev.Flags.ThingWarning>
+  <MinchoCandyWars.Dev.Flags.Normal>지도에 있음</MinchoCandyWars.Dev.Flags.Normal>
+  <MinchoCandyWars.Dev.Flags.Despawn>지도 밖</MinchoCandyWars.Dev.Flags.Despawn>
+  <MinchoCandyWars.Dev.Flags.DiedOrDisappeared>사라짐</MinchoCandyWars.Dev.Flags.DiedOrDisappeared>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Dev.Core.ChangeOrnament>개발: 설탕 장식 변경</MinchoCandyWars.Dev.Core.ChangeOrnament>
+  <MinchoCandyWars.Dev.Core.CoreLevel>개발: 코어 레벨 +1</MinchoCandyWars.Dev.Core.CoreLevel>
+  <MinchoCandyWars.Dev.Core.BodyLevel>개발: 신체 레벨 +1</MinchoCandyWars.Dev.Core.BodyLevel>
+  <MinchoCandyWars.Dev.Core.AddChill>개발: 청량치 100 추가</MinchoCandyWars.Dev.Core.AddChill>
+  <MinchoCandyWars.Dev.Core.MaxOut>개발: 코어 최대 강화</MinchoCandyWars.Dev.Core.MaxOut>
+  <MinchoCandyWars.Dev.Core.Reset>개발: 코어 초기화</MinchoCandyWars.Dev.Core.Reset>
+  <MinchoCandyWars.Dev.Core.ToggleActive>개발: 활성 상태 전환</MinchoCandyWars.Dev.Core.ToggleActive>
+  <MinchoCandyWars.Dev.Core.Current>(현재)</MinchoCandyWars.Dev.Core.Current>
+</LanguageData>

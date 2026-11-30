@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_LetterLabelMinchoSlimePasses>放浪するミンチョスライム</MCW_LetterLabelMinchoSlimePasses>
+  <MCW_LetterMinchoSlimePasses>放浪するミンチョスライムの群れが通りかかりました。菓子会社が作ったこの生き物は、適切に飼育するとミントアイスを生産します。死ぬと小さな個体に分裂し、群れは数日後に去ります。</MCW_LetterMinchoSlimePasses>
+  <MCW_ScenPart_StartWithSmartMincho>開始時のミンチョのうち一人が知性コアを持つ</MCW_ScenPart_StartWithSmartMincho>
+  <MinchoCandyWars.Abilities.IceCreamReshapeLetter>{CASTER}が{PAWN}の身体を再成形しました。</MinchoCandyWars.Abilities.IceCreamReshapeLetter>
+  <MinchoCandyWars.Ability.Inteled>知性あるミンチョの改造ガイド</MinchoCandyWars.Ability.Inteled>
+  <MinchoCandyWars.Ability.InteledDesc>コアと身体はそれぞれレベル5まで強化でき、能力値や使用可能な能力に影響します。飾りを変えると能力の構成が変わります。コア1～2には基本キット、3～4には上級キット、身体1～4には身体改造キットを使います。対応する手術を予約すると、移植は必ず成功します。キットはミンチョの作業台で作るか、依頼報酬で入手できます。</MinchoCandyWars.Ability.InteledDesc>
+</LanguageData>

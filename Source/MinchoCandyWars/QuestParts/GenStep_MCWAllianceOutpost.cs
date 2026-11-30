@@ -36,9 +36,7 @@ namespace MinchoCandyWars
                     parms.sitePart.things.Take(thing);
                     if (thing is Pawn pawn)
                     {
-                        IntVec3 cell = CellFinder.RandomClosewalkCellNear(map.Center, map, 15);
-                        objective?.OutpostResidents.Add(pawn);
-                        GenSpawn.Spawn(pawn, cell, map);
+                        SpawnResident(map, objective, pawn);
                     }
                 }
             }
@@ -63,6 +61,13 @@ namespace MinchoCandyWars
             {
                 SpawnAtEdge(map, recycleFaction, leaderKind, AttackerLeaderCount);
             }
+        }
+
+        internal static void SpawnResident(Map map, QuestStory.MissionObjective? objective, Pawn pawn)
+        {
+            var cell = CellFinder.RandomClosewalkCellNear(map.Center, map, 15);
+            GenSpawn.Spawn(pawn, cell, map);
+            objective?.OutpostResidents.Add(pawn);
         }
 
         private static void SpawnAtEdge(Map map, Faction faction, PawnKindDef kind, int count)

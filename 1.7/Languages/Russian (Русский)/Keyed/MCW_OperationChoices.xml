@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.OperationChoice.Rescue>Мы сейчас же отправимся за ней.</MinchoCandyWars.OperationChoice.Rescue>
+  <MinchoCandyWars.OperationChoice.Decline10>Мы не можем взяться за это. (Отношения с Альянсом −10)</MinchoCandyWars.OperationChoice.Decline10>
+  <MinchoCandyWars.OperationChoice.Raid>Пойдём вместе. Мы тоже хотим с ними разобраться.</MinchoCandyWars.OperationChoice.Raid>
+  <MinchoCandyWars.OperationChoice.Defer>Дайте нам немного времени на подготовку.</MinchoCandyWars.OperationChoice.Defer>
+  <MinchoCandyWars.OperationChoice.Explore>Пришлите координаты. Мы всё осмотрим.</MinchoCandyWars.OperationChoice.Explore>
+  <MinchoCandyWars.OperationChoice.Reinforce>Мы немедленно выдвигаемся.</MinchoCandyWars.OperationChoice.Reinforce>
+  <MinchoCandyWars.OperationChoice.Decline30>Мы не можем взяться за это. (Отношения с Альянсом −30)</MinchoCandyWars.OperationChoice.Decline30>
+  <MinchoCandyWars.OperationChoice.Finale>Давайте вместе положим конец операции по утилизации.</MinchoCandyWars.OperationChoice.Finale>
+</LanguageData>

@@ -185,15 +185,6 @@ static class KeepSampleIdentity
         __result = false; return false;
     }
 }
-[HarmonyPatch(typeof(SitePartWorker_MCWAllianceOutpost), nameof(SitePartWorker_MCWAllianceOutpost.Notify_GeneratedByQuestGen))]
-static class AllianceResidents
-{
-    static void Postfix(RimWorld.Planet.SitePart part)
-    {
-        var faction = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
-        foreach (var pawn in part.things.OfType<Pawn>()) pawn.SetFaction(faction);
-    }
-}
 [HarmonyPatch(typeof(GenStep_MCWAllianceOutpost), nameof(GenStep_MCWAllianceOutpost.Generate))]
 static class DefenseOrders
 {

@@ -104,6 +104,13 @@ namespace MinchoCandyWars
                 if (description.Length > 0 && description.TryTranslate(out var translatedDescription))
                     description = translatedDescription.RawText;
 
+                var console = parent as Buildings.Building_MintIceCreamCommsConsole;
+                void OpenEvent()
+                {
+                    if (console != null && (!console.CanUseCommsNow || Find.Selector.SingleSelectedThing != console)) return;
+                    StellarisEventManager.FireEvent(eventDef);
+                }
+
                 Command command;
 
                 if (hasCooldown)
@@ -114,10 +121,7 @@ namespace MinchoCandyWars
                         defaultLabel = label,
                         defaultDesc = description,
                         icon = icon ?? BaseContent.BadTex,
-                        action = () =>
-                        {
-                            StellarisEventManager.FireEvent(eventDef);
-                        },
+                        action = OpenEvent,
                         cooldownPercentGetter = () => GetCooldownReadyPercent(cooldownFlagKey)
                     };
                     command = cmd;
@@ -130,17 +134,18 @@ namespace MinchoCandyWars
                         defaultLabel = label,
                         defaultDesc = description,
                         icon = icon ?? BaseContent.BadTex,
-                        action = () =>
-                        {
-                            StellarisEventManager.FireEvent(eventDef);
-                        }
+                        action = OpenEvent
                     };
                 }
 
                 // ────── 禁用判定 ──────
 
                 // 优先级 1: Flag 冷却中
-                if (hasCooldown && IsOnCooldown(cooldownFlagKey))
+                if (console != null && !console.CanUseCommsNow)
+                {
+                    command.Disable("CannotUseNoPower".Translate());
+                }
+                else if (hasCooldown && IsOnCooldown(cooldownFlagKey))
                 {
                     string reason = GetCooldownDisabledReason(cooldownFlagKey);
                     command.Disable(reason);

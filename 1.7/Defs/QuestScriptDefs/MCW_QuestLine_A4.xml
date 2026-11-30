@@ -8,7 +8,7 @@
 
     选项：
       是   → 触发 questB4（IncidentDef MCW_GiveQuest_QuestB4）
-      否   → 沁心糖好感度 -10，记下"已拒绝"标记
+      否   → 同盟友好度 -10，记下"已拒绝"标记
       待定 → 关闭窗口，之后可以重新联络
     ============================================================================
   -->
@@ -61,8 +61,7 @@ All that to say: we hope you can explore a ruin for us, where beta nano-shaping 
         <desc>Decline the request. Qinxintang opinion of you will drop.</desc>
         <action>
           <effects>
-            <li Class="MinchoCandyWars.StellarisEvent.Effect_AdjustFactionGoodwill">
-              <factionDef>MCW_Alliance_Faction</factionDef>
+            <li Class="MinchoCandyWars.QuestStory.Effect_AdjustAllianceFriendship">
               <goodwillDelta>-10</goodwillDelta>
             </li>
             <li Class="MinchoCandyWars.StellarisEvent.Effect_SetFlag">

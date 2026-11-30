@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>ミンチョ同盟：シルバーが不足しています（必要数：{SILVER}）。</MinchoCandyWars.UI.Message.Alliance.NotEnoughSilver>
+  <MinchoCandyWars.UI.Message.Alliance.Bought>ミンチョ同盟：{ITEM} ×{COUNT}を購入しました。</MinchoCandyWars.UI.Message.Alliance.Bought>
+  <MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>ミンチョ同盟：{RESEARCH}はすでに研究済みです。</MinchoCandyWars.UI.Message.Alliance.AlreadyResearched>
+  <MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>ミンチョ同盟：研究設計図を入手し、{RESEARCH}を解放しました。</MinchoCandyWars.UI.Message.Alliance.NoteUnlocked>
+  <MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>同盟との友好度が50に達すると、研究設計図を購入できます。</MinchoCandyWars.UI.Message.Alliance.TechprintGoodwill>
+</LanguageData>

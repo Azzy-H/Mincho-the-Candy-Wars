@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.label>Ускорение выращивания</MCW_MechaCandyAbility_MechGestatorAcceleration.label>
+  <MCW_MechaCandyAbility_MechGestatorAcceleration.description>Мгновенно завершает текущий цикл в инкубаторе механоидов.</MCW_MechaCandyAbility_MechGestatorAcceleration.description>
+  <MCW_MechaCandyAbility_EMPBolt.label>ЭМИ-снаряд</MCW_MechaCandyAbility_EMPBolt.label>
+  <MCW_MechaCandyAbility_EMPBolt.description>Оглушает вражеских механоидов в указанной области. Чем выше суммарный уровень улучшений, тем дольше оглушение.</MCW_MechaCandyAbility_EMPBolt.description>
+  <MCW_MechaCandyAbility_MechHack.label>Разрыв связи с механоидом</MCW_MechaCandyAbility_MechHack.label>
+  <MCW_MechaCandyAbility_MechHack.description>Разрывает связь вражеского механоида, позволяя вашему механитору взять его под контроль.</MCW_MechaCandyAbility_MechHack.description>
+  <MCW_MechaCandyAbility_MechBoost.label>Слияние с механоидом</MCW_MechaCandyAbility_MechBoost.label>
+  <MCW_MechaCandyAbility_MechBoost.description>Позволяет вселиться в союзного механоида, усилить его и использовать как центр управления. В големе минчо становится доступен прыжок голема.</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_AmberonCandyAbility_GuardianName.label>Зов защитницы</MCW_AmberonCandyAbility_GuardianName.label>
+  <MCW_AmberonCandyAbility_GuardianName.description>Прыгает к союзнику даже под крышей и на четыре часа возводит вокруг места приземления стены из мороженого. Можно прыгнуть, неся союзника.</MCW_AmberonCandyAbility_GuardianName.description>
+</LanguageData>

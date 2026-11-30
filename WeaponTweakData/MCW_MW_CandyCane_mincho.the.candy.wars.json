@@ -1,0 +1,15 @@
+{
+  "TextureModID": "mincho.the.candy.wars",
+  "ItemDefName": "MCW_MW_CandyCane",
+  "ItemType": "ThingDef",
+  "ItemTypeNamespace": "Verse",
+  "OffX": 0.35,
+  "OffY": 0.0,
+  "ScaleX": 0.5,
+  "ScaleY": 1.4033333,
+  "HandsMode": 1,
+  "BladeStart": 0.12,
+  "BladeEnd": 1.03,
+  "MeleeWeaponType": 6,
+  "Rotation": 90
+}

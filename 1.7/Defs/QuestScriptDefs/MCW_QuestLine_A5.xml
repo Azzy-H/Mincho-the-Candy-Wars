@@ -8,7 +8,7 @@
 
     选项：
       是   → 触发 questB5（IncidentDef MCW_GiveQuest_QuestB5）
-      否   → 沁心糖好感度 -30（惩罚比其它任务更重，因为这是紧急求救）
+      否   → 同盟友好度 -30（惩罚比其它任务更重，因为这是紧急求救）
     ============================================================================
   -->
   <MinchoCandyWars.StellarisEvent.StellarisEventDef>
@@ -56,8 +56,7 @@
         <desc>Decline the request. This is an emergency call, so Qinxintang opinion of you will drop sharply.</desc>
         <action>
           <effects>
-            <li Class="MinchoCandyWars.StellarisEvent.Effect_AdjustFactionGoodwill">
-              <factionDef>MCW_Alliance_Faction</factionDef>
+            <li Class="MinchoCandyWars.QuestStory.Effect_AdjustAllianceFriendship">
               <goodwillDelta>-30</goodwillDelta>
             </li>
             <li Class="MinchoCandyWars.StellarisEvent.Effect_SetFlag">

@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.label>끝없는 아이스크림 통: 연구 진척</MCW_EndlessIceCream.comps.3.studyNotes.0.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.text>{PAWN_nameDef}의 연구로 아이스크림이 다시 차오르며 먹은 사람의 입맛을 바꾼다는 사실이 밝혀졌습니다. 곧 민트 아이스크림을 갈망하고 다른 음식은 싫어하게 됩니다. 민초는 영향을 견디는 듯합니다.</MCW_EndlessIceCream.comps.3.studyNotes.0.text>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.label>끝없는 아이스크림 통: 연구 완료</MCW_EndlessIceCream.comps.3.studyNotes.1.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.text>{PAWN_nameDef}의 연구로 파편 하나로 영향을 끊는 방법을 찾았습니다. 아이스크림은 계속 차오르지만 한 번 먹을 때 영양은 이전의 5분의 1입니다.\n\n통을 선택해 영향을 해제하세요.</MCW_EndlessIceCream.comps.3.studyNotes.1.text>
+  <MCW_EndlessIceCream.comps.4.activateLabelString>정신적 영향 해제</MCW_EndlessIceCream.comps.4.activateLabelString>
+  <MCW_EndlessIceCream.comps.4.activateDescString>파편 하나로 통의 영향을 해제합니다. 한 번 먹으면 영양 0.2를 얻습니다.</MCW_EndlessIceCream.comps.4.activateDescString>
+  <MCW_EndlessIceCream.comps.4.guiLabelString>실행할 사람 선택</MCW_EndlessIceCream.comps.4.guiLabelString>
+  <MCW_EndlessIceCream.comps.4.jobString>정신적 영향 해제 중</MCW_EndlessIceCream.comps.4.jobString>
+  <MCW_EndlessIceCream.comps.4.activatingStringPending>{0}의 영향 해제 준비 중</MCW_EndlessIceCream.comps.4.activatingStringPending>
+  <MCW_EndlessIceCream.comps.4.activatingString>{0}의 영향 해제 중: {1}초</MCW_EndlessIceCream.comps.4.activatingString>
+</LanguageData>

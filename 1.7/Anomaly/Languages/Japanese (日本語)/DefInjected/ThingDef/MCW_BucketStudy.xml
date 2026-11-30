@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.label>尽きないアイスのバケツ：研究進展</MCW_EndlessIceCream.comps.3.studyNotes.0.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.0.text>{PAWN_nameDef}は、アイスが補充され、食べた人の味覚が変わることを突き止めました。やがてミントアイスを欲しがり、ほかの食べ物を嫌うようになります。ミンチョはこの影響に耐えられるようです。</MCW_EndlessIceCream.comps.3.studyNotes.0.text>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.label>尽きないアイスのバケツ：研究完了</MCW_EndlessIceCream.comps.3.studyNotes.1.label>
+  <MCW_EndlessIceCream.comps.3.studyNotes.1.text>{PAWN_nameDef}は、破片1個で影響を断つ方法を見つけました。アイスは補充され続けますが、1食分の栄養は以前の5分の1になります。\n\nバケツを選択すると影響を解除できます。</MCW_EndlessIceCream.comps.3.studyNotes.1.text>
+  <MCW_EndlessIceCream.comps.4.activateLabelString>精神への影響を解除</MCW_EndlessIceCream.comps.4.activateLabelString>
+  <MCW_EndlessIceCream.comps.4.activateDescString>破片1個を使ってバケツの影響を解除します。1食分の栄養は0.2です。</MCW_EndlessIceCream.comps.4.activateDescString>
+  <MCW_EndlessIceCream.comps.4.guiLabelString>実行する入植者を選択</MCW_EndlessIceCream.comps.4.guiLabelString>
+  <MCW_EndlessIceCream.comps.4.jobString>精神への影響を解除中</MCW_EndlessIceCream.comps.4.jobString>
+  <MCW_EndlessIceCream.comps.4.activatingStringPending>{0}の影響を解除する準備中</MCW_EndlessIceCream.comps.4.activatingStringPending>
+  <MCW_EndlessIceCream.comps.4.activatingString>{0}の影響を解除中：{1}秒</MCW_EndlessIceCream.comps.4.activatingString>
+</LanguageData>

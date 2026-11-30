@@ -1,0 +1,6 @@
+<LanguageData>
+  <MCW_IceCreamYield_Normal.label>Обычный</MCW_IceCreamYield_Normal.label>
+  <MCW_IceCreamYield_Normal.description>Минчи не нужно менять объём производства мороженого.</MCW_IceCreamYield_Normal.description>
+  <MCW_IceCreamYield_Boosted.label>Повышенный</MCW_IceCreamYield_Boosted.label>
+  <MCW_IceCreamYield_Boosted.description>Больше мороженого поможет товарищам не голодать. Минчи должны увеличить производство.\n\nВыход мороженого при сборе: +100%.\nПри неудачном сборе сохраняется 50% продукции.</MCW_IceCreamYield_Boosted.description>
+</LanguageData>

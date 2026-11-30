@@ -175,13 +175,7 @@ public static class StoryCampaign
         s.ContactReady = false;
         s.Rejected = kind;
         if (kind <= 5 || kind is 10 or 11)
-        {
-            new Effect_AdjustFactionGoodwill
-            {
-                factionDef = MCW_DefOf.MCW_Alliance_Faction,
-                goodwillDelta = kind == 5 ? -30 : -10,
-            }.Execute();
-        }
+            Relations.Adjust(kind == 5 ? -30 : -10);
         s.Result = $"已婉拒{CharacterData.Names[AvailableContact()]}的本次请求";
         s.State.Schedule(Find.TickManager.TicksGame, Rand.RangeInclusive(3, 5) * 60000);
         StoryUtility.Letter(

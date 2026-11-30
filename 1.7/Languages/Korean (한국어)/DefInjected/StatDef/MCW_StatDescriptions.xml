@@ -1,0 +1,30 @@
+<LanguageData>
+  <MCW_ArtisticLearningFactor.label>예술 학습 배율</MCW_ArtisticLearningFactor.label>
+  <MCW_ArtisticLearningFactor.description>예술 기술의 경험치 획득 배율입니다.</MCW_ArtisticLearningFactor.description>
+  <MCW_ConstructionLearningFactor.label>건설 학습 배율</MCW_ConstructionLearningFactor.label>
+  <MCW_ConstructionLearningFactor.description>건설 기술의 경험치 획득 배율입니다.</MCW_ConstructionLearningFactor.description>
+  <MCW_CookingLearningFactor.label>요리 학습 배율</MCW_CookingLearningFactor.label>
+  <MCW_CookingLearningFactor.description>요리 기술의 경험치 획득 배율입니다.</MCW_CookingLearningFactor.description>
+  <MCW_CraftingLearningFactor.label>제작 학습 배율</MCW_CraftingLearningFactor.label>
+  <MCW_CraftingLearningFactor.description>제작 기술의 경험치 획득 배율입니다.</MCW_CraftingLearningFactor.description>
+  <MCW_IntellectualLearningFactor.label>지능 학습 배율</MCW_IntellectualLearningFactor.label>
+  <MCW_IntellectualLearningFactor.description>지능 기술의 경험치 획득 배율입니다.</MCW_IntellectualLearningFactor.description>
+  <MCW_MedicalLearningFactor.label>의료 학습 배율</MCW_MedicalLearningFactor.label>
+  <MCW_MedicalLearningFactor.description>의료 기술의 경험치 획득 배율입니다.</MCW_MedicalLearningFactor.description>
+  <MCW_MeleeLearningFactor.label>근접 학습 배율</MCW_MeleeLearningFactor.label>
+  <MCW_MeleeLearningFactor.description>근접 기술의 경험치 획득 배율입니다.</MCW_MeleeLearningFactor.description>
+  <MCW_MiningLearningFactor.label>채굴 학습 배율</MCW_MiningLearningFactor.label>
+  <MCW_MiningLearningFactor.description>채굴 기술의 경험치 획득 배율입니다.</MCW_MiningLearningFactor.description>
+  <MCW_PlantsLearningFactor.label>재배 학습 배율</MCW_PlantsLearningFactor.label>
+  <MCW_PlantsLearningFactor.description>재배 기술의 경험치 획득 배율입니다.</MCW_PlantsLearningFactor.description>
+  <MCW_ShootingLearningFactor.label>사격 학습 배율</MCW_ShootingLearningFactor.label>
+  <MCW_ShootingLearningFactor.description>사격 기술의 경험치 획득 배율입니다.</MCW_ShootingLearningFactor.description>
+  <MCW_SocialLearningFactor.label>사교 학습 배율</MCW_SocialLearningFactor.label>
+  <MCW_SocialLearningFactor.description>사교 기술의 경험치 획득 배율입니다.</MCW_SocialLearningFactor.description>
+  <MCW_IceCreamOutput.label>아이스크림 수확량</MCW_IceCreamOutput.label>
+  <MCW_IceCreamOutput.description>수확할 때 얻는 아이스크림의 양에 적용되는 배율입니다.</MCW_IceCreamOutput.description>
+  <MCW_MoveSpeedGlobalFactorMech.label>기계체 이동 속도 배율</MCW_MoveSpeedGlobalFactorMech.label>
+  <MCW_MoveSpeedGlobalFactorMech.description>기계술사가 조종하는 기계체의 이동 속도에 적용되는 배율입니다.</MCW_MoveSpeedGlobalFactorMech.description>
+  <MCW_WorkSpeedGlobalFactorMech.label>기계체 작업 속도 배율</MCW_WorkSpeedGlobalFactorMech.label>
+  <MCW_WorkSpeedGlobalFactorMech.description>기계술사가 조종하는 기계체의 작업 속도에 적용되는 배율입니다.</MCW_WorkSpeedGlobalFactorMech.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_AmberonCandyAbility_HardCandy.label>Твёрдая карамель</MCW_AmberonCandyAbility_HardCandy.label>
+  <MCW_AmberonCandyAbility_HardCandy.description>Тело затвердевает, как карамель. Множители получаемого урона и задержки атак ближнего боя снижаются на 90 и 30 процентных пунктов, скорость падает на 2 клетки в секунду, а шанс попадания в ближнем бою растёт на 30 процентных пунктов. Попадания забрызгивают глаза врагов мороженым.</MCW_AmberonCandyAbility_HardCandy.description>
+  <MCW_AmberonCandyAbility_StandBehindMe.label>Встаньте за мной</MCW_AmberonCandyAbility_StandBehindMe.label>
+  <MCW_AmberonCandyAbility_StandBehindMe.description>Возводит янтарный заслон в выбранной точке. До четырёх игровых часов он защищает бойцов вашей фракции в радиусе четырёх клеток.</MCW_AmberonCandyAbility_StandBehindMe.description>
+  <MCW_AmberonCandyAbility_AmberonHeart.label>Сердце Амберон</MCW_AmberonCandyAbility_AmberonHeart.label>
+  <MCW_AmberonCandyAbility_AmberonHeart.description>На 30 секунд даёт неуязвимость и вдвое замедляет врагов в радиусе 3,9 клетки. Поселенцы на этой карте получают +40 к настроению на четыре игровых часа.</MCW_AmberonCandyAbility_AmberonHeart.description>
+</LanguageData>

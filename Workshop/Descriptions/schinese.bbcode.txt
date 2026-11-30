@@ -1,0 +1,92 @@
+[img]https://images.steamusercontent.com/ugc/15661924270802639538/CB8DE7F98BC6484EB7BE681C55E8EB9BA57777E5/[/img]
+[h1]欢迎来到《珉巧糖果大作战》！[/h1]
+[b]原版《Mincho, The Mint Choco Slime ~ HAR ver.》的大型内容扩展，支持 RimWorld 1.7（需原版珉巧及下方前置）。[/b]
+
+这里有五系糖饰养成、六位角色与终局决战的同盟剧情、新开局「智慧珉巧」，还有一堆专门画的武器、衣服、机械小跟班和薄荷巧克力家具。想走剧情，开局开启「珉巧同盟」主线，收留逃出来的珉巧并一路把回收公司干翻；只想种田养小人，开局关掉剧情就能安心换装、造家具、泡可可澡。
+
+[h2]更新与修复[/h2]
+[b]2026-11-29[/b]
+• 修复奥德赛载客穿梭机带回 β 型纳米塑形液却判任务失败的问题。遗迹原样本放在货舱或乘员背包里都能结算。
+• 修复增援珉巧据点时被同盟视为入侵，以及驻军只出现 1 人的问题。
+• 「同伴口味会」等交付委托现在写明接取后 5 天内交付，并单独显示带单位的剩余时间。物资备齐后，从同盟联络菜单确认交付。
+• 修复玲珑糖和千机糖的心灵敏感度加成只显示却未生效的问题。珉巧通讯台现在需要供电，断电会中断同盟联络。
+• 同盟友好度独立计分。护士服和护士帽保留原色，六位角色的联络立绘已调整，琉璃糖的立绘已放大。
+[b]2026-11-25[/b]
+• 修复旧档可能丢失同盟进度、终局倒计时和胜利记录的问题，补齐多语委托文本。
+
+[img]https://images.steamusercontent.com/ugc/15776138690336470325/C3B0FE5B2125C7FD2B09075A8BF6D7CECE754715/[/img]
+[img]https://images.steamusercontent.com/ugc/11973490303525245474/5C8D7BC10B0F9A75F0E5D69F5EDB054FF5E56E86/[/img]
+
+新增[b]「智慧珉巧」[/b]开局。围绕核心升级、躯体升级和清凉值，五类糖饰各有专属被动与主动技能：
+[list]
+[*][b]千机糖（机械／制造）[/b]：提带宽与制造效率，能加速培育、黑敌方机械体甚至融合强化。配 6 种新「次级珉巧子个体」（女仆、防卫、战斗等小小冰淇淋骑士），一人拉起糖果机械队。
+[*][b]甘露糖（医疗／料理）[/b]：治伤、做饭几乎不中毒、提产冰量，能用冰淇淋重塑伤体，高阶还带甘露妖精帮忙。
+[*][b]琥珀糖（前排／护盾）[/b]：皮实带护盾和减伤，关键时刻喊「站在我身后」顶火力，顺带稳住队友心情。
+[*][b]琉璃糖（近战／机动）[/b]：高移速、高闪避、强近战，放琉璃千刃、冰霜剑影，或直接砸下巧克力冰淇淋巨剑减速砍人。
+[*][b]玲珑糖（灵能／控场）[/b]：全冥想类型通吃、高心灵敏感与熵上限，擅长精神压制、纳米变形虫乃至触发珉巧感染。
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/11939580147888722885/DFE95C685CFAEE956D53F21353F784BD856D588B/[/img]
+[img]https://images.steamusercontent.com/ugc/13854477866638558749/24B593FC6BBFF4A9F8B82822D233CDE736DBFB97/[/img]
+
+[b]回收公司[/b]一直在追捕逃跑的珉巧。开启剧情并收留避难珉巧后，沁心糖会联系你并送来薄荷冰淇通讯台。
+
+通过聊天和借宿、救援、探索、物资委托，逐步结识[b]沁心糖、琥珀糖、甘露糖、千机糖、琉璃糖、玲珑糖[/b]六位成员；平时有商队和援军，后期迎来与回收公司的终局一战。打完以后日常委托照常继续，好感与条件凑齐还能把心仪的同盟成员请回自家殖民地常住。
+
+[img]https://images.steamusercontent.com/ugc/12517343465851652509/14A7EFDCFB5BD05B3310AA608CC368E802A9EFEA/[/img]
+[img]https://images.steamusercontent.com/ugc/10437905852046918377/2538CB2647AB1831C655B83E29A43473FE5FB066/[/img]
+
+路上遇到的珉巧也会换着穿戴新增装备：
+[list]
+[*][b]武器与盾牌[/b]：薄荷拐杖糖、自带突进的薄荷巧克力长剑、狂喷棒棒糖的涡轮棒棒糖发射器、薄荷冰淇淋巧克力塔盾、曲奇盾牌。
+[*][b]服装与配饰[/b]：旗袍、护士服帽、珉巧礼服与华装礼服、机械师装甲／全息眼罩／跳跃飞翼、巧克力礼冠与小王冠——顺带做了两款金属珉巧比基尼（懂的都懂，穿得越少防御越高）。
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/16384978294611734474/F8B23E56F0889C5C3A6EFEEAA38973E6C7B3D87D/[/img]
+[img]https://images.steamusercontent.com/ugc/18164268280009322383/E5915BDAE80AF575D4F2A37C297CEAC45F37A988/[/img]
+
+[list]
+[*][b]可可浴缸[/b]：灌满泡泡泡个澡，回娱乐再拿个心情加成。
+[*][b]精神薄荷巧克力转化信标[/b]：打完袭击满地死人衣破烂？放个信标直接变新鲜薄荷冰淇淋。
+[*][b]建材、家具与作物[/b]：更耐造的薄荷巧克力钢与钢墙，全套珉巧床具、沙发、桌柜与冰淇淋柜；新增冰薄荷、巧克力灌木、极寒照长的冷冻水稻与超低温恶魔菇，还能喝杯可可巧克力奶茶。
+[*][b]可选 DLC[/b]：装 [b]Odyssey[/b] 可造「珉巧冰淇淋桶飞行器」，装 [b]Anomaly[/b] 解锁奇怪的「无尽薄荷冰淇淋桶」（不装不影响本体）。
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/9542616402007600924/AE9CCC1DA3E31AEFB236DFFE9E8C1D81004BD363/[/img]
+[img]https://images.steamusercontent.com/ugc/11982544194317656855/AFAE19AF353D4919AC9B5F385802E10807DE9814/[/img]
+
+新叙事者[b]巧茗（CiaoMin）[/b]走卡桑德拉式传统节奏，循序渐进不搞心态，主打在旅途中多塞点珉巧到你家门口。想玩热热闹闹的纯珉巧局，选她准没错。
+
+[img]https://images.steamusercontent.com/ugc/12897183378346758002/14FF3BB1ABA58D72D97F52F80F7187198638DDE8/[/img]
+
+[list]
+[*][b]必需前置[/b]：Harmony、Royalty、Biotech、原版珉巧 HAR 版、Marilyn 女巫 HAR 版及各自依赖（含 HAR）。按游戏提示排在它们之后即可。
+[*][b]可选 DLC[/b]：Anomaly、Odyssey。
+[*][b]语言[/b]：简中、英、日、韩、俄随游戏自动切换。独立涂装 Mod 可在[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841231006]巧茗的珉巧合集[/url]中单独订阅。
+[/list]
+
+[h1]存档与反馈[/h1]
+加入旧档前请先备份，已有本 Mod 内容后不建议中途移除。旧版本更新会保留进行中的同盟委托、终局进度和待发奖励。报 Bug 请附游戏版本、Mod 列表、复现步骤和日志。
+
+[h1]Mod 制作组[/h1]
+吉祥物、主催：巧茗艾斯梅尔可莉姆金（[url=https://space.bilibili.com/629027729]B站[/url] · [url=https://afdian.com/a/ciaomin]爱发电[/url]）
+程序：Azzy、鲨雕（Tourswen）、极光薄荷糖
+美术：深海水母灯、盒子CSH、易青
+
+[b]珉巧同盟阵线（BUG 汇报 QQ 群）：179498239[/b]
+
+原版珉巧与 Marilyn 女巫原作：SutSutMan。感谢所有测试与翻译小伙伴！（页面配图用本 Mod 立绘与贴图排版，装饰底纹为 AI 辅助制作。）
+
+[h1]是否兼容 CE？[/h1]
+兼容！请单独订阅[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3797954892]珉巧和糖果大作战 CE 补丁[/url]。
+
+[url=https://afdian.com/a/ciaomin][img]https://images.steamusercontent.com/ugc/15020289018451229479/0DC311366301B914738EEDBB7ADEFC037970480D/[/img][/url]
+[url=https://afdian.com/a/ciaomin]巧茗的爱发电主页[/url]  ·  [b]Steam 创意工坊[/b]  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668]https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668[/url]
+
+[h2]以后的“冰（饼）”[/h2]
+• 更多薄荷巧克力与甜点造型的建筑
+• 薄荷冰淇淋主题的生态环境
+• 糖果主题的武器和基地防守武器
+• 可加入殖民地的巧茗，以及她 700 年前的模样
+• 更多可爱的薄荷巧克力动物
+• 薄荷巧克力主题的《奥德赛》飞船

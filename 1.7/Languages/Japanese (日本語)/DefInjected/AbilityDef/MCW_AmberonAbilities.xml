@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_AmberonCandyAbility_HardCandy.label>硬化キャンディ</MCW_AmberonCandyAbility_HardCandy.label>
+  <MCW_AmberonCandyAbility_HardCandy.description>身体を飴のように硬化させます。被ダメージ倍率と近接攻撃のクールダウン倍率がそれぞれ90ポイントと30ポイント下がり、移動速度が毎秒2マス下がります。近接命中率は30ポイント上がり、命中すると敵の目にアイスクリームが飛び散ります。</MCW_AmberonCandyAbility_HardCandy.description>
+  <MCW_AmberonCandyAbility_StandBehindMe.label>私の後ろに</MCW_AmberonCandyAbility_StandBehindMe.label>
+  <MCW_AmberonCandyAbility_StandBehindMe.description>指定地点に琥珀色の防壁を作ります。半径4マス以内の同派閥の仲間を、ゲーム内時間で最大4時間守ります。</MCW_AmberonCandyAbility_StandBehindMe.description>
+  <MCW_AmberonCandyAbility_AmberonHeart.label>アンバーの心</MCW_AmberonCandyAbility_AmberonHeart.label>
+  <MCW_AmberonCandyAbility_AmberonHeart.description>30秒間ダメージを受けず、半径3.9マス以内の敵の移動速度を半減させます。このマップの入植者の心情がゲーム内時間で4時間、40上昇します。</MCW_AmberonCandyAbility_AmberonHeart.description>
+</LanguageData>

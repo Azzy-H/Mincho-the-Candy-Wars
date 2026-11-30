@@ -1,0 +1,32 @@
+<LanguageData>
+  <MCW_Make_MechaCandyChangeItem.label>첸지 장식 제작</MCW_Make_MechaCandyChangeItem.label>
+  <MCW_Make_MechaCandyChangeItem.description>지성 민초가 첸지 장식을 해금하는 데 쓰는 사탕 장식을 만듭니다.</MCW_Make_MechaCandyChangeItem.description>
+  <MCW_Make_MechaCandyChangeItem.jobString>첸지 장식 제작 중.</MCW_Make_MechaCandyChangeItem.jobString>
+  <MCW_Implant_MechaCandyChangeItem.label>첸지 장식 이식</MCW_Implant_MechaCandyChangeItem.label>
+  <MCW_Implant_MechaCandyChangeItem.description>지성 민초에게 이식해 첸지 장식을 해금합니다. 성공률 100%.</MCW_Implant_MechaCandyChangeItem.description>
+  <MCW_Implant_MechaCandyChangeItem.jobString>첸지 장식 이식 중.</MCW_Implant_MechaCandyChangeItem.jobString>
+  <MCW_Make_NectarCandyChangeItem.label>만나 장식 제작</MCW_Make_NectarCandyChangeItem.label>
+  <MCW_Make_NectarCandyChangeItem.description>지성 민초가 만나 장식을 해금하는 데 쓰는 사탕 장식을 만듭니다.</MCW_Make_NectarCandyChangeItem.description>
+  <MCW_Make_NectarCandyChangeItem.jobString>만나 장식 제작 중.</MCW_Make_NectarCandyChangeItem.jobString>
+  <MCW_Implant_NectarCandyChangeItem.label>만나 장식 이식</MCW_Implant_NectarCandyChangeItem.label>
+  <MCW_Implant_NectarCandyChangeItem.description>지성 민초에게 이식해 만나 장식을 해금합니다. 성공률 100%.</MCW_Implant_NectarCandyChangeItem.description>
+  <MCW_Implant_NectarCandyChangeItem.jobString>만나 장식 이식 중.</MCW_Implant_NectarCandyChangeItem.jobString>
+  <MCW_Make_AmberonCandyChangeItem.label>앰버론 장식 제작</MCW_Make_AmberonCandyChangeItem.label>
+  <MCW_Make_AmberonCandyChangeItem.description>지성 민초가 앰버론 장식을 해금하는 데 쓰는 사탕 장식을 만듭니다.</MCW_Make_AmberonCandyChangeItem.description>
+  <MCW_Make_AmberonCandyChangeItem.jobString>앰버론 장식 제작 중.</MCW_Make_AmberonCandyChangeItem.jobString>
+  <MCW_Implant_AmberonCandyChangeItem.label>앰버론 장식 이식</MCW_Implant_AmberonCandyChangeItem.label>
+  <MCW_Implant_AmberonCandyChangeItem.description>지성 민초에게 이식해 앰버론 장식을 해금합니다. 성공률 100%.</MCW_Implant_AmberonCandyChangeItem.description>
+  <MCW_Implant_AmberonCandyChangeItem.jobString>앰버론 장식 이식 중.</MCW_Implant_AmberonCandyChangeItem.jobString>
+  <MCW_Make_PrismCandyChangeItem.label>류리 장식 제작</MCW_Make_PrismCandyChangeItem.label>
+  <MCW_Make_PrismCandyChangeItem.description>지성 민초가 류리 장식을 해금하는 데 쓰는 사탕 장식을 만듭니다.</MCW_Make_PrismCandyChangeItem.description>
+  <MCW_Make_PrismCandyChangeItem.jobString>류리 장식 제작 중.</MCW_Make_PrismCandyChangeItem.jobString>
+  <MCW_Implant_PrismCandyChangeItem.label>류리 장식 이식</MCW_Implant_PrismCandyChangeItem.label>
+  <MCW_Implant_PrismCandyChangeItem.description>지성 민초에게 이식해 류리 장식을 해금합니다. 성공률 100%.</MCW_Implant_PrismCandyChangeItem.description>
+  <MCW_Implant_PrismCandyChangeItem.jobString>류리 장식 이식 중.</MCW_Implant_PrismCandyChangeItem.jobString>
+  <MCW_Make_LinglonCandyChangeItem.label>링룽 장식 제작</MCW_Make_LinglonCandyChangeItem.label>
+  <MCW_Make_LinglonCandyChangeItem.description>지성 민초가 링룽 장식을 해금하는 데 쓰는 사탕 장식을 만듭니다.</MCW_Make_LinglonCandyChangeItem.description>
+  <MCW_Make_LinglonCandyChangeItem.jobString>링룽 장식 제작 중.</MCW_Make_LinglonCandyChangeItem.jobString>
+  <MCW_Implant_LinglonCandyChangeItem.label>링룽 장식 이식</MCW_Implant_LinglonCandyChangeItem.label>
+  <MCW_Implant_LinglonCandyChangeItem.description>지성 민초에게 이식해 링룽 장식을 해금합니다. 성공률 100%.</MCW_Implant_LinglonCandyChangeItem.description>
+  <MCW_Implant_LinglonCandyChangeItem.jobString>링룽 장식 이식 중.</MCW_Implant_LinglonCandyChangeItem.jobString>
+</LanguageData>

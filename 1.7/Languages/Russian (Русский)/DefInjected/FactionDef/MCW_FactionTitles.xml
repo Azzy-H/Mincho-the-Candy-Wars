@@ -1,0 +1,11 @@
+<LanguageData>
+  <MCW_Alliance_Faction.fixedName>Альянс минчо</MCW_Alliance_Faction.fixedName>
+  <MCW_Alliance_Faction.leaderTitle>лидер</MCW_Alliance_Faction.leaderTitle>
+  <MCW_Alliance_Faction.messageDefendersAttacking>{0} из фракции «{1}» атакуют ваш объект «{2}».</MCW_Alliance_Faction.messageDefendersAttacking>
+  <MCW_Alliance_Faction.pawnSingular>минчо</MCW_Alliance_Faction.pawnSingular>
+  <MCW_Alliance_Faction.pawnsPlural>минчо</MCW_Alliance_Faction.pawnsPlural>
+  <MCW_RecycleCorp_Faction.fixedName>Корпорация по утилизации</MCW_RecycleCorp_Faction.fixedName>
+  <MCW_RecycleCorp_Faction.leaderTitle>начальник отряда</MCW_RecycleCorp_Faction.leaderTitle>
+  <MCW_RecycleCorp_Faction.pawnSingular>агент по возврату</MCW_RecycleCorp_Faction.pawnSingular>
+  <MCW_RecycleCorp_Faction.pawnsPlural>агенты по возврату</MCW_RecycleCorp_Faction.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_ShieldArmor_Sharp.label>броня щита — острый урон</MCW_ShieldArmor_Sharp.label>
+  <MCW_ShieldArmor_Sharp.description>Защита от острого урона, которую даёт поднятый щит.</MCW_ShieldArmor_Sharp.description>
+  <MCW_ShieldArmor_Blunt.label>броня щита — тупой урон</MCW_ShieldArmor_Blunt.label>
+  <MCW_ShieldArmor_Blunt.description>Защита от тупого урона, которую даёт поднятый щит.</MCW_ShieldArmor_Blunt.description>
+  <MCW_ShieldArmor_Heat.label>броня щита — тепловой урон</MCW_ShieldArmor_Heat.label>
+  <MCW_ShieldArmor_Heat.description>Защита от теплового урона, которую даёт поднятый щит.</MCW_ShieldArmor_Heat.description>
+  <MCW_ShieldCoef_Sharp.label>коэффициент материала щита — острый и тупой урон</MCW_ShieldCoef_Sharp.label>
+  <MCW_ShieldCoef_Sharp.description>Вклад материала щита в защиту от острого и тупого урона.</MCW_ShieldCoef_Sharp.description>
+  <MCW_ShieldCoef_Heat.label>коэффициент материала щита — тепловой урон</MCW_ShieldCoef_Heat.label>
+  <MCW_ShieldCoef_Heat.description>Вклад материала щита в защиту от теплового урона.</MCW_ShieldCoef_Heat.description>
+</LanguageData>

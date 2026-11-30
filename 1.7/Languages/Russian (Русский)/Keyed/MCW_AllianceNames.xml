@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Alliance.Name.0>Циньсинь</MinchoCandyWars.Alliance.Name.0>
+  <MinchoCandyWars.Alliance.Name.1>Амберон</MinchoCandyWars.Alliance.Name.1>
+  <MinchoCandyWars.Alliance.Name.2>Манна</MinchoCandyWars.Alliance.Name.2>
+  <MinchoCandyWars.Alliance.Name.3>Цяньцзи</MinchoCandyWars.Alliance.Name.3>
+  <MinchoCandyWars.Alliance.Name.4>Люли</MinchoCandyWars.Alliance.Name.4>
+  <MinchoCandyWars.Alliance.Name.5>Линлун</MinchoCandyWars.Alliance.Name.5>
+  <MinchoCandyWars.Alliance.Issuer>Задание выдала: {0}</MinchoCandyWars.Alliance.Issuer>
+  <MinchoCandyWars.Alliance.Reward>Награда: репутация у Альянса +{0}, личная симпатия {1} +5. Припасы доставят в транспортной капсуле.</MinchoCandyWars.Alliance.Reward>
+</LanguageData>

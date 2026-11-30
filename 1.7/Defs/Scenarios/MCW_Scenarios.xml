@@ -147,7 +147,6 @@
         </li>
         <li Class="ScenPart_GameStartDialog">
           <def>GameStartDialog</def>
-          <text>Chatting about mint chocolate every day is nice, but there is a lot more missing from life than that...</text>
           <textKey>MCW_GameStartDialog</textKey>
           <closeSound>GameStartSting</closeSound>
         </li>

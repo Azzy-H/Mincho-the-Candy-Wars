@@ -1,0 +1,16 @@
+<LanguageData>
+  <MinchoCandyWars.Gift.Title>동맹 물자</MinchoCandyWars.Gift.Title>
+  <MinchoCandyWars.Gift.Locked>선물을 보내려면 먼저 민초 동맹에 연락해 동맹을 맺으세요.</MinchoCandyWars.Gift.Locked>
+  <MinchoCandyWars.Gift.Max>동맹 우호도가 이미 최대입니다. 선물이 필요하지 않으며 물품도 차감되지 않습니다.</MinchoCandyWars.Gift.Max>
+  <MinchoCandyWars.Gift.Option>{0}: 동맹 우호도 +{1}</MinchoCandyWars.Gift.Option>
+  <MinchoCandyWars.Gift.Unavailable>물품 수량, 품질, 내구도와 동맹의 24시간 선물 한도를 확인하세요. 물품과 우호도는 변하지 않았습니다.</MinchoCandyWars.Gift.Unavailable>
+  <MinchoCandyWars.Gift.Preview>{0}에게 전달:\n{1}\n\n동맹 우호도 증가: {2}. 기부한 물품은 돌려받을 수 없습니다.</MinchoCandyWars.Gift.Preview>
+  <MinchoCandyWars.Gift.Accepted>{0} 님이 물자를 받았습니다</MinchoCandyWars.Gift.Accepted>
+  <MinchoCandyWars.Gift.Goodwill>동맹 우호도: {0}</MinchoCandyWars.Gift.Goodwill>
+  <MinchoCandyWars.Gift.Reply.0>잘 받았어요. 필요한 곳에 보낼게요. 모두를 생각해 줘서 고마워요.</MinchoCandyWars.Gift.Reply.0>
+  <MinchoCandyWars.Gift.Reply.1>물자를 받았습니다. 동료들의 부족한 몫이 조금이라도 채워지면 좋겠습니다. 감사합니다.</MinchoCandyWars.Gift.Reply.1>
+  <MinchoCandyWars.Gift.Reply.2>고마워요. 수량을 적어 뒀어요. 필요한 동료들에게 나눠 줄게요. 여러분 몫도 충분히 남겨 두세요.</MinchoCandyWars.Gift.Reply.2>
+  <MinchoCandyWars.Gift.Reply.3>수량 확인, 입고합니다. 이번 목록은 모두가 알아볼 수 있게 쓰겠습니다. 감사합니다.</MinchoCandyWars.Gift.Reply.3>
+  <MinchoCandyWars.Gift.Reply.4>받았어요. 물자는 꼭 전달할게요. 고마워요.</MinchoCandyWars.Gift.Reply.4>
+  <MinchoCandyWars.Gift.Reply.5>어머, 선물까지 가져왔어요! 신나서 하나 빼먹기 전에 먼저 세어 볼게요. 고마워요. 모두를 위해 잘 보관할게요.</MinchoCandyWars.Gift.Reply.5>
+</LanguageData>

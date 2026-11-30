@@ -1,0 +1,9 @@
+<LanguageData>
+  <MinchoCandyWars.CorpContact.Title>回収企業の隊長</MinchoCandyWars.CorpContact.Title>
+  <MinchoCandyWars.CorpContact.Demand>隊長：こんにちは。行方不明になったアイスクリームロボットを捜しています。そのうち一体がそちらの入植地に入ったようです。引き渡しに応じていただければ、報酬をお支払いします。\n\n拒否される場合は、実力で回収します。当社の製品のために、そちらが損害を被らずに済むことを願います。</MinchoCandyWars.CorpContact.Demand>
+  <MinchoCandyWars.CorpContact.Manifest>相手から引き渡し明細が届いた。名前の欄には製品番号しか書かれていない。</MinchoCandyWars.CorpContact.Manifest>
+  <MinchoCandyWars.CorpContact.Accept>わかった。連れていけ。</MinchoCandyWars.CorpContact.Accept>
+  <MinchoCandyWars.CorpContact.AcceptHint>ミンチョを引き渡す。ミンチョ同盟と永久に敵対する。回収企業から名品の海兵隊アーマー2組と秀品のチャージランス2丁を受け取る。</MinchoCandyWars.CorpContact.AcceptHint>
+  <MinchoCandyWars.CorpContact.Refuse>絶対に渡さない！</MinchoCandyWars.CorpContact.Refuse>
+  <MinchoCandyWars.CorpContact.RefuseHint>ミンチョを守る。回収企業と永久に敵対し、使節団の3人が直ちに攻撃してくる。</MinchoCandyWars.CorpContact.RefuseHint>
+</LanguageData>

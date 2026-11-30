@@ -1,0 +1,14 @@
+<LanguageData>
+  <MinchoCandyWars.Chat.ReturnAlliance>동맹 연락으로 돌아가기</MinchoCandyWars.Chat.ReturnAlliance>
+  <MinchoCandyWars.Chat.EndCall>통화 종료</MinchoCandyWars.Chat.EndCall>
+  <MinchoCandyWars.Chat.Hub>동맹과 대화하기</MinchoCandyWars.Chat.Hub>
+  <MinchoCandyWars.Chat.Available>대화 가능. 오늘 남은 주제: {0}</MinchoCandyWars.Chat.Available>
+  <MinchoCandyWars.Chat.Back>대화 목록으로 돌아가기</MinchoCandyWars.Chat.Back>
+  <MinchoCandyWars.Chat.Switch>다른 사람과 대화하기</MinchoCandyWars.Chat.Switch>
+  <MinchoCandyWars.Chat.Another>다른 주제 이야기하기</MinchoCandyWars.Chat.Another>
+  <MinchoCandyWars.Chat.Continue>대화 계속하기</MinchoCandyWars.Chat.Continue>
+  <MinchoCandyWars.Chat.Unavailable>지금은 연락할 수 없습니다</MinchoCandyWars.Chat.Unavailable>
+  <MinchoCandyWars.Chat.Away>오늘은 외출 중이라 통신 콘솔에 없습니다</MinchoCandyWars.Chat.Away>
+  <MinchoCandyWars.Chat.DailyLimit>오늘은 이미 이야기를 나눴습니다. 내일 다시 연락하세요.</MinchoCandyWars.Chat.DailyLimit>
+  <MinchoCandyWars.Chat.Later>다음에 또 이야기해요.</MinchoCandyWars.Chat.Later>
+</LanguageData>

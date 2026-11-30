@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_ShieldArmor_Sharp.label>盾の防御力：鋭利</MCW_ShieldArmor_Sharp.label>
+  <MCW_ShieldArmor_Sharp.description>構えた盾による鋭利ダメージへの防御力。</MCW_ShieldArmor_Sharp.description>
+  <MCW_ShieldArmor_Blunt.label>盾の防御力：鈍器</MCW_ShieldArmor_Blunt.label>
+  <MCW_ShieldArmor_Blunt.description>構えた盾による鈍器ダメージへの防御力。</MCW_ShieldArmor_Blunt.description>
+  <MCW_ShieldArmor_Heat.label>盾の防御力：熱</MCW_ShieldArmor_Heat.label>
+  <MCW_ShieldArmor_Heat.description>構えた盾による熱ダメージへの防御力。</MCW_ShieldArmor_Heat.description>
+  <MCW_ShieldCoef_Sharp.label>盾の素材係数：鋭利・鈍器</MCW_ShieldCoef_Sharp.label>
+  <MCW_ShieldCoef_Sharp.description>鋭利・鈍器ダメージへの防御力に盾の素材が寄与する度合い。</MCW_ShieldCoef_Sharp.description>
+  <MCW_ShieldCoef_Heat.label>盾の素材係数：熱</MCW_ShieldCoef_Heat.label>
+  <MCW_ShieldCoef_Heat.description>熱ダメージへの防御力に盾の素材が寄与する度合い。</MCW_ShieldCoef_Heat.description>
+</LanguageData>

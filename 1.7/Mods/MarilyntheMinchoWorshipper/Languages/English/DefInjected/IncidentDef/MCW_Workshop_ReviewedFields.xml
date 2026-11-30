@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <WandererJoin_MinchoWitch.label>wandering Mincho witch</WandererJoin_MinchoWitch.label>
+  <WandererJoin_MinchoWitch.letterLabel>A wandering Mincho witch joins: {PAWN_nameDef}</WandererJoin_MinchoWitch.letterLabel>
+  <WandererJoin_MinchoWitch.letterText>An ominous chill accompanied the Mincho witch to the colony. She may have come because of the Mincho, but no one knows what she intends.</WandererJoin_MinchoWitch.letterText>
+</LanguageData>

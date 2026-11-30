@@ -1,0 +1,6 @@
+<LanguageData>
+  <MinchoCandyWars.HospitalityChoice.Accept>让她们过来，我们准备床铺。</MinchoCandyWars.HospitalityChoice.Accept>
+  <MinchoCandyWars.HospitalityChoice.Decline>这次恐怕照顾不过来。（同盟友好度-10）</MinchoCandyWars.HospitalityChoice.Decline>
+  <MinchoCandyWars.HospitalityChoice.Defer>先别发坐标，我们收拾一下房间。</MinchoCandyWars.HospitalityChoice.Defer>
+  <MinchoCandyWars.HospitalityChoice.DeferDesc>暂缓，只关闭窗口；可以再次联络。</MinchoCandyWars.HospitalityChoice.DeferDesc>
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_IceCreamCabinetFueled.comps.1.fuelGizmoLabel>Mint ice cream</MCW_IceCreamCabinetFueled.comps.1.fuelGizmoLabel>
+  <MCW_IceCreamCabinetFueled.comps.1.fuelLabel>Mint ice cream</MCW_IceCreamCabinetFueled.comps.1.fuelLabel>
+  <MCW_IceCreamCabinetFueled.comps.1.outOfFuelMessage>Refill with mint ice cream</MCW_IceCreamCabinetFueled.comps.1.outOfFuelMessage>
+  <MCW_Mech_Battle.tools.0.label>head</MCW_Mech_Battle.tools.0.label>
+  <MCW_Mech_Defender.tools.0.label>head</MCW_Mech_Defender.tools.0.label>
+  <MCW_Mech_Gunner.tools.0.label>head</MCW_Mech_Gunner.tools.0.label>
+  <MCW_Mech_II_Maid.tools.0.label>head</MCW_Mech_II_Maid.tools.0.label>
+  <MCW_Mech_I_Maid.tools.0.label>head</MCW_Mech_I_Maid.tools.0.label>
+  <MCW_RW_VrocanGatling_Formech.label>mech lollipop launcher</MCW_RW_VrocanGatling_Formech.label>
+  <MCW_RW_VrocanGatling_Formech.tools.0.label>barrels</MCW_RW_VrocanGatling_Formech.tools.0.label>
+  <Techprint_MCW_Research_AmberonCandy.description>The same protective structure is drawn again and again. Beside it is a careful list of the names worth protecting.</Techprint_MCW_Research_AmberonCandy.description>
+  <Techprint_MCW_Research_BoosterBody.description>Qinxin’s notes alternate between material diagrams and sketches of movement. Faint chocolate fingerprints mark the margins.</Techprint_MCW_Research_BoosterBody.description>
+  <Techprint_MCW_Research_BoosterCoreAdvanced.description>Revision after revision of the advanced core hints at a mind with more room to think.</Techprint_MCW_Research_BoosterCoreAdvanced.description>
+  <Techprint_MCW_Research_BoosterCoreBasic.description>Qinxin’s diagrams lay out the tiny components in sequence, like paths through a complicated thought.</Techprint_MCW_Research_BoosterCoreBasic.description>
+  <Techprint_MCW_Research_BoosterIntel.description>Qinxin’s annotations crowd around one simple wish: that every hazy thought might find a voice of its own.</Techprint_MCW_Research_BoosterIntel.description>
+  <Techprint_MCW_Research_LinglonCandy.description>Interlocking patterns fill these notes, hinting at a psychic echo that ordinary words can barely describe.</Techprint_MCW_Research_LinglonCandy.description>
+  <Techprint_MCW_Research_MechaCandy.description>Qianji’s notes are packed with intricate mechanical drawings. A small complaint about human design occasionally turns up in the margins.</Techprint_MCW_Research_MechaCandy.description>
+  <Techprint_MCW_Research_NectarCandy.description>Manna’s tidy handwriting fills these notes. Little flowers grow beside the diagrams of complex psychic structures.</Techprint_MCW_Research_NectarCandy.description>
+  <Techprint_MCW_Research_PrismCandy.description>Fine lines trace the ornament’s clear, sharp structure. Every stroke ends as neatly as a practiced sword cut.</Techprint_MCW_Research_PrismCandy.description>
+</LanguageData>

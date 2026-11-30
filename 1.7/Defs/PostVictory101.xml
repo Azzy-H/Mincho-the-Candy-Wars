@@ -17,7 +17,7 @@
     </triggers>
     <options>
       <li>
-        <label>We will prepare it.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareSupplies</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -28,7 +28,7 @@
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time.</label>
+        <label>MinchoCandyWars.CommissionChoice.Decline</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -39,7 +39,7 @@
         </action>
       </li>
       <li>
-        <label>Wait until we have checked.</label>
+        <label>MinchoCandyWars.CommissionChoice.CheckFirst</label>
         <action>
           <effects />
         </action>
@@ -85,7 +85,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
     </triggers>
     <options>
       <li>
-        <label>We will prepare it.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareSupplies</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -96,7 +96,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time.</label>
+        <label>MinchoCandyWars.CommissionChoice.Decline</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -107,7 +107,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>Wait until we have checked.</label>
+        <label>MinchoCandyWars.CommissionChoice.CheckFirst</label>
         <action>
           <effects />
         </action>
@@ -153,7 +153,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
     </triggers>
     <options>
       <li>
-        <label>Send the coordinates; we are moving out.</label>
+        <label>MinchoCandyWars.CommissionChoice.SendCoordinates</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -164,7 +164,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time.</label>
+        <label>MinchoCandyWars.CommissionChoice.Decline</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -175,7 +175,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>Wait until we have checked.</label>
+        <label>MinchoCandyWars.CommissionChoice.CheckFirst</label>
         <action>
           <effects />
         </action>
@@ -296,7 +296,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
     </triggers>
     <options>
       <li>
-        <label>We will prepare it.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareSupplies</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -307,7 +307,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time. (Alliance goodwill -10)</label>
+        <label>MinchoCandyWars.CommissionChoice.DeclineGoodwill10</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -318,7 +318,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>Wait until we have checked.</label>
+        <label>MinchoCandyWars.CommissionChoice.CheckFirst</label>
         <action>
           <effects />
         </action>
@@ -363,7 +363,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
     </triggers>
     <options>
       <li>
-        <label>We will prepare it.</label>
+        <label>MinchoCandyWars.CommissionChoice.PrepareSupplies</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -374,7 +374,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>We cannot arrange it this time. (Alliance goodwill -10)</label>
+        <label>MinchoCandyWars.CommissionChoice.DeclineGoodwill10</label>
         <action>
           <effects>
             <li Class="MinchoCandyWars.QuestStory.OfferEffect">
@@ -385,7 +385,7 @@ Deliver within 5 days of accepting. Complete it through the Alliance contact del
         </action>
       </li>
       <li>
-        <label>Wait until we have checked.</label>
+        <label>MinchoCandyWars.CommissionChoice.CheckFirst</label>
         <action>
           <effects />
         </action>

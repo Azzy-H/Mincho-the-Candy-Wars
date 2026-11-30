@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Dev.Core.ChangeOrnament>Отладка: сменить украшение</MinchoCandyWars.Dev.Core.ChangeOrnament>
+  <MinchoCandyWars.Dev.Core.CoreLevel>Отладка: уровень ядра +1</MinchoCandyWars.Dev.Core.CoreLevel>
+  <MinchoCandyWars.Dev.Core.BodyLevel>Отладка: уровень тела +1</MinchoCandyWars.Dev.Core.BodyLevel>
+  <MinchoCandyWars.Dev.Core.AddChill>Отладка: добавить 100 ед. прохлады</MinchoCandyWars.Dev.Core.AddChill>
+  <MinchoCandyWars.Dev.Core.MaxOut>Отладка: усилить ядро до предела</MinchoCandyWars.Dev.Core.MaxOut>
+  <MinchoCandyWars.Dev.Core.Reset>Отладка: сбросить ядро</MinchoCandyWars.Dev.Core.Reset>
+  <MinchoCandyWars.Dev.Core.ToggleActive>Отладка: переключить активность</MinchoCandyWars.Dev.Core.ToggleActive>
+  <MinchoCandyWars.Dev.Core.Current>(текущее)</MinchoCandyWars.Dev.Core.Current>
+</LanguageData>

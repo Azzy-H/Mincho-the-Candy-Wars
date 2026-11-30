@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceStatus.Report>Alliance story progress\n\n{0}\nSheltered Mincho: {1}\nCorporation negotiations: {2}\nArrival: {3}\nHospitality quest ID: {4}\nLiving guests: {5}\nScheduled departure: {6}\nNext contact: {7}\nFinale progress: {8}\nCurrent request: {9}\nFinale: {10}\nFinale wait: {11}</MinchoCandyWars.AllianceStatus.Report>
+  <MinchoCandyWars.AllianceStatus.None>None</MinchoCandyWars.AllianceStatus.None>
+  <MinchoCandyWars.AllianceStatus.Unknown>Unknown</MinchoCandyWars.AllianceStatus.Unknown>
+  <MinchoCandyWars.AllianceStatus.Dead>Confirmed dead</MinchoCandyWars.AllianceStatus.Dead>
+  <MinchoCandyWars.AllianceStatus.Guest>Staying as a guest</MinchoCandyWars.AllianceStatus.Guest>
+  <MinchoCandyWars.AllianceStatus.OnMap>On the map</MinchoCandyWars.AllianceStatus.OnMap>
+  <MinchoCandyWars.AllianceStatus.OffMap>Away from the map</MinchoCandyWars.AllianceStatus.OffMap>
+  <MinchoCandyWars.AllianceStatus.Complete>Complete</MinchoCandyWars.AllianceStatus.Complete>
+  <MinchoCandyWars.AllianceStatus.Pending>Pending</MinchoCandyWars.AllianceStatus.Pending>
+</LanguageData>

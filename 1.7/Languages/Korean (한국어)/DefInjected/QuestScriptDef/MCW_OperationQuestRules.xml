@@ -1,0 +1,12 @@
+<LanguageData>
+  <MCW_QuestB2_SmartMinchoRescue.questNameRules.rulesStrings.0>questName-&gt;지성 민초 구출</MCW_QuestB2_SmartMinchoRescue.questNameRules.rulesStrings.0>
+  <MCW_QuestB2_SmartMinchoRescue.questDescriptionRules.rulesStrings.0>questDescription-&gt;회수 회사가 근처에 지성 민초를 가두고 있습니다. 무사히 구출하면 정착지에 합류합니다.</MCW_QuestB2_SmartMinchoRescue.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB3_RecycleOutpost.questNameRules.rulesStrings.0>questName-&gt;회수 전초기지 습격</MCW_QuestB3_RecycleOutpost.questNameRules.rulesStrings.0>
+  <MCW_QuestB3_RecycleOutpost.questDescriptionRules.rulesStrings.0>questDescription-&gt;표시된 전초기지로 가서 수비대를 물리치세요. 동맹 병력이 습격을 지원합니다.</MCW_QuestB3_RecycleOutpost.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB4_BetaFluidRuin.questNameRules.rulesStrings.0>questName-&gt;베타 나노 성형액 회수</MCW_QuestB4_BetaFluidRuin.questNameRules.rulesStrings.0>
+  <MCW_QuestB4_BetaFluidRuin.questDescriptionRules.rulesStrings.0>questDescription-&gt;동맹이 표시한 유적을 수색해 베타 나노 성형액 표본을 가져오세요.\n\n표본을 유적 밖으로 가져가거나 정착지로 돌려보내면 임무가 완료됩니다.</MCW_QuestB4_BetaFluidRuin.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestB5_AllianceOutpostDefense.questNameRules.rulesStrings.0>questName-&gt;동맹 전초기지 지원</MCW_QuestB5_AllianceOutpostDefense.questNameRules.rulesStrings.0>
+  <MCW_QuestB5_AllianceOutpostDefense.questDescriptionRules.rulesStrings.0>questDescription-&gt;인근 동맹 전초기지가 공격받고 있습니다. 이틀 안에 도착해 방어를 도우세요.</MCW_QuestB5_AllianceOutpostDefense.questDescriptionRules.rulesStrings.0>
+  <MCW_QuestFF1_RecycleHQ.questNameRules.rulesStrings.0>questName-&gt;회수 회사 본부 공격</MCW_QuestFF1_RecycleHQ.questNameRules.rulesStrings.0>
+  <MCW_QuestFF1_RecycleHQ.questDescriptionRules.rulesStrings.0>questDescription-&gt;민초들이 시간을 벌어 줄 겁니다. 회사의 통신 컴퓨터를 파괴한 뒤 철수하세요.</MCW_QuestFF1_RecycleHQ.questDescriptionRules.rulesStrings.0>
+</LanguageData>

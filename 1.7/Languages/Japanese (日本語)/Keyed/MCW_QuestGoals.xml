@@ -1,0 +1,22 @@
+<LanguageData>
+  <MinchoCandyWars.Quest.Goal.1>仮住まいを必要とするミンチョを受け入れる</MinchoCandyWars.Quest.Goal.1>
+  <MinchoCandyWars.Quest.Goal.2>捕らわれた知性ミンチョを救出する</MinchoCandyWars.Quest.Goal.2>
+  <MinchoCandyWars.Quest.Goal.3>回収会社の前哨基地への襲撃を支援する</MinchoCandyWars.Quest.Goal.3>
+  <MinchoCandyWars.Quest.Goal.4>遺跡を探索してβ型ナノ成形液を回収する</MinchoCandyWars.Quest.Goal.4>
+  <MinchoCandyWars.Quest.Goal.5>2日以内に同盟の前哨基地を援護する</MinchoCandyWars.Quest.Goal.5>
+  <MinchoCandyWars.Quest.Goal.6>回収会社本部の通信コンピューターを破壊する</MinchoCandyWars.Quest.Goal.6>
+  <MinchoCandyWars.Quest.Goal.7>チョコレートバーを200本届ける</MinchoCandyWars.Quest.Goal.7>
+  <MinchoCandyWars.Quest.Goal.8>上質なクッキーを100個届ける</MinchoCandyWars.Quest.Goal.8>
+  <MinchoCandyWars.Quest.Goal.9>残存拠点の戦闘要員を排除する</MinchoCandyWars.Quest.Goal.9>
+  <MinchoCandyWars.Quest.Goal.10>試食会用に上質なクッキーを100個届ける</MinchoCandyWars.Quest.Goal.10>
+  <MinchoCandyWars.Quest.Goal.11>組み立て用のコンポーネントを24個届ける</MinchoCandyWars.Quest.Goal.11>
+  <MinchoCandyWars.Quest.Goal.12>不時着の生存者を守り、救助シャトルに乗せる</MinchoCandyWars.Quest.Goal.12>
+  <MinchoCandyWars.Quest.Goal.13>出所不明のミントアイスクリームのバケツを預かる</MinchoCandyWars.Quest.Goal.13>
+  <MinchoCandyWars.Quest.FirstStay>初回の滞在は15日間です。</MinchoCandyWars.Quest.FirstStay>
+  <MinchoCandyWars.Quest.LaterStay>今回の滞在期間は受諾後に表示されます。</MinchoCandyWars.Quest.LaterStay>
+  <MinchoCandyWars.Quest.Repeat>{0}：前回と同じようなお願いがまたあります。</MinchoCandyWars.Quest.Repeat>
+  <MinchoCandyWars.Quest.Routine>今回は入植や支援に関する通常の依頼です。</MinchoCandyWars.Quest.Routine>
+  <MinchoCandyWars.Quest.Objective>目標：{0}</MinchoCandyWars.Quest.Objective>
+  <MinchoCandyWars.Quest.Delivery>受諾から5日以内に同盟の連絡メニューで納品を確定してください。物資が足りない場合は消費されません。</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Details>場所、関係者、報酬はクエストタブで確認できます。</MinchoCandyWars.Quest.Details>
+</LanguageData>

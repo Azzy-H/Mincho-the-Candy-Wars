@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceStatus.Report>同盟の進行状況\n\n{0}\n保護中のミンチョ：{1}\n会社との交渉：{2}\n到着：{3}\n受け入れクエストID：{4}\n生存中の客人：{5}\n出発予定：{6}\n次の連絡：{7}\n最終作戦の進捗：{8}\n現在の依頼：{9}\n最終作戦：{10}\n最終作戦までの待ち時間：{11}</MinchoCandyWars.AllianceStatus.Report>
+  <MinchoCandyWars.AllianceStatus.None>なし</MinchoCandyWars.AllianceStatus.None>
+  <MinchoCandyWars.AllianceStatus.Unknown>不明</MinchoCandyWars.AllianceStatus.Unknown>
+  <MinchoCandyWars.AllianceStatus.Dead>死亡を確認</MinchoCandyWars.AllianceStatus.Dead>
+  <MinchoCandyWars.AllianceStatus.Guest>滞在中</MinchoCandyWars.AllianceStatus.Guest>
+  <MinchoCandyWars.AllianceStatus.OnMap>マップ上にいる</MinchoCandyWars.AllianceStatus.OnMap>
+  <MinchoCandyWars.AllianceStatus.OffMap>マップ外にいる</MinchoCandyWars.AllianceStatus.OffMap>
+  <MinchoCandyWars.AllianceStatus.Complete>完了</MinchoCandyWars.AllianceStatus.Complete>
+  <MinchoCandyWars.AllianceStatus.Pending>未完了</MinchoCandyWars.AllianceStatus.Pending>
+</LanguageData>

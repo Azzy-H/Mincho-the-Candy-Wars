@@ -1,0 +1,13 @@
+<LanguageData>
+  <MCW_MannaConnection.label>Связь манны</MCW_MannaConnection.label>
+  <MCW_MannaConnection.description>Глубокая связь соединяет души двух минчо.</MCW_MannaConnection.description>
+  <MCW_MannaFairy.label>Фея Манны</MCW_MannaFairy.label>
+  <MCW_MannaFairy.description>Маленькая фея минчо защищает и лечит своего подопечного.</MCW_MannaFairy.description>
+  <MCW_MannaFairyBuff.label>Защита феи Манны</MCW_MannaFairyBuff.label>
+  <MCW_MannaFairyBuff.description>Фея помогает восстанавливать раны и уклоняться от атак.</MCW_MannaFairyBuff.description>
+  <MCW_MannaHeart.label>Сердце Манны</MCW_MannaHeart.label>
+  <MCW_MannaHeart.description>Мягкое присутствие Манны приносит покой всей колонии.</MCW_MannaHeart.description>
+  <MCW_MechBoost.label>Усиление механоида</MCW_MechBoost.label>
+  <MCW_MechBoost.description>Цяньцзи управляет механоидом изнутри и усиливает его.</MCW_MechBoost.description>
+  <MCW_MannaConnection.stages.1.label>активна</MCW_MannaConnection.stages.1.label>
+</LanguageData>

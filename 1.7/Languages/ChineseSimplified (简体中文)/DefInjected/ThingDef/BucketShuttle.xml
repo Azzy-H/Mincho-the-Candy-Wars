@@ -9,12 +9,6 @@
   <MCW_BucketShuttle_Leaving.description>引擎托起装满甜香的桶身。地面的景物逐渐远去，又一段旅程开始了。</MCW_BucketShuttle_Leaving.description>
   <!-- EN: Ice cream bucket (taking off) -->
   <MCW_BucketShuttle_Leaving.label>冰淇淋桶（起飞中）</MCW_BucketShuttle_Leaving.label>
-  <!-- EN: {0} is ready to take off again. -->
-  <MCW_BucketShuttle.comps.1.cooldownEndedMessage>{0}已准备好再次起飞。</MCW_BucketShuttle.comps.1.cooldownEndedMessage>
-  <!-- EN: Ice cream -->
-  <MCW_BucketShuttle.comps.3.fuelGizmoLabel>冰淇淋</MCW_BucketShuttle.comps.3.fuelGizmoLabel>
-  <!-- EN: Ice cream reserve -->
-  <MCW_BucketShuttle.comps.3.fuelLabel>冰淇淋储备</MCW_BucketShuttle.comps.3.fuelLabel>
   <!-- EN: {0}已准备好再次起飞。 -->
   <MCW_BucketShuttle.comps.CompLaunchable.cooldownEndedMessage>{0}已准备好再次起飞。</MCW_BucketShuttle.comps.CompLaunchable.cooldownEndedMessage>
   <!-- EN: 冰淇淋 -->

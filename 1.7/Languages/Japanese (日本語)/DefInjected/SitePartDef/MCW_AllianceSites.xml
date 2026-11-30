@@ -1,0 +1,10 @@
+<LanguageData>
+  <MCWQ101_RecycleOutpost.label>回収部隊の前哨基地</MCWQ101_RecycleOutpost.label>
+  <MCWQ101_RemnantCamp.label>回収部隊残党の野営地</MCWQ101_RemnantCamp.label>
+  <MCW_SmartMinchoRescue.label>知性ミンチョの拘禁場所</MCW_SmartMinchoRescue.label>
+  <MCW_SmartMinchoRescue.description>回収会社が知性ミンチョをここに拘束しています。いつ回収されてもおかしくありません。救出すれば仲間になります。</MCW_SmartMinchoRescue.description>
+  <MCW_AllianceOutpost.label>ミンチョ同盟の拠点</MCW_AllianceOutpost.label>
+  <MCW_AllianceOutpost.description>回収部隊の襲撃を受けているミンチョ同盟の拠点。</MCW_AllianceOutpost.description>
+  <MCW_RecycleHQ.label>回収部隊本部</MCW_RecycleHQ.label>
+  <MCW_RecycleHQ.description>この惑星にある回収部隊の本部。防備が固く、降下ポッドで増援が次々と到着します。</MCW_RecycleHQ.description>
+</LanguageData>

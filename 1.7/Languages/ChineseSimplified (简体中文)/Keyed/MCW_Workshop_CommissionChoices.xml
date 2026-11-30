@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MinchoCandyWars.CommissionChoice.PrepareSupplies>我们来准备。</MinchoCandyWars.CommissionChoice.PrepareSupplies>
+  <MinchoCandyWars.CommissionChoice.Decline>这次无法安排。</MinchoCandyWars.CommissionChoice.Decline>
+  <MinchoCandyWars.CommissionChoice.CheckFirst>先等我们检查一下。</MinchoCandyWars.CommissionChoice.CheckFirst>
+  <MinchoCandyWars.CommissionChoice.SendCoordinates>把坐标发来，我们出发。</MinchoCandyWars.CommissionChoice.SendCoordinates>
+  <MinchoCandyWars.CommissionChoice.DeclineGoodwill10>这次无法安排。（同盟友好度-10）</MinchoCandyWars.CommissionChoice.DeclineGoodwill10>
+  <MinchoCandyWars.CommissionChoice.PickUpCrew>我们来接应。</MinchoCandyWars.CommissionChoice.PickUpCrew>
+  <MinchoCandyWars.CommissionChoice.PrepareFirst>先等我们准备一下。</MinchoCandyWars.CommissionChoice.PrepareFirst>
+  <MinchoCandyWars.CommissionChoice.AcceptCargo>我们愿意接收，知道它有风险。</MinchoCandyWars.CommissionChoice.AcceptCargo>
+</LanguageData>

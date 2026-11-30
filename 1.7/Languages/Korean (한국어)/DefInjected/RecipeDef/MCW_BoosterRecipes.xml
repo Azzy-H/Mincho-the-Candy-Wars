@@ -1,0 +1,26 @@
+<LanguageData>
+  <MCW_Make_MinchoIntelBooster.label>민초 지능 개조 팩 제작</MCW_Make_MinchoIntelBooster.label>
+  <MCW_Make_MinchoIntelBooster.description>민초 지능 개조 팩을 제작합니다.</MCW_Make_MinchoIntelBooster.description>
+  <MCW_Make_MinchoIntelBooster.jobString>민초 지능 개조 팩 제작 중.</MCW_Make_MinchoIntelBooster.jobString>
+  <MCW_Implant_MinchoIntelBooster.label>민초 지능 개조 팩 이식</MCW_Implant_MinchoIntelBooster.label>
+  <MCW_Implant_MinchoIntelBooster.description>일반 민초를 지성 민초로 바꿉니다. 성공률 100%.</MCW_Implant_MinchoIntelBooster.description>
+  <MCW_Implant_MinchoIntelBooster.jobString>민초 지능 개조 팩 이식 중.</MCW_Implant_MinchoIntelBooster.jobString>
+  <MCW_Make_MinchoCoreBoosterBasic.label>민초 기본 코어 개조 팩 제작</MCW_Make_MinchoCoreBoosterBasic.label>
+  <MCW_Make_MinchoCoreBoosterBasic.description>민초 기본 코어 개조 팩을 제작합니다.</MCW_Make_MinchoCoreBoosterBasic.description>
+  <MCW_Make_MinchoCoreBoosterBasic.jobString>민초 기본 코어 개조 팩 제작 중.</MCW_Make_MinchoCoreBoosterBasic.jobString>
+  <MCW_Implant_MinchoCoreBoosterBasic.label>민초 기본 코어 개조 팩 이식</MCW_Implant_MinchoCoreBoosterBasic.label>
+  <MCW_Implant_MinchoCoreBoosterBasic.description>코어가 1~2단계인 지성 민초의 코어 단계를 높입니다. 성공률 100%.</MCW_Implant_MinchoCoreBoosterBasic.description>
+  <MCW_Implant_MinchoCoreBoosterBasic.jobString>민초 기본 코어 개조 팩 이식 중.</MCW_Implant_MinchoCoreBoosterBasic.jobString>
+  <MCW_Make_MinchoCoreBoosterAdvanced.label>민초 고급 코어 개조 팩 제작</MCW_Make_MinchoCoreBoosterAdvanced.label>
+  <MCW_Make_MinchoCoreBoosterAdvanced.description>민초 고급 코어 개조 팩을 제작합니다.</MCW_Make_MinchoCoreBoosterAdvanced.description>
+  <MCW_Make_MinchoCoreBoosterAdvanced.jobString>민초 고급 코어 개조 팩 제작 중.</MCW_Make_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.label>민초 고급 코어 개조 팩 이식</MCW_Implant_MinchoCoreBoosterAdvanced.label>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.description>코어가 3~4단계인 지성 민초의 코어 단계를 높입니다. 성공률 100%.</MCW_Implant_MinchoCoreBoosterAdvanced.description>
+  <MCW_Implant_MinchoCoreBoosterAdvanced.jobString>민초 고급 코어 개조 팩 이식 중.</MCW_Implant_MinchoCoreBoosterAdvanced.jobString>
+  <MCW_Make_MinchoBodyBooster.label>민초 신체 개조 팩 제작</MCW_Make_MinchoBodyBooster.label>
+  <MCW_Make_MinchoBodyBooster.description>민초 신체 개조 팩을 제작합니다.</MCW_Make_MinchoBodyBooster.description>
+  <MCW_Make_MinchoBodyBooster.jobString>민초 신체 개조 팩 제작 중.</MCW_Make_MinchoBodyBooster.jobString>
+  <MCW_Implant_MinchoBodyBooster.label>민초 신체 개조 팩 이식</MCW_Implant_MinchoBodyBooster.label>
+  <MCW_Implant_MinchoBodyBooster.description>신체가 1~4단계인 지성 민초의 신체 단계를 높입니다. 성공률 100%.</MCW_Implant_MinchoBodyBooster.description>
+  <MCW_Implant_MinchoBodyBooster.jobString>민초 신체 개조 팩 이식 중.</MCW_Implant_MinchoBodyBooster.jobString>
+</LanguageData>

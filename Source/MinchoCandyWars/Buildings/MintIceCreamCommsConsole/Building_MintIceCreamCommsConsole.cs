@@ -18,21 +18,8 @@ namespace MinchoCandyWars.Buildings
     {
         private CompPowerTrader ?powerComp;
 
-        public bool CanUseCommsNow
-        {
-            get
-            {
-                if (base.Spawned && base.Map.gameConditionManager.ElectricityDisabled(base.Map))
-                {
-                    return false;
-                }
-                if (powerComp != null)
-                {
-                    return powerComp.PowerOn;
-                }
-                return true;
-            }
-        }
+        public bool CanUseCommsNow => Spawned && powerComp?.PowerOn == true
+            && !Map.gameConditionManager.ElectricityDisabled(Map);
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {

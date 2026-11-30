@@ -1,0 +1,8 @@
+<LanguageData>
+  <MCW_LetterLabelMinchoSlimePasses>떠돌이 민초 슬라임</MCW_LetterLabelMinchoSlimePasses>
+  <MCW_LetterMinchoSlimePasses>떠돌이 민초 슬라임 무리가 지나갑니다. 디저트 회사가 만든 이 생물은 잘 기르면 민트 아이스크림을 생산합니다. 죽으면 작은 개체로 나뉘며 며칠 뒤 떠납니다.</MCW_LetterMinchoSlimePasses>
+  <MCW_ScenPart_StartWithSmartMincho>시작 민초 중 한 명이 지능 코어를 지닙니다</MCW_ScenPart_StartWithSmartMincho>
+  <MinchoCandyWars.Abilities.IceCreamReshapeLetter>{CASTER}의 능력으로 {PAWN}의 몸이 재구성되었습니다.</MinchoCandyWars.Abilities.IceCreamReshapeLetter>
+  <MinchoCandyWars.Ability.Inteled>지성 민초 개조 안내</MinchoCandyWars.Ability.Inteled>
+  <MinchoCandyWars.Ability.InteledDesc>코어와 신체는 각각 5단계까지 개조할 수 있으며 능력치와 기술에 영향을 줍니다. 장식은 기술 구성을 바꿉니다. 코어 1~2단계에는 기본 팩, 3~4단계에는 고급 팩을 쓰고, 신체 1~4단계에는 신체 개조 팩을 쓰세요. 해당 수술을 예약하면 이식은 항상 성공합니다. 개조 팩은 민초 작업대에서 제작하거나 임무 보상으로 얻을 수 있습니다.</MinchoCandyWars.Ability.InteledDesc>
+</LanguageData>

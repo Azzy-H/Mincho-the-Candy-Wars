@@ -1,23 +1,35 @@
 #nullable disable
-using RimWorld;
+using MinchoCandyWars.StellarisEvent;
 using Verse;
 
 namespace MinchoCandyWars.QuestStory;
 
 public static class Relations
 {
-    private static Faction Alliance
+    private const string FriendshipFlag = "MCW_Story_AllianceFriendship";
+
+    public static int Number => StoryFlags.GetInt(FriendshipFlag, 0);
+    public static string Value => Number.ToString();
+
+    public static void Adjust(int amount)
     {
-        get
-        {
-            var def = DefDatabase<FactionDef>.GetNamedSilentFail("MCW_Alliance_Faction");
-            return def == null ? null : Find.FactionManager.FirstFactionOfDef(def);
-        }
+        if (amount != 0)
+            StoryFlags.SetInt(FriendshipFlag, Math.Clamp(Number + amount, 0, 100));
     }
 
-    public static int Number => Alliance?.PlayerGoodwill ?? -100;
-    public static string Value => Alliance?.PlayerGoodwill.ToString()
-        ?? "MinchoCandyWars.AllianceContact.Unavailable".Translate().RawText;
-
     public static string Summary => "MinchoCandyWars.AllianceContact.GoodwillSummary".Translate(Value);
+}
+
+public sealed class Trigger_AllianceFriendship : StellarisEventTrigger
+{
+    public int minGoodwill;
+
+    public override bool CanTrigger() => Relations.Number >= minGoodwill;
+}
+
+public sealed class Effect_AdjustAllianceFriendship : StellarisEventEffect
+{
+    public int goodwillDelta;
+
+    public override void Execute() => Relations.Adjust(goodwillDelta);
 }

@@ -1,0 +1,7 @@
+<LanguageData>
+  <MCW_MinchoTentacle.label>Щупальце минчо</MCW_MinchoTentacle.label>
+  <MCW_MinchoTentacle.description>Искривлённое щупальце, возникшее при неудачной перестройке мороженого. Похоже, у него есть собственная воля.</MCW_MinchoTentacle.description>
+  <MCW_MinchoTentacle.labelNoun>щупальце минчо</MCW_MinchoTentacle.labelNoun>
+  <MCW_MinchoTentacle.comps.0.letterLabel>Удаление щупальца минчо</MCW_MinchoTentacle.comps.0.letterLabel>
+  <MCW_MinchoTentacle.comps.0.letterText>Попытка удалить щупальце у {PAWN_nameDef} разъярила искажённую плоть минчо. Она отделилась от {PAWN_nameDef} и превратилась в плотозверя!</MCW_MinchoTentacle.comps.0.letterText>
+</LanguageData>

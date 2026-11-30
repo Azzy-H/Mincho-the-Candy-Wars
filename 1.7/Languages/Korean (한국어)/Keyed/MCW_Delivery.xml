@@ -1,0 +1,10 @@
+<LanguageData>
+  <MinchoCandyWars.Delivery.Summary>{0} 납품. 남은 시간: {1}시간. 동맹 연락 메뉴에서 납품하세요.</MinchoCandyWars.Delivery.Summary>
+  <MinchoCandyWars.Delivery.Title>물자 납품</MinchoCandyWars.Delivery.Title>
+  <MinchoCandyWars.Delivery.NoQuest>납품을 기다리는 동맹 의뢰가 없습니다.</MinchoCandyWars.Delivery.NoQuest>
+  <MinchoCandyWars.Delivery.CannotDeliver>납품 불가</MinchoCandyWars.Delivery.CannotDeliver>
+  <MinchoCandyWars.Delivery.NoHome>정착지 지도가 필요합니다.</MinchoCandyWars.Delivery.NoHome>
+  <MinchoCandyWars.Delivery.ShortageTitle>물자 부족</MinchoCandyWars.Delivery.ShortageTitle>
+  <MinchoCandyWars.Delivery.Shortage>필요: {0}\n납품 가능: {1}, 부족: {2}.</MinchoCandyWars.Delivery.Shortage>
+  <MinchoCandyWars.Delivery.Confirm>{0} 납품을 확정할까요?</MinchoCandyWars.Delivery.Confirm>
+</LanguageData>

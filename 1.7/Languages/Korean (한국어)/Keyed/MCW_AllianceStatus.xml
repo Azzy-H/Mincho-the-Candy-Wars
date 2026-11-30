@@ -1,0 +1,11 @@
+<LanguageData>
+  <MinchoCandyWars.AllianceStatus.Report>동맹 이야기 진행 상황\n\n{0}\n보호 중인 민초: {1}\n회사 협상: {2}\n도착: {3}\n환대 임무 ID: {4}\n생존한 손님: {5}\n예정된 출발: {6}\n다음 연락: {7}\n최종 작전 진행도: {8}\n현재 요청: {9}\n최종 작전: {10}\n최종 작전 대기: {11}</MinchoCandyWars.AllianceStatus.Report>
+  <MinchoCandyWars.AllianceStatus.None>없음</MinchoCandyWars.AllianceStatus.None>
+  <MinchoCandyWars.AllianceStatus.Unknown>알 수 없음</MinchoCandyWars.AllianceStatus.Unknown>
+  <MinchoCandyWars.AllianceStatus.Dead>사망 확인</MinchoCandyWars.AllianceStatus.Dead>
+  <MinchoCandyWars.AllianceStatus.Guest>손님으로 체류 중</MinchoCandyWars.AllianceStatus.Guest>
+  <MinchoCandyWars.AllianceStatus.OnMap>지도에 있음</MinchoCandyWars.AllianceStatus.OnMap>
+  <MinchoCandyWars.AllianceStatus.OffMap>지도 밖에 있음</MinchoCandyWars.AllianceStatus.OffMap>
+  <MinchoCandyWars.AllianceStatus.Complete>완료</MinchoCandyWars.AllianceStatus.Complete>
+  <MinchoCandyWars.AllianceStatus.Pending>미완료</MinchoCandyWars.AllianceStatus.Pending>
+</LanguageData>

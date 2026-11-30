@@ -1,0 +1,14 @@
+<LanguageData>
+  <MCW_AmberonHeart.label>앰버론의 심장</MCW_AmberonHeart.label>
+  <MCW_AmberonHeart.description>30초 동안 피해를 받지 않습니다. 3.9칸 이내의 적은 이동 속도가 절반으로 줄어듭니다.</MCW_AmberonHeart.description>
+  <MCW_AmberonSlow.label>앰버론 둔화</MCW_AmberonSlow.label>
+  <MCW_AmberonSlow.description>호박빛에 휘감겨 이동 속도가 절반으로 줄어듭니다.</MCW_AmberonSlow.description>
+  <MCW_AmberonShield.label>앰버론 보호막</MCW_AmberonShield.label>
+  <MCW_AmberonShield.description>호박빛 보호막이 몸에 닿기 전에 피해를 흡수합니다.</MCW_AmberonShield.description>
+  <MCW_HardCandy.label>딱딱한 사탕</MCW_HardCandy.label>
+  <MCW_HardCandy.description>사탕처럼 굳은 몸은 받는 피해를 줄이고 근접 공격 속도와 명중률을 높이지만 이동이 느려집니다.</MCW_HardCandy.description>
+  <MCW_SplashedIceCream.label>눈에 튄 아이스크림</MCW_SplashedIceCream.label>
+  <MCW_SplashedIceCream.description>눈에 튄 아이스크림이 시야를 크게 가립니다.</MCW_SplashedIceCream.description>
+  <MCW_AmberonHeartMood.label>앰버론의 연대</MCW_AmberonHeartMood.label>
+  <MCW_AmberonHeartMood.description>이 지도에 같은 세력의 민초와 민초 슬라임이 많을수록 기분 보너스가 커집니다.</MCW_AmberonHeartMood.description>
+</LanguageData>

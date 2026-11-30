@@ -1,5 +1,7 @@
 #nullable disable
 using System.Collections.Generic;
+using System.Linq;
+using MinchoCandyWars.Buildings;
 using UnityEngine;
 using Verse;
 
@@ -7,7 +9,7 @@ namespace MinchoCandyWars.StellarisEvent
 {
     /// <summary>
     /// Stellaris 风格事件对话窗口
-    /// 布局：左侧 400px 立绘 + 右侧标题/描述/选项
+    /// 左侧展示角色立绘，右侧展示标题、描述和选项。
     /// </summary>
     public class StellarisEventWindow : Window
     {
@@ -16,7 +18,8 @@ namespace MinchoCandyWars.StellarisEvent
         private const float WindowHeight = 640f;
         private const float PortraitWidth = 400f;
         private const float PortraitHeight = 640f;
-        private const float RightPanelWidth = WindowWidth - PortraitWidth; // 580
+        private const float DialoguePortraitWidth = 536f;
+        private const float PortraitBleed = 14f;
         private const float TopSectionHeight = 280f;
         private const float TitleHeight = 50f;
         private const float OptionHeight = 35f;
@@ -26,6 +29,8 @@ namespace MinchoCandyWars.StellarisEvent
         // ──────────────────── 数据 ────────────────────
         private StellarisEventDef eventDef;
         private readonly StellarisEventDef rootEvent;
+        private readonly Building_MintIceCreamCommsConsole contactConsole;
+        private bool LostContact => rootEvent == MCW_EventDefOf.MCW_Event_AllianceGreeting && contactConsole?.CanUseCommsNow != true;
         private int pageVersion;
         private readonly Dictionary<StellarisEventOption, System.Action> pageActions = new();
         private List<OptionDrawInfo> optionDrawInfos = new List<OptionDrawInfo>();
@@ -61,6 +66,13 @@ namespace MinchoCandyWars.StellarisEvent
         public StellarisEventWindow(StellarisEventDef def)
         {
             rootEvent = eventDef = def;
+            if (def == MCW_EventDefOf.MCW_Event_AllianceGreeting)
+            {
+                // A restored contact window can open before its console is selected.
+                contactConsole = Find.Selector.SingleSelectedThing as Building_MintIceCreamCommsConsole
+                    ?? Find.CurrentMap?.listerBuildings.AllBuildingsColonistOfClass<Building_MintIceCreamCommsConsole>()
+                        .FirstOrDefault(console => console.CanUseCommsNow);
+            }
             doCloseX = !def.forceChoose;
             closeOnCancel = !def.forceChoose;
             closeOnClickedOutside = false;
@@ -77,7 +89,8 @@ namespace MinchoCandyWars.StellarisEvent
             BuildOptionList();
         }
 
-        public override Vector2 InitialSize => new Vector2(WindowWidth, WindowHeight);
+        public override Vector2 InitialSize => new Vector2(
+            Mathf.Min(UI.screenWidth, WindowWidth), Mathf.Min(UI.screenHeight, WindowHeight));
 
         // ──────────────────── 选项列表构建 ────────────────────
 
@@ -112,22 +125,12 @@ namespace MinchoCandyWars.StellarisEvent
 
         public override void DoWindowContents(Rect inRect)
         {
-            // ── 背景：优先使用自定义纹理，回退到纯色 ──
             DrawBackground(inRect);
-
-            // ── 左侧：立绘 ──
-            Rect portraitRect = new Rect(inRect.x, inRect.y, PortraitWidth, PortraitHeight);
-            DrawPortrait(portraitRect);
-
-            // ── 右侧面板：半透明覆盖层（对应 .rightDiv） ──
-            Rect rightPanelRect = new Rect(
-                inRect.x + PortraitWidth,
-                inRect.y,
-                RightPanelWidth,
-                WindowHeight
-            );
-            DrawRightPanelOverlay(rightPanelRect);
+            float split = inRect.x + PortraitColumnWidth(inRect);
+            DrawRightPanelOverlay(Rect.MinMaxRect(split, inRect.y, inRect.xMax, inRect.yMax));
         }
+
+        private static float PortraitColumnWidth(Rect frame) => Mathf.Min(DialoguePortraitWidth, frame.width * .57f);
 
         // ──────────────────── 背景绘制 ────────────────────
 
@@ -144,21 +147,32 @@ namespace MinchoCandyWars.StellarisEvent
             }
         }
 
-        // ──────────────────── 立绘绘制（含非对称裁剪） ────────────────────
-
-        private void DrawPortrait(Rect portraitRect)
+        // Verse 已结束内容区的裁切。仍在本窗口图层内，立绘可以越过背景边线。
+        protected override void LateWindowOnGUI(Rect inRect)
         {
-            if (eventDef.selectedPicture == null)
-                return;
+            base.LateWindowOnGUI(inRect);
             Texture2D tex = eventDef.selectedPicture;
-            float scale = portraitRect.height / tex.height;          // 以高度为基准等比缩放
-            float scaledWidth = tex.width * scale;                   // 缩放后的宽度
-                                                                     // 应用 XML 中每张立绘的 XY 偏移
-            float offsetX = eventDef.selectedPictureOffsetX;
-            float offsetY = eventDef.selectedPictureOffsetY;
-            Rect imageRect = new Rect(offsetX, offsetY, scaledWidth, portraitRect.height);
-            GUI.BeginGroup(portraitRect);                            // 所有绘制被限制在 portraitRect 内
-            GUI.DrawTexture(imageRect, tex, ScaleMode.StretchToFill); // 由于 imageRect 宽高比与纹理一致，不会拉伸变形
+            if (tex == null) return;
+
+            Rect uv = QuestStory.CharacterData.DialoguePortraitRegion(eventDef.selectedPicturePath);
+            if (uv.width > 0f && eventDef.selectedPictureOffsetX == 0f && eventDef.selectedPictureOffsetY == 0f)
+            {
+                Rect area = Rect.MinMaxRect(inRect.x - PortraitBleed, inRect.y - PortraitBleed,
+                    inRect.x + PortraitColumnWidth(inRect), inRect.yMax + PortraitBleed);
+                Vector2 art = new Vector2(tex.width * uv.width, tex.height * uv.height);
+                float fit = Mathf.Min(area.width / art.x, area.height / art.y);
+                Rect destination = new Rect(Vector2.zero, art * fit) { center = area.center };
+                GUI.DrawTextureWithTexCoords(destination, tex, uv);
+                return;
+            }
+
+            // 其他事件图和在 XML 中指定偏移的立绘沿用原来的取景。
+            Rect viewport = new Rect(inRect.x, inRect.y, Mathf.Min(PortraitWidth, PortraitColumnWidth(inRect)),
+                Mathf.Min(PortraitHeight, inRect.height));
+            Rect imageRect = new Rect(eventDef.selectedPictureOffsetX, eventDef.selectedPictureOffsetY,
+                tex.width * PortraitHeight / tex.height, PortraitHeight);
+            GUI.BeginGroup(viewport);
+            GUI.DrawTexture(imageRect, tex, ScaleMode.StretchToFill);
             GUI.EndGroup();
         }
 
@@ -174,15 +188,16 @@ namespace MinchoCandyWars.StellarisEvent
             Widgets.DrawBoxSolid(rightRect, OverlayColor);
 
             // ── 上部：标题 + 描述（对应 .topDiv > .nameAndDesc） ──
-            Rect topRect = new Rect(rightRect.x, rightRect.y, rightRect.width, TopSectionHeight);
+            float topHeight = Mathf.Min(TopSectionHeight, rightRect.height * .48f);
+            Rect topRect = new Rect(rightRect.x, rightRect.y, rightRect.width, topHeight);
             DrawTopSection(topRect);
 
             // ── 下部：选项列表（对应 .optionList） ──
             Rect bottomRect = new Rect(
                 rightRect.x,
-                rightRect.y + TopSectionHeight,
+                rightRect.y + topHeight,
                 rightRect.width,
-                WindowHeight - TopSectionHeight
+                rightRect.height - topHeight
             );
             DrawOptionSection(bottomRect);
         }
@@ -240,56 +255,39 @@ namespace MinchoCandyWars.StellarisEvent
 
         private void DrawOptionSection(Rect optionRect)
         {
-            int optionCount = optionDrawInfos.Count;
-            if (optionCount == 0)
-                return;
+            if (optionDrawInfos.Count == 0) return;
+            Rect viewport = new Rect(optionRect.x + SectionPadding, optionRect.y + SectionPadding,
+                optionRect.width - 2f * SectionPadding, optionRect.height - SectionPadding - 60f);
+            float width = viewport.width - 16f; // 为滚动条留位，切换短、长选项时按钮列保持对齐。
+            if (width <= 0f || viewport.height <= 0f) return;
 
-            float contentWidth = optionRect.width - SectionPadding - 60f;
-            float totalContentHeight = optionCount * OptionHeight + (optionCount - 1) * OptionSpacing;
-            float usableHeight = optionRect.height - SectionPadding - 60f;
-
-            // 内容超出 → 使用 ScrollView
-            if (totalContentHeight > usableHeight)
+            Text.Font = GameFont.Small;
+            float total = 0f;
+            foreach (var info in optionDrawInfos)
             {
-                Rect outRect = new Rect(
-                    optionRect.x + SectionPadding,
-                    optionRect.y + SectionPadding,
-                    contentWidth,
-                    usableHeight
-                );
-                Rect viewRect = new Rect(0f, 0f, outRect.width - 16f, totalContentHeight);
+                float height = Mathf.Max(OptionHeight, Text.CalcHeight(info.labelText, width) + 4f);
+                info.rect = new Rect(0f, total, width, height);
+                total += height + OptionSpacing;
+            }
+            total -= OptionSpacing;
 
-                Widgets.BeginScrollView(outRect, ref optionScrollPos, viewRect);
-                for (int i = 0; i < optionCount; i++)
-                {
-                    float y = i * (OptionHeight + OptionSpacing);
-                    Rect optRect = new Rect(0f, y, viewRect.width, OptionHeight);
-                    optionDrawInfos[i].rect = optRect;
-                    DrawOption(optRect, optionDrawInfos[i]);
-                }
-                Widgets.EndScrollView();
-            }
-            else
+            Rect view = new Rect(0f, 0f, width, Mathf.Max(total, viewport.height));
+            StellarisEventOption selected = null;
+            Widgets.BeginScrollView(viewport, ref optionScrollPos, view);
+            foreach (var info in optionDrawInfos)
             {
-                // 内容不超出 → 居中显示
-                float offsetY = (usableHeight - totalContentHeight) / 2f;
-                for (int i = 0; i < optionCount; i++)
-                {
-                    float y = optionRect.y + SectionPadding + offsetY + i * (OptionHeight + OptionSpacing);
-                    Rect optRect = new Rect(
-                        optionRect.x + SectionPadding, y,
-                        contentWidth, OptionHeight
-                    );
-                    optionDrawInfos[i].rect = optRect;
-                    DrawOption(optRect, optionDrawInfos[i]);
-                }
+                info.rect.y += view.height - total;
+                if (DrawOption(info.rect, info)) selected = info.option;
             }
+            Widgets.EndScrollView();
+            // 翻页会重建选项列表，先结束当前页的绘制。
+            if (selected != null) OnOptionSelected(selected);
         }
 
         /// <summary>
         /// 绘制半透明圆角选项按钮（对应 .option: text-align center, rgba bg, border-radius 7px）
         /// </summary>
-        private void DrawOption(Rect optRect, OptionDrawInfo info)
+        private bool DrawOption(Rect optRect, OptionDrawInfo info)
         {
             // 按钮背景：悬停时高亮
             Color bgColor = info.available
@@ -306,20 +304,21 @@ namespace MinchoCandyWars.StellarisEvent
             GUI.color = Color.white;
             Text.Anchor = TextAnchor.UpperLeft;
 
-            // 点击处理
-            if (info.available && Widgets.ButtonInvisible(optRect))
-            {
-                OnOptionSelected(info.option);
-            }
-
             // 悬停提示
             if (!string.IsNullOrEmpty(info.tooltipText))
             {
                 TooltipHandler.TipRegion(optRect, info.tooltipText);
             }
+            return info.available && Widgets.ButtonInvisible(optRect);
         }
 
         // ──────────────────── 窗口关闭 ────────────────────
+
+        public override void WindowUpdate()
+        {
+            base.WindowUpdate();
+            if (LostContact) Close(false);
+        }
 
         public override void Close(bool doCloseSound = true)
         {
@@ -353,6 +352,7 @@ namespace MinchoCandyWars.StellarisEvent
                 defName = "MCW_ConversationPage",
                 title = title,
                 desc = text,
+                selectedPicturePath = portrait,
                 selectedPicture = ContentFinder<Texture2D>.Get(portrait),
                 options = new List<StellarisEventOption>()
             };
@@ -370,6 +370,7 @@ namespace MinchoCandyWars.StellarisEvent
 
         private void OnOptionSelected(StellarisEventOption option)
         {
+            if (LostContact) { Close(false); return; }
             // 对话页选项：只做页面跳转，不关闭窗口、不执行 after
             if (pageActions.TryGetValue(option, out var navigate)) { navigate(); return; }
 

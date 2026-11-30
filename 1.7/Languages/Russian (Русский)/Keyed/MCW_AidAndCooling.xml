@@ -1,0 +1,7 @@
+<LanguageData>
+  <MinchoCandyWars.UI.ColdStorage.Cooling>Охлаждение (−5 °C)</MinchoCandyWars.UI.ColdStorage.Cooling>
+  <MinchoCandyWars.UI.ColdStorage.NotCooling>Охлаждение отключено</MinchoCandyWars.UI.ColdStorage.NotCooling>
+  <MinchoCandyWars.UI.Letter.Subsidy.Label>Помощь Альянса Минчо</MinchoCandyWars.UI.Letter.Subsidy.Label>
+  <MinchoCandyWars.UI.Letter.Subsidy.Text>Припасы от Циньсинь сброшены с воздуха рядом с вашим поселением.</MinchoCandyWars.UI.Letter.Subsidy.Text>
+  <MinchoCandyWars.UI.Subsidy.Cooldown>Помощь альянса снова будет доступна через {0}.</MinchoCandyWars.UI.Subsidy.Cooldown>
+</LanguageData>

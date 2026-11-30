@@ -69,8 +69,7 @@ public static class Gifts
             if(plan.Any(p=>!p.thing.Spawned || !Eligible(p.thing) || p.thing.stackCount<p.count))return;
             used=true;
             foreach(var p in plan) p.thing.SplitOff(p.count).Destroy();
-            var faction=Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
-            faction.TryAffectGoodwillWith(Faction.OfPlayer,row.points);
+            Relations.Adjust(row.points);
             Story.Current.GiftTicks.Add(Find.TickManager.TicksGame);Story.Current.GiftPoints.Add(row.points);
             string name = CharacterData.DisplayName(role);
             string reply = $"MinchoCandyWars.Gift.Reply.{role}".Translate();
