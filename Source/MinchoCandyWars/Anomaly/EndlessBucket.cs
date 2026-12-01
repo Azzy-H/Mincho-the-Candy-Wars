@@ -107,6 +107,57 @@ public class EndlessBucket : ThingWithComps
         }
     }
 
+    /// <summary>
+    /// 判定角色是否属于外派系/临时客居人员（非玩家本派系正式成员，含暂住难民、访客、商队、袭击者等）。
+    /// 这类角色不允许把无尽薄荷冰淇淋桶打包进随身背包或带离地图。
+    /// </summary>
+    public static bool IsExternalPawn(Pawn? pawn)
+    {
+        if (pawn == null || pawn.IsSlaveOfColony) return false;
+        return pawn.Faction != Faction.OfPlayer
+            || pawn.IsQuestLodger()
+            || pawn.HasExtraHomeFaction()
+            || pawn.HasExtraMiniFaction();
+    }
+
+    /// <summary>
+    /// 将外派系/客居者随身背包里的无尽薄荷冰淇淋桶安全掉落到脚下（不打断手中进食）。
+    /// </summary>
+    public static void DropFromExternalInventory(Pawn? pawn)
+    {
+        if (pawn == null || !pawn.Spawned || pawn.Map == null || pawn.inventory?.innerContainer == null)
+        {
+            return;
+        }
+
+        ThingOwner<Thing> inv = pawn.inventory.innerContainer;
+        for (int i = inv.Count - 1; i >= 0; i--)
+        {
+            if (inv[i] is EndlessBucket bucket)
+            {
+                inv.TryDrop(bucket, pawn.Position, pawn.Map, ThingPlaceMode.Near, out _);
+            }
+        }
+    }
+
+    /// <summary>
+    /// 离图前终极兜底：将外派系/客居者背包与手中携带的无尽薄荷冰淇淋桶全部强制掉落在地图上。
+    /// </summary>
+    public static void DropAllFromExternalPawn(Pawn? pawn)
+    {
+        if (pawn == null || pawn.Map == null)
+        {
+            return;
+        }
+
+        DropFromExternalInventory(pawn);
+
+        if (pawn.carryTracker?.CarriedThing is EndlessBucket)
+        {
+            pawn.carryTracker.TryDropCarriedThing(pawn.Position, ThingPlaceMode.Near, out _);
+        }
+    }
+
     /// <summary>移除依赖与恍惚、清掉"难以下咽"记忆；非珉巧额外获得永久免疫。</summary>
     private static void Cure(Pawn p)
     {

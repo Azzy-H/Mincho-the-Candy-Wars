@@ -63,12 +63,12 @@ public class BucketCrashRoot : QuestNode
         QuestUtility.AddQuestTag(ref rescue.questTags, QuestGenUtility.HardcodedTargetQuestTagWithQuestID("rescueShuttle"));
         quest.Delay(120, () =>
         {
+            // 对齐原版 ShuttleCrash_Rescue：迫降残骸与乘员逃生空投仓同帧触发。
+            // DropPodIncoming 落地(120~200t) + ActiveDropPod 开仓延迟(110t) = 230~310t，
+            // 必然晚于迫降残骸爆炸(150~200t)，既不会被残骸爆炸炸伤，也不会因残骸先占格
+            // (preventSkyfallersLandingOn=true) 导致空投仓被挤飞到远处/地图边缘。
             quest.SpawnSkyfaller(map, MCW_ThingDefOf.MCWQ105_BucketCrashing, new[] { wreck }, Faction.OfPlayer, cell);
-            // The wreck explodes on impact (150-200 ticks). Drop the survivors only
-            // after that impact, so their arrival cannot race the crash blast.
-            quest.Delay(600, () =>
-            {
-            quest.DropPods(map.Parent, passengers, dropSpot: cell, sendStandardLetter: false);
+            quest.DropPods(map.Parent, passengers, dropSpot: cell, sendStandardLetter: false, canRetargetAnyMap: false);
             quest.WaitForEscort(map.Parent, passengers, alliance, cell + IntVec3.South, addFleeToil: false);
             quest.ExitOnShuttle(map.Parent, passengers, alliance, rescue, Signal("rescueShuttle.Spawned"), addFleeToil: false);
             quest.ShuttleDelay(20000, passengers, () =>
@@ -97,7 +97,6 @@ public class BucketCrashRoot : QuestNode
                 quest.AddPart(new QuestPart_PawnsArrive { pawns = attackers, arrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn, mapParent = map.Parent, inSignal = QuestGen.slate.Get<string>("inSignal"), sendStandardLetter = true });
                 quest.AssaultThings(map.Parent, attackers, enemy, passengers);
             }, debugLabel: "MCWBucketRaid");
-            }, debugLabel: "MCWBucketPassengers");
         });
         quest.End(QuestEndOutcome.Success, inSignal: Signal("rescueShuttle.SentSatisfied"));
         foreach (string suffix in new[] { "rescueShuttle.SentUnsatisfied", "rescueShuttle.Destroyed", "rescueShuttle.LeftBehind", "passengers.Destroyed", "map.MapRemoved" })
