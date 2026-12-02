@@ -14,7 +14,7 @@
 
     TODO（后续）：
       · 30% 概率额外生成一具「死去的机械师」（可获取机控中枢）
-      · 奖励（智慧改造包/糖饰/物资）、好感度 +30、终局进度 +1
+      · 奖励（智慧改造包/糖饰/物资）、好感度 +15、终局进度 +1
     ============================================================================
   -->
 
@@ -68,10 +68,10 @@ Go to the ruin and look for beta nano-shaping fluid.</li>
     <root Class="QuestNode_Sequence">
       <nodes>
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_SetRandomNextQuest" />
-        <!-- 任务奖励：好感度 +30、终局进度 +1、改造包/糖饰 -->
+        <!-- 任务奖励：好感度 +15、终局进度 +1、改造包/糖饰 -->
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_GiveAllianceReward">
           <factionDef>MCW_Alliance_Faction</factionDef>
-          <goodwillChange>30</goodwillChange>
+          <goodwillChange>15</goodwillChange>
           <endgameProgress>1</endgameProgress>
         </li>
         <li Class="QuestNode_SubScript">

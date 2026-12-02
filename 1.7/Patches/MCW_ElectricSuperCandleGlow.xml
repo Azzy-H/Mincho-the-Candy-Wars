@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Patches run before inheritance. Give each giant candle its own glower. -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[@Name="Mincho_Super_Candle_Base"]/comps/li[@Class="CompProperties_Glower"]</xpath>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Mincho_Super_MinchoCandle"]/comps</xpath>
+        <value>
+          <li Class="CompProperties_Glower">
+            <glowRadius>10</glowRadius>
+            <glowColor>(252,187,113,0)</glowColor>
+          </li>
+        </value>
+      </li>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Mincho_Super_Electric_MinchoCandle"]/comps</xpath>
+        <value>
+          <li Class="CompProperties_Glower">
+            <!-- Core FloodLight in RimWorld 1.7 -->
+            <glowRadius>24</glowRadius>
+            <glowColor>(252,187,113,0)</glowColor>
+          </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

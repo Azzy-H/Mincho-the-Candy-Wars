@@ -44,7 +44,8 @@ public class MissionObjective : QuestPart, ITickableQuestPart
     public override string DescriptionPart => Kind switch
     {
         2 => "MinchoCandyWars.Mission.Rescue".Translate().RawText,
-        3 or 5 or 9 => "MinchoCandyWars.Mission.Combat".Translate().RawText,
+        3 or 9 => "MinchoCandyWars.Mission.Combat".Translate().RawText,
+        5 => "MinchoCandyWars.Mission.OutpostDefense".Translate().RawText,
         4 => "MinchoCandyWars.Mission.Sample".Translate().RawText,
         6 => "MinchoCandyWars.Mission.Headquarters".Translate().RawText,
         _ => ""

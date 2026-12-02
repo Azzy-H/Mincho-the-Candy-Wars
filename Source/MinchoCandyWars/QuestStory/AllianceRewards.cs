@@ -153,7 +153,11 @@ public class AllianceSettlement : QuestPart
         settled = true;
         if (!Story.Current.State.Settle(quest.id)) return;
         bool success = quest.State == QuestState.EndedSuccess;
-        if (success) Plan.Pay(Kind <= 5 || Kind >= 10);
+        if (success)
+        {
+            Plan.Pay(Kind <= 5 || Kind >= 10);
+            if (Kind == 5) AllianceBattleGoodwill.PayOutpostReward(Plan.Goodwill);
+        }
         StoryCampaign.FinishMission(Kind, success);
     }
 }

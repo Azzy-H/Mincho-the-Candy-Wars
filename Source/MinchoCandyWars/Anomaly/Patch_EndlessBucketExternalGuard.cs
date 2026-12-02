@@ -4,15 +4,31 @@ using Verse;
 
 namespace MinchoCandyWars.Anomaly;
 
-/// <summary>
-/// 禁止外派系难民/客居者/访客把无尽薄荷冰淇淋桶（活跃版与已解除版）打包进随身背包。
-/// </summary>
+/// <summary>所有角色都应把无尽桶留作共享食物。</summary>
 [HarmonyPatch(typeof(JobGiver_PackFood), nameof(JobGiver_PackFood.IsGoodPackableFoodFor))]
-public static class Patch_EndlessBucket_PreventExternalPackFood
+public static class Patch_EndlessBucket_PreventPackFood
 {
-    public static void Postfix(Thing food, Pawn forPawn, ref bool __result)
+    public static bool Prefix(Thing food, ref bool __result)
     {
-        if (__result && food is EndlessBucket && EndlessBucket.IsExternalPawn(forPawn))
+        if (food is not EndlessBucket) return true;
+        __result = false;
+        return false;
+    }
+}
+
+/// <summary>
+/// 饥饿 AI 也会从殖民地动物的物品栏取餐，生成 TakeFromOtherInventory。
+/// 在逐件挑选时跳过动物背包里的桶，继续寻找普通口粮或地上的桶。
+/// </summary>
+[HarmonyPatch(typeof(FoodUtility), nameof(FoodUtility.WillEat),
+    typeof(Pawn), typeof(Thing), typeof(Pawn), typeof(bool), typeof(bool))]
+public static class Patch_EndlessBucket_PreventAnimalInventoryTransfer
+{
+    public static void Postfix(Pawn p, Thing food, Pawn getter, ref bool __result)
+    {
+        if (__result && food is EndlessBucket && getter != null && getter != p
+            && getter.RaceProps.Animal && food.ParentHolder is Pawn_InventoryTracker inventory
+            && inventory == getter.inventory)
         {
             __result = false;
         }

@@ -79,8 +79,8 @@
   <MinchoCandyWars.Finale.CounterattackWarning>回收部队正在集结，随时可能发动反击。</MinchoCandyWars.Finale.CounterattackWarning>
 
   <!-- 暂住 -->
-  <!-- EN: Time remaining: {0}.\n\nOn success, Alliance goodwill +40. These supplies will arrive by drop pod:\n{1} -->
-  <MinchoCandyWars.Hospitality.Description>暂住剩余 {0}。\n\n完成后，同盟友好度 +40，并空投以下物资：\n{1}</MinchoCandyWars.Hospitality.Description>
+  <!-- EN: Time remaining: {0}.\n\nOn success, Alliance goodwill +15. These supplies will arrive by drop pod:\n{1} -->
+  <MinchoCandyWars.Hospitality.Description>暂住剩余 {0}。\n\n完成后，同盟友好度 +15，并空投以下物资：\n{1}</MinchoCandyWars.Hospitality.Description>
   <!-- EN: {0} asks you to host {1} Mincho. On success, personal affinity with {0} increases by 5. -->
   <MinchoCandyWars.Hospitality.Issuer>{0}委托你收留 {1} 位珉巧。成功后，{0}的个人好感度 +5。</MinchoCandyWars.Hospitality.Issuer>
   <!-- EN: Mincho from the alliance drop by for a while. -->
@@ -96,7 +96,8 @@
   <!-- EN: Rescue -->
   <MinchoCandyWars.Mission.Rescue>营救</MinchoCandyWars.Mission.Rescue>
   <!-- EN: Combat -->
-  <MinchoCandyWars.Mission.Combat>战斗</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.Combat>击败地图上所有仍有战斗力的回收部队敌人（倒地敌人无需处决）。</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>击败地图上所有仍有战斗力的回收部队敌人（倒地敌人无需处决），并确保至少 1 名珉巧据点居民存活。</MinchoCandyWars.Mission.OutpostDefense>
   <!-- EN: Sample -->
   <MinchoCandyWars.Mission.Sample>取样</MinchoCandyWars.Mission.Sample>
   <!-- EN: Headquarters -->

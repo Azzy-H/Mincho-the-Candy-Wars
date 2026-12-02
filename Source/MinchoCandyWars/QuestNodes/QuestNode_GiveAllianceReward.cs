@@ -14,7 +14,7 @@ namespace MinchoCandyWars.QuestNodes
     /// XML 用法：
     ///   &lt;li Class="MinchoCandyWars.QuestNode_GiveAllianceReward"&gt;
     ///     &lt;factionDef&gt;MCW_Alliance_Faction&lt;/factionDef&gt;
-    ///     &lt;goodwillChange&gt;20&lt;/goodwillChange&gt;
+    ///     &lt;goodwillChange&gt;10&lt;/goodwillChange&gt;
     ///     &lt;endgameProgress&gt;1&lt;/endgameProgress&gt;
     ///   &lt;/li&gt;
     /// </summary>

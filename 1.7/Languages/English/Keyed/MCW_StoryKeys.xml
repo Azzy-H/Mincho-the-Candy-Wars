@@ -35,14 +35,15 @@
   <MinchoCandyWars.Finale.CounterattackArrived>The reclamation force counterattack has arrived.</MinchoCandyWars.Finale.CounterattackArrived>
   <MinchoCandyWars.Finale.CounterattackTitle>Reclamation force counterattack</MinchoCandyWars.Finale.CounterattackTitle>
   <MinchoCandyWars.Finale.CounterattackWarning>The reclamation force is massing and may counterattack at any moment.</MinchoCandyWars.Finale.CounterattackWarning>
-  <MinchoCandyWars.Hospitality.Description>Time remaining: {0}.\n\nOn success, Alliance goodwill +40. These supplies will arrive by drop pod:\n{1}</MinchoCandyWars.Hospitality.Description>
+  <MinchoCandyWars.Hospitality.Description>Time remaining: {0}.\n\nOn success, Alliance goodwill +15. These supplies will arrive by drop pod:\n{1}</MinchoCandyWars.Hospitality.Description>
   <MinchoCandyWars.Hospitality.Issuer>{0} asks you to host {1} Mincho. On success, personal affinity with {0} increases by 5.</MinchoCandyWars.Hospitality.Issuer>
   <MinchoCandyWars.Hospitality.SeriesDescription>Mincho from the alliance drop by for a while.</MinchoCandyWars.Hospitality.SeriesDescription>
   <MinchoCandyWars.Hospitality.SeriesTitle>Mincho lodging</MinchoCandyWars.Hospitality.SeriesTitle>
   <MinchoCandyWars.Hospitality.Title>Lodging Mincho</MinchoCandyWars.Hospitality.Title>
   <MinchoCandyWars.Mission.Title>Objective</MinchoCandyWars.Mission.Title>
   <MinchoCandyWars.Mission.Rescue>Rescue</MinchoCandyWars.Mission.Rescue>
-  <MinchoCandyWars.Mission.Combat>Combat</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.Combat>Defeat all remaining active reclamation force enemies on the map (downed enemies do not need to be executed).</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>Defeat all remaining active reclamation force enemies on the map (downed enemies do not need to be executed) while keeping at least 1 Mincho outpost resident alive.</MinchoCandyWars.Mission.OutpostDefense>
   <MinchoCandyWars.Mission.Sample>Sample</MinchoCandyWars.Mission.Sample>
   <MinchoCandyWars.Mission.Headquarters>Headquarters</MinchoCandyWars.Mission.Headquarters>
   <MinchoCandyWars.Mission.BucketTitle>Ice cream bucket</MinchoCandyWars.Mission.BucketTitle>

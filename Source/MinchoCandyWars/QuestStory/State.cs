@@ -26,7 +26,7 @@ public sealed class StoryState
     public void Schedule(int now, int delay) => NextContactTick = now + delay;
     public bool Due(int now) => NextContactTick >= 0 && now >= NextContactTick;
     public static int ProgressReward(bool success) => success ? 1 : 0;
-    public static int GoodwillReward(bool success) => success ? 40 : 0;
+    public static int GoodwillReward(bool success) => success ? 15 : 0;
 }
 
 public static class CampaignPolicy

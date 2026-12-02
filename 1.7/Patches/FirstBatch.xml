@@ -818,7 +818,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>20</goodwillChange>
+              <goodwillChange>10</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>2</kind>
             </li>
@@ -989,7 +989,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>30</goodwillChange>
+              <goodwillChange>15</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>4</kind>
             </li>
@@ -1072,7 +1072,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>50</goodwillChange>
+              <goodwillChange>15</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>5</kind>
             </li>
@@ -1454,7 +1454,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>20</goodwillChange>
+              <goodwillChange>10</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>2</kind>
             </li>
@@ -1625,7 +1625,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>30</goodwillChange>
+              <goodwillChange>15</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>4</kind>
             </li>
@@ -1708,7 +1708,7 @@
           <nodes>
             <li Class="MinchoCandyWars.QuestStory.QuestNode_AllianceReward">
               <factionDef>MCW_Alliance_Faction</factionDef>
-              <goodwillChange>50</goodwillChange>
+              <goodwillChange>15</goodwillChange>
               <endgameProgress>1</endgameProgress>
               <kind>5</kind>
             </li>

@@ -17,7 +17,7 @@
     TODO（后续）：
       · 看守数量按财富值调整
       · 看守换成 MCW_RecycleCorp_Leader / MCW_RecycleCorp_Member
-      · 任务奖励（智慧改造包 / 糖饰 / 物资）与好感度 +20、终局进度 +1
+      · 任务奖励（智慧改造包 / 糖饰 / 物资）与好感度 +10、终局进度 +1
     ============================================================================
   -->
 
@@ -90,10 +90,10 @@ Once rescued, she will join your colony.</li>
     <root Class="QuestNode_Sequence">
       <nodes>
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_SetRandomNextQuest" />
-        <!-- 任务奖励：好感度 +20、终局进度 +1、改造包/糖饰 -->
+        <!-- 任务奖励：好感度 +10、终局进度 +1、改造包/糖饰 -->
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_GiveAllianceReward">
           <factionDef>MCW_Alliance_Faction</factionDef>
-          <goodwillChange>20</goodwillChange>
+          <goodwillChange>10</goodwillChange>
           <endgameProgress>1</endgameProgress>
         </li>
         <li Class="QuestNode_SubScript">

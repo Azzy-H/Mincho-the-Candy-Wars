@@ -12,7 +12,7 @@ public class DeliveryRoot : QuestNode
     protected override void RunInt()
     {
         var quest=QuestGen.quest;
-        var plan=RewardPlan.Build(quest,kind >= 10 ? 20 : 5,false,kind >= 10 ? 4 : 2,kind >= 10);
+        var plan=RewardPlan.Build(quest,kind >= 10 ? 10 : 5,false,kind >= 10 ? 4 : 2,kind >= 10);
         quest.AddPart(new AllianceSettlement { Kind=kind,Plan=plan });plan.AttachPreview(quest,true);quest.parent=Story.Current.Series;
         quest.AddPart(new DeliveryPart { Kind=kind,RequiredCount=kind==11 ? 24 : kind==7 ? 200 : 100,Deadline=Find.TickManager.TicksGame+5*60000 });
     }

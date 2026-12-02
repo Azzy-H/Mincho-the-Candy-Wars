@@ -16,7 +16,7 @@
 
     TODO（后续）：
       · 据点建筑本身（目前只生成居民与袭击者，没有围墙/房屋）
-      · 奖励（智慧改造包/糖饰/物资）、好感度 +50、终局进度 +1
+      · 奖励（智慧改造包/糖饰/物资）、好感度 +15、终局进度 +1
     ============================================================================
   -->
 
@@ -87,10 +87,10 @@ The outpost is close to your colony, but we have only 2 days.</li>
     <root Class="QuestNode_Sequence">
       <nodes>
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_SetRandomNextQuest" />
-        <!-- 任务奖励：好感度 +50、终局进度 +1、改造包/糖饰 -->
+        <!-- 任务奖励：好感度 +15、终局进度 +1、改造包/糖饰 -->
         <li Class="MinchoCandyWars.QuestNodes.QuestNode_GiveAllianceReward">
           <factionDef>MCW_Alliance_Faction</factionDef>
-          <goodwillChange>50</goodwillChange>
+          <goodwillChange>15</goodwillChange>
           <endgameProgress>1</endgameProgress>
         </li>
         <li Class="QuestNode_SubScript">

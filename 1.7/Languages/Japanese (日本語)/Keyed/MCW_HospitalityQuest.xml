@@ -1,5 +1,5 @@
 <LanguageData>
-  <MinchoCandyWars.Hospitality.Description>ミンチョ同盟の依頼：ミンチョを受け入れる\n\n滞在期間：{0}。客人は仕事を手伝い、アイスを分けてくれます。滞在が終わると、通常のルールに従って去るか、自ら加入を申し出ます。\n\n確定報酬は空輸されます。\n{1}\n\n同盟友好度+40（通常の上限まで）、最終章の進行度+1。</MinchoCandyWars.Hospitality.Description>
+  <MinchoCandyWars.Hospitality.Description>ミンチョ同盟の依頼：ミンチョを受け入れる\n\n滞在期間：{0}。客人は仕事を手伝い、アイスを分けてくれます。滞在が終わると、通常のルールに従って去るか、自ら加入を申し出ます。\n\n確定報酬は空輸されます。\n{1}\n\n同盟友好度+15（通常の上限まで）、最終章の進行度+1。</MinchoCandyWars.Hospitality.Description>
   <MinchoCandyWars.Hospitality.Issuer>依頼人：{0}。成功時に個人好感度+5。\n\n今回の滞在客はミンチョ{1}人です。</MinchoCandyWars.Hospitality.Issuer>
   <MinchoCandyWars.Hospitality.Title>ミンチョを受け入れる</MinchoCandyWars.Hospitality.Title>
   <MinchoCandyWars.Hospitality.SeriesTitle>ミンチョ同盟</MinchoCandyWars.Hospitality.SeriesTitle>

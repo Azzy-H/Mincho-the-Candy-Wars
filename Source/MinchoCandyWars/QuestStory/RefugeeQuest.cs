@@ -131,7 +131,7 @@ public class GuestSettlement : QuestPart, ITickableQuestPart
     void EnsurePlan()
     {
         if (Plan != null) return;
-        Plan = new RewardPlan { Goodwill = 40 };
+        Plan = new RewardPlan { Goodwill = 15 };
         if (Reward?.rewardDefs != null && Reward.rewardCounts != null)
             for (int i = 0; i < Math.Min(Reward.rewardDefs.Count, Reward.rewardCounts.Count); i++)
                 if (Reward.rewardDefs[i] != null && Reward.rewardCounts[i] > 0)

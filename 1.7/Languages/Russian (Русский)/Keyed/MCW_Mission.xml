@@ -1,6 +1,7 @@
 <LanguageData>
   <MinchoCandyWars.Mission.Rescue>Покиньте место заточения вместе с живой освобождённой разумной минчо.</MinchoCandyWars.Mission.Rescue>
-  <MinchoCandyWars.Mission.Combat>Отбейте атаки бойцов Корпорации утилизации, которые ещё могут сражаться. Добивать поверженных не требуется.</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.Combat>Победите всех боеспособных противников из отряда Корпорации утилизации на карте (добивать поверженных не требуется).</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>Победите всех боеспособных противников из отряда Корпорации утилизации на карте (добивать поверженных не требуется) и обеспечьте выживание хотя бы одного жителя аванпоста Минчо.</MinchoCandyWars.Mission.OutpostDefense>
   <MinchoCandyWars.Mission.Sample>Вынесите наноформирующую жидкость типа β из этих руин или отправьте её в свою колонию.</MinchoCandyWars.Mission.Sample>
   <MinchoCandyWars.Mission.Headquarters>Цель: уничтожить компьютер связи Корпорации утилизации (10 000 очков прочности). Союзные подкрепления прибывают с краёв карты. После уничтожения компьютера корпорация лишится своих баз на планете, а защитники штаб-квартиры отступят. Одного ухода с карты недостаточно для выполнения задания.</MinchoCandyWars.Mission.Headquarters>
   <MinchoCandyWars.Mission.Title>Цель задания</MinchoCandyWars.Mission.Title>

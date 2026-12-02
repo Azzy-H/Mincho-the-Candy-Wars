@@ -20,7 +20,7 @@ public static class BucketMissions
     };
     public static void Rewards(Quest quest, int kind)
     {
-        var plan = RewardPlan.Build(quest, kind == 12 ? 40 : 20, false, kind == 12 ? 4 : 2);
+        var plan = RewardPlan.Build(quest, kind == 12 ? 15 : 10, false, kind == 12 ? 4 : 2);
         quest.AddPart(new AllianceSettlement { Kind = kind, Plan = plan });
         plan.AttachPreview(quest, true); quest.parent = Story.Current.Series;
     }
