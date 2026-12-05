@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Turret_MechaEMP.label>キョダイマックスタービンロリポップ発射機</MCW_Turret_MechaEMP.label>
+  <MCW_Turret_MechaEMP.description>縞模様の6本の砲身から帯電したロリポップを40.9マス以内へ50連射します。1発につきメカノイドには装甲貫通率30%で7、それ以外には2の打撲ダメージを与え、敵の生物・メカノイドまたはEMPが効く敵建築物に直撃すると、さらに24のEMPダメージを与えます。ミントキャンディ50個で250発、50連射を5回行えます。</MCW_Turret_MechaEMP.description>
+  <MCW_Gun_MechaEMP.label>キョダイマックスタービンロリポップ発射機</MCW_Gun_MechaEMP.label>
+  <MCW_Gun_MechaEMP.description>防衛設備に搭載されたキョダイマックスタービンロリポップ発射機。</MCW_Gun_MechaEMP.description>
+  <MCW_Proj_MechaPulse.label>帯電した棒付きキャンディ</MCW_Proj_MechaPulse.label>
+  <MCW_Building_AmberonShieldPylon.label>アンバーの糖衣シールド</MCW_Building_AmberonShieldPylon.label>
+  <MCW_Building_AmberonShieldPylon.description>電力供給中は半径4.9マスに琥珀色のシールドを展開し、外からの敵の射撃を防ぎます。エネルギー上限は360。シールドが破られるまでは、被弾中も毎秒20ずつ回復します。破られると、ゲーム内で8時間後にエネルギー180で再展開します。</MCW_Building_AmberonShieldPylon.description>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>ミントキャンディ</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>ミントキャンディ</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>ミントキャンディの補給が必要</MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>
+</LanguageData>

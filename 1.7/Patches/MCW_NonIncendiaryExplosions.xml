@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="MCW_MechaCandyAbility_EMPBolt"]/projectile/ai_IsIncendiary</xpath>
+    <value><ai_IsIncendiary>false</ai_IsIncendiary></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MCW_MechaCandyAbility_EMPBolt"]/projectile</xpath>
+    <value><explosionChanceToStartFire>0</explosionChanceToStartFire></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="MCW_FirefoamPopper"]/comps/li[@Class="CompProperties_Explosive"]</xpath>
+    <value><chanceToStartFire>0</chanceToStartFire></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Turret_IceCreamSplasher.label>Турель с мятным мороженым</MCW_Turret_IceCreamSplasher.label>
+  <MCW_Turret_IceCreamSplasher.description>Передовая турель с запасом прочности 240. Сначала тушит видимые очаги огня в пределах 17,9 клетки, затем стреляет по врагам. Прямое попадание наносит 1 ед. тупого урона. В радиусе 1,4 клетки брызги гасят огонь, оставляют пятна мороженого и замедляют врагов на 240 тиков. При разрушении в бою турель лопается и заливает мороженым всё в пределах видимости в радиусе 4,5 клетки, гася огонь и замедляя врагов на 360 тиков. Все минчо невосприимчивы к замедлению. Двенадцати порций мятного мороженого хватает на 24 выстрела.</MCW_Turret_IceCreamSplasher.description>
+  <MCW_Gun_IceCreamSplasher.label>Турель с мятным мороженым</MCW_Gun_IceCreamSplasher.label>
+  <MCW_Gun_IceCreamSplasher.description>Оружие оборонительной установки — турель с мятным мороженым.</MCW_Gun_IceCreamSplasher.description>
+  <MCW_Proj_MintCreamSplash.label>сгусток мятного крема</MCW_Proj_MintCreamSplash.label>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>Мятное мороженое</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>Мятное мороженое</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>Требуется мятное мороженое</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>
+  <MCW_Turret_ChocoRailSniper.label>Пушка для шариков мятного мороженого</MCW_Turret_ChocoRailSniper.label>
+  <MCW_Turret_ChocoRailSniper.description>Тяжёлая пушка для точной стрельбы на дальние дистанции. Шарик мятного мороженого наносит 75 ед. тупого урона с бронепробитием 85% и останавливающей силой 3,0. Прицеливание занимает 0,6 секунды, охлаждение — 5,5 секунды. Дальность стрельбы от 11,9 до 46,9 клетки. Пятнадцати порций мятного мороженого хватает на 30 выстрелов. При попадании остаётся участок снега. На толстом слое снега другие существа движутся со скоростью 30% от обычной. По мере таяния их скорость плавно возрастает до 80%. Минчо движутся со скоростью 125% при любой толщине снега. Полный слой исчезает примерно за 10000 тиков, под открытым небом свежий снег укрывает его быстрее.</MCW_Turret_ChocoRailSniper.description>
+  <MCW_Gun_ChocoRailSniper.label>Пушка для шариков мятного мороженого</MCW_Gun_ChocoRailSniper.label>
+  <MCW_Gun_ChocoRailSniper.description>Оружие оборонительной установки — пушка для шариков мятного мороженого.</MCW_Gun_ChocoRailSniper.description>
+  <MCW_Proj_ChocoRailSlug.label>Шарик мятного мороженого</MCW_Proj_ChocoRailSlug.label>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>Мятное мороженое</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>Мятное мороженое</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>Требуется мятное мороженое</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>
+  <MCW_MintIceCreamSnow.label>снег из мятного мороженого</MCW_MintIceCreamSnow.label>
+  <MCW_ChocoStickProjectile.label>шоколадная палочка с орехами</MCW_ChocoStickProjectile.label>
+</LanguageData>

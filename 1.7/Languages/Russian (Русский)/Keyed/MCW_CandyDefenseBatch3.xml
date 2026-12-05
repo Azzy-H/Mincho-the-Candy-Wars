@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_AmberonShieldEnergy>Энергия щита {0}/{1}</MCW_AmberonShieldEnergy>
+  <MCW_AmberonShieldOffline>Нет питания. Зарядка приостановлена.</MCW_AmberonShieldOffline>
+  <MCW_AmberonShieldRecovery>Щит пробит. До включения {0} ч игрового времени.</MCW_AmberonShieldRecovery>
+  <MCW_MintSnowWalkSpeed>{0} (скорость ходьбы {1}% / Минчо {2}%)</MCW_MintSnowWalkSpeed>
+  <MCW_AmberonShieldCharging>Быстрая зарядка (+{0} ед./с)</MCW_AmberonShieldCharging>
+  <MCW_AmberonShieldReady>Щит полностью заряжен</MCW_AmberonShieldReady>
+</LanguageData>

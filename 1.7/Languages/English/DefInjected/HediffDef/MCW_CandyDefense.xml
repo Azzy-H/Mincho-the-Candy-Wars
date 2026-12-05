@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_CandyDefenseControl.label>sticky candy</MCW_CandyDefenseControl.label>
+  <MCW_CandyDefenseControl.description>Sticky candy slows movement by 20% and reduces sight by 12% for 240 ticks. Repeated hits refresh the duration.</MCW_CandyDefenseControl.description>
+  <MCW_IceCreamSlow.label>Ice cream slow</MCW_IceCreamSlow.label>
+  <MCW_IceCreamSlow.description>Sticky mint ice cream coats the body, reducing movement speed by 20% and sight capacity by 12 percentage points for 240 ticks. Repeated hits refresh the duration. All Mincho are immune.</MCW_IceCreamSlow.description>
+</LanguageData>

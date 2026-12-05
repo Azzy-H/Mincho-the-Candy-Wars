@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Turret_IceCreamSplasher.label>민트 아이스크림 분사 포탑</MCW_Turret_IceCreamSplasher.label>
+  <MCW_Turret_IceCreamSplasher.description>내구도 240의 전방 포탑입니다. 17.9칸 안에 보이는 불을 먼저 끄고, 불이 없으면 적을 겨냥합니다. 직격 시 둔상 피해 1을 주며, 착탄점 반경 1.4칸에 아이스크림을 뿌려 불을 끄고 적을 240틱 동안 느리게 합니다. 전투 중 파괴되면 다량의 아이스크림이 터져 나와 반경 4.5칸에서 시야가 닿는 곳의 불을 끄고 적을 360틱 동안 느리게 합니다. 모든 민초는 이 감속에 면역입니다. 민트 아이스크림 12개로 24발을 장전합니다.</MCW_Turret_IceCreamSplasher.description>
+  <MCW_Gun_IceCreamSplasher.label>민트 아이스크림 분사 포탑</MCW_Gun_IceCreamSplasher.label>
+  <MCW_Gun_IceCreamSplasher.description>방어 시설에 장착된 민트 아이스크림 분사 포탑입니다.</MCW_Gun_IceCreamSplasher.description>
+  <MCW_Proj_MintCreamSplash.label>민트 크림탄</MCW_Proj_MintCreamSplash.label>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>민트 아이스크림</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>민트 아이스크림</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>민트 아이스크림 보급 필요</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>
+  <MCW_Turret_ChocoRailSniper.label>민트 아이스크림 볼 대포</MCW_Turret_ChocoRailSniper.label>
+  <MCW_Turret_ChocoRailSniper.description>원거리 명중률이 높은 중포입니다. 민트 아이스크림 볼 한 발로 둔상 피해 75를 주며, 방어구 관통력은 85%, 저지력은 3.0입니다. 조준에 0.6초, 냉각에 5.5초가 걸립니다. 사거리는 11.9~46.9칸이며 민트 아이스크림 15개로 30발을 장전합니다. 명중하면 눈이 퍼집니다. 다른 생물의 지상 이동 속도는 눈이 가장 두꺼울 때 평소의 30%로 떨어지고, 눈이 녹으면서 80%까지 서서히 회복됩니다. 민초는 눈 두께와 관계없이 평소의 125% 속도로 이동합니다. 가장 두꺼운 눈은 약 10000틱에 걸쳐 사라지며, 지붕이 없는 곳에 눈이 내리면 더 빨리 덮입니다.</MCW_Turret_ChocoRailSniper.description>
+  <MCW_Gun_ChocoRailSniper.label>민트 아이스크림 볼 대포</MCW_Gun_ChocoRailSniper.label>
+  <MCW_Gun_ChocoRailSniper.description>방어 시설에 장착된 민트 아이스크림 볼 대포입니다.</MCW_Gun_ChocoRailSniper.description>
+  <MCW_Proj_ChocoRailSlug.label>민트 아이스크림 볼</MCW_Proj_ChocoRailSlug.label>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>민트 아이스크림</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>민트 아이스크림</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>민트 아이스크림 보급 필요</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>
+  <MCW_MintIceCreamSnow.label>민트 아이스크림 눈</MCW_MintIceCreamSnow.label>
+  <MCW_ChocoStickProjectile.label>견과류 초콜릿 스틱</MCW_ChocoStickProjectile.label>
+</LanguageData>

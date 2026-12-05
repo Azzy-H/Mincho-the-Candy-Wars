@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Turret_LollipopMini.label>사탕 발사기</MCW_Turret_LollipopMini.label>
+  <MCW_Turret_LollipopMini.description>옮겨 설치할 수 있는 자동 포탑입니다. 사거리 29.9칸 안의 표적에 단단한 사탕을 두 발씩 발사합니다. 한 발의 피해량은 12, 방어구 관통력은 18%입니다. 민트 아이스크림 6개로 72발을 장전합니다. 전투 중 파괴되면 무해한 민트 거품을 뿜습니다. 방화 처리에는 악마가닥 10개와 작업 시간 300틱이 필요합니다.</MCW_Turret_LollipopMini.description>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>민트 아이스크림</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>민트 아이스크림</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>민트 아이스크림 보급 필요</MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>
+  <MCW_Gun_LollipopMini.label>사탕 발사기</MCW_Gun_LollipopMini.label>
+  <MCW_Gun_LollipopMini.description>방어 시설에 장착된 사탕 발사기입니다.</MCW_Gun_LollipopMini.description>
+  <MCW_Turret_TurbineLollipop.label>초콜릿 스틱 투사기</MCW_Turret_TurbineLollipop.label>
+  <MCW_Turret_TurbineLollipop.description>벽을 넘어 높은 포물선으로 초콜릿 스틱 3발을 자동 발사하는 무인 박격포입니다. 사거리는 11.9~78.9칸입니다. 이동하는 표적의 위치를 예측해 조준하며, 탄착점은 조준점에서 반경 1.35칸 이내에 퍼집니다. 한 발당 둔상 피해 18, 방어구 관통력 25%, 저지력 1.2를 줍니다. 초콜릿 스틱 30개로 90발을 장전해 3점사를 30회 할 수 있습니다.</MCW_Turret_TurbineLollipop.description>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>초콜릿 스틱</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>초콜릿 스틱</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>초콜릿 스틱</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>
+  <MCW_Gun_TurbineLollipop.label>초콜릿 스틱 투사기</MCW_Gun_TurbineLollipop.label>
+  <MCW_Gun_TurbineLollipop.description>방어 시설에 장착된 초콜릿 스틱 투사기입니다.</MCW_Gun_TurbineLollipop.description>
+  <MCW_TrapPoppingCandyIED.label>팝핑 캔디 지뢰</MCW_TrapPoppingCandyIED.label>
+  <MCW_TrapPoppingCandyIED.description>밟으면 15틱 뒤에 기폭합니다. 이후 2.5초(150틱) 동안 반경 2.9칸에서 시야가 닿는 지점에 18회의 연쇄 폭발을 일으킵니다. 한 번에 반경 1.2칸에 방어구 관통력 25%로 폭발 피해 8을 주며 불을 일으키지 않습니다. 주변 건물도 피해를 입습니다. 붉은 불꽃과 민트 아이스크림 얼룩이 남고, 폭발에 맞은 생물은 끈적한 사탕 때문에 느려집니다. 아군도 피해를 입을 수 있습니다. 사탕이 달라붙으면 240틱 동안 이동 속도가 20%, 시각 능력이 12%p 감소합니다. 이 지뢰에는 악마가닥 방화 처리를 할 수 없습니다.</MCW_TrapPoppingCandyIED.description>
+  <MCW_Bullet_LollipopMini.label>단단한 사탕탄</MCW_Bullet_LollipopMini.label>
+  <MCW_Bullet_TurbineLollipop.label>견과류 초콜릿 스틱</MCW_Bullet_TurbineLollipop.label>
+</LanguageData>

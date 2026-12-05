@@ -60,6 +60,7 @@ namespace MinchoCandyWars.Abilities.PrismCandy
             GenExplosion.DoExplosion(
                 start, map, parent.verb.verbProps.range / 2f, Props.damageDef, caster,
                 damAmount: damage,
+                chanceToStartFire: 0f,
                 overrideCells: cells,
                 ignoredThings: PrismCandyAbilityUtility.NonHostilePawns(caster, map),
                 doVisualEffects: false,

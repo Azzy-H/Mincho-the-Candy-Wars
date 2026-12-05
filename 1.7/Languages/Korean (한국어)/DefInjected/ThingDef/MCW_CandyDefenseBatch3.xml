@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Turret_MechaEMP.label>거다이맥스 터빈 막대사탕 발사기</MCW_Turret_MechaEMP.label>
+  <MCW_Turret_MechaEMP.description>줄무늬 포신 여섯 개에서 전기를 띤 막대사탕 50발을 40.9칸까지 연사합니다. 한 발당 메카노이드에게는 방어구 관통력 30%로 둔상 피해 7을, 그 밖의 대상에게는 둔상 피해 2를 주며 적 생물이나 메카노이드, 또는 EMP에 취약한 적 건물에 직격하면 EMP 피해 24를 추가로 줍니다. 민트 캔디 50개로 250발을 장전해 50연사를 다섯 번 할 수 있습니다.</MCW_Turret_MechaEMP.description>
+  <MCW_Gun_MechaEMP.label>거다이맥스 터빈 막대사탕 발사기</MCW_Gun_MechaEMP.label>
+  <MCW_Gun_MechaEMP.description>방어 시설에 장착된 거다이맥스 터빈 막대사탕 발사기입니다.</MCW_Gun_MechaEMP.description>
+  <MCW_Proj_MechaPulse.label>전기를 띤 막대사탕</MCW_Proj_MechaPulse.label>
+  <MCW_Building_AmberonShieldPylon.label>앰버론 당의 보호막</MCW_Building_AmberonShieldPylon.label>
+  <MCW_Building_AmberonShieldPylon.description>전력을 공급하면 반경 4.9칸에 호박빛 보호막을 펼쳐 외부에서 날아오는 적의 사격을 막습니다. 최대 에너지는 360이며, 보호막이 유지되는 동안에는 피격 중에도 초당 20씩 회복합니다. 보호막이 파괴되면 게임 시간으로 8시간 뒤 에너지 180으로 다시 펼쳐집니다.</MCW_Building_AmberonShieldPylon.description>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>민트 캔디</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>민트 캔디</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>민트 캔디 보급 필요</MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>
+</LanguageData>

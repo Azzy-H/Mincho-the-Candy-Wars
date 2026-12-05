@@ -46,7 +46,6 @@ namespace MinchoCandyWars.Projectiles
             float preExplosionSpawnChance = def.projectile.preExplosionSpawnChance;
             int preExplosionSpawnThingCount = def.projectile.preExplosionSpawnThingCount;
             bool applyDamageToExplosionCellsNeighbors = def.projectile.applyDamageToExplosionCellsNeighbors;
-            float explosionChanceToStartFire = def.projectile.explosionChanceToStartFire;
             bool explosionDamageFalloff = def.projectile.explosionDamageFalloff;
             float? direction = origin.AngleToFlat(destination);
             float expolosionPropagationSpeed = base.DamageDef.expolosionPropagationSpeed;
@@ -58,7 +57,7 @@ namespace MinchoCandyWars.Projectiles
                 instigator, damageAmount, armorPenetration, soundExplode, weapon, 
                 projectile, thing, postExplosionSpawnThingDef, postExplosionSpawnChance, postExplosionSpawnThingCount, 
                 postExplosionGasType, null, 255, applyDamageToExplosionCellsNeighbors, preExplosionSpawnThingDef, 
-                preExplosionSpawnChance, preExplosionSpawnThingCount, explosionChanceToStartFire, 
+                preExplosionSpawnChance, preExplosionSpawnThingCount, chanceToStartFire: 0f,
                 explosionDamageFalloff, direction, ignoredThings: map.spawnedThings.Where(t=> IsAlly(t,launcher)).ToList(), null, doExplosionVFX, 
                 expolosionPropagationSpeed, 0f, doSoundEffects: true, postExplosionSpawnThingDefWater, screenShakeFactor, 
                 null, null, postExplosionSpawnSingleThingDef, preExplosionSpawnSingleThingDef);

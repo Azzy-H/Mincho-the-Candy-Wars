@@ -1,0 +1,401 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>MCW_CandyDefenseWorks</defName>
+    <label>Candy fieldworks</label>
+  </DesignatorDropdownGroupDef>
+  <DesignatorDropdownGroupDef>
+    <defName>MCW_CandyDefenseGuns</defName>
+    <label>Candy turrets</label>
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="TrapIEDBase">
+    <defName>MCW_TrapPoppingCandyIED</defName>
+    <label>popping candy mine</label>
+    <description>After a 15-tick fuse, this single-use mine sets off 18 rapid pops over 2.5 seconds within 2.9 cells. Each pop deals 8 bomb damage within 1.2 cells with 25% armor penetration to creatures, buildings and allies, and never starts fires. Walls block the blast. The bursts scatter mint ice cream and coat flesh targets, reducing movement speed by 20% and sight by 12 percentage points for 240 ticks. Cannot receive devilstrand fireproofing.</description>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Building_TrapPoppingCandy</thingClass>
+    <size>(1,1)</size>
+    <designatorDropdown>MCW_CandyDefenseWorks</designatorDropdown>
+    <uiIconPath>UI/Designators/MCW_TrapPoppingCandyIED</uiIconPath>
+    <uiIconOffset>(0,0)</uiIconOffset>
+    <specialDisplayRadius>2.9</specialDisplayRadius>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_TrapPoppingCandyIED</texPath>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>40</MaxHitPoints>
+      <Flammability>0.15</Flammability>
+    </statBases>
+    <building>
+      <trapDestroyOnSpring>false</trapDestroyOnSpring>
+    </building>
+    <costList>
+      <Mincho_MintCandy>1</Mincho_MintCandy>
+      <Mincho_BlocksMintchoco>4</Mincho_BlocksMintchoco>
+      <Steel>10</Steel>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MCW_Turret_LollipopMini</defName>
+    <label>Candy launcher</label>
+    <description>A portable automatic candy launcher. Six servings of mint ice cream load 72 shots. Fires two hard candies per burst at up to 29.9 cells, each dealing 12 damage with 18% armor penetration. Bursts into harmless mint foam when destroyed in combat. Fireproofing takes 10 devilstrand and 300 ticks.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_LollipopMini_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <uiIconPath>UI/Designators/MCW_Turret_LollipopMini</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>2000</WorkToBuild>
+      <Mass>8</Mass>
+      <Beauty>-20</Beauty>
+      <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <hasTooltip>true</hasTooltip>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <building>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>MCW_Gun_LollipopMini</turretGunDef>
+      <turretBurstCooldownTime>4.8</turretBurstCooldownTime>
+      <turretTopDrawSize>1.6</turretTopDrawSize>
+      <turretTopOffset>(0,0)</turretTopOffset>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_ShowTurretRadius</li>
+    </placeWorkers>
+    <size>(1,1)</size>
+    <designatorDropdown>MCW_CandyDefenseGuns</designatorDropdown>
+    <costList>
+      <Steel>50</Steel>
+      <MCW_MintChocolateSteel>20</MCW_MintChocolateSteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>GunTurrets</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>80</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>Mint ice cream</fuelLabel>
+        <fuelGizmoLabel>Mint ice cream</fuelGizmoLabel>
+        <outOfFuelMessage>Needs mint ice cream</outOfFuelMessage>
+        <fuelCapacity>72</fuelCapacity>
+        <fuelMultiplier>12</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <allowRefuelIfNotEmpty>false</allowRefuelIfNotEmpty>
+        <factorByDifficulty>false</factorByDifficulty>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelIconPath>Mincho_Item/IceCream/Mincho_Mintchoco/Mincho_Mintchoco_A</fuelIconPath>
+        <fuelFilter>
+          <thingDefs>
+            <li>Mincho_Mintchoco</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_CandyDeathBurst" />
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_DevilstrandFireproof">
+        <clothCost>10</clothCost>
+        <workTicks>300</workTicks>
+        <upgradedTexPath>Things/Building/Security/MCW_Turret_LollipopMini_Base_Devilstrand</upgradedTexPath>
+        <preserveBaseFlameScaling>true</preserveBaseFlameScaling>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MCW_Gun_LollipopMini</defName>
+    <label>Candy launcher</label>
+    <description>The turret-mounted candy launcher.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_LollipopMini_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.77</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.24</AccuracyLong>
+      <RangedWeapon_Cooldown>4.8</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MCW_Bullet_LollipopMini</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>29.9</range>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+        <soundCast>GunShotA</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>MCW_Bullet_LollipopMini</defName>
+    <label>hard candy bullet</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Bullet_CandyTurret</thingClass>
+    <graphicData>
+      <texPath>Projectile/LollipopBullet</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.62, 0.62)</drawSize>
+    </graphicData>
+    <projectile Class="MinchoCandyWars.Buildings.Defense.CandyTurretProjectileProperties">
+      <muzzleOffset>0.625</muzzleOffset>
+      <barrelOffsets><li>0.00313</li></barrelOffsets>
+      <muzzleFlashScale>9</muzzleFlashScale>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.18</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MCW_Turret_TurbineLollipop</defName>
+    <label>Chocolate Stick Launcher</label>
+    <description>A fully automatic unmanned mortar that fires three chocolate sticks in a high arc over walls. It leads moving targets at ranges of 11.9 to 78.9 cells. Each stick lands within 1.35 cells of the aim point and deals 18 blunt damage. Thirty chocolate sticks load 90 rounds for 30 three-shot bursts. Fireproofing takes 25 devilstrand and 600 ticks.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_TurbineLollipop_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.96,1.96)</drawSize>
+      <drawOffset>(0,0,-0.1)</drawOffset>
+    </graphicData>
+    <uiIconPath>UI/Designators/MCW_Turret_TurbineLollipop</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>390</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>15000</WorkToBuild>
+      <Mass>100</Mass>
+      <Beauty>-20</Beauty>
+      <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasTooltip>true</hasTooltip>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <building>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>MCW_Gun_TurbineLollipop</turretGunDef>
+      <turretBurstCooldownTime>6.5</turretBurstCooldownTime>
+      <turretTopDrawSize>2.2</turretTopDrawSize>
+      <turretTopOffset>(0,0)</turretTopOffset>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_ShowTurretRadius</li>
+    </placeWorkers>
+    <size>(2,2)</size>
+    <designatorDropdown>MCW_CandyDefenseGuns</designatorDropdown>
+    <costList>
+      <Steel>120</Steel>
+      <MCW_MintChocolateSteel>60</MCW_MintChocolateSteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <Mincho_ChocoStick>30</Mincho_ChocoStick>
+    </costList>
+    <researchPrerequisites>
+      <li>HeavyTurrets</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Refuelable">
+        <compClass>MinchoCandyWars.Buildings.Defense.CompCandyMagazine</compClass>
+        <fuelLabel>Chocolate sticks</fuelLabel>
+        <fuelGizmoLabel>Chocolate sticks</fuelGizmoLabel>
+        <outOfFuelMessage>Needs chocolate sticks</outOfFuelMessage>
+        <fuelCapacity>90</fuelCapacity>
+        <fuelMultiplier>3</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <allowRefuelIfNotEmpty>false</allowRefuelIfNotEmpty>
+        <factorByDifficulty>false</factorByDifficulty>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelIconPath>Mincho_Item/Mincho_ChocoStick/Mincho_ChocoStick_A</fuelIconPath>
+        <fuelFilter>
+          <thingDefs>
+            <li>Mincho_ChocoStick</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_CandyDeathBurst" />
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_DevilstrandFireproof">
+        <clothCost>25</clothCost>
+        <workTicks>600</workTicks>
+        <upgradedTexPath>Things/Building/Security/MCW_Turret_TurbineLollipop_Base_Devilstrand</upgradedTexPath>
+        <preserveBaseFlameScaling>true</preserveBaseFlameScaling>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MCW_Gun_TurbineLollipop</defName>
+    <label>Chocolate Stick Launcher</label>
+    <description>The turret-mounted chocolate Stick Launcher.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_TurbineLollipop_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.28</AccuracyTouch>
+      <AccuracyShort>0.72</AccuracyShort>
+      <AccuracyMedium>0.66</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MCW_ChocoStickProjectile</defaultProjectile>
+        <warmupTime>1.8</warmupTime>
+        <minRange>11.9</minRange>
+        <range>78.9</range>
+        <forcedMissRadius>0</forcedMissRadius>
+        <requireLineOfSight>false</requireLineOfSight>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_Autocannon</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet" Name="MCW_ChocoStickFlight">
+    <defName>MCW_Bullet_TurbineLollipop</defName>
+    <label>chocolate stick</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Projectile_ChocoStick</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/MCW_ChocoStickProjectile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.86, 0.86)</drawSize>
+    </graphicData>
+    <projectile Class="MinchoCandyWars.Buildings.Defense.CandyTurretProjectileProperties">
+      <muzzleOffset>0.9453125</muzzleOffset>
+      <barrelOffsets><li>-0.11171875</li><li>0</li><li>0.11171875</li></barrelOffsets>
+      <muzzleFlashScale>3</muzzleFlashScale>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.25</armorPenetrationBase>
+      <stoppingPower>1.2</stoppingPower>
+      <speed>55</speed>
+      <flyOverhead>true</flyOverhead>
+      <arcHeightFactor>1.2</arcHeightFactor>
+      <shadowSize>0.35</shadowSize>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="MCW_ChocoStickFlight">
+    <defName>MCW_ChocoStickProjectile</defName>
+    <label>nutty chocolate stick</label>
+  </ThingDef>
+  <HediffDef>
+    <defName>MCW_CandyDefenseControl</defName>
+    <label>sticky candy</label>
+    <description>Sticky candy slows movement by 20% and reduces sight by 12% for 240 ticks. Repeated hits refresh the duration.</description>
+    <hediffClass>MinchoCandyWars.Buildings.Defense.Hediff_CandyDefenseControl</hediffClass>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>0.8</MoveSpeed>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <JobDef>
+    <defName>MCW_InstallDevilstrandFireproof</defName>
+    <driverClass>MinchoCandyWars.Buildings.Defense.JobDriver_InstallDevilstrandFireproof</driverClass>
+    <reportString>installing devilstrand fireproofing on TargetA.</reportString>
+    <playerInterruptible>true</playerInterruptible>
+  </JobDef>
+  <WorkGiverDef>
+    <defName>MCW_InstallDevilstrandFireproof</defName>
+    <label>install devilstrand fireproofing</label>
+    <giverClass>MinchoCandyWars.Buildings.Defense.WorkGiver_InstallDevilstrandFireproof</giverClass>
+    <workType>Construction</workType>
+    <priorityInType>75</priorityInType>
+    <verb>install fireproofing</verb>
+    <gerund>installing fireproofing</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

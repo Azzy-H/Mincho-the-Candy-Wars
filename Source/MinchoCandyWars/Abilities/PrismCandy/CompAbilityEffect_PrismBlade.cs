@@ -51,6 +51,7 @@ namespace MinchoCandyWars.Abilities.PrismCandy
             GenExplosion.DoExplosion(
                 caster.Position, map, parent.verb.verbProps.range, Props.damageDef, caster,
                 damAmount: damage,
+                chanceToStartFire: 0f,
                 explosionSound: MCW_DefOf.MeleeHit_Metal_Sharp,
                 overrideCells: cells,
                 ignoredThings: PrismCandyAbilityUtility.NonHostilePawns(caster, map),

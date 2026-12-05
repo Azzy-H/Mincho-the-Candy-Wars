@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="BroadshieldCore"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="MCW_Building_AmberonShieldPylon"]/costList/ComponentSpacer</xpath>
+      <value>
+        <BroadshieldCore MayRequire="Ludeon.RimWorld.Royalty">1</BroadshieldCore>
+      </value>
+    </match>
+  </Operation>
+</Patch>

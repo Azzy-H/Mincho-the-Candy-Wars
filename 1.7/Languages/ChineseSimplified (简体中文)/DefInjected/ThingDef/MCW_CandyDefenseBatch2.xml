@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_Turret_IceCreamSplasher.label>薄荷冰淇淋喷射塔</MCW_Turret_IceCreamSplasher.label>
+  <MCW_Turret_IceCreamSplasher.description>耐久 240 的前排喷射塔。优先扑救 17.9 格内可见的火点，否则向敌人喷射。直击造成 1 点钝伤，半径 1.4 格的飞溅会灭火、留下冰淇淋污渍，并使敌人受到 240 ticks 的冰淇淋缓滞。战斗中被摧毁时，塔身爆裂，在半径 4.5 格内泼洒大量薄荷冰淇淋，扑灭明火，并使视线可达的敌人缓滞 360 ticks。所有珉巧均免疫缓滞。12 份薄荷冰淇淋可装满 24 发。</MCW_Turret_IceCreamSplasher.description>
+  <MCW_Gun_IceCreamSplasher.label>薄荷冰淇淋喷射塔</MCW_Gun_IceCreamSplasher.label>
+  <MCW_Gun_IceCreamSplasher.description>防御设施使用的薄荷冰淇淋喷射塔。</MCW_Gun_IceCreamSplasher.description>
+  <MCW_Proj_MintCreamSplash.label>薄荷奶油团</MCW_Proj_MintCreamSplash.label>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>薄荷冰淇淋</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>薄荷冰淇淋</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>需要补给薄荷冰淇淋</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>
+  <MCW_Turret_ChocoRailSniper.label>薄荷冰淇淋球大炮</MCW_Turret_ChocoRailSniper.label>
+  <MCW_Turret_ChocoRailSniper.description>远距离精确射击的重炮。瞄准 0.6 秒后射出一颗薄荷冰淇淋球，造成 75 点钝伤，穿甲率 85%，制止力 3.0。每发冷却 5.5 秒，射程 11.9–46.9 格。15 份薄荷冰淇淋可装满 30 发。命中后铺开一片薄荷雪。满厚薄荷雪使其他生物的地面移速降至平时的 30%，随融化逐渐恢复至 80%；珉巧在雪上的移速始终为 125%。满厚度约 10000 ticks 后消散，露天降雪会加快覆盖。</MCW_Turret_ChocoRailSniper.description>
+  <MCW_Gun_ChocoRailSniper.label>薄荷冰淇淋球大炮</MCW_Gun_ChocoRailSniper.label>
+  <MCW_Gun_ChocoRailSniper.description>防御设施使用的薄荷冰淇淋球大炮。</MCW_Gun_ChocoRailSniper.description>
+  <MCW_Proj_ChocoRailSlug.label>薄荷冰淇淋球</MCW_Proj_ChocoRailSlug.label>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>薄荷冰淇淋</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>薄荷冰淇淋</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.fuelGizmoLabel>
+  <MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>需要补给薄荷冰淇淋</MCW_Turret_ChocoRailSniper.comps.CompCandyMagazine.outOfFuelMessage>
+  <MCW_MintIceCreamSnow.label>薄荷冰淇淋雪</MCW_MintIceCreamSnow.label>
+  <MCW_ChocoStickProjectile.label>坚果巧克力棒</MCW_ChocoStickProjectile.label>
+</LanguageData>

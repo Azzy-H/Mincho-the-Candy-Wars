@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_TrapPoppingCandyIED.label>跳跳糖地雷</MCW_TrapPoppingCandyIED.label>
+  <MCW_TrapPoppingCandyIED.description>踩中后，引信延迟 15 ticks 起爆。接下来的 2.5 秒（150 ticks）内，跳跳糖在半径 2.9 格的可见区域连爆 18 次。每次爆炸半径 1.2 格，造成 8 点爆炸伤害，穿甲率 25%，不会引火，也会损伤建筑。爆点闪出红色糖火花，留下薄荷冰淇淋污渍，被击中的血肉目标会受到糖衣缓滞。可能误伤友军。糖衣使移动速度降低 20%、视力容量降低 12%，持续 240 ticks。地雷无法加装魔菇布防火层。</MCW_TrapPoppingCandyIED.description>
+  <MCW_Turret_LollipopMini.label>糖果发射器</MCW_Turret_LollipopMini.label>
+  <MCW_Turret_LollipopMini.description>可打包搬运的自动炮台。每次连射两发硬糖，射程 29.9 格，单发造成 12 点伤害，穿甲率 18%。6 份薄荷冰淇淋可装满 72 发。战斗中被击毁时喷出无害的薄荷泡沫。防火升级需要 10 份魔菇布和 300 ticks。</MCW_Turret_LollipopMini.description>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>薄荷冰淇淋</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>薄荷冰淇淋</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>
+  <MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>需要补给薄荷冰淇淋</MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>
+  <MCW_Turret_TurbineLollipop.label>巧克力棒投射器</MCW_Turret_TurbineLollipop.label>
+  <MCW_Turret_TurbineLollipop.description>全自动无人越墙曲射炮台，三根炮管向 11.9–78.9 格内目标高抛发射巧克力棒。每发造成 18 点钝伤，穿甲率 25%，制止力 1.2，发射时预判移动目标的位置，落点散布半径为 1.35 格。30 根巧克力棒可装满 90 发，足够三连发 30 轮。</MCW_Turret_TurbineLollipop.description>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>巧克力棒</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>巧克力棒</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>
+  <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>需要补给巧克力棒</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>
+  <MCW_Gun_LollipopMini.label>糖果发射器</MCW_Gun_LollipopMini.label>
+  <MCW_Gun_LollipopMini.description>防御设施使用的糖果发射器。</MCW_Gun_LollipopMini.description>
+  <MCW_Gun_TurbineLollipop.label>巧克力棒投射器</MCW_Gun_TurbineLollipop.label>
+  <MCW_Gun_TurbineLollipop.description>防御设施使用的巧克力棒投射器。</MCW_Gun_TurbineLollipop.description>
+  <MCW_Bullet_LollipopMini.label>硬糖子弹</MCW_Bullet_LollipopMini.label>
+  <MCW_Bullet_TurbineLollipop.label>坚果巧克力棒</MCW_Bullet_TurbineLollipop.label>
+</LanguageData>

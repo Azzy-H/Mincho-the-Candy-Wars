@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_AmberonShieldEnergy>보호막 에너지 {0}/{1}</MCW_AmberonShieldEnergy>
+  <MCW_AmberonShieldOffline>전력 공급 중단으로 충전 정지</MCW_AmberonShieldOffline>
+  <MCW_AmberonShieldRecovery>보호막 파괴됨. 재가동까지 게임 시간으로 {0}시간</MCW_AmberonShieldRecovery>
+  <MCW_MintSnowWalkSpeed>{0} (이동 속도 {1}% / 민초 {2}%)</MCW_MintSnowWalkSpeed>
+  <MCW_AmberonShieldCharging>급속 충전 중 (초당 +{0})</MCW_AmberonShieldCharging>
+  <MCW_AmberonShieldReady>충전 완료</MCW_AmberonShieldReady>
+</LanguageData>

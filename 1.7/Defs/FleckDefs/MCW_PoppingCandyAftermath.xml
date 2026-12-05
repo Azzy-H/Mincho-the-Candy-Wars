@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="EtherealThingBase">
+    <defName>MCW_PoppingCandyAftermath</defName>
+    <label>popping candy</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.PoppingCandyAftermath</thingClass>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <selectable>false</selectable>
+    <passability>Standable</passability>
+    <pathCost>0</pathCost>
+    <graphicData>
+      <texPath>Effects/PoppingCandy/MCW_MiniBurst</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Transparent</shaderType>
+    </graphicData>
+  </ThingDef>
+
+  <SoundDef>
+    <defName>MCW_PoppingCandyPop</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>MCW/PoppingCandyPop</clipPath>
+          </li>
+        </grains>
+        <volumeRange>16~22</volumeRange>
+        <pitchRange>0.88~1.17</pitchRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

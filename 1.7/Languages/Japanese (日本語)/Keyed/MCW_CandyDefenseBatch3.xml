@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_AmberonShieldEnergy>シールド残量 {0}/{1}</MCW_AmberonShieldEnergy>
+  <MCW_AmberonShieldOffline>停電のため充電停止中</MCW_AmberonShieldOffline>
+  <MCW_AmberonShieldRecovery>シールド破損。再展開までゲーム内であと{0}時間</MCW_AmberonShieldRecovery>
+  <MCW_MintSnowWalkSpeed>{0}（移動速度{1}% / ミンチョ{2}%）</MCW_MintSnowWalkSpeed>
+  <MCW_AmberonShieldCharging>急速充電中（毎秒+{0}）</MCW_AmberonShieldCharging>
+  <MCW_AmberonShieldReady>充電完了</MCW_AmberonShieldReady>
+</LanguageData>

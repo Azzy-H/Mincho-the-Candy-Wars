@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_FireproofOrder>Огнезащита из дьявлоткани</MCW_FireproofOrder>
+  <MCW_FireproofOrderDesc>Поручить установку огнезащиты на выбранные сооружения. Для каждого требуется {0} ед. дьявлоткани и {1} тактов работы. После установки горючесть снижается до нуля, а получаемый урон от огня — до 40%.</MCW_FireproofOrderDesc>
+  <MCW_FireproofCancel>Отменить установку огнезащиты</MCW_FireproofCancel>
+  <MCW_FireproofCancelDesc>Отменить незавершённые работы на выбранных сооружениях и вернуть всю доставленную дьявлоткань.</MCW_FireproofCancelDesc>
+  <MCW_FireproofInstalled>Установлена огнезащита из дьявлоткани
+Горючесть 0, получаемый урон от огня 40%</MCW_FireproofInstalled>
+  <MCW_FireproofProgress>Установка огнезащиты (дьявлоткань {0}/{1}, работа {2}/{3} тактов)</MCW_FireproofProgress>
+  <MCW_FireproofAvailable>Для огнезащиты требуется {0} ед. дьявлоткани и {1} тактов работы</MCW_FireproofAvailable>
+  <MCW_FireproofStat>Огнезащита из дьявлоткани снижает горючесть до нуля</MCW_FireproofStat>
+</LanguageData>

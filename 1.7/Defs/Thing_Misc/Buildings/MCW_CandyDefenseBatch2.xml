@@ -1,0 +1,370 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <DesignatorDropdownGroupDef>
+    <defName>MCW_CandyDefenseSupport</defName>
+    <label>Candy support turrets</label>
+  </DesignatorDropdownGroupDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MCW_Turret_IceCreamSplasher</defName>
+    <label>Mint ice cream splasher</label>
+    <description>A durable frontline turret with 240 hit points. It prioritizes visible fires within 17.9 cells. Otherwise it fires at enemies for 1 blunt damage on a direct hit. Each splash extinguishes flames and scatters mint ice cream within 1.4 cells. It slows enemies by 20% and reduces sight by 12 percentage points for 240 ticks. When destroyed in combat, the turret bursts, extinguishing fires, scattering cream and slowing enemies within sight up to 4.5 cells away for 360 ticks. All Mincho are immune to the slow. Twelve servings of mint ice cream supply 24 shots.</description>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Building_CandyUtilityTurret</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_IceCreamSplasher_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.6,1.6)</drawSize>
+    </graphicData>
+    <uiIconPath>UI/Designators/MCW_Turret_IceCreamSplasher</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>240</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>2800</WorkToBuild>
+      <Mass>8</Mass>
+      <Beauty>-20</Beauty>
+      <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <hasTooltip>true</hasTooltip>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <building>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>MCW_Gun_IceCreamSplasher</turretGunDef>
+      <turretBurstCooldownTime>4.5</turretBurstCooldownTime>
+      <turretTopDrawSize>1.6</turretTopDrawSize>
+      <turretTopOffset>(0,0)</turretTopOffset>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_ShowTurretRadius</li>
+    </placeWorkers>
+    <size>(1,1)</size>
+    <designatorDropdown>MCW_CandyDefenseWorks</designatorDropdown>
+    <costList>
+      <Steel>55</Steel>
+      <MCW_MintChocolateSteel>30</MCW_MintChocolateSteel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>GunTurrets</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>100</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Refuelable">
+        <fuelLabel>Mint ice cream</fuelLabel>
+        <fuelGizmoLabel>Mint ice cream</fuelGizmoLabel>
+        <outOfFuelMessage>Needs mint ice cream</outOfFuelMessage>
+        <fuelCapacity>24</fuelCapacity>
+        <fuelMultiplier>2</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <allowRefuelIfNotEmpty>true</allowRefuelIfNotEmpty>
+        <factorByDifficulty>false</factorByDifficulty>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelIconPath>Mincho_Item/IceCream/Mincho_Mintchoco/Mincho_Mintchoco_A</fuelIconPath>
+        <fuelFilter>
+          <thingDefs>
+            <li>Mincho_Mintchoco</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_DevilstrandFireproof">
+        <clothCost>10</clothCost>
+        <workTicks>300</workTicks>
+        <upgradedTexPath>Things/Building/Security/MCW_Turret_IceCreamSplasher_Base_Devilstrand</upgradedTexPath>
+        <preserveBaseFlameScaling>true</preserveBaseFlameScaling>
+      </li>
+    </comps>
+    <uiOrder>6400</uiOrder>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MCW_Gun_IceCreamSplasher</defName>
+    <label>Mint ice cream splasher</label>
+    <description>The turret-mounted mint ice cream splasher.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_IceCreamSplasher_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+      <RangedWeapon_Cooldown>4.5</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>5</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MCW_Proj_MintCreamSplash</defaultProjectile>
+        <warmupTime>0</warmupTime>
+        <range>17.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>FoamTurret_Activate</soundCast>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+        <minRange>0</minRange>
+        <targetParams>
+          <canTargetPawns>true</canTargetPawns>
+          <canTargetBuildings>false</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>MCW_Proj_MintCreamSplash</defName>
+    <label>mint cream splash</label>
+    <graphicData>
+      <texPath>Mincho_Item/IceCream/Mincho_Mintchoco/Mincho_Mintchoco_A</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.68, 0.68)</drawSize>
+    </graphicData>
+    <projectile Class="MinchoCandyWars.Buildings.Defense.CandyTurretProjectileProperties">
+      <muzzleOffset>0.5625</muzzleOffset>
+      <barrelOffsets><li>0</li></barrelOffsets>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>1</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <speed>38</speed>
+      <explosionRadius>1.4</explosionRadius>
+      <explosionChanceToStartFire>0</explosionChanceToStartFire>
+    </projectile>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Projectile_IceCreamSplash</thingClass>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MCW_Turret_ChocoRailSniper</defName>
+    <label>Mint ice cream ball cannon</label>
+    <description>An accurate heavy cannon that fires dense mint ice cream balls at targets 11.9 to 46.9 cells away. Each round deals 75 blunt damage with 85% armor penetration and 3.0 stopping power. The gun aims for 0.6 seconds and cools down for 5.5 seconds between shots. Fifteen servings of mint ice cream load 30 rounds. Each impact leaves a patch of snow. Other creatures move at 30% speed on full-depth snow, gradually recovering to 80% as it melts. Mincho move at 125% speed at any depth. Full cover fades in about 10000 ticks, faster under fresh snowfall.</description>
+    <thingClass>Building_TurretGun</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawHighlight>true</drawHighlight>
+    <drawHighlightOnlyForHostile>true</drawHighlightOnlyForHostile>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_ChocoRailSniper_Base</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.96,1.96)</drawSize>
+      <drawOffset>(0,0,-0.1)</drawOffset>
+    </graphicData>
+    <uiIconPath>UI/Designators/MCW_Turret_ChocoRailSniper</uiIconPath>
+    <uiIconScale>1</uiIconScale>
+    <altitudeLayer>Building</altitudeLayer>
+    <stealable>false</stealable>
+    <rotatable>false</rotatable>
+    <thingCategories>
+      <li>BuildingsSecurity</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>390</MaxHitPoints>
+      <Flammability>0.25</Flammability>
+      <WorkToBuild>16000</WorkToBuild>
+      <Mass>100</Mass>
+      <Beauty>-20</Beauty>
+      <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasTooltip>true</hasTooltip>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Security</designationCategory>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <building>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>MCW_Gun_ChocoRailSniper</turretGunDef>
+      <turretBurstWarmupTime>0.6</turretBurstWarmupTime>
+      <turretBurstCooldownTime>5.5</turretBurstCooldownTime>
+      <turretTopDrawSize>2.75</turretTopDrawSize>
+      <turretTopOffset>(0,0)</turretTopOffset>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_TurretTop</li>
+      <li>PlaceWorker_ShowTurretRadius</li>
+    </placeWorkers>
+    <size>(2,2)</size>
+    <designatorDropdown>MCW_CandyDefenseGuns</designatorDropdown>
+    <costList>
+      <Steel>210</Steel>
+      <MCW_MintChocolateSteel>300</MCW_MintChocolateSteel>
+      <Plasteel>45</Plasteel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ReinforcedBarrel>1</ReinforcedBarrel>
+    </costList>
+    <researchPrerequisites>
+      <li>SniperTurret</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>150</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Refuelable">
+        <compClass>MinchoCandyWars.Buildings.Defense.CompCandyMagazine</compClass>
+        <fuelLabel>Mint ice cream</fuelLabel>
+        <fuelGizmoLabel>Mint ice cream</fuelGizmoLabel>
+        <outOfFuelMessage>Needs mint ice cream</outOfFuelMessage>
+        <fuelCapacity>30</fuelCapacity>
+        <fuelMultiplier>2</fuelMultiplier>
+        <initialFuelPercent>0</initialFuelPercent>
+        <autoRefuelPercent>1</autoRefuelPercent>
+        <showFuelGizmo>true</showFuelGizmo>
+        <minimumFueledThreshold>1</minimumFueledThreshold>
+        <allowRefuelIfNotEmpty>true</allowRefuelIfNotEmpty>
+        <factorByDifficulty>false</factorByDifficulty>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelIconPath>Mincho_Item/IceCream/Mincho_Mintchoco/Mincho_Mintchoco_A</fuelIconPath>
+        <fuelFilter>
+          <thingDefs>
+            <li>Mincho_Mintchoco</li>
+          </thingDefs>
+        </fuelFilter>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <affectedDamageDefs>
+          <li>Stun</li>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_CandyDeathBurst" />
+      <li Class="MinchoCandyWars.Buildings.Defense.CompProperties_DevilstrandFireproof">
+        <clothCost>25</clothCost>
+        <workTicks>600</workTicks>
+        <upgradedTexPath>Things/Building/Security/MCW_Turret_ChocoRailSniper_Base_Devilstrand</upgradedTexPath>
+        <preserveBaseFlameScaling>true</preserveBaseFlameScaling>
+      </li>
+    </comps>
+    <uiOrder>6320</uiOrder>
+  </ThingDef>
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>MCW_Gun_ChocoRailSniper</defName>
+    <label>Mint ice cream ball cannon</label>
+    <description>The turret-mounted mint ice cream ball cannon.</description>
+    <graphicData>
+      <texPath>Things/Building/Security/MCW_Turret_ChocoRailSniper_Top</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <AccuracyTouch>0.50</AccuracyTouch>
+      <AccuracyShort>0.76</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.96</AccuracyLong>
+      <RangedWeapon_Cooldown>5.5</RangedWeapon_Cooldown>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Mass>40</Mass>
+      <Flammability>0</Flammability>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>MCW_Proj_ChocoRailSlug</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <minRange>11.9</minRange>
+        <range>46.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Shot_TurretSniper</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>0</muzzleFlashScale>
+        <consumeFuelPerShot>1</consumeFuelPerShot>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>MCW_Proj_ChocoRailSlug</defName>
+    <label>Mint ice cream ball</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Projectile_MintSnowball</thingClass>
+    <graphicData>
+      <texPath>Projectile/MCW_ChocoRailSlug</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.55, 0.55)</drawSize>
+    </graphicData>
+    <projectile Class="MinchoCandyWars.Buildings.Defense.CandyTurretProjectileProperties">
+      <muzzleOffset>1.14404</muzzleOffset>
+      <barrelOffsets><li>0</li></barrelOffsets>
+      <muzzleFlashScale>12</muzzleFlashScale>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>75</damageAmountBase>
+      <armorPenetrationBase>0.85</armorPenetrationBase>
+      <stoppingPower>3.0</stoppingPower>
+      <speed>120</speed>
+    </projectile>
+    <comps>
+      <li Class="MinchoCandyWars.Projectiles.CompProperties_CandyTrail" />
+    </comps>
+  </ThingDef>
+  <ThingDef>
+    <defName>MCW_MintIceCreamSnow</defName>
+    <label>mint ice cream snow</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.MintIceCreamSnow</thingClass>
+    <category>Ethereal</category>
+    <altitudeLayer>Filth</altitudeLayer>
+    <tickerType>Rare</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <selectable>false</selectable>
+    <destroyable>true</destroyable>
+    <useHitPoints>false</useHitPoints>
+    <graphicData>
+      <texPath>Things/Filth/MCW_MintIceCreamSnow</texPath>
+      <graphicClass>Graphic_Random</graphicClass>
+      <shaderType>Transparent</shaderType>
+      <drawSize>(1.72, 1.72)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <HediffDef>
+    <defName>MCW_IceCreamSlow</defName>
+    <label>ice cream slow</label>
+    <description>Mint ice cream clings to the body, reducing movement speed by 20% and sight capacity by 12 percentage points for 240 ticks. Repeated hits refresh the duration. All Mincho are immune.</description>
+    <hediffClass>MinchoCandyWars.Buildings.Defense.Hediff_CandyDefenseControl</hediffClass>
+    <isBad>true</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>0.8</MoveSpeed>
+        </statFactors>
+        <capMods>
+          <li>
+            <capacity>Sight</capacity>
+            <offset>-0.12</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

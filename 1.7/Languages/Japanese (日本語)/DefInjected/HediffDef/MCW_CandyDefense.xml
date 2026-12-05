@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_IceCreamSlow.label>アイスによる減速</MCW_IceCreamSlow.label>
+  <MCW_IceCreamSlow.description>体にミントアイスが付着し、240ティックの間、移動速度が20%、視覚能力が12ポイント低下します。再び命中すると持続時間が更新されます。すべてのミンチョはこの効果に免疫があります。</MCW_IceCreamSlow.description>
+</LanguageData>

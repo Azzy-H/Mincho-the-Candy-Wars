@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_AmberonShieldEnergy>Shield energy {0}/{1}</MCW_AmberonShieldEnergy>
+  <MCW_AmberonShieldOffline>Offline (no power)</MCW_AmberonShieldOffline>
+  <MCW_AmberonShieldRecovery>Shield broken. Restores in {0} h.</MCW_AmberonShieldRecovery>
+  <MCW_MintSnowWalkSpeed>{0} (walk speed {1}% / Mincho {2}%)</MCW_MintSnowWalkSpeed>
+  <MCW_AmberonShieldCharging>Fast recharge (+{0} energy/s)</MCW_AmberonShieldCharging>
+  <MCW_AmberonShieldReady>Fully charged</MCW_AmberonShieldReady>
+</LanguageData>

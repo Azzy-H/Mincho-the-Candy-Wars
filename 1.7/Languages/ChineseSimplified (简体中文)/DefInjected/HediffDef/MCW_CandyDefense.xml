@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <MCW_CandyDefenseControl.label>糖衣缓滞</MCW_CandyDefenseControl.label>
+  <MCW_CandyDefenseControl.description>黏附糖衣使移动速度降低20%、视力容量降低12%，持续240 ticks。重复命中刷新持续时间。</MCW_CandyDefenseControl.description>
+  <MCW_IceCreamSlow.label>冰淇淋缓滞</MCW_IceCreamSlow.label>
+  <MCW_IceCreamSlow.description>薄荷冰淇淋黏附在体表，使移动速度降低 20%、视力容量降低 12%，持续 240 ticks。重复命中会刷新持续时间。所有珉巧均免疫。</MCW_IceCreamSlow.description>
+</LanguageData>

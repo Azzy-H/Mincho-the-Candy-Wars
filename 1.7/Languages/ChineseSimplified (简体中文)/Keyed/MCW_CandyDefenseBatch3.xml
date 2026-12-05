@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_AmberonShieldEnergy>护盾值 {0}/{1}</MCW_AmberonShieldEnergy>
+  <MCW_AmberonShieldOffline>已断电，充能暂停</MCW_AmberonShieldOffline>
+  <MCW_AmberonShieldRecovery>护盾已破损，距重新展开还有{0}游戏小时</MCW_AmberonShieldRecovery>
+  <MCW_MintSnowWalkSpeed>{0} (行走速度{1}% / 珉巧{2}%)</MCW_MintSnowWalkSpeed>
+  <MCW_AmberonShieldCharging>正在快速充能，每秒恢复{0}点</MCW_AmberonShieldCharging>
+  <MCW_AmberonShieldReady>护盾已充满</MCW_AmberonShieldReady>
+</LanguageData>
