@@ -6,16 +6,9 @@ We packed in a five-path candy progression system, a six-character alliance stor
 
 [h2]Updates and fixes[/h2]
 [b]2026-12-08[/b]
-• Added 7 candy base defense structures (unlocked via vanilla defense research): Popping Candy IED, portable Candy Launcher, over-wall Chocolate Bar Launcher, firefighting Mint Ice Cream Splasher, Mint Ice Cream Ball Cannon that lays down mint snow, mechanoid-zapping Mega Turbine Lollipop Launcher, and a self-mending Amber Candy Shield.
-• Defense turrets support Devilstrand fireproof upgrades, with full descriptions across all 5 languages.
-[b]2026-11-29[/b]
-• Odyssey shuttles now credit the ruin’s original beta sample in the hold or a passenger’s inventory.
-• Helping an Alliance outpost no longer causes hostility. Its full garrison now appears.
-• Delivery quests show their five-day deadline and time remaining. Turn supplies in through Alliance comms.
-• Linglon and Mecha Candy now raise psychic sensitivity. Alliance calls need power and disconnect when the console loses it.
-• Separate Alliance friendship, fixed nurse outfit colors and adjusted six portraits, including a larger Liuli.
-[b]2026-11-25[/b]
-• Fixed old saves losing Alliance progress and added missing commission translations.
+• Added 7 candy base defenses (via vanilla defense research): Popping Candy IED, Candy Launcher, Chocolate Bar Launcher, Mint Ice Cream Splasher, Mint Ice Cream Ball Cannon, Mega Turbine Lollipop Launcher, and Amber Candy Shield, with devilstrand fireproofing and 5-language copy.
+[b]2026-11-29 / 11-25[/b]
+• Fixed Odyssey shuttle sample hand-in, outpost reinforcement hostility, psy-sensitivity bonuses, powered comms, old-save progress, portraits, and translations.
 
 [img]https://images.steamusercontent.com/ugc/15776138690336470325/C3B0FE5B2125C7FD2B09075A8BF6D7CECE754715/[/img]
 [img]https://images.steamusercontent.com/ugc/11973490303525245474/5C8D7BC10B0F9A75F0E5D69F5EDB054FF5E56E86/[/img]
