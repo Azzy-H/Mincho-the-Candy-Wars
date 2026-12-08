@@ -11,7 +11,7 @@
   <ThingDef ParentName="TrapIEDBase">
     <defName>MCW_TrapPoppingCandyIED</defName>
     <label>popping candy mine</label>
-    <description>After a 15-tick fuse, this single-use mine sets off 18 rapid pops over 2.5 seconds within 2.9 cells. Each pop deals 8 bomb damage within 1.2 cells with 25% armor penetration to creatures, buildings and allies, and never starts fires. Walls block the blast. The bursts scatter mint ice cream and coat flesh targets, reducing movement speed by 20% and sight by 12 percentage points for 240 ticks. Cannot receive devilstrand fireproofing.</description>
+    <description>A pressurized canister of popping candy buried in the dirt. Once stepped on, a brief hiss gives way to a crackling chain of bursts that scatter crimson sugar sparks and sticky mint glaze. It will not start fires, though nearby structures and friendlies can still catch the blast.</description>
     <thingClass>MinchoCandyWars.Buildings.Defense.Building_TrapPoppingCandy</thingClass>
     <size>(1,1)</size>
     <designatorDropdown>MCW_CandyDefenseWorks</designatorDropdown>
@@ -38,7 +38,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Turret_LollipopMini</defName>
     <label>Candy launcher</label>
-    <description>A portable automatic candy launcher. Six servings of mint ice cream load 72 shots. Fires two hard candies per burst at up to 29.9 cells, each dealing 12 damage with 18% armor penetration. Bursts into harmless mint foam when destroyed in combat. Fireproofing takes 10 devilstrand and 300 ticks.</description>
+    <description>A compact automated candy turret that can be packed up and moved wherever needed. Fed with mint ice cream, it fires bursts of rock-hard candy at intruders. When destroyed, it bursts into a harmless cloud of mint foam instead of exploding.</description>
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <drawHighlight>true</drawHighlight>
@@ -194,7 +194,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Turret_TurbineLollipop</defName>
     <label>Chocolate Stick Launcher</label>
-    <description>A fully automatic unmanned mortar that fires three chocolate sticks in a high arc over walls. It leads moving targets at ranges of 11.9 to 78.9 cells. Each stick lands within 1.35 cells of the aim point and deals 18 blunt damage. Thirty chocolate sticks load 90 rounds for 30 three-shot bursts. Fireproofing takes 25 devilstrand and 600 ticks.</description>
+    <description>An unmanned triple-barrel mortar turret that lobs nutty chocolate bars high over walls into enemy ranks. Built-in lead prediction makes it a headache for raiders darting behind cover.</description>
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <drawHighlight>true</drawHighlight>
@@ -363,7 +363,7 @@
   <HediffDef>
     <defName>MCW_CandyDefenseControl</defName>
     <label>sticky candy</label>
-    <description>Sticky candy slows movement by 20% and reduces sight by 12% for 240 ticks. Repeated hits refresh the duration.</description>
+    <description>Thick, sticky sugar syrup clings to the body, weighing down every step and clouding the eyes with a cloying glaze. Repeated hits only pile it on thicker.</description>
     <hediffClass>MinchoCandyWars.Buildings.Defense.Hediff_CandyDefenseControl</hediffClass>
     <isBad>true</isBad>
     <stages>

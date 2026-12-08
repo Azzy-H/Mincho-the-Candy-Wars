@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <MCW_CandyDefenseControl.label>Сахарная глазурь</MCW_CandyDefenseControl.label>
+  <MCW_CandyDefenseControl.description>Густой липкий сироп обволакивает тело, сковывая шаг и застилая глаза приторной пеленой. Повторные попадания лишь утолщают сладкую корку.</MCW_CandyDefenseControl.description>
   <MCW_IceCreamSlow.label>Замедление от мороженого</MCW_IceCreamSlow.label>
-  <MCW_IceCreamSlow.description>Липкое мятное мороженое покрывает тело, снижая скорость передвижения на 20%, а зрение на 12 процентных пунктов на 240 тиков. Повторное попадание обновляет длительность. Все минчо невосприимчивы к этому эффекту.</MCW_IceCreamSlow.description>
+  <MCW_IceCreamSlow.description>Холодное липкое мятное мороженое облепляет тело, замедляя движения и затуманивая взгляд сладким инеем. Минчо с рождения привычны к такой сладости и вовсе не обращают на неё внимания.</MCW_IceCreamSlow.description>
 </LanguageData>

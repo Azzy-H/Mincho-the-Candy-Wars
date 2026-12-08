@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <MCW_Turret_IceCreamSplasher.label>Mint ice cream splasher</MCW_Turret_IceCreamSplasher.label>
-  <MCW_Turret_IceCreamSplasher.description>A 240 HP frontline turret. It targets visible fires within 17.9 cells first, then enemies. A direct hit deals 1 blunt damage. The splash puts out fires, leaves mint ice cream and slows enemies within 1.4 cells for 240 ticks. When destroyed in combat, the turret bursts and drenches a 4.5-cell radius in ice cream, extinguishing fires and slowing enemies in line of sight for 360 ticks. All Mincho are immune to the slow. Twelve servings of mint ice cream load 24 shots.</MCW_Turret_IceCreamSplasher.description>
+  <MCW_Turret_IceCreamSplasher.description>A stout frontline sprayer packed with chilled mint cream. It puts out nearby flames first and hoses down raiders second, leaving intruders bogged down in sticky glaze. If shattered in combat, the whole tank bursts open to douse surrounding fires. Mincho do not mind the frost at all.</MCW_Turret_IceCreamSplasher.description>
   <MCW_Gun_IceCreamSplasher.label>Mint ice cream splasher</MCW_Gun_IceCreamSplasher.label>
   <MCW_Gun_IceCreamSplasher.description>The turret-mounted mint ice cream splasher.</MCW_Gun_IceCreamSplasher.description>
   <MCW_Proj_MintCreamSplash.label>mint cream splash</MCW_Proj_MintCreamSplash.label>
@@ -9,7 +9,7 @@
   <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>Mint ice cream</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>Needs mint ice cream</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>
   <MCW_Turret_ChocoRailSniper.label>Mint ice cream ball cannon</MCW_Turret_ChocoRailSniper.label>
-  <MCW_Turret_ChocoRailSniper.description>A slow-firing heavy cannon built for accurate long-range fire. Each mint ice cream ball deals 75 blunt damage with 85% armor penetration and 3.0 stopping power. It takes 0.6 seconds to aim and 5.5 seconds to cool down. Range 11.9–46.9 cells. Fifteen servings of mint ice cream load 30 shots. Each impact leaves a patch of snow. Other creatures move at 30% speed on full-depth snow, gradually recovering to 80% as it melts. Mincho move at 125% speed at any depth. Full cover fades in about 10000 ticks, faster under fresh snowfall.</MCW_Turret_ChocoRailSniper.description>
+  <MCW_Turret_ChocoRailSniper.description>A heavy backline cannon that hurls rock-solid mint ice cream spheres across the battlefield. Each impact spreads a thick blanket of mint snow that bogs down outsiders while letting Mincho dash across effortlessly. Natural snowfall builds the drifts up even faster.</MCW_Turret_ChocoRailSniper.description>
   <MCW_Gun_ChocoRailSniper.label>Mint ice cream ball cannon</MCW_Gun_ChocoRailSniper.label>
   <MCW_Gun_ChocoRailSniper.description>The turret-mounted mint ice cream ball cannon.</MCW_Gun_ChocoRailSniper.description>
   <MCW_Proj_ChocoRailSlug.label>Mint ice cream ball</MCW_Proj_ChocoRailSlug.label>

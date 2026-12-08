@@ -7,7 +7,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Turret_IceCreamSplasher</defName>
     <label>Mint ice cream splasher</label>
-    <description>A durable frontline turret with 240 hit points. It prioritizes visible fires within 17.9 cells. Otherwise it fires at enemies for 1 blunt damage on a direct hit. Each splash extinguishes flames and scatters mint ice cream within 1.4 cells. It slows enemies by 20% and reduces sight by 12 percentage points for 240 ticks. When destroyed in combat, the turret bursts, extinguishing fires, scattering cream and slowing enemies within sight up to 4.5 cells away for 360 ticks. All Mincho are immune to the slow. Twelve servings of mint ice cream supply 24 shots.</description>
+    <description>A stout frontline sprayer packed with chilled mint cream. It puts out nearby flames first and hoses down raiders second, leaving intruders bogged down in sticky glaze. If shattered in combat, the whole tank bursts open to douse surrounding fires. Mincho do not mind the frost at all.</description>
     <thingClass>MinchoCandyWars.Buildings.Defense.Building_CandyUtilityTurret</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <drawHighlight>true</drawHighlight>
@@ -167,7 +167,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Turret_ChocoRailSniper</defName>
     <label>Mint ice cream ball cannon</label>
-    <description>An accurate heavy cannon that fires dense mint ice cream balls at targets 11.9 to 46.9 cells away. Each round deals 75 blunt damage with 85% armor penetration and 3.0 stopping power. The gun aims for 0.6 seconds and cools down for 5.5 seconds between shots. Fifteen servings of mint ice cream load 30 rounds. Each impact leaves a patch of snow. Other creatures move at 30% speed on full-depth snow, gradually recovering to 80% as it melts. Mincho move at 125% speed at any depth. Full cover fades in about 10000 ticks, faster under fresh snowfall.</description>
+    <description>A heavy backline cannon that hurls rock-solid mint ice cream spheres across the battlefield. Each impact spreads a thick blanket of mint snow that bogs down outsiders while letting Mincho dash across effortlessly. Natural snowfall builds the drifts up even faster.</description>
     <thingClass>Building_TurretGun</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
     <drawHighlight>true</drawHighlight>
@@ -350,7 +350,7 @@
   <HediffDef>
     <defName>MCW_IceCreamSlow</defName>
     <label>ice cream slow</label>
-    <description>Mint ice cream clings to the body, reducing movement speed by 20% and sight capacity by 12 percentage points for 240 ticks. Repeated hits refresh the duration. All Mincho are immune.</description>
+    <description>Cold, syrupy mint ice cream coats the body, slowing movement and frosting over the eyes. Mincho are born used to this level of sweetness and shrug it right off.</description>
     <hediffClass>MinchoCandyWars.Buildings.Defense.Hediff_CandyDefenseControl</hediffClass>
     <isBad>true</isBad>
     <stages>

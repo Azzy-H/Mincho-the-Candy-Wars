@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <MCW_CandyDefenseControl.label>シュガーコート減速</MCW_CandyDefenseControl.label>
+  <MCW_CandyDefenseControl.description>べたつく甘いシロップが体にまとわりつき、足取りを重くし、甘ったるい膜が視界を曇らせます。何度も浴びるほど厚く固まります。</MCW_CandyDefenseControl.description>
   <MCW_IceCreamSlow.label>アイスによる減速</MCW_IceCreamSlow.label>
-  <MCW_IceCreamSlow.description>体にミントアイスが付着し、240ティックの間、移動速度が20%、視覚能力が12ポイント低下します。再び命中すると持続時間が更新されます。すべてのミンチョはこの効果に免疫があります。</MCW_IceCreamSlow.description>
+  <MCW_IceCreamSlow.description>冷たくねっとりしたミントアイスが全身に貼り付き、動きを鈍らせ、霜のような甘さで視界を塞ぎます。ミンチョはこの甘さに慣れきっているため、まったく影響を受けません。</MCW_IceCreamSlow.description>
 </LanguageData>

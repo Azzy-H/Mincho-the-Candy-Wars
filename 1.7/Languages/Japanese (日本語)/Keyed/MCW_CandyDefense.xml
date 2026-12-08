@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_FireproofOrder>デビルストランドの防火加工</MCW_FireproofOrder>
-  <MCW_FireproofOrderDesc>選択した防衛設備に防火加工を指示します。1基につきデビルストランド{0}枚と作業時間{1}ティックが必要です。加工後は可燃性が0になり、受ける火炎ダメージが40%になります。</MCW_FireproofOrderDesc>
+  <MCW_FireproofOrderDesc>選択した防衛設備にデビルストランド製の防火層を取り付けます（1基につき{0}個消費）。完了すると燃えなくなり、炎によるダメージも大きく抑えられます。</MCW_FireproofOrderDesc>
   <MCW_FireproofCancel>防火加工を取り消す</MCW_FireproofCancel>
-  <MCW_FireproofCancelDesc>選択した設備の未完了の防火加工を取り消し、搬入済みのデビルストランドをすべて返します。</MCW_FireproofCancelDesc>
-  <MCW_FireproofInstalled>デビルストランド防火加工済み
-可燃性0、受ける火炎ダメージ40%</MCW_FireproofInstalled>
-  <MCW_FireproofProgress>防火加工　デビルストランド{0}/{1}枚、作業{2}/{3}ティック</MCW_FireproofProgress>
-  <MCW_FireproofAvailable>防火加工に必要な資材と時間　デビルストランド{0}枚、{1}ティック</MCW_FireproofAvailable>
+  <MCW_FireproofCancelDesc>未完了の防火改修を取り消し、搬入済みのデビルストランドを返還します。</MCW_FireproofCancelDesc>
+  <MCW_FireproofInstalled>デビルストランド防火層を装着済み（不燃・耐熱）</MCW_FireproofInstalled>
+  <MCW_FireproofProgress>防火改修中：デビルストランド {0}/{1}、進捗 {2}%</MCW_FireproofProgress>
+  <MCW_FireproofAvailable>デビルストランド防火改修が可能（デビルストランド {0}）</MCW_FireproofAvailable>
   <MCW_FireproofStat>デビルストランド防火加工により可燃性0</MCW_FireproofStat>
 </LanguageData>

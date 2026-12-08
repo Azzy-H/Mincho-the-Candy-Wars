@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_LollipopMini.label>キャンディ発射機</MCW_Turret_LollipopMini.label>
-  <MCW_Turret_LollipopMini.description>運搬可能な自動砲塔です。射程は29.9マスで、硬いキャンディを2連射します。1発の威力は12、装甲貫通率は18%です。ミントアイス6食分で72発を装填できます。戦闘で破壊されると無害なミントの泡を噴き出します。耐火加工にはデビルストランド10個と300ティックの作業が必要です。</MCW_Turret_LollipopMini.description>
+  <MCW_Turret_LollipopMini.description>いつでも梱包して持ち運べる小型の自動キャンディタレット。ミントアイスを動力源に、侵入者へ硬いキャンディを連射します。破壊されても爆発せず、無害なミントの泡をぷしゅっと噴き出すだけです。</MCW_Turret_LollipopMini.description>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>ミントアイス</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>ミントアイス</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>ミントアイスの補給が必要</MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>
   <MCW_Gun_LollipopMini.label>キャンディ発射機</MCW_Gun_LollipopMini.label>
   <MCW_Gun_LollipopMini.description>防衛設備に搭載されたキャンディ発射機。</MCW_Gun_LollipopMini.description>
   <MCW_Turret_TurbineLollipop.label>チョコレートスティック投射機</MCW_Turret_TurbineLollipop.label>
-  <MCW_Turret_TurbineLollipop.description>壁越しに高い弧を描いてチョコレートスティックを3本ずつ発射する全自動無人迫撃砲です。射程は11.9～78.9マスです。移動目標の位置を予測して照準を合わせ、着弾点は照準点から半径1.35マス以内に散らばります。1発につき18の打撲ダメージ、装甲貫通率25%、阻止力1.2。チョコレートスティック30本で90発、3連射を30回行えます。</MCW_Turret_TurbineLollipop.description>
+  <MCW_Turret_TurbineLollipop.description>3連装の無人曲射タレット。内蔵の偏差予測機能により、壁越しにナッツ入りチョコバーを放り込み、遮蔽物の裏を走り回る襲撃者を狙い撃ちます。</MCW_Turret_TurbineLollipop.description>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>チョコレートスティック</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>チョコレートスティック</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>チョコレートスティック</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>
   <MCW_Gun_TurbineLollipop.label>チョコレートスティック投射機</MCW_Gun_TurbineLollipop.label>
   <MCW_Gun_TurbineLollipop.description>防衛設備に搭載されたチョコレートスティック投射機。</MCW_Gun_TurbineLollipop.description>
   <MCW_TrapPoppingCandyIED.label>パチパチキャンディ地雷</MCW_TrapPoppingCandyIED.label>
-  <MCW_TrapPoppingCandyIED.description>踏むと15ティックの信管が作動します。起爆から2.5秒間（150ティック）に、半径2.9マスの見通せる場所で18回爆発します。1回につき半径1.2マスに装甲貫通率25%で8の爆発ダメージを与え、火災を起こさず、建築物にも命中します。赤い火花とミントアイスの染みが残り、巻き込まれた生身の対象は糖衣で減速します。味方も巻き込まれます。糖衣が付くと240ティックの間、移動速度が20%、視覚能力が12ポイント低下します。この地雷にデビルストランドの耐火加工はできません。</MCW_TrapPoppingCandyIED.description>
+  <MCW_TrapPoppingCandyIED.description>土に埋められた加圧式パチパチキャンディ缶。踏み抜かれると短い噴出音のあと周囲で立て続けに弾け、赤い砂糖の火花とべたつくミントシロップを撒き散らします。火は点きませんが、建物や味方も巻き込まれることがあります。</MCW_TrapPoppingCandyIED.description>
   <MCW_Bullet_LollipopMini.label>硬いキャンディ弾</MCW_Bullet_LollipopMini.label>
   <MCW_Bullet_TurbineLollipop.label>ナッツ入りチョコスティック</MCW_Bullet_TurbineLollipop.label>
 </LanguageData>

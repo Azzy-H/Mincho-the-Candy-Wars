@@ -1,12 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <MCW_FireproofOrder>魔菇布防火升级</MCW_FireproofOrder>
-  <MCW_FireproofOrderDesc>为选中的可升级防御设施下令加装防火层。每座消耗{0}魔菇布、施工{1} ticks。完成后：易燃性0，火焰伤害承受×0.40。</MCW_FireproofOrderDesc>
+  <MCW_FireproofOrderDesc>为选中的防御设施加装魔菇布防火层，每座需消耗{0}份魔菇布。完工后不会起火，也能大幅减轻火焰伤害。</MCW_FireproofOrderDesc>
   <MCW_FireproofCancel>取消防火升级</MCW_FireproofCancel>
-  <MCW_FireproofCancelDesc>取消选中设施尚未完成的防火升级，退还全部已送达魔菇布并清零施工进度。</MCW_FireproofCancelDesc>
-  <MCW_FireproofInstalled>已加装魔菇布防火层
-易燃性：0；火焰伤害承受：40%</MCW_FireproofInstalled>
-  <MCW_FireproofProgress>防火升级：魔菇布已送达{0}/{1}；施工{2}/{3} ticks</MCW_FireproofProgress>
-  <MCW_FireproofAvailable>可选魔菇布防火升级：{0}魔菇布，{1} ticks</MCW_FireproofAvailable>
+  <MCW_FireproofCancelDesc>取消尚未完工的防火改造，退还已送来的魔菇布。</MCW_FireproofCancelDesc>
+  <MCW_FireproofInstalled>已加装魔菇布防火层（防火、耐烧）</MCW_FireproofInstalled>
+  <MCW_FireproofProgress>防火改造中：魔菇布 {0}/{1}，进度 {2}%</MCW_FireproofProgress>
+  <MCW_FireproofAvailable>可加装魔菇布防火层（需 {0} 份魔菇布）</MCW_FireproofAvailable>
   <MCW_FireproofStat>魔菇布防火层：易燃性归零</MCW_FireproofStat>
 </LanguageData>

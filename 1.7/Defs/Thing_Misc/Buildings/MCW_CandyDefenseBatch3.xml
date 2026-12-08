@@ -3,7 +3,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Turret_MechaEMP</defName>
     <label>Gigantamax turbine lollipop launcher</label>
-    <description>Six striped barrels scatter 50 electrified lollipops per burst out to 40.9 cells. Each deals 7 blunt damage with 30% armor penetration to mechanoids and 2 blunt damage to other targets and delivers 24 EMP damage on a direct hit against an enemy creature, mechanoid or EMP-sensitive enemy building. Fifty mint candies load 250 rounds, enough for five full bursts.</description>
+    <description>Six candy-striped barrels spin up to drench enemy crowds in electrified lollipops. Every hit crackles with jolting arcs, making short work of charging mechanoids and sensitive electronics.</description>
     <thingClass>MinchoCandyWars.Buildings.Defense.Building_MechaEMPTurret</thingClass>
     <designationCategory>Security</designationCategory>
     <designatorDropdown>MCW_CandyDefenseGuns</designatorDropdown>
@@ -155,7 +155,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Building_AmberonShieldPylon</defName>
     <label>Amberon candy-coat shield</label>
-    <description>Projects a 4.9-cell amber shield against incoming enemy fire. While powered, the shield holds 360 energy and recovers 20 energy per second, even under fire. A broken shield reopens after eight in-game hours with 180 energy.</description>
+    <description>Projects a translucent amber candy barrier when powered, catching incoming enemy fire from outside the dome. As long as the shell holds, it mends itself continuously even under fire, and if shattered, it reforms after a brief recovery.</description>
     <designationCategory>Security</designationCategory>
     <designatorDropdown>MCW_CandyDefenseWorks</designatorDropdown>
     <uiOrder>6420</uiOrder>

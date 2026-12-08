@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_FireproofOrder>악마가닥 천 방화 처리</MCW_FireproofOrder>
-  <MCW_FireproofOrderDesc>선택한 방어 시설에 방화 처리를 지시합니다. 시설당 악마가닥 천 {0}개와 작업 시간 {1}틱이 필요합니다. 완료하면 인화성이 0이 되고 받는 화염 피해가 40%로 줄어듭니다.</MCW_FireproofOrderDesc>
+  <MCW_FireproofOrderDesc>선택한 방어 시설에 악마가닥 방화층을 덧댑니다(시설당 악마가닥 {0}개 필요). 완료되면 불이 붙지 않으며 화염 피해도 크게 줄어듭니다.</MCW_FireproofOrderDesc>
   <MCW_FireproofCancel>방화 처리 취소</MCW_FireproofCancel>
-  <MCW_FireproofCancelDesc>선택한 시설에서 진행 중인 방화 처리를 취소하고 운반된 악마가닥 천을 모두 돌려받습니다.</MCW_FireproofCancelDesc>
-  <MCW_FireproofInstalled>악마가닥 천 방화 처리 완료
-인화성 0, 받는 화염 피해 40%</MCW_FireproofInstalled>
-  <MCW_FireproofProgress>방화 처리 중 (악마가닥 천 {0}/{1}개, 작업 {2}/{3}틱)</MCW_FireproofProgress>
-  <MCW_FireproofAvailable>방화 처리에 악마가닥 천 {0}개와 작업 시간 {1}틱 필요</MCW_FireproofAvailable>
+  <MCW_FireproofCancelDesc>아직 끝나지 않은 방화 개조를 취소하고 운반된 악마가닥을 돌려받습니다.</MCW_FireproofCancelDesc>
+  <MCW_FireproofInstalled>악마가닥 방화층 장착 완료 (불연·내열)</MCW_FireproofInstalled>
+  <MCW_FireproofProgress>방화 개조 중: 악마가닥 {0}/{1}, 진행도 {2}%</MCW_FireproofProgress>
+  <MCW_FireproofAvailable>악마가닥 방화 개조 가능 (악마가닥 {0}개)</MCW_FireproofAvailable>
   <MCW_FireproofStat>악마가닥 천 방화 처리로 인화성 0</MCW_FireproofStat>
 </LanguageData>

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <MCW_CandyDefenseControl.label>설탕 코팅 감속</MCW_CandyDefenseControl.label>
+  <MCW_CandyDefenseControl.description>끈적끈적한 달콤한 시럽이 온몸에 들러붙어 발걸음이 무거워지고 시야까지 뿌옇게 흐려집니다. 거듭 맞을수록 더 두껍게 엉겨 붙습니다.</MCW_CandyDefenseControl.description>
   <MCW_IceCreamSlow.label>아이스크림 감속</MCW_IceCreamSlow.label>
-  <MCW_IceCreamSlow.description>민트 아이스크림이 몸에 달라붙어 240틱 동안 이동 속도가 20%, 시각 능력이 12%p 감소합니다. 다시 맞으면 지속 시간이 갱신됩니다. 모든 민초는 이 효과에 면역입니다.</MCW_IceCreamSlow.description>
+  <MCW_IceCreamSlow.description>차갑고 끈적한 민트 아이스크림이 몸에 들러붙어 걸음을 늦추고 달콤한 성에로 눈앞을 가립니다. 민초는 이런 단맛에 익숙해 전혀 영향을 받지 않습니다.</MCW_IceCreamSlow.description>
 </LanguageData>

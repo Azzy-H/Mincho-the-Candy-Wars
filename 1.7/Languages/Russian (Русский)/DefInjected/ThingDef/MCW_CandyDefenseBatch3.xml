@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_MechaEMP.label>Гигантамакс-турбоустановка для леденцов</MCW_Turret_MechaEMP.label>
-  <MCW_Turret_MechaEMP.description>Шесть полосатых стволов выпускают очередь из 50 наэлектризованных леденцов на расстояние до 40,9 клетки. Каждый наносит механоидам 7 ед. тупого урона с бронепробитием 30%, остальным целям — 2 ед. и при прямом попадании во врага или восприимчивую к ЭМИ вражескую постройку дополнительно наносит 24 ед. ЭМИ-урона. Пятьдесят мятных леденцов дают 250 выстрелов, или пять полных очередей.</MCW_Turret_MechaEMP.description>
+  <MCW_Turret_MechaEMP.description>Шесть полосатых стволов раскручиваются и засыпают врагов наэлектризованными леденцами. Каждое попадание бьёт резкой дугой тока — настоящая гроза для механоидов и чувствительной электроники.</MCW_Turret_MechaEMP.description>
   <MCW_Gun_MechaEMP.label>Гигантамакс-турбоустановка для леденцов</MCW_Gun_MechaEMP.label>
   <MCW_Gun_MechaEMP.description>Оружие оборонительной установки — гигантамакс-турбоустановка для леденцов.</MCW_Gun_MechaEMP.description>
   <MCW_Proj_MechaPulse.label>наэлектризованный леденец на палочке</MCW_Proj_MechaPulse.label>
   <MCW_Building_AmberonShieldPylon.label>Глазурный щит Амберон</MCW_Building_AmberonShieldPylon.label>
-  <MCW_Building_AmberonShieldPylon.description>При наличии питания создаёт янтарный щит радиусом 4,9 клетки, защищающий от вражеского огня извне. Запас энергии — 360 ед. Пока щит держится, он восстанавливает по 20 ед. в секунду даже под обстрелом. После пробития щит включается вновь через восемь игровых часов с запасом в 180 ед.</MCW_Building_AmberonShieldPylon.description>
+  <MCW_Building_AmberonShieldPylon.description>При подаче питания раскрывает вокруг прозрачный янтарный карамельный купол, перехватывающий вражеский огонь снаружи. Пока щит цел, он непрерывно восстанавливается даже под обстрелом, а после пробития через некоторое время поднимается вновь.</MCW_Building_AmberonShieldPylon.description>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>Мятные леденцы</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>Мятные леденцы</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>Требуются мятные леденцы</MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>

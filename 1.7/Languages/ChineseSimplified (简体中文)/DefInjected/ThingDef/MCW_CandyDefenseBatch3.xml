@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_MechaEMP.label>超极巨涡轮棒棒糖发射器</MCW_Turret_MechaEMP.label>
-  <MCW_Turret_MechaEMP.description>六根彩条炮管向 40.9 格内敌人散射带电棒棒糖，每轮 50 连发。每发对机械体造成 7 点钝伤（30% 穿甲），对其他目标造成 2 点钝伤，直击敌方生物、机械体或可受 EMP 影响的敌方建筑时，另施加 24 点 EMP。50 个薄荷棒棒糖可装满 250 发，恰好打满五轮。</MCW_Turret_MechaEMP.description>
+  <MCW_Turret_MechaEMP.description>六根彩条炮管高速旋转，朝敌群泼出密密麻麻的带电棒棒糖。糖果砸中目标时迸出的刺耳电弧，专治横冲直撞的机械族与怕电的设备。</MCW_Turret_MechaEMP.description>
   <MCW_Gun_MechaEMP.label>超极巨涡轮棒棒糖发射器</MCW_Gun_MechaEMP.label>
   <MCW_Gun_MechaEMP.description>防御设施使用的超极巨涡轮棒棒糖发射器。</MCW_Gun_MechaEMP.description>
   <MCW_Proj_MechaPulse.label>带电棒棒糖</MCW_Proj_MechaPulse.label>
   <MCW_Building_AmberonShieldPylon.label>琥珀糖衣护盾</MCW_Building_AmberonShieldPylon.label>
-  <MCW_Building_AmberonShieldPylon.description>通电后展开半径4.9格的琥珀色护盾，拦截来自盾外的敌方火力。护盾上限为360点，只要未破盾，每秒持续恢复20点，受击也不会中断。破盾后经过8个游戏小时，以180点能量重新展开。</MCW_Building_AmberonShieldPylon.description>
+  <MCW_Building_AmberonShieldPylon.description>通电后会在周遭撑起一层透亮的琥珀色糖衣屏障，替里头的人挡下外来的枪林弹雨。护盾没碎时挨打也会不停自我修补，就算彻底撑爆，缓上一阵也能重新张开。</MCW_Building_AmberonShieldPylon.description>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>薄荷棒棒糖</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>薄荷棒棒糖</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>需要补给薄荷棒棒糖</MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>

@@ -127,7 +127,7 @@ public class CompDevilstrandFireproof : ThingComp
         yield return new Command_Action
         {
             defaultLabel = "MCW_FireproofOrder".Translate(),
-            defaultDesc = "MCW_FireproofOrderDesc".Translate(Props.clothCost, Props.workTicks),
+            defaultDesc = "MCW_FireproofOrderDesc".Translate(Props.clothCost),
             icon = parent.def.uiIcon,
             action = () => ForSelected(false)
         };
@@ -156,8 +156,12 @@ public class CompDevilstrandFireproof : ThingComp
     public override string CompInspectStringExtra()
     {
         if (upgraded) return "MCW_FireproofInstalled".Translate();
-        if (Requested) return "MCW_FireproofProgress".Translate(deliveredCloth, Props.clothCost, workDone, Props.workTicks);
-        return "MCW_FireproofAvailable".Translate(Props.clothCost, Props.workTicks);
+        if (Requested)
+        {
+            int pct = Mathf.Clamp(Mathf.RoundToInt(workDone * 100f / Mathf.Max(1, Props.workTicks)), 0, 100);
+            return "MCW_FireproofProgress".Translate(deliveredCloth, Props.clothCost, pct);
+        }
+        return "MCW_FireproofAvailable".Translate(Props.clothCost);
     }
 
     public override void PostExposeData()

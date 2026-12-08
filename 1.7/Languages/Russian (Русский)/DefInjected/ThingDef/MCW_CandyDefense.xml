@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_LollipopMini.label>Конфетная пусковая установка</MCW_Turret_LollipopMini.label>
-  <MCW_Turret_LollipopMini.description>Переносная автоматическая турель стреляет парами твёрдых конфет на расстояние до 29,9 клетки. Каждый выстрел наносит 12 ед. урона с бронепробитием 18%. Шести порций мятного мороженого хватает на 72 выстрела. При разрушении в бою турель выпускает безвредную мятную пену. Для огнезащиты нужны 10 ед. дьявлоткани и 300 тиков работы.</MCW_Turret_LollipopMini.description>
+  <MCW_Turret_LollipopMini.description>Компактная автоматическая конфетная турель, которую легко упаковать и переставить. Заправляется мятным мороженым и поливает нарушителей твёрдыми леденцами. При уничтожении не взрывается, а лишь выпускает облако безвредной мятной пены.</MCW_Turret_LollipopMini.description>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>Мятное мороженое</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelLabel>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>Мятное мороженое</MCW_Turret_LollipopMini.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>Требуется мятное мороженое</MCW_Turret_LollipopMini.comps.CompRefuelable.outOfFuelMessage>
   <MCW_Gun_LollipopMini.label>Конфетная пусковая установка</MCW_Gun_LollipopMini.label>
   <MCW_Gun_LollipopMini.description>Оружие оборонительной установки — конфетная пусковая установка.</MCW_Gun_LollipopMini.description>
   <MCW_Turret_TurbineLollipop.label>Пусковая установка шоколадных палочек</MCW_Turret_TurbineLollipop.label>
-  <MCW_Turret_TurbineLollipop.description>Полностью автоматический безэкипажный миномёт, стреляющий тремя шоколадными палочками по высокой дуге через стены на 11,9–78,9 клетки. Каждая наносит 18 ед. тупого урона, имеет 25% пробития брони и останавливающую силу 1,2. По движущимся целям стреляет с упреждением. Радиус разброса вокруг точки прицеливания — 1,35 клетки. Тридцать шоколадных палочек дают 90 выстрелов, то есть 30 троек.</MCW_Turret_TurbineLollipop.description>
+  <MCW_Turret_TurbineLollipop.description>Беспилотная трёхствольная миномётная турель, перебрасывающая ореховые шоколадные батончики прямо через стены. Встроенное упреждение не даёт покоя налётчикам, шныряющим за укрытиями.</MCW_Turret_TurbineLollipop.description>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>Шоколадные палочки</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelLabel>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>Шоколадные палочки</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.fuelGizmoLabel>
   <MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>Шоколадные палочки не хватает</MCW_Turret_TurbineLollipop.comps.CompCandyMagazine.outOfFuelMessage>
   <MCW_Gun_TurbineLollipop.label>Пусковая установка шоколадных палочек</MCW_Gun_TurbineLollipop.label>
   <MCW_Gun_TurbineLollipop.description>Оружие оборонительной установки — пусковая установка шоколадных палочек.</MCW_Gun_TurbineLollipop.description>
   <MCW_TrapPoppingCandyIED.label>Мина с шипучими конфетами</MCW_TrapPoppingCandyIED.label>
-  <MCW_TrapPoppingCandyIED.description>При нажатии срабатывает взрыватель с задержкой в 15 тиков. Затем за 2,5 секунды (150 тиков) происходят 18 взрывов в видимых точках в радиусе 2,9 клетки. Каждый взрыв наносит 8 ед. взрывного урона в радиусе 1,2 клетки с бронепробитием 25%, не вызывает пожаров и повреждает постройки. Вспыхивают красные искры, на земле остаются пятна мятного мороженого. Живые существа под взрывом замедляются из-за липкой карамели. Возможен урон союзникам. Карамель снижает скорость передвижения на 20%, а зрение на 12 процентных пунктов на 240 тиков. Мину нельзя защитить от огня дьявлотканью.</MCW_TrapPoppingCandyIED.description>
+  <MCW_TrapPoppingCandyIED.description>Зарытая в землю банка шипучих конфет под давлением. Стоит на неё наступить, как после короткого шипения вокруг гремит череда хлопков, разбрасывая красные сахарные искры и липкий мятный сироп. Огня она не разводит, но задеть может и постройки, и своих.</MCW_TrapPoppingCandyIED.description>
   <MCW_Bullet_LollipopMini.label>Твёрдая конфетная пуля</MCW_Bullet_LollipopMini.label>
   <MCW_Bullet_TurbineLollipop.label>шоколадная палочка с орехами</MCW_Bullet_TurbineLollipop.label>
 </LanguageData>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_MechaEMP.label>Gigantamax turbine lollipop launcher</MCW_Turret_MechaEMP.label>
-  <MCW_Turret_MechaEMP.description>Six striped barrels scatter 50 electrified lollipops per burst out to 40.9 cells. Each deals 7 blunt damage with 30% armor penetration to mechanoids and 2 blunt damage to other targets and delivers 24 EMP damage on a direct hit against an enemy creature, mechanoid or EMP-sensitive enemy building. Fifty mint candies load 250 shots, enough for five full bursts.</MCW_Turret_MechaEMP.description>
+  <MCW_Turret_MechaEMP.description>Six candy-striped barrels spin up to drench enemy crowds in electrified lollipops. Every hit crackles with jolting arcs, making short work of charging mechanoids and sensitive electronics.</MCW_Turret_MechaEMP.description>
   <MCW_Gun_MechaEMP.label>Gigantamax turbine lollipop launcher</MCW_Gun_MechaEMP.label>
   <MCW_Gun_MechaEMP.description>The turret-mounted gigantamax turbine lollipop launcher.</MCW_Gun_MechaEMP.description>
   <MCW_Proj_MechaPulse.label>electrified lollipop</MCW_Proj_MechaPulse.label>
   <MCW_Building_AmberonShieldPylon.label>Amberon candy-coat shield</MCW_Building_AmberonShieldPylon.label>
-  <MCW_Building_AmberonShieldPylon.description>Projects a 4.9-cell amber shield against incoming enemy fire. While powered, the shield holds 360 energy and recovers 20 energy per second, even under fire. A broken shield reopens after eight in-game hours with 180 energy.</MCW_Building_AmberonShieldPylon.description>
+  <MCW_Building_AmberonShieldPylon.description>Projects a translucent amber candy barrier when powered, catching incoming enemy fire from outside the dome. As long as the shell holds, it mends itself continuously even under fire, and if shattered, it reforms after a brief recovery.</MCW_Building_AmberonShieldPylon.description>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>Mint candy</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>Mint candy</MCW_Turret_MechaEMP.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>Needs Mint candy</MCW_Turret_MechaEMP.comps.CompRefuelable.outOfFuelMessage>

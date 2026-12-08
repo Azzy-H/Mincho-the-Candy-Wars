@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <MCW_Turret_IceCreamSplasher.label>ミントアイスタレット</MCW_Turret_IceCreamSplasher.label>
-  <MCW_Turret_IceCreamSplasher.description>耐久値240の前線用タレットです。17.9マス以内に見える火を優先し、火がなければ敵を狙います。直撃で1の打撲ダメージを与え、着弾点から半径1.4マスの火を消し、地面にアイスを残します。飛沫を浴びた敵は240ティック減速します。戦闘で破壊されると大量のミントアイスをまき散らし、半径4.5マスの見通せる範囲を消火し、敵を360ティック減速させます。すべてのミンチョはこの減速に免疫があります。ミントアイス12食分で24発を装填できます。</MCW_Turret_IceCreamSplasher.description>
+  <MCW_Turret_IceCreamSplasher.description>冷たいミントクリームをたっぷり詰めた最前線用の噴射塔。炎を見つければ優先的に消火し、そうでなければ敵へクリームを浴びせて足を絡め取ります。戦闘で砕けるとタンクごと弾け飛び、周囲の火もまとめて消し去ります。ミンチョには無害です。</MCW_Turret_IceCreamSplasher.description>
   <MCW_Gun_IceCreamSplasher.label>ミントアイスタレット</MCW_Gun_IceCreamSplasher.label>
   <MCW_Gun_IceCreamSplasher.description>防衛設備に搭載されたミントアイスタレット。</MCW_Gun_IceCreamSplasher.description>
   <MCW_Proj_MintCreamSplash.label>ミントクリーム弾</MCW_Proj_MintCreamSplash.label>
@@ -9,7 +9,7 @@
   <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>ミントアイス</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.fuelGizmoLabel>
   <MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>ミントアイスの補給が必要</MCW_Turret_IceCreamSplasher.comps.CompRefuelable.outOfFuelMessage>
   <MCW_Turret_ChocoRailSniper.label>ミントアイスボール砲</MCW_Turret_ChocoRailSniper.label>
-  <MCW_Turret_ChocoRailSniper.description>遠距離での精密射撃に優れた重砲です。ミントアイスの球を撃ち出し、1発で75の打撲ダメージを与えます。装甲貫通率は85%、阻止力は3.0です。照準に0.6秒、冷却に5.5秒かかります。射程は11.9～46.9マス。ミントアイス15食分で30発を装填できます。着弾すると雪が広がります。他の生物の地上移動速度は、最も厚い雪の上で通常の30%まで下がり、雪が薄くなるにつれて80%まで回復します。ミンチョは雪の厚さにかかわらず125%の速度で移動します。最も厚い雪は約10000ティックで消え、屋外で雪が降ると早く覆われます。</MCW_Turret_ChocoRailSniper.description>
+  <MCW_Turret_ChocoRailSniper.description>防衛線の後方に据える重型の直撃砲。凍りついた硬いミントアイス球を遠方へ叩き込み、着弾点に厚いミント雪を広げます。よそ者は足を取られますが、ミンチョだけは軽快に駆け抜けられます。雪が降る日はさらに積もりやすくなります。</MCW_Turret_ChocoRailSniper.description>
   <MCW_Gun_ChocoRailSniper.label>ミントアイスボール砲</MCW_Gun_ChocoRailSniper.label>
   <MCW_Gun_ChocoRailSniper.description>防衛設備に搭載されたミントアイスボール砲。</MCW_Gun_ChocoRailSniper.description>
   <MCW_Proj_ChocoRailSlug.label>ミントアイスボール</MCW_Proj_ChocoRailSlug.label>

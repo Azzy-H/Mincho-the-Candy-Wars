@@ -1,12 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <MCW_FireproofOrder>Devilstrand fireproofing</MCW_FireproofOrder>
-  <MCW_FireproofOrderDesc>Order fireproofing for selected eligible defenses. Costs {0} devilstrand and {1} ticks per building. Once complete: flammability 0, fire damage taken ×0.40.</MCW_FireproofOrderDesc>
+  <MCW_FireproofOrderDesc>Order a devilstrand fireproof lining for selected defense structures, costing {0} devilstrand each. Once finished, they will not catch fire and take far less burn damage.</MCW_FireproofOrderDesc>
   <MCW_FireproofCancel>Cancel fireproofing</MCW_FireproofCancel>
-  <MCW_FireproofCancelDesc>Cancel pending fireproofing on selected defenses and return all delivered devilstrand.</MCW_FireproofCancelDesc>
-  <MCW_FireproofInstalled>Devilstrand fireproofing installed
-Flammability: 0; fire damage taken: 40%</MCW_FireproofInstalled>
-  <MCW_FireproofProgress>Fireproofing: {0}/{1} devilstrand delivered; work {2}/{3} ticks</MCW_FireproofProgress>
-  <MCW_FireproofAvailable>Optional fireproofing: {0} devilstrand, {1} ticks</MCW_FireproofAvailable>
+  <MCW_FireproofCancelDesc>Cancel the unfinished fireproof upgrade and refund all delivered devilstrand.</MCW_FireproofCancelDesc>
+  <MCW_FireproofInstalled>Devilstrand fireproof lining installed (non-flammable, heat-resistant)</MCW_FireproofInstalled>
+  <MCW_FireproofProgress>Fireproofing: devilstrand {0}/{1}, progress {2}%</MCW_FireproofProgress>
+  <MCW_FireproofAvailable>Devilstrand fireproofing available ({0} devilstrand)</MCW_FireproofAvailable>
   <MCW_FireproofStat>Devilstrand fireproofing: flammability set to 0</MCW_FireproofStat>
 </LanguageData>
