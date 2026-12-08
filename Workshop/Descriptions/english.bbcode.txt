@@ -6,9 +6,7 @@ We packed in a five-path candy progression system, a six-character alliance stor
 
 [h2]Updates and fixes[/h2]
 [b]2026-12-08[/b]
-• Added 7 candy base defenses (via vanilla defense research): Popping Candy IED, Candy Launcher, Chocolate Bar Launcher, Mint Ice Cream Splasher, Mint Ice Cream Ball Cannon, Mega Turbine Lollipop Launcher, and Amber Candy Shield, with devilstrand fireproofing and 5-language copy.
-[b]2026-11-29 / 11-25[/b]
-• Fixed Odyssey shuttle sample hand-in, outpost reinforcement hostility, psy-sensitivity bonuses, powered comms, old-save progress, portraits, and translations.
+• Added 7 candy base defenses (vanilla defense research) with devilstrand fireproofing and 5-language copy.
 
 [img]https://images.steamusercontent.com/ugc/15776138690336470325/C3B0FE5B2125C7FD2B09075A8BF6D7CECE754715/[/img]
 [img]https://images.steamusercontent.com/ugc/11973490303525245474/5C8D7BC10B0F9A75F0E5D69F5EDB054FF5E56E86/[/img]
@@ -35,8 +33,17 @@ Get to know [b]Qinxin, Amberon, Manna, Qianji, Liuli and Linglon[/b] through cha
 Wandering and visiting Mincho wear the new gear too:
 [list]
 [*][b]Weapons & Shields[/b]: Mint candy cane, dash-capable mint chocolate longsword, rapid-fire turbine lollipop launcher, tower shield and cookie shield.
-[*][b]Candy Base Defenses[/b]: Popping candy IEDs, portable candy launchers, over-wall chocolate bar mortars, firefighting mint cream splashers, mint snow cannons, electrified anti-mech lollipop turrets and self-mending amber candy shields, with optional devilstrand fireproofing.
 [*][b]Outfits & Headgear[/b]: Qipaos, nurse outfits & caps, gowns & formal gowns, mechanitor armor / holo visor / jump wings, Linglon's tiara, Qinxin's small crown—plus two metallic Mincho bikinis (you know the rule: less fabric, more defense).
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/16520647810919297843/EBC9934389F8417591E9C2809D74D8412744EEDD/[/img]
+[img]https://images.steamusercontent.com/ugc/17347959928610749363/E3F56CF8FE51E57E884468AA6AF12F789355FFD0/[/img]
+[h1]Candy Base Defenses[/h1]
+7 vanilla-tech candy defenses (turrets support devilstrand fireproofing):
+[list]
+[*][b]Popping Candy IED / Candy Launcher / Chocolate Bar Launcher[/b]: Non-incendiary chain mine, portable turret & over-wall triple mortar.
+[*][b]Mint Ice Cream Splasher / Ball Cannon[/b]: Firefighting glaze sprayer & heavy mint-snow cannon (speeds up Mincho).
+[*][b]Mega Turbine Lollipop Launcher / Amber Candy Shield[/b]: 6-barrel anti-mech EMP turret & self-mending barrier.
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/16384978294611734474/F8B23E56F0889C5C3A6EFEEAA38973E6C7B3D87D/[/img]
@@ -63,7 +70,7 @@ Classic Cassandra-style pacing without unfair curveballs, except she brings way 
 [/list]
 
 [h1]Saves & Feedback[/h1]
-Back up before adding mid-save; removing mid-save after its pawns/buildings spawn isn't recommended. Updating older versions keeps active Alliance quests, finale progress and pending rewards intact. For bug reports, please include game version, mod list, repro steps and log.
+Back up before adding mid-save; removing mid-save isn't recommended. Old saves keep Alliance quests, finale progress & rewards. Include game version, mod list & log for bug reports.
 
 [h1]Credits[/h1]
 Mascot & Lead: 巧茗艾斯梅尔可莉姆金 ([url=https://space.bilibili.com/629027729]Bilibili[/url] · [url=https://afdian.com/a/ciaomin]Afdian[/url])
