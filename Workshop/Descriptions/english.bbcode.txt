@@ -5,6 +5,9 @@
 We packed in a five-path candy progression system, a six-character alliance storyline with its own finale, a new Smart Mincho start, plus custom weapons, outfits, mini mech helpers and mint-choco furniture. Want the story? Enable the Mincho Alliance at game start, shelter a runaway and take on the Reclamation Company. Just want a chill base-builder? Toggle it off and enjoy outfits, farming and cocoa baths at your own pace.
 
 [h2]Updates and fixes[/h2]
+[b]2026-12-08[/b]
+• Added 7 candy base defense structures (unlocked via vanilla defense research): Popping Candy IED, portable Candy Launcher, over-wall Chocolate Bar Launcher, firefighting Mint Ice Cream Splasher, Mint Ice Cream Ball Cannon that lays down mint snow, mechanoid-zapping Mega Turbine Lollipop Launcher, and a self-mending Amber Candy Shield.
+• Defense turrets support Devilstrand fireproof upgrades, with full descriptions across all 5 languages.
 [b]2026-11-29[/b]
 • Odyssey shuttles now credit the ruin’s original beta sample in the hold or a passenger’s inventory.
 • Helping an Alliance outpost no longer causes hostility. Its full garrison now appears.
@@ -39,6 +42,7 @@ Get to know [b]Qinxin, Amberon, Manna, Qianji, Liuli and Linglon[/b] through cha
 Wandering and visiting Mincho wear the new gear too:
 [list]
 [*][b]Weapons & Shields[/b]: Mint candy cane, dash-capable mint chocolate longsword, rapid-fire turbine lollipop launcher, tower shield and cookie shield.
+[*][b]Candy Base Defenses[/b]: Popping candy IEDs, portable candy launchers, over-wall chocolate bar mortars, firefighting mint cream splashers, mint snow cannons, electrified anti-mech lollipop turrets and self-mending amber candy shields, with optional devilstrand fireproofing.
 [*][b]Outfits & Headgear[/b]: Qipaos, nurse outfits & caps, gowns & formal gowns, mechanitor armor / holo visor / jump wings, Linglon's tiara, Qinxin's small crown—plus two metallic Mincho bikinis (you know the rule: less fabric, more defense).
 [/list]
 
@@ -85,7 +89,6 @@ Enjoying the mod? Support the team on Afdian so we can keep drawing and building
 [h2]On the dessert menu — future plans[/h2]
 • More mint-chocolate and dessert-shaped buildings
 • A mint ice cream biome
-• Candy weapons and weapons for base defense
 • Two CiaoMin colonists: present-day CiaoMin and CiaoMin as she looked 700 years ago
 • More cute mint-chocolate animals
 • A mint-chocolate ship for Odyssey
