@@ -17,6 +17,6 @@
   <MinchoCandyWars.Quest.Repeat>{0}：前回と同じようなお願いがまたあります。</MinchoCandyWars.Quest.Repeat>
   <MinchoCandyWars.Quest.Routine>今回は入植や支援に関する通常の依頼です。</MinchoCandyWars.Quest.Routine>
   <MinchoCandyWars.Quest.Objective>目標：{0}</MinchoCandyWars.Quest.Objective>
-  <MinchoCandyWars.Quest.Delivery>受諾から5日以内に同盟の連絡メニューで納品を確定してください。物資が足りない場合は消費されません。</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Delivery>受注から5日以内に同盟通信メニューから納品を確定してください。資材が不足している場合は消費されません。</MinchoCandyWars.Quest.Delivery>
   <MinchoCandyWars.Quest.Details>場所、関係者、報酬はクエストタブで確認できます。</MinchoCandyWars.Quest.Details>
 </LanguageData>

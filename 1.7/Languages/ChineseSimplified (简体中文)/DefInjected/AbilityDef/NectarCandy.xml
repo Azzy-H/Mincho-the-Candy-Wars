@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- EN: Reshapes the target's ice cream flesh to heal its wounds, at the risk of failure. A failed reshaping grows a mincho tentacle instead of a flesh tentacle. -->
-  <MCW_NectarCandyAbility_IceCreamReshape.description>重塑目标的冰淇淋血肉以治愈其伤势，但有失败的风险。重塑失败时长出的不是血肉触手，而是一条珉巧触手。</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>重塑目标的冰淇淋血肉以治疗伤势，但有失控风险，一旦失败会长出一条珉巧触手。</MCW_NectarCandyAbility_IceCreamReshape.description>
   <!-- EN: Ice Cream Reshape -->
   <MCW_NectarCandyAbility_IceCreamReshape.label>冰淇淋重塑</MCW_NectarCandyAbility_IceCreamReshape.label>
   <!-- EN: Binds another mincho to the caster. While both are on the same map, both gain +20% consciousness and +12 mood. Can be re-bound, but only after a long cooldown. -->

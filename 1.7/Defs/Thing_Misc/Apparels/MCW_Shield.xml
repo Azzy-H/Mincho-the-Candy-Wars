@@ -62,7 +62,7 @@
     <defName>MCW_CookiesShield_DraftedHediff</defName>
     <label>Shield raised</label>
     <hediffClass>MinchoCandyWars.Review.Hediff_ShieldDefense</hediffClass>
-    <description>While the shield is raised you gain its protection, but shooting accuracy drops 80%; melee accuracy is unaffected. Stowing the shield removes both the protection and the penalty. Aiming while the shield is raised with a ranged weapon in the main hand takes twice as long (+100%).</description>
+    <description>Raising the shield grants protection while cutting shooting accuracy by 80% and doubling ranged aiming time (+100%). Melee accuracy is unaffected. Slinging the shield removes both.</description>
     <isBad>false</isBad>
     <priceImpact>false</priceImpact>
     <renderNodeProperties>
@@ -146,7 +146,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Body">
     <defName>MCW_TowerShield</defName>
     <label>Mint ice cream chocolate tower shield</label>
-    <description>Thick chocolate wraps a cool mint core into a steady great shield. Behind it, even the smoke blowing past seems a little thinner.</description>
+    <description>A thick chocolate rim packed around a dense mint core—a heavy tower shield built to take punishment on the front line.</description>
     <tickerType>Normal</tickerType>
     <graphicData>
       <texPath>Things/Apparel/Icons/TowerShield</texPath>
@@ -207,7 +207,7 @@
     <defName>MCW_TowerShield_DraftedHediff</defName>
     <label>Shield raised</label>
     <hediffClass>MinchoCandyWars.Review.Hediff_ShieldDefense</hediffClass>
-    <description>While the shield is raised you gain its protection, but shooting accuracy drops 80%; melee accuracy is unaffected. Stowing the shield removes both the protection and the penalty. Aiming while the shield is raised with a ranged weapon in the main hand takes four times as long (+300%).</description>
+    <description>Raising the tower shield grants heavy protection while cutting shooting accuracy by 80% and quadrupling ranged aiming time (+300%). Melee accuracy is unaffected. Slinging the shield removes both.</description>
     <isBad>false</isBad>
     <priceImpact>false</priceImpact>
     <renderNodeProperties>

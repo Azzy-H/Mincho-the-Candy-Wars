@@ -2,5 +2,5 @@
   <MinchoCandyWars.HospitalityChoice.Accept>Пусть приходят. Мы подготовим кровати.</MinchoCandyWars.HospitalityChoice.Accept>
   <MinchoCandyWars.HospitalityChoice.Decline>В этот раз мы не сможем их принять. (Отношения с Альянсом −10)</MinchoCandyWars.HospitalityChoice.Decline>
   <MinchoCandyWars.HospitalityChoice.Defer>Пока не присылайте координаты. Нам нужно освободить место.</MinchoCandyWars.HospitalityChoice.Defer>
-  <MinchoCandyWars.HospitalityChoice.DeferDesc>Пока завершить разговор. С Альянсом можно связаться снова.</MinchoCandyWars.HospitalityChoice.DeferDesc>
+  <MinchoCandyWars.HospitalityChoice.DeferDesc>Пока закрыть окно. Вы сможете связаться позже.</MinchoCandyWars.HospitalityChoice.DeferDesc>
 </LanguageData>

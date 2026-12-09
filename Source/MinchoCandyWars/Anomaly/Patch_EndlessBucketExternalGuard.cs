@@ -26,8 +26,18 @@ public static class Patch_EndlessBucket_PreventAnimalInventoryTransfer
 {
     public static void Postfix(Pawn p, Thing food, Pawn getter, ref bool __result)
     {
-        if (__result && food is EndlessBucket && getter != null && getter != p
-            && getter.RaceProps.Animal && food.ParentHolder is Pawn_InventoryTracker inventory
+        if (!__result || food is not EndlessBucket || getter == null || getter == p)
+            return;
+
+        // 阻止殖民者/狱卒主动把无尽薄荷冰淇淋桶拿去送给或喂给囚犯；
+        // 若玩家手动把桶放到囚犯房间里，囚犯自行进食（getter == p）不受影响。
+        if (p != null && p.IsPrisoner)
+        {
+            __result = false;
+            return;
+        }
+
+        if (getter.RaceProps.Animal && food.ParentHolder is Pawn_InventoryTracker inventory
             && inventory == getter.inventory)
         {
             __result = false;

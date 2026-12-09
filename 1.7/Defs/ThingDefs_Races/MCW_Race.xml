@@ -346,7 +346,7 @@
   <ThingDef ParentName="MCW_Mech_Base">
     <defName>MCW_Mech_Gunner</defName>
     <label>Mincho sub-unit - Gunner</label>
-    <description>A tiny ice cream gunner who diligently guards her sisters backs. The lollipops she prepares are usually not delivered to guests gently.</description>
+    <description>A tiny ice cream gunner carrying a lollipop launcher to lay down covering fire for her older sisters.</description>
     <!-- 设计值（参考机械飞螳）：带宽2 / 利器100% / 钝器100% / 热能50% / 移速3.2 -->
     <statBases>
       <MoveSpeed>3.2</MoveSpeed>

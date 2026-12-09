@@ -15,6 +15,6 @@
   <MinchoCandyWars.Quest.Goal.13>接收并保管一桶来历不明的薄荷冰淇淋</MinchoCandyWars.Quest.Goal.13>
   <MinchoCandyWars.Quest.FirstStay>首次暂住15天。</MinchoCandyWars.Quest.FirstStay>
   <MinchoCandyWars.Quest.LaterStay>本次暂住期限会在接受后显示。</MinchoCandyWars.Quest.LaterStay>
-  <MinchoCandyWars.Quest.Delivery>接受后5天内从同盟联络菜单确认交付；物品不足不会扣除。</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Delivery>接受后 5 天内从同盟联络菜单确认交付，物资不足时不会扣除。</MinchoCandyWars.Quest.Delivery>
   <MinchoCandyWars.Quest.Details>具体地点、人员和成功奖励会显示在任务页。</MinchoCandyWars.Quest.Details>
 </LanguageData>

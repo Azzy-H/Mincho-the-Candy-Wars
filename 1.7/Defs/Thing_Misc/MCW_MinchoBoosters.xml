@@ -8,7 +8,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_MinchoIntelBooster</defName>
     <label>Mincho intelligence booster</label>
-    <description>A smart booster carefully prepared by Qinxintang. Tiny chips glitter in the syrup, lighting a new beam for thoughts that were once dim.</description>
+    <description>An intelligence upgrade kit formulated by Qinxin, holding awakening microchips that turn an ordinary Mincho into an intelligent one.</description>
     <graphicData>
       <texPath>Things/Item/MinchoIntelBooster</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -27,7 +27,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_MinchoCoreBoosterBasic</defName>
     <label>Mincho basic core booster</label>
-    <description>A core booster made by Qinxintang; neat micro-components float in clear sugar liquid. Like pieces of a puzzle, they make a smart Mincho thinking clearer.</description>
+    <description>A basic core upgrade kit prepared by Qinxin, holding micro-components in clear syrup to upgrade an intelligent Mincho’s core up to level 3.</description>
     <graphicData>
       <texPath>Things/Item/MinchoCoreBoosterBasic</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -46,7 +46,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_MinchoCoreBoosterAdvanced</defName>
     <label>Mincho advanced core booster</label>
-    <description>A refined advanced core booster. Precise structures hide beneath a gentle sweetness, carrying Qinxintang hope for wider thought.</description>
+    <description>A refined advanced core upgrade kit with far denser micro-architecture, pushing an intelligent Mincho’s core up to level 5.</description>
     <graphicData>
       <texPath>Things/Item/MinchoCoreBoosterAdvanced</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -65,7 +65,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_MinchoBodyBooster</defName>
     <label>Mincho body booster</label>
-    <description>A body booster prepared for a smart Mincho. Supple material slowly unfolds in its container, waiting to become one with a new body.</description>
+    <description>A body upgrade kit for intelligent Mincho, packed with resilient shaping tissue to boost physical performance.</description>
     <graphicData>
       <texPath>Things/Item/MinchoBodyBooster</texPath>
       <graphicClass>Graphic_Single</graphicClass>

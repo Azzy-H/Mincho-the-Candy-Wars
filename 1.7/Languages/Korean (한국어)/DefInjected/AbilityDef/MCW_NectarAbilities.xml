@@ -4,7 +4,7 @@
   <MCW_NectarCandyAbility_MinchoBandage.label>민초 붕대</MCW_NectarCandyAbility_MinchoBandage.label>
   <MCW_NectarCandyAbility_MinchoBandage.description>대상의 모든 상처를 즉시 치료합니다.</MCW_NectarCandyAbility_MinchoBandage.description>
   <MCW_NectarCandyAbility_IceCreamReshape.label>아이스크림 재형성</MCW_NectarCandyAbility_IceCreamReshape.label>
-  <MCW_NectarCandyAbility_IceCreamReshape.description>대상의 아이스크림 살을 재형성해 부상을 치유합니다. 실패하면 살로 된 촉수 대신 민초 촉수가 자랍니다.</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>대상의 아이스크림 육체를 재구성해 상처를 치료하지만, 실패하면 민초 촉수가 자라날 위험이 있습니다.</MCW_NectarCandyAbility_IceCreamReshape.description>
   <MCW_NectarCandyAbility_MannaFairy.label>요정 파견</MCW_NectarCandyAbility_MannaFairy.label>
   <MCW_NectarCandyAbility_MannaFairy.description>연결된 민초에게 요정을 보내 재생, 회피, 보호막을 부여합니다. 요정을 소환할 때까지 자신은 이 보호를 받지 못합니다.</MCW_NectarCandyAbility_MannaFairy.description>
 </LanguageData>

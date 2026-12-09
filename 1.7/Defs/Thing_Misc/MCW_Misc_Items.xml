@@ -130,7 +130,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_Alpha_NanoShapingFluid</defName>
     <label>Alpha nano-shaping fluid</label>
-    <description>A failed batch of nano-machines from the Glitterworld Dessert Company. Once clustered, they cannot properly connect to a core, so the resulting entity is not intelligent — merely a self-replicating slime that takes in energy and makes more mint ice cream, nothing more.</description>
+    <description>A failed nanobot prototype from the Glitterworld Dessert Corporation. Unable to link to a proper core, it forms mindless slimes that simply absorb energy, divide, and make more mint ice cream.</description>
     <graphicData>
       <texPath>Things/Item/MCW_Alpha_NanoShapingFluid</texPath>
       <graphicClass>Graphic_Single</graphicClass>

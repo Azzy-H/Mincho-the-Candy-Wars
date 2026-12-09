@@ -63,7 +63,7 @@
   <ThingDef ParentName="MCW_IceCreamCabinetBase">
     <defName>MCW_IceCreamCabinetElectric</defName>
     <label>Mint ice cream cabinet (electric)</label>
-    <description>A cold cabinet built from mint ice cream brick. The compressor hums softly, keeping precious ingredients and desserts at just the right chill.</description>
+    <description>A powered freezer built from mint ice cream bricks, keeping ingredients and desserts steadily chilled.</description>
     <comps>
       <li Class="CompProperties_Power">
         <compClass>CompPowerTrader</compClass>
@@ -76,7 +76,7 @@
   <ThingDef ParentName="MCW_IceCreamCabinetBase">
     <defName>MCW_IceCreamCabinetFueled</defName>
     <label>Mint ice cream cabinet (ice cream)</label>
-    <description>A cold cabinet built from mint ice cream brick. Ice cream deep inside slowly melts away in exchange for steady, quiet chill.</description>
+    <description>A non-electric cold cabinet built from mint ice cream bricks, relying on slowly melting ice cream inside to stay cool.</description>
     <comps>
       <li Class="CompProperties_Refuelable">
         <fuelCapacity>100</fuelCapacity>

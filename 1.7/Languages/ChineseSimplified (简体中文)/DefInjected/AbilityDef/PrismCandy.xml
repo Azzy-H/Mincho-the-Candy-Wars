@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   <!-- EN: Swings a colossal chocolate ice cream greatsword at a target area, dealing high blunt damage and leaving a wide patch of slowing terrain. -->
-  <MCW_PrismCandyAbility_ChocoGreatsword.description>朝目标区域挥出巨大的巧克力冰淇淋巨剑，造成大量钝击伤害，并留下一大片使敌人减速的黏着地面。 不会伤害施法者、友方或中立单位；减速仅影响敌对单位。</MCW_PrismCandyAbility_ChocoGreatsword.description>
+  <MCW_PrismCandyAbility_ChocoGreatsword.description>朝目标区域挥出巨大的巧克力冰淇淋巨剑，造成大量钝击伤害，并留下一大片让敌人减速的黏着地面。不会伤害施法者、友方或中立单位，减速也只对敌人有效。</MCW_PrismCandyAbility_ChocoGreatsword.description>
   <!-- EN: Chocolate Ice Cream Greatsword -->
   <MCW_PrismCandyAbility_ChocoGreatsword.label>巧克力冰淇淋巨剑</MCW_PrismCandyAbility_ChocoGreatsword.label>
   <!-- EN: Sweeps a crescent of frost sword shadow across the area ahead, dealing high sharp damage. -->

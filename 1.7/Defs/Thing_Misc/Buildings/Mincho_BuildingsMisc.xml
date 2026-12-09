@@ -238,7 +238,7 @@
     <defName>MCW_MinchoTable2x2c</defName>
     <designationCategory>Mincho_Furniture</designationCategory>
     <label>mincho table (2x2)</label>
-    <description>A sturdy 2x2 table styled for Mincho settlements.</description>
+    <description>A neat square chocolate table edged with dessert patterns—makes mealtime a bit brighter.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/MCW_MintBrickTable2x2</texPath>
       <ignoreThingDrawColor>true</ignoreThingDrawColor>
@@ -273,7 +273,7 @@
     <designationCategory>Mincho_Furniture</designationCategory>
     <designatorDropdown>MCW_Seats</designatorDropdown>
     <label>mincho stool</label>
-    <description>A compact stool styled for Mincho settlements.</description>
+    <description>A light, sturdy Mincho stool, easy to pull up beside a workbench or table.</description>
     <replaceTags>
       <li>Chair</li>
     </replaceTags>
@@ -479,7 +479,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_RoboticArm</defName>
     <label>Cookie manipulator arm</label>
-    <description>A delicate manipulator arm built from cookie. Its joints click faintly as they turn. Even in biting cold it keeps work at the bench unhurried.</description>
+    <description>A compact robotic arm clad in hard cookie plating. Placed beside a workbench, it speeds up crafting.</description>
     <thingClass>Building</thingClass>
     <!--========== Graphic Data ==========-->
     <graphicData>
@@ -529,7 +529,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_Chocolate_Console</defName>
     <label>Mint ice cream comms console</label>
-    <description>A comms console of mint ice cream and chocolate, its screen showing the familiar Alliance mark. A distant friend voice always makes a quiet room feel busy again.</description>
+    <description>A comms console encased in mint ice cream and chocolate, tuned to reach the Mincho Alliance for requests, trade, or a chat.</description>
     <thingClass>MinchoCandyWars.Buildings.Building_MintIceCreamCommsConsole</thingClass>
     <graphicData>
       <texPath>Things/Building/Misc/MCW_Chocolate_Console</texPath>

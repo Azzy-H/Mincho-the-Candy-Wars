@@ -28,7 +28,7 @@
   <!-- EN: point -->
   <MCW_MW_CandyCane.tools.point.label>尖端</MCW_MW_CandyCane.tools.point.label>
   <!-- EN: A lollipop launcher tuned for the tiny ice cream gunner. Once the spinning barrels speak, the desserts coming your way can hardly be called friendly. -->
-  <MCW_RW_VrocanGatling_Formech.description>为小小冰淇淋枪手调整过的棒棒糖发射器。转动的枪管一旦响起，迎面而来的甜点便很难称得上友善。</MCW_RW_VrocanGatling_Formech.description>
+  <MCW_RW_VrocanGatling_Formech.description>为小小冰淇淋枪手改装的棒棒糖连发发射器，射速惊人，火力压制一流。</MCW_RW_VrocanGatling_Formech.description>
   <!-- EN: 涡轮棒棒糖发射器 -->
   <MCW_RW_VrocanGatling_Formech.label>涡轮棒棒糖发射器</MCW_RW_VrocanGatling_Formech.label>
   <!-- EN: barrels -->
@@ -50,7 +50,7 @@
   <!-- EN: shield -->
   <MCW_TowerShield_ForMech.tools.shield.label>盾面</MCW_TowerShield_ForMech.tools.shield.label>
   <!-- EN: A lollipop arriving at speed. Only the one who launched it is likely in the mood to appreciate its sweetness. -->
-  <MCW_VrocanGatling_Bullet.description>一颗高速飞来的棒棒糖。它的甜味，大概只有发射它的人才有心情欣赏。</MCW_VrocanGatling_Bullet.description>
+  <MCW_VrocanGatling_Bullet.description>一颗高速射出的硬糖棒棒糖，砸在人身上绝不好受。</MCW_VrocanGatling_Bullet.description>
   <!-- EN: Lollipop -->
   <MCW_VrocanGatling_Bullet.label>棒棒糖</MCW_VrocanGatling_Bullet.label>
 

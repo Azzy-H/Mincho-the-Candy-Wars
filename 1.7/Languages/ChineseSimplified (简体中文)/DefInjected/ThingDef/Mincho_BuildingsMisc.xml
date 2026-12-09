@@ -12,7 +12,7 @@
   <!-- EN: Summon diabolus threat -->
   <MCW_Chocolate_Console.comps.CompUsable.useLabel>召唤魔王威胁</MCW_Chocolate_Console.comps.CompUsable.useLabel>
   <!-- EN: A comms console of mint ice cream and chocolate, its screen showing the familiar Alliance mark. A distant friend voice always makes a quiet room feel busy again. -->
-  <MCW_Chocolate_Console.description>薄荷冰淇淋与巧克力组成的通讯台，屏幕上映着熟悉的同盟标记。远方朋友的声音，总能让冷清的房间热闹起来。</MCW_Chocolate_Console.description>
+  <MCW_Chocolate_Console.description>用薄荷冰淇淋和巧克力外壳拼成的通讯台，可以直接呼叫珉巧同盟、接委托或聊聊天。</MCW_Chocolate_Console.description>
   <!-- EN: Mint ice cream comms console -->
   <MCW_Chocolate_Console.label>薄荷冰淇通讯台</MCW_Chocolate_Console.label>
   <!-- EN: Open your eyes and there is delicious mint ice cream. Is there anything happier in the world? -->
@@ -36,15 +36,15 @@
   <!-- EN: mincho couch -->
   <MCW_MinchoCouch.label>珉巧长沙发</MCW_MinchoCouch.label>
   <!-- EN: A compact stool styled for Mincho settlements. -->
-  <MCW_MinchoStool.description>小巧的珉巧凳子，稳稳托住歇脚的身影。拖到朋友身边，就能凑出一个热闹的下午。</MCW_MinchoStool.description>
+  <MCW_MinchoStool.description>轻巧结实的珉巧小凳子，随手拎到工作台或餐桌旁就能坐下。</MCW_MinchoStool.description>
   <!-- EN: mincho stool -->
   <MCW_MinchoStool.label>珉巧凳子</MCW_MinchoStool.label>
   <!-- EN: A sturdy 2x2 table styled for Mincho settlements. -->
-  <MCW_MinchoTable2x2c.description>一张方方正正的巧克力桌子，边角带着细致的甜点纹样。围坐在它旁边时，聊天总比收拾餐具更有吸引力。</MCW_MinchoTable2x2c.description>
+  <MCW_MinchoTable2x2c.description>一张方方正正的巧克力餐桌，桌边印着甜点花纹，吃起饭来更有胃口。</MCW_MinchoTable2x2c.description>
   <!-- EN: mincho table (2x2) -->
   <MCW_MinchoTable2x2c.label>珉巧巧克力桌（2×2）</MCW_MinchoTable2x2c.label>
   <!-- EN: A delicate manipulator arm built from cookie. Its joints click faintly as they turn. Even in biting cold it keeps work at the bench unhurried. -->
-  <MCW_RoboticArm.description>由曲奇饼构成的精巧操作臂，关节转动时带着轻微的咔哒声。即使周围寒风刺骨，它也能让工作台上的动作保持从容。</MCW_RoboticArm.description>
+  <MCW_RoboticArm.description>用硬曲奇外壳和精密关节拼成的辅助机械臂，摆在工作台旁边能明显加快加工速度。</MCW_RoboticArm.description>
   <!-- EN: Cookie manipulator arm -->
   <MCW_RoboticArm.label>饼干操作臂</MCW_RoboticArm.label>
   <!-- EN: Please do not eat the table while dining! -->

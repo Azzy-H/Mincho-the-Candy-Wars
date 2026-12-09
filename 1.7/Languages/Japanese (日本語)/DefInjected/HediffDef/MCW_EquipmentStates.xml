@@ -6,7 +6,7 @@
   <MCW_CookiesShield_UndraftedHediff.label>盾を背負っている</MCW_CookiesShield_UndraftedHediff.label>
   <MCW_CookiesShield_UndraftedHediff.description>クッキー盾を背負い、自由に動ける状態です。</MCW_CookiesShield_UndraftedHediff.description>
   <MCW_TowerShield_DraftedHediff.label>盾を構えている</MCW_TowerShield_DraftedHediff.label>
-  <MCW_TowerShield_DraftedHediff.description>盾で身を守る代わりに射撃精度が80%低下します。近接攻撃の命中率は変わりません。主手の遠距離武器は照準時間が4倍になります。盾を背負うと防護とペナルティが解除されます。</MCW_TowerShield_DraftedHediff.description>
+  <MCW_TowerShield_DraftedHediff.description>タワーシールドを構えると高い防御を得ますが、射撃精度が80%低下し、遠距離武器の照準時間が4倍（+300%）になります。近接命中には影響しません。背負うと両方解除されます。</MCW_TowerShield_DraftedHediff.description>
   <MCW_TowerShield_UndraftedHediff.label>盾を背負っている</MCW_TowerShield_UndraftedHediff.label>
   <MCW_TowerShield_UndraftedHediff.description>タワーシールドを背負い、自由に動ける状態です。</MCW_TowerShield_UndraftedHediff.description>
 </LanguageData>

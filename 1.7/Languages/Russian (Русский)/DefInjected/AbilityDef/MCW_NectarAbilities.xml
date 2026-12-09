@@ -4,7 +4,7 @@
   <MCW_NectarCandyAbility_MinchoBandage.label>Повязка минчо</MCW_NectarCandyAbility_MinchoBandage.label>
   <MCW_NectarCandyAbility_MinchoBandage.description>Мгновенно перевязывает все раны цели.</MCW_NectarCandyAbility_MinchoBandage.description>
   <MCW_NectarCandyAbility_IceCreamReshape.label>Перестройка мороженого</MCW_NectarCandyAbility_IceCreamReshape.label>
-  <MCW_NectarCandyAbility_IceCreamReshape.description>Перестраивает плоть из мороженого и исцеляет раны. При неудаче вместо плотского щупальца вырастает щупальце минчо.</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>Переформирует плоть из мороженого для заживления ран, но при сбое у цели может вырасти щупальце Минчо.</MCW_NectarCandyAbility_IceCreamReshape.description>
   <MCW_NectarCandyAbility_MannaFairy.label>Отправить фею</MCW_NectarCandyAbility_MannaFairy.label>
   <MCW_NectarCandyAbility_MannaFairy.description>Посылает фею к связанному минчо, даруя регенерацию, уклонение и щит. Ваша защита вернётся после отзыва феи.</MCW_NectarCandyAbility_MannaFairy.description>
 </LanguageData>

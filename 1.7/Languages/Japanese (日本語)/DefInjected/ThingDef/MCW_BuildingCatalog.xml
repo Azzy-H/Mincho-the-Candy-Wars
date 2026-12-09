@@ -1,22 +1,22 @@
 <LanguageData>
   <MCW_AmberonPositionShield.label>アンバーの防壁</MCW_AmberonPositionShield.label>
-  <MCW_AmberonPositionShield.description>アンバーが生み出した防壁。縁を温かな金の光が流れ、仲間の前に揺るぎなく立つ。二度言う必要のない約束のように。</MCW_AmberonPositionShield.description>
+  <MCW_AmberonPositionShield.description>アンバーキャンディが展開した立盾。仲間の前で敵の攻撃をしっかりと受け止めます。</MCW_AmberonPositionShield.description>
   <MCW_IceCreamCabinetElectric.label>ミントアイスクリーム冷蔵庫（電力）</MCW_IceCreamCabinetElectric.label>
-  <MCW_IceCreamCabinetElectric.description>ミントアイスクリームのブロックで作った冷蔵庫。コンプレッサーが静かに鳴り、貴重な食材やお菓子を冷やしておく。</MCW_IceCreamCabinetElectric.description>
+  <MCW_IceCreamCabinetElectric.description>ミントアイスブロックで組まれた電動冷蔵ケース。通電で温度を保ち、食材やスイーツを保存します。</MCW_IceCreamCabinetElectric.description>
   <MCW_IceCreamCabinetFueled.label>ミントアイスクリーム冷蔵庫（アイスクリーム）</MCW_IceCreamCabinetFueled.label>
-  <MCW_IceCreamCabinetFueled.description>ミントアイスクリームのブロックで作った冷蔵庫。庫内のアイスクリームがゆっくり溶け、涼しさを保つ。</MCW_IceCreamCabinetFueled.description>
+  <MCW_IceCreamCabinetFueled.description>ミントアイスブロック製の無電源保冷庫。中のアイスがゆっくり溶ける冷気で食材を冷やします。</MCW_IceCreamCabinetFueled.description>
   <MCW_RecyclePortal.label>回収会社の転送装置</MCW_RecyclePortal.label>
   <MCW_RecyclePortal.description>回収会社の転送装置。増援を次々と送り込む。</MCW_RecyclePortal.description>
   <MCW_MinchoBeacon.label>ミンチョの増援ビーコン</MCW_MinchoBeacon.label>
   <MCW_MinchoBeacon.description>ミンチョ同盟の信号装置。戦場へ増援を次々に呼び寄せる。</MCW_MinchoBeacon.description>
   <MCW_MinchoBed.label>ミンチョのベッド</MCW_MinchoBed.label>
-  <MCW_MinchoBed.description>お菓子のような枠に柔らかな寝具を収めたベッド。忙しい一日を終えたミンチョが、ようやくのびのびと体を休められる。</MCW_MinchoBed.description>
+  <MCW_MinchoBed.description>お菓子風のフレームにふかふかの寝具を合わせた一人用ベッド。一日頑張ったミンチョが思わず倒れ込みたくなる寝心地です。</MCW_MinchoBed.description>
   <MCW_MinchoDoubleBed.label>ミンチョのダブルベッド</MCW_MinchoDoubleBed.label>
-  <MCW_MinchoDoubleBed.description>ミンチョ二人のための柔らかなベッド。枕元に甘いミントの香りが漂い、長く寒い夜も一人で過ごさずに済む。</MCW_MinchoDoubleBed.description>
+  <MCW_MinchoDoubleBed.description>ほのかにミントが香る広めのダブルベッド。ミンチョ二人でもゆったり眠れます。</MCW_MinchoDoubleBed.description>
   <MCW_MinchoLuxuryBed.label>ミンチョの高級ベッド</MCW_MinchoLuxuryBed.label>
-  <MCW_MinchoLuxuryBed.description>ふかふかの寝具を繊細な縁飾りで囲ったベッド。丁寧に飾りつけたお菓子のようで、横になってもすぐに目を閉じるのが惜しくなる。</MCW_MinchoLuxuryBed.description>
+  <MCW_MinchoLuxuryBed.description>繊細な飾りをあしらった豪華なシングルベッド。ふかふかすぎて朝起きるのが惜しくなります。</MCW_MinchoLuxuryBed.description>
   <MCW_MinchoLuxuryDoubleBed.label>ミンチョの高級ダブルベッド</MCW_MinchoLuxuryDoubleBed.label>
-  <MCW_MinchoLuxuryDoubleBed.description>広々とした寝具に繊細な縁飾り。ミンチョ二人が寝転び、一晩中ひそひそ話をするのにちょうどいい。</MCW_MinchoLuxuryDoubleBed.description>
+  <MCW_MinchoLuxuryDoubleBed.description>凝った装飾を施したふかふかの豪華ダブルベッド。ミンチョ二人でくつろぐには申し分ありません。</MCW_MinchoLuxuryDoubleBed.description>
   <MCW_FirefoamPopper.label>再使用型ミントチョコ消火泡散布機</MCW_FirefoamPopper.label>
   <MCW_FirefoamPopper.description>ミントチョコの外装をまとった消火装置。普段は地味なお菓子の飾りに見えるが、火が迫ると広範囲に泡を噴き出す。</MCW_FirefoamPopper.description>
   <MCW_EndTable.label>ミントアイスクリームのサイドテーブル</MCW_EndTable.label>
@@ -26,13 +26,13 @@
   <MCW_Table2x4c.label>大きなチョコクッキーのテーブル（2×4）</MCW_Table2x4c.label>
   <MCW_Table2x4c.description>食事中にテーブルまで食べないでください！</MCW_Table2x4c.description>
   <MCW_MinchoTable2x2c.label>ミンチョのテーブル（2×2）</MCW_MinchoTable2x2c.label>
-  <MCW_MinchoTable2x2c.description>角に繊細なお菓子模様をあしらった四角いチョコレートのテーブル。囲んで座ると、食器を片づけるより話を続けたくなる。</MCW_MinchoTable2x2c.description>
+  <MCW_MinchoTable2x2c.description>お菓子模様の縁取りがついた四角いチョコレートテーブル。食事の時間が少し楽しくなります。</MCW_MinchoTable2x2c.description>
   <MCW_MinchoStool.label>ミンチョのスツール</MCW_MinchoStool.label>
-  <MCW_MinchoStool.description>一休みするミンチョをしっかり支える小さな椅子。友達の隣に引き寄せるだけで、午後がにぎやかになる。</MCW_MinchoStool.description>
+  <MCW_MinchoStool.description>軽くて丈夫なミンチョ用のスツール。作業台や食卓のそばにさっと運んで座れます。</MCW_MinchoStool.description>
   <MCW_MinchoCouch.label>ミンチョのソファ</MCW_MinchoCouch.label>
   <MCW_MinchoCouch.description>ならしたばかりのクリームのような曲線を持つ、長いチョコレートのソファ。ミンチョたちはよく詰めて座り、一度腰かけるとなかなか立とうとしない。</MCW_MinchoCouch.description>
   <MCW_RoboticArm.label>クッキーのロボットアーム</MCW_RoboticArm.label>
-  <MCW_RoboticArm.description>クッキーでできた精巧なアーム。動くと関節が小さくカチリと鳴る。身を切る寒さの中でも、作業台での動きを安定させてくれる。</MCW_RoboticArm.description>
+  <MCW_RoboticArm.description>硬いクッキー外装と精密な関節で組まれた補助ロボットアーム。作業台の隣に置くと作業速度が上がります。</MCW_RoboticArm.description>
   <MCW_Chocolate_Console.label>ミントアイスクリームの通信機</MCW_Chocolate_Console.label>
-  <MCW_Chocolate_Console.description>ミントアイスクリームとチョコレートでできた通信機。画面には見慣れた同盟の印が浮かぶ。遠くの友達の声が、静かな部屋をにぎやかにしてくれる。</MCW_Chocolate_Console.description>
+  <MCW_Chocolate_Console.description>ミントアイスとチョコレートで作られた通信機。ミンチョ同盟への連絡や依頼、雑談に使えます。</MCW_Chocolate_Console.description>
 </LanguageData>

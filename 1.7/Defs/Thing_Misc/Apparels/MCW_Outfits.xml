@@ -3,7 +3,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Body">
     <defName>MCW_NurseOutfit</defName>
     <label>Mincho nurse outfit</label>
-    <description>Clothing sewn by the nectar candy in imitation of a human nurse uniform, its soft fabric carrying a faint sweetness. She believes gentle care should begin at the very first glance.</description>
+    <description>A soft nurse uniform tailored by Manna, carrying a faint sweet scent that puts patients at ease right away.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_NurseOutfit</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -55,7 +55,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Hat">
     <defName>MCW_NurseCap</defName>
     <label>Mincho nurse cap</label>
-    <description>A small, spotless nurse cap with its brim carefully smoothed. Nectar candies who wear it always seem to soften their voices without meaning to.</description>
+    <description>A crisp little nurse cap. Manna Mincho tend to lower their voices the moment they put one on.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_NurseCap</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -249,7 +249,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Body">
     <defName>MCW_Qipao</defName>
     <label>Mincho qipao</label>
-    <description>A lightly cut Mincho qipao whose hem flows with every movement. The prism candy loves its clean, crisp lines, and the glint of light it catches when she turns.</description>
+    <description>A clean, close-cut Mincho qipao with easy movement—just the kind of no-nonsense outfit Liuli likes to fight in.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_Qipao</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -300,7 +300,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Body">
     <defName>MCW_MechaArmor</defName>
     <label>Mincho mechanitor armor</label>
-    <description>Armor refitted by the mecha candy from a human mechanitor suit. Beneath its deceptively thin shell hides tightly interlocking protection and a few clever touches she is rather proud of.</description>
+    <description>Mechanitor armor reworked by Qianji. It looks light on the outside, but hides tight plating and plenty of her own custom tweaks underneath.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_MechaArmor</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -415,7 +415,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Hat">
     <defName>MCW_HoloVisor</defName>
     <label>Mincho mechanitor holo visor</label>
-    <description>A holo visor made by the mecha candy, crisp points of light arranged before the eyes. She insists the problem of human helmets blocking the view is definitely not that she put it on backwards.</description>
+    <description>A holographic visor built by Qianji that projects crisp target readouts. She insists human helmets blocking her view had nothing to do with wearing one backwards.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_HoloVisor</texPath>
       <graphicClass>Graphic_Single</graphicClass>

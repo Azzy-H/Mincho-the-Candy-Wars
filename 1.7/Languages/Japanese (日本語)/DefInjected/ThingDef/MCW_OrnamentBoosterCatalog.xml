@@ -1,20 +1,20 @@
 <LanguageData>
   <MCW_MechaCandyChangeItem.label>チェンジーのキャンディ飾り</MCW_MechaCandyChangeItem.label>
-  <MCW_MechaCandyChangeItem.description>チェンジーが残した精巧な飾り。冷たい溝の奥に、小さな歯車がいくつも隠れているかのようです。機械の低い唸りは、彼女にとってなじみ深い旋律でした。</MCW_MechaCandyChangeItem.description>
+  <MCW_MechaCandyChangeItem.description>チェンジーが手掛けた精密な糖飾り。冷たい外殻の下に極小歯車と制御リレーが収められており、チェンジー形態を解放します。</MCW_MechaCandyChangeItem.description>
   <MCW_NectarCandyChangeItem.label>マンナのキャンディ飾り</MCW_NectarCandyChangeItem.label>
-  <MCW_NectarCandyChangeItem.description>ほのかな甘い香りを放つ飾り。手のひらに包むと、落ち着かなかった思いもゆっくり静まります。</MCW_NectarCandyChangeItem.description>
+  <MCW_NectarCandyChangeItem.description>やわらかな甘い香りがする糖飾り。ひんやりとなめらかな手触りで、知性ミンチョにマンナ形態を解放します。</MCW_NectarCandyChangeItem.description>
   <MCW_AmberonCandyChangeItem.label>アンバーのキャンディ飾り</MCW_AmberonCandyChangeItem.label>
-  <MCW_AmberonCandyChangeItem.description>光を受けて温かく輝く琥珀色の飾り。手に伝わる重みは、必ず守るという約束を思わせます。</MCW_AmberonCandyChangeItem.description>
+  <MCW_AmberonCandyChangeItem.description>ずっしりとした琥珀色の糖飾り。温かな光沢を帯びており、知性ミンチョにアンバー形態を解放します。</MCW_AmberonCandyChangeItem.description>
   <MCW_PrismCandyChangeItem.label>リウリのキャンディ飾り</MCW_PrismCandyChangeItem.label>
-  <MCW_PrismCandyChangeItem.description>澄んだ飾りが光を鋭く明るく屈折させます。優雅な姿の奥には、決して退かない意志が宿っています。</MCW_PrismCandyChangeItem.description>
+  <MCW_PrismCandyChangeItem.description>鋭くカットされた琉璃色の糖飾り。光を刃のように反射し、知性ミンチョにリウリ形態を解放します。</MCW_PrismCandyChangeItem.description>
   <MCW_LinglonCandyChangeItem.label>リンロンのキャンディ飾り</MCW_LinglonCandyChangeItem.label>
-  <MCW_LinglonCandyChangeItem.description>細やかな模様を淡い光がゆっくり流れます。じっと見つめていると、遠くのささやきが聞こえてくるようです。</MCW_LinglonCandyChangeItem.description>
+  <MCW_LinglonCandyChangeItem.description>透き通った細工が施された糖飾り。繊細な模様の中に微かな超能力が流れており、リンロン形態を解放します。</MCW_LinglonCandyChangeItem.description>
   <MCW_MinchoIntelBooster.label>ミンチョ知性改造キット</MCW_MinchoIntelBooster.label>
-  <MCW_MinchoIntelBooster.description>チンシンが丹念に調合したキット。シロップに浮かぶ小さなチップが、ぼんやりした思考に明かりを灯すように輝きます。</MCW_MinchoIntelBooster.description>
+  <MCW_MinchoIntelBooster.description>チンシンが調合した知性改造キット。極小チップが収められており、通常のミンチョを知性ミンチョへ覚醒させます。</MCW_MinchoIntelBooster.description>
   <MCW_MinchoCoreBoosterBasic.label>ミンチョ基本コア改造キット</MCW_MinchoCoreBoosterBasic.label>
-  <MCW_MinchoCoreBoosterBasic.description>チンシンが作ったキット。透明なシロップに浸った小さな部品がパズルのように組み合わさり、知性あるミンチョの思考を澄ませます。</MCW_MinchoCoreBoosterBasic.description>
+  <MCW_MinchoCoreBoosterBasic.description>チンシンが用意した初級コア改造キット。澄んだシロップに浸した極小パーツで、知性ミンチョのコアをレベル3まで強化できます。</MCW_MinchoCoreBoosterBasic.description>
   <MCW_MinchoCoreBoosterAdvanced.label>ミンチョ上級コア改造キット</MCW_MinchoCoreBoosterAdvanced.label>
-  <MCW_MinchoCoreBoosterAdvanced.description>繰り返し精製した上級コア改造キット。甘い香りの奥に精密な回路と、思考の可能性を広げたいというチンシンの願いが隠れています。</MCW_MinchoCoreBoosterAdvanced.description>
+  <MCW_MinchoCoreBoosterAdvanced.description>精製を重ねた上級コア改造キット。初級よりはるかに精密な構造で、知性ミンチョのコアをレベル5まで引き上げます。</MCW_MinchoCoreBoosterAdvanced.description>
   <MCW_MinchoBodyBooster.label>ミンチョ身体改造キット</MCW_MinchoBodyBooster.label>
-  <MCW_MinchoBodyBooster.description>知性あるミンチョのための身体改造キット。しなやかな素材が容器の中でゆっくり広がり、新しい身体の一部となる時を待っています。</MCW_MinchoBodyBooster.description>
+  <MCW_MinchoBodyBooster.description>知性ミンチョの躯体レベルを上げる改造キット。強靭な成形素材が詰まっており、身体能力を大きく底上げします。</MCW_MinchoBodyBooster.description>
 </LanguageData>

@@ -2,5 +2,5 @@
   <MinchoCandyWars.HospitalityChoice.Accept>보내 주세요. 침대를 준비해 둘게요.</MinchoCandyWars.HospitalityChoice.Accept>
   <MinchoCandyWars.HospitalityChoice.Decline>이번에는 돌봐 드리기 어렵습니다. (동맹 우호도 −10)</MinchoCandyWars.HospitalityChoice.Decline>
   <MinchoCandyWars.HospitalityChoice.Defer>좌표는 잠시 보류해 주세요. 방을 정리해야 합니다.</MinchoCandyWars.HospitalityChoice.Defer>
-  <MinchoCandyWars.HospitalityChoice.DeferDesc>일단 통화를 종료합니다. 나중에 다시 연락할 수 있습니다.</MinchoCandyWars.HospitalityChoice.DeferDesc>
+  <MinchoCandyWars.HospitalityChoice.DeferDesc>일단 창을 닫습니다. 나중에 다시 연락할 수 있습니다.</MinchoCandyWars.HospitalityChoice.DeferDesc>
 </LanguageData>

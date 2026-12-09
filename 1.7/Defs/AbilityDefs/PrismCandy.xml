@@ -140,7 +140,7 @@
     <defName>MCW_PrismCandyAbility_ChocoGreatsword</defName>
     <abilityClass>MinchoCandyWars.Abilities.MinchoCandyAbility</abilityClass>
     <label>Chocolate Ice Cream Greatsword</label>
-    <description>Swings a massive chocolate ice cream greatsword at a target area, dealing high blunt damage and creating slowing terrain. Damage and slowing do not affect the caster, allies or neutral pawns.</description>
+    <description>Swings a massive chocolate ice cream greatsword at the target area for heavy blunt damage, leaving sticky ground that slows enemies. Will not harm the caster, allies, or neutrals.</description>
     <iconPath>UI/Gizmos/Abilities/Prism/MCW_ChocoGreatsword</iconPath>
     <hostile>true</hostile>
     <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>

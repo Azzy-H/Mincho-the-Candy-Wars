@@ -30,7 +30,7 @@
   <ScenarioDef ParentName="ScenarioBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>MCW_Scenarios</defName>
     <label>Smart Mincho</label>
-    <description>For reasons of their own, Mincho who had left human company gathered together and formed a small settlement. They live together using the skills they learned from humans.\n\nAmong this group, one has awakened a smart core - she will lead her companions further.</description>
+    <description>Several Mincho who left human settlements behind have banded together, putting the skills they learned to use in a small outpost of their own.\n\nOne of them has awakened an intelligent core and now leads the rest forward.</description>
     <scenario>
       <summary>A start where four Mincho live together, one of them a smart Mincho.</summary>
 

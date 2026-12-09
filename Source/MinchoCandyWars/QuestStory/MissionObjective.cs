@@ -3,6 +3,7 @@ using RimWorld;
 using RimWorld.Planet;
 using RimWorld.QuestGen;
 using Verse;
+using Verse.AI;
 using Verse.AI.Group;
 
 namespace MinchoCandyWars.QuestStory;
@@ -81,7 +82,7 @@ public class MissionObjective : QuestPart, ITickableQuestPart
                 Prisoner.MapHeld?.Parent != Site && (Prisoner.Spawned || Prisoner.IsCaravanMember() || IsRecovered(Prisoner)),
             4 => Sample != null && !Sample.Destroyed && IsRecovered(Sample),
             6 => ComputerKilled,
-            3 or 5 or 9 => map != null && CampaignPolicy.ThreatDefeated(Entered, map.mapPawns.AllPawnsSpawned.Count(p => !p.Dead && !p.Downed && !p.IsPrisoner && p.Faction?.def == MCW_DefOf.MCW_RecycleCorp_Faction)),
+            3 or 5 or 9 => map != null && CampaignPolicy.ThreatDefeated(Entered, CountActiveRecycleThreats(map)),
             _ => false
         };
         if (Kind == 5 && map != null && !HasLivingOutpostResident(map))
@@ -114,6 +115,70 @@ public class MissionObjective : QuestPart, ITickableQuestPart
 
         // Older saves did not record which pawns originally lived at this site.
         return map.mapPawns.AllPawnsSpawned.Any(pawn => !pawn.Dead && pawn.Faction?.def == MCW_DefOf.MCW_Alliance_Faction);
+    }
+
+    int CountActiveRecycleThreats(Map map)
+    {
+        int count = 0;
+        var pawns = map.mapPawns.AllPawnsSpawned;
+        for (int i = 0; i < pawns.Count; i++)
+        {
+            if (IsActiveRecycleThreat(map, pawns[i])) count++;
+        }
+        return count;
+    }
+
+    bool IsActiveRecycleThreat(Map map, Pawn pawn)
+    {
+        if (pawn == null || pawn.Dead || pawn.Downed || pawn.IsPrisoner) return false;
+        if (pawn.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction) return false;
+
+        // 溃逃或正在撤离地图的敌人不再视为有效战斗威胁
+        if (pawn.InMentalState && pawn.MentalStateDef == MentalStateDefOf.PanicFlee) return false;
+        var curJob = pawn.CurJob;
+        if (curJob != null && (curJob.def == JobDefOf.Flee || curJob.def == JobDefOf.FleeAndCower || curJob.exitMapOnArrival))
+            return false;
+        var dutyDef = pawn.mindState?.duty?.def;
+        if (dutyDef == DutyDefOf.ExitMapBest || dutyDef == DutyDefOf.ExitMapRandom ||
+            dutyDef == DutyDefOf.ExitMapBestAndDefendSelf || dutyDef == DutyDefOf.ExitMapNearDutyTarget)
+            return false;
+
+        // 困在未探索迷雾或边缘死角、根本无法抵达战场的敌兵不阻塞任务结算
+        if (pawn.Position.Fogged(map)) return false;
+        return CanReachBattlefield(map, pawn);
+    }
+
+    bool CanReachBattlefield(Map map, Pawn enemy)
+    {
+        var traverse = TraverseParms.For(enemy, Danger.Deadly, TraverseMode.PassDoors);
+        bool checkedAnyTarget = false;
+
+        var freeColonists = map.mapPawns.FreeColonistsSpawned;
+        for (int i = 0; i < freeColonists.Count; i++)
+        {
+            var colonist = freeColonists[i];
+            if (colonist.Dead) continue;
+            checkedAnyTarget = true;
+            if (map.reachability.CanReach(enemy.Position, colonist.Position, PathEndMode.Touch, traverse))
+                return true;
+        }
+
+        if (Kind == 5)
+        {
+            for (int i = 0; i < OutpostResidents.Count; i++)
+            {
+                var resident = OutpostResidents[i];
+                if (resident == null || resident.Dead || resident.Destroyed || !resident.Spawned || resident.Map != map) continue;
+                checkedAnyTarget = true;
+                if (map.reachability.CanReach(enemy.Position, resident.Position, PathEndMode.Touch, traverse))
+                    return true;
+            }
+        }
+
+        if (!checkedAnyTarget)
+            return map.reachability.CanReach(enemy.Position, map.Center, PathEndMode.Touch, traverse);
+
+        return false;
     }
 
     void Reinforce(Map map)

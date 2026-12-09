@@ -9,7 +9,7 @@ namespace MinchoCandyWars.Patch;
 internal static class NurseApparelColor
 {
     internal static bool UsesFixedPalette(BuildableDef def) =>
-        def is ThingDef { defName: "MCW_NurseOutfit" or "MCW_NurseCap" };
+        def is ThingDef { defName: "MCW_NurseOutfit" or "MCW_NurseCap" or "MCW_Qipao" };
 
     public static void Postfix(ThingWithComps __instance, ref Color __result)
     {

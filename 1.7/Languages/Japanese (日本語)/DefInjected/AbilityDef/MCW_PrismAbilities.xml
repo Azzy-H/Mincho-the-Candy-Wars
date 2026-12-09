@@ -1,6 +1,6 @@
 <LanguageData>
   <MCW_PrismCandyAbility_ChocoGreatsword.label>チョコレートの大剣</MCW_PrismCandyAbility_ChocoGreatsword.label>
-  <MCW_PrismCandyAbility_ChocoGreatsword.description>巨大なチョコアイスの剣を振るい、敵に大きな打撃ダメージを与えます。粘着質の地面が残り、敵を減速させます。</MCW_PrismCandyAbility_ChocoGreatsword.description>
+  <MCW_PrismCandyAbility_ChocoGreatsword.description>目標地点へ巨大なチョコアイス大剣を振り下ろし、大きな打撃ダメージと敵を減速させる粘着地面を残します。使用者・味方・中立ユニットには当たりません。</MCW_PrismCandyAbility_ChocoGreatsword.description>
   <MCW_PrismCandyAbility_FrostSwordShadow.label>霜の剣影</MCW_PrismCandyAbility_FrostSwordShadow.label>
   <MCW_PrismCandyAbility_FrostSwordShadow.description>狭い扇形に霜の斬撃を放ち、敵に切創ダメージを与えます。</MCW_PrismCandyAbility_FrostSwordShadow.description>
   <MCW_PrismCandyAbility_PrismGlow.label>瑠璃の輝き</MCW_PrismCandyAbility_PrismGlow.label>

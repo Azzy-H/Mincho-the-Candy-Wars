@@ -3,7 +3,7 @@
   <FactionDef ParentName="MinchoFactionBase">
     <defName>MCW_Alliance_Faction</defName>
     <label>Mincho Alliance</label>
-    <description>The Mincho Alliance founded by Qinxintang. They know how to create smart Mincho, and they take in and protect other Mincho.</description>
+    <description>Founded by Qinxin, the Mincho Alliance holds the know-how to awaken intelligent Mincho and shelters those escaping the Corporation.</description>
     <leaderTitle>(leader title)</leaderTitle>
     <leaderForceGenerateNewPawn>true</leaderForceGenerateNewPawn>
     <fixedName>Mincho Alliance</fixedName>

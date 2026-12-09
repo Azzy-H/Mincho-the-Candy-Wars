@@ -2,7 +2,7 @@
   <MinchoCandyWars.Quest.Request.1>동료 몇 명이 안심하고 머물 곳을 찾고 있어요. 침대를 조금 내어 주실 수 있나요? 일도 돕겠다고 해요.</MinchoCandyWars.Quest.Request.1>
   <MinchoCandyWars.Quest.Request.2>회사가 지성 민초 한 명을 가두고 있어요. 좌표는 확인했으니 추격보다 안전한 구출을 우선해 주세요.</MinchoCandyWars.Quest.Request.2>
   <MinchoCandyWars.Quest.Request.3>회사의 새 전초기지를 찾았습니다. 수비 병력과 퇴로를 확인해 주세요. 동맹 지원군은 예정대로 합류합니다.</MinchoCandyWars.Quest.Request.3>
-  <MinchoCandyWars.Quest.Request.4>유적에 베타 나노성형액이 남아 있을지도 몰라요. 우리 몸을 더 연구할 수 있게 표본을 가져와 주세요. 이 연구로 잃은 동료를 되살릴 수는 없어요.</MinchoCandyWars.Quest.Request.4>
+  <MinchoCandyWars.Quest.Request.4>베타형 나노 성형액이 남아 있을 법한 유적을 찾았습니다. 우리 자신을 더 연구할 수 있게 샘플을 가져다주세요. 잃어버린 동료를 되살릴 수는 없지만요.</MinchoCandyWars.Quest.Request.4>
   <MinchoCandyWars.Quest.Request.5>회사가 동맹 전초기지를 공격하고 있어요. 우리 동료들이 버티고 있으니 2일 안에 도착할 수 있는지 확인해 주세요.</MinchoCandyWars.Quest.Request.5>
   <MinchoCandyWars.Quest.Request.6>준비는 끝났어요. 본부에 진입해 통신 컴퓨터를 파괴하는 데 힘을 보태 주세요. 목표를 달성하면 철수하세요. 우리가 엄호할게요.</MinchoCandyWars.Quest.Request.6>
   <MinchoCandyWars.Quest.Request.7>동료들의 정착에 초콜릿 바가 더 필요해요. 한 번 납품해 주실 수 있나요?</MinchoCandyWars.Quest.Request.7>
@@ -12,6 +12,6 @@
   <MinchoCandyWars.Quest.Request.12>아이스크림 셔틀이 손상되어 불시착해야 해요. 추격대로부터 승객을 지키고 구조 셔틀에 탑승할 때까지 호위해 주세요.</MinchoCandyWars.Quest.Request.12>
   <MinchoCandyWars.Quest.Request.13>이 민트 아이스크림 통의 출처를 알 수 없어요. 대신 맡아 주실래요? 운송장도 같이 보낼게요.</MinchoCandyWars.Quest.Request.13>
   <MinchoCandyWars.Quest.Request.Issuer.1>며칠 머물며 돌봄을 받을 곳이 필요한 동료들이 있어요. 침대를 몇 개 내어 주실래요? 다들 일을 돕고 싶어 하지만, 도착하면 먼저 짐을 내려놓고 따뜻한 밥 한 끼 먹게 해 주세요.</MinchoCandyWars.Quest.Request.Issuer.1>
-  <MinchoCandyWars.Quest.Request.Issuer.8>새로 자리 잡은 친구들이 아직 서로 어색해서 작은 시식회를 열고 싶어. 맛있는 쿠키를 준비해 주면 같이 맛보면서 이야기할 수 있잖아. 이번엔 실험 샘플도 유적도 필요 없어. 서로 뭘 좋아하는지만 기억해 두면 돼.</MinchoCandyWars.Quest.Request.Issuer.8>
+  <MinchoCandyWars.Quest.Request.Issuer.8>새로 자리 잡은 동료들이 아직 서로 서먹해서 작은 시식회를 열고 싶어! 맛있는 쿠키 100개만 모아 주면 다 같이 먹으면서 서로 좋아하는 맛도 알게 될 거야.</MinchoCandyWars.Quest.Request.Issuer.8>
   <MinchoCandyWars.Quest.Request.Issuer.11>조립 도면은 완성됐지만 부품이 부족해요. 필요한 만큼 모으는 걸 도와주실래요? 조립하고 나면 먼저 시험한 뒤 필요한 동료에게 넘길게요. 여러분이 수리에 쓸 부품도 남겨 두세요.</MinchoCandyWars.Quest.Request.Issuer.11>
 </LanguageData>

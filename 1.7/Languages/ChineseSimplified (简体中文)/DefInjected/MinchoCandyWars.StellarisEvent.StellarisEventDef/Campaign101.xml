@@ -11,7 +11,7 @@
   <!-- EN: 今天没什么大事，你呢？ -->
   <MCWQ101_Chat0.options.0.label>今天没什么大事，你呢？</MCWQ101_Chat0.options.0.label>
   <!-- EN: 沁心糖：有时候学会一道很难的题，还不如先学会在陌生地方问路。有人愿意指一条路，就能少绕很久。 -->
-  <MCWQ101_Chat0.options.1.desc>沁心糖：有时候学会一道很难的题，还不如先学会在陌生地方问路。有人愿意指一条路，就能少绕很久。</MCWQ101_Chat0.options.1.desc>
+  <MCWQ101_Chat0.options.1.desc>沁心糖：以前刚到处跑的时候，我老爱自己埋头找路，结果绕了好几回远路。后来才发现，厚着脸皮多问两句，比什么都管用。</MCWQ101_Chat0.options.1.desc>
   <!-- EN: 想听听你以前游历的事。 -->
   <MCWQ101_Chat0.options.1.label>想听听你以前游历的事。</MCWQ101_Chat0.options.1.label>
   <!-- EN: 今天先聊到这里。 -->
@@ -19,15 +19,15 @@
   <!-- EN: 沁心糖 -->
   <MCWQ101_Chat0.title>沁心糖</MCWQ101_Chat0.title>
   <!-- EN: 琥珀糖：今天没有新的求援。你可以先不用站起来找装备。 -->
-  <MCWQ101_Chat1.desc>琥珀糖：今天没有新的求援。你可以先不用站起来找装备。</MCWQ101_Chat1.desc>
+  <MCWQ101_Chat1.desc>琥珀糖：今天没收到求援，你先坐着歇会儿，不用急着翻装备。</MCWQ101_Chat1.desc>
   <!-- EN: 琥珀糖 -->
   <MCWQ101_Chat1.label>琥珀糖</MCWQ101_Chat1.label>
   <!-- EN: 琥珀糖：有时坐在大家附近，听她们说些零碎的事。都能安心忙自己的，就很好。 -->
-  <MCWQ101_Chat1.options.0.desc>琥珀糖：有时坐在大家附近，听她们说些零碎的事。都能安心忙自己的，就很好。</MCWQ101_Chat1.options.0.desc>
+  <MCWQ101_Chat1.options.0.desc>琥珀糖：就坐在大伙儿边上，听她们闲聊几句。看大家都能安安稳稳干活，我就放心了。</MCWQ101_Chat1.options.0.desc>
   <!-- EN: 那你不守着大家的时候做什么？ -->
   <MCWQ101_Chat1.options.0.label>那你不守着大家的时候做什么？</MCWQ101_Chat1.options.0.label>
   <!-- EN: 琥珀糖：会。但把该请人帮忙的事说出来，也是保护。要是只剩我知道哪里撑不住，别人连来接手的机会都没有。 -->
-  <MCWQ101_Chat1.options.1.desc>琥珀糖：会。但把该请人帮忙的事说出来，也是保护。要是只剩我知道哪里撑不住，别人连来接手的机会都没有。</MCWQ101_Chat1.options.1.desc>
+  <MCWQ101_Chat1.options.1.desc>琥珀糖：嗯，老毛病了。不过硬扛到最后，真撑不住了反而连累大家。该喊人搭把手的时候，我现在也会开口。</MCWQ101_Chat1.options.1.desc>
   <!-- EN: 保护伙伴，会不会总想什么都自己扛？ -->
   <MCWQ101_Chat1.options.1.label>保护伙伴，会不会总想什么都自己扛？</MCWQ101_Chat1.options.1.label>
   <!-- EN: 今天先聊到这里。 -->
@@ -35,15 +35,15 @@
   <!-- EN: 琥珀糖 -->
   <MCWQ101_Chat1.title>琥珀糖</MCWQ101_Chat1.title>
   <!-- EN: 甘露糖：今天有没有好好吃饭？不是检查，我只是自己忙起来也会忘。 -->
-  <MCWQ101_Chat2.desc>甘露糖：今天有没有好好吃饭？不是检查，我只是自己忙起来也会忘。</MCWQ101_Chat2.desc>
+  <MCWQ101_Chat2.desc>甘露糖：今天好好吃饭了吗？我一进厨房忙起来也老忘点，就顺口提醒你一声。</MCWQ101_Chat2.desc>
   <!-- EN: 甘露糖 -->
   <MCWQ101_Chat2.label>甘露糖</MCWQ101_Chat2.label>
   <!-- EN: 甘露糖：那就找个能坐下的地方吧。想说就说，不想说也不用为了不冷场一直找话。 -->
-  <MCWQ101_Chat2.options.0.desc>甘露糖：那就找个能坐下的地方吧。想说就说，不想说也不用为了不冷场一直找话。</MCWQ101_Chat2.options.0.desc>
+  <MCWQ101_Chat2.options.0.desc>甘露糖：那赶紧找个地方坐会儿吧。累了就发会儿呆，不用硬找话聊。</MCWQ101_Chat2.options.0.desc>
   <!-- EN: 吃过了，就是有点累。 -->
   <MCWQ101_Chat2.options.0.label>吃过了，就是有点累。</MCWQ101_Chat2.options.0.label>
   <!-- EN: 甘露糖：我会先把今天剩下的事分一分。必须现在做的留下，其他的容许它们等一等。 -->
-  <MCWQ101_Chat2.options.1.desc>甘露糖：我会先把今天剩下的事分一分。必须现在做的留下，其他的容许它们等一等。</MCWQ101_Chat2.options.1.desc>
+  <MCWQ101_Chat2.options.1.desc>甘露糖：我一般先挑最要紧的干完，不急的就往后放放，再给自己泡杯热饮喘口气。</MCWQ101_Chat2.options.1.desc>
   <!-- EN: 有什么能让人放松的小办法？ -->
   <MCWQ101_Chat2.options.1.label>有什么能让人放松的小办法？</MCWQ101_Chat2.options.1.label>
   <!-- EN: 厨房里有人在试新口味。 -->
@@ -53,15 +53,15 @@
   <!-- EN: 甘露糖 -->
   <MCWQ101_Chat2.title>甘露糖</MCWQ101_Chat2.title>
   <!-- EN: 千机糖：我在改一张草图。现在卡住的地方不是结构，是旁边那行名字。 -->
-  <MCWQ101_Chat3.desc>千机糖：我在改一张草图。现在卡住的地方不是结构，是旁边那行名字。</MCWQ101_Chat3.desc>
+  <MCWQ101_Chat3.desc>千机糖：正改一张机械草图呢。结构早定好了，结果卡在起名字上。</MCWQ101_Chat3.desc>
   <!-- EN: 千机糖 -->
   <MCWQ101_Chat3.label>千机糖</MCWQ101_Chat3.label>
   <!-- EN: 千机糖：结构坏了可以修，名字被大家叫顺口了，就很难让他们改回去。 -->
-  <MCWQ101_Chat3.options.0.desc>千机糖：结构坏了可以修，名字被大家叫顺口了，就很难让他们改回去。</MCWQ101_Chat3.options.0.desc>
+  <MCWQ101_Chat3.options.0.desc>千机糖：结构坏了还能拆了重改，名字一旦叫顺口，想改都没人听。</MCWQ101_Chat3.options.0.desc>
   <!-- EN: 名字有那么重要吗？ -->
   <MCWQ101_Chat3.options.0.label>名字有那么重要吗？</MCWQ101_Chat3.options.0.label>
   <!-- EN: 千机糖：可以。只是在纸上讨论，不是让你马上给我造一台。 -->
-  <MCWQ101_Chat3.options.1.desc>千机糖：可以。只是在纸上讨论，不是让你马上给我造一台。</MCWQ101_Chat3.options.1.desc>
+  <MCWQ101_Chat3.options.1.desc>千机糖：行啊，就画在纸上随便聊聊，又不是要你现在就动手造。</MCWQ101_Chat3.options.1.desc>
   <!-- EN: 让我帮你想想？ -->
   <MCWQ101_Chat3.options.1.label>让我帮你想想？</MCWQ101_Chat3.options.1.label>
   <!-- EN: 今天先聊到这里。 -->
@@ -73,11 +73,11 @@
   <!-- EN: 琉璃糖 -->
   <MCWQ101_Chat4.label>琉璃糖</MCWQ101_Chat4.label>
   <!-- EN: 琉璃糖：先看路线，再查装备。剩下的，到了再判断。别只站着想。 -->
-  <MCWQ101_Chat4.options.0.desc>琉璃糖：先看路线，再查装备。剩下的，到了再判断。别只站着想。</MCWQ101_Chat4.options.0.desc>
+  <MCWQ101_Chat4.options.0.desc>琉璃糖：路线看清、装备带齐就出发。真遇上变数，到了再见招拆招。</MCWQ101_Chat4.options.0.desc>
   <!-- EN: 准备事情的时候，总觉得还差一点。 -->
   <MCWQ101_Chat4.options.0.label>准备事情的时候，总觉得还差一点。</MCWQ101_Chat4.options.0.label>
   <!-- EN: 琉璃糖：走走。挑条清静的路，不必很远。 -->
-  <MCWQ101_Chat4.options.1.desc>琉璃糖：走走。挑条清静的路，不必很远。</MCWQ101_Chat4.options.1.desc>
+  <MCWQ101_Chat4.options.1.desc>琉璃糖：随便走走，挑条清静点的小路就行。</MCWQ101_Chat4.options.1.desc>
   <!-- EN: 你喜欢闲着的时候做什么？ -->
   <MCWQ101_Chat4.options.1.label>你喜欢闲着的时候做什么？</MCWQ101_Chat4.options.1.label>
   <!-- EN: 今天先聊到这里。 -->
@@ -89,11 +89,11 @@
   <!-- EN: 玲珑糖 -->
   <MCWQ101_Chat5.label>玲珑糖</MCWQ101_Chat5.label>
   <!-- EN: 玲珑糖：来得正好，我先问！今天有没有什么让你忍不住笑出来的小事？没有也行，咱们换个话题。 -->
-  <MCWQ101_Chat5.options.0.desc>玲珑糖：来得正好，我先问！今天有没有什么让你忍不住笑出来的小事？没有也行，咱们换个话题。</MCWQ101_Chat5.options.0.desc>
+  <MCWQ101_Chat5.options.0.desc>玲珑糖：来得正好，我先问！今天有没有遇到什么好玩的事？没有也没关系，咱们聊别的。</MCWQ101_Chat5.options.0.desc>
   <!-- EN: 其实没什么想说的，只是想找个人聊聊。 -->
   <MCWQ101_Chat5.options.0.label>其实没什么想说的，只是想找个人聊聊。</MCWQ101_Chat5.options.0.label>
   <!-- EN: 玲珑糖：可以！先从头讲：我们最早跟着沁心糖游历，后来才有了同盟。别急，还没到你熟悉的那些任务单呢。 -->
-  <MCWQ101_Chat5.options.1.desc>玲珑糖：可以！先从头讲：我们最早跟着沁心糖游历，后来才有了同盟。别急，还没到你熟悉的那些任务单呢。</MCWQ101_Chat5.options.1.desc>
+  <MCWQ101_Chat5.options.1.desc>玲珑糖：好啊，那从头说起！我们最早就是跟着沁心糖四处跑，后来才慢慢攒出同盟。别急，离你见过的那些事还早着呢。</MCWQ101_Chat5.options.1.desc>
   <!-- EN: 以前的事情，你愿意说吗？ -->
   <MCWQ101_Chat5.options.1.label>以前的事情，你愿意说吗？</MCWQ101_Chat5.options.1.label>
   <!-- EN: 今天先聊到这里。 -->

@@ -164,7 +164,7 @@
     <comps>
       <li Class="MinchoCandyWars.Projectiles.CompProperties_CandyTrail" />
     </comps>
-    <description>A lollipop arriving at speed. Only the one who launched it is likely in the mood to appreciate its sweetness.</description>
+    <description>A hard lollipop fired at high speed—hurts a lot more than it tastes.</description>
   </ThingDef>
   <ThingDef ParentName="MCW_RW_VrocanGatling">
     <defName>MCW_RW_VrocanGatling_Formech</defName>
@@ -174,7 +174,7 @@
       <li>MCW_RW_VrocanGatling_Formech</li>
     </weaponTags>
     <recipeMaker Inherit="False" IsNull="True" />
-    <description>A lollipop launcher tuned for the tiny ice cream gunner. Once the spinning barrels speak, the desserts coming your way can hardly be called friendly.</description>
+    <description>A rapid-fire lollipop launcher tuned for the tiny ice cream gunner, built for heavy suppressive fire.</description>
   </ThingDef>
   <ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
     <defName>MCW_CandyCane_ForMech</defName>

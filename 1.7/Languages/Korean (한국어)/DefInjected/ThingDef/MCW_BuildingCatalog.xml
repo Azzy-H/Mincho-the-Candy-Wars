@@ -1,22 +1,22 @@
 <LanguageData>
   <MCW_AmberonPositionShield.label>앰버론 방벽</MCW_AmberonPositionShield.label>
-  <MCW_AmberonPositionShield.description>앰버론이 빚어낸 방벽의 가장자리에 금빛이 흐릅니다. 동료들 앞에 굳게 서 있는 모습은 한 번이면 충분한 약속과도 같습니다.</MCW_AmberonPositionShield.description>
+  <MCW_AmberonPositionShield.description>앰버론 캔디가 세운 방벽입니다. 동료 앞을 단단히 막아 적의 화력을 받아냅니다.</MCW_AmberonPositionShield.description>
   <MCW_IceCreamCabinetElectric.label>민트 아이스크림 냉장고 (전기)</MCW_IceCreamCabinetElectric.label>
-  <MCW_IceCreamCabinetElectric.description>민트 아이스크림 벽돌로 만든 냉장고입니다. 압축기가 조용히 돌아가며 귀한 식재료와 디저트를 차갑게 보관합니다.</MCW_IceCreamCabinetElectric.description>
+  <MCW_IceCreamCabinetElectric.description>민트 아이스크림 블록으로 만든 전기 냉장 진열장입니다. 전력을 공급해 식재료와 디저트를 신선하게 보관합니다.</MCW_IceCreamCabinetElectric.description>
   <MCW_IceCreamCabinetFueled.label>민트 아이스크림 냉장고 (아이스크림)</MCW_IceCreamCabinetFueled.label>
-  <MCW_IceCreamCabinetFueled.description>민트 아이스크림 벽돌로 만든 냉장고입니다. 안쪽에서 아이스크림이 천천히 녹으며 보관 공간을 서늘하게 유지합니다.</MCW_IceCreamCabinetFueled.description>
+  <MCW_IceCreamCabinetFueled.description>민트 아이스크림 블록으로 만든 무전력 보냉고입니다. 내부 아이스크림이 천천히 녹으며 식재료를 시원하게 유지합니다.</MCW_IceCreamCabinetFueled.description>
   <MCW_RecyclePortal.label>회수 회사 순간이동기</MCW_RecyclePortal.label>
   <MCW_RecyclePortal.description>회수 회사의 순간이동 장치입니다. 지원 병력을 계속 불러옵니다.</MCW_RecyclePortal.description>
   <MCW_MinchoBeacon.label>민초 지원군 신호기</MCW_MinchoBeacon.label>
   <MCW_MinchoBeacon.description>민초 동맹의 신호 장치입니다. 전장에 지원군을 계속 불러옵니다.</MCW_MinchoBeacon.description>
   <MCW_MinchoBed.label>민초 침대</MCW_MinchoBed.label>
-  <MCW_MinchoBed.description>디저트처럼 생긴 틀에 푹신한 매트리스가 놓여 있습니다. 바쁜 하루가 끝나면 민초도 편히 몸을 펼 수 있습니다.</MCW_MinchoBed.description>
+  <MCW_MinchoBed.description>디저트풍 프레임에 푹신한 침구를 얹은 1인용 침대입니다. 하루 일을 마친 민초들이 가장 먼저 눕고 싶어 합니다.</MCW_MinchoBed.description>
   <MCW_MinchoDoubleBed.label>민초 더블 침대</MCW_MinchoDoubleBed.label>
-  <MCW_MinchoDoubleBed.description>민초 둘이 함께 쓸 수 있는 푹신한 침대입니다. 베개에 달콤한 민트 향이 남아 있어 길고 추운 밤도 혼자 보내지 않아도 됩니다.</MCW_MinchoDoubleBed.description>
+  <MCW_MinchoDoubleBed.description>은은한 민트 향이 나는 넉넉한 더블 침대입니다. 민초 둘이서도 편하게 푹 잘 수 있습니다.</MCW_MinchoDoubleBed.description>
   <MCW_MinchoLuxuryBed.label>민초 고급 침대</MCW_MinchoLuxuryBed.label>
-  <MCW_MinchoLuxuryBed.description>푹신한 매트리스 둘레에 공들여 장식한 디저트처럼 고운 테두리를 둘렀습니다. 여기에 누운 민초는 바로 눈을 감기가 아쉬울지도 모릅니다.</MCW_MinchoLuxuryBed.description>
+  <MCW_MinchoLuxuryBed.description>고급 장식을 두른 푹신한 1인용 침대입니다. 한 번 누우면 아침에 일어나기 싫어질 정도입니다.</MCW_MinchoLuxuryBed.description>
   <MCW_MinchoLuxuryDoubleBed.label>민초 고급 더블 침대</MCW_MinchoLuxuryDoubleBed.label>
-  <MCW_MinchoLuxuryDoubleBed.description>넓은 매트리스에 섬세한 장식을 더했습니다. 민초 두 명이 누워 밤새 소곤거리기에도 넉넉한 침대입니다.</MCW_MinchoLuxuryDoubleBed.description>
+  <MCW_MinchoLuxuryDoubleBed.description>정교한 장식이 달린 넓고 푹신한 고급 더블 침대입니다. 민초 둘이 편히 쉬기에 더할 나위 없습니다.</MCW_MinchoLuxuryDoubleBed.description>
   <MCW_FirefoamPopper.label>재사용 민트초코 소화 거품 분사기</MCW_FirefoamPopper.label>
   <MCW_FirefoamPopper.description>민트초코 외피를 두른 소화 장치입니다. 평소에는 수수한 디저트 장식처럼 보이지만 불길이 다가오면 넓게 거품을 뿜습니다.</MCW_FirefoamPopper.description>
   <MCW_EndTable.label>민트 아이스크림 침대 옆 탁자</MCW_EndTable.label>
@@ -26,13 +26,13 @@
   <MCW_Table2x4c.label>대형 초콜릿 쿠키 식탁 (2x4)</MCW_Table2x4c.label>
   <MCW_Table2x4c.description>식사 중에 식탁까지 먹지는 마세요!</MCW_Table2x4c.description>
   <MCW_MinchoTable2x2c.label>민초 식탁 (2x2)</MCW_MinchoTable2x2c.label>
-  <MCW_MinchoTable2x2c.description>모서리에 섬세한 디저트 무늬가 있는 네모난 초콜릿 식탁입니다. 둘러앉으면 그릇을 치우기보다 이야기를 이어가고 싶어집니다.</MCW_MinchoTable2x2c.description>
+  <MCW_MinchoTable2x2c.description>디저트 무늬 테두리가 들어간 네모난 초콜릿 식탁입니다. 밥 먹는 시간이 한결 즐거워집니다.</MCW_MinchoTable2x2c.description>
   <MCW_MinchoStool.label>민초 스툴</MCW_MinchoStool.label>
-  <MCW_MinchoStool.description>민초가 잠시 쉬어 갈 수 있는 작고 튼튼한 의자입니다. 친구 옆으로 끌고 가면 오후가 한층 떠들썩해집니다.</MCW_MinchoStool.description>
+  <MCW_MinchoStool.description>가볍고 튼튼한 민초 의자입니다. 작업대나 식탁 옆에 간편하게 끌어다 앉을 수 있습니다.</MCW_MinchoStool.description>
   <MCW_MinchoCouch.label>민초 소파</MCW_MinchoCouch.label>
   <MCW_MinchoCouch.description>막 고른 크림처럼 부드러운 곡선을 가진 긴 초콜릿 소파입니다. 민초들은 다닥다닥 모여 앉았다가 좀처럼 일어나려 하지 않습니다.</MCW_MinchoCouch.description>
   <MCW_RoboticArm.label>쿠키 로봇 팔</MCW_RoboticArm.label>
-  <MCW_RoboticArm.description>쿠키로 만든 정교한 작업용 팔입니다. 관절이 움직일 때 작게 딸깍거립니다. 살을 에는 추위에도 작업대의 움직임을 안정적으로 유지합니다.</MCW_RoboticArm.description>
+  <MCW_RoboticArm.description>단단한 쿠키 외장과 정밀 관절로 만든 보조 로봇 팔입니다. 작업대 옆에 두면 제작 속도가 빨라집니다.</MCW_RoboticArm.description>
   <MCW_Chocolate_Console.label>민트 아이스크림 통신 콘솔</MCW_Chocolate_Console.label>
-  <MCW_Chocolate_Console.description>민트 아이스크림과 초콜릿으로 만든 통신 콘솔입니다. 화면에 익숙한 동맹 문장이 떠 있고, 멀리 있는 친구의 목소리가 조용한 방을 활기차게 만듭니다.</MCW_Chocolate_Console.description>
+  <MCW_Chocolate_Console.description>민트 아이스크림과 초콜릿으로 만든 통신기입니다. 민초 동맹과 연락해 의뢰를 받거나 대화를 나눌 수 있습니다.</MCW_Chocolate_Console.description>
 </LanguageData>

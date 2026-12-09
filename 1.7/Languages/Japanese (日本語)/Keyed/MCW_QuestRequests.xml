@@ -2,7 +2,7 @@
   <MinchoCandyWars.Quest.Request.1>仲間の何人かが安心して泊まれる場所を探しています。ベッドを少し貸してもらえますか？ 仕事も手伝ってくれるそうです。</MinchoCandyWars.Quest.Request.1>
   <MinchoCandyWars.Quest.Request.2>回収会社に知性ミンチョが捕らわれています。座標は確認済みです。追撃よりも、まず彼女を無事に連れ出してください。</MinchoCandyWars.Quest.Request.2>
   <MinchoCandyWars.Quest.Request.3>回収会社の新しい前哨基地を見つけました。守備隊と退路を確認してください。同盟の援軍は予定どおり合流します。</MinchoCandyWars.Quest.Request.3>
-  <MinchoCandyWars.Quest.Request.4>遺跡にβ型ナノ成形液が残っているかもしれません。私たちの体を研究するため、サンプルを持ち帰ってください。失った仲間を蘇らせる研究ではありません。</MinchoCandyWars.Quest.Request.4>
+  <MinchoCandyWars.Quest.Request.4>β型ナノ成形液が残っていそうな遺跡を見つけました。私たちの体をさらに調べるため、サンプルを持ち帰ってください。失った仲間を蘇らせることはできませんが。</MinchoCandyWars.Quest.Request.4>
   <MinchoCandyWars.Quest.Request.5>回収会社が同盟の前哨基地を攻撃しています。仲間が持ちこたえています。2日以内に到着できるか確認してください。</MinchoCandyWars.Quest.Request.5>
   <MinchoCandyWars.Quest.Request.6>準備は整いました。本部に突入し、通信コンピューターを破壊するのを手伝ってください。破壊後は撤退してください。こちらで援護します。</MinchoCandyWars.Quest.Request.6>
   <MinchoCandyWars.Quest.Request.7>仲間の生活を整えるために、チョコレートバーがもう少し必要です。分けていただけますか？</MinchoCandyWars.Quest.Request.7>
@@ -12,6 +12,6 @@
   <MinchoCandyWars.Quest.Request.12>アイスクリームシャトルが損傷し、不時着が必要です。乗客を追っ手から守り、救助シャトルに乗せてください。</MinchoCandyWars.Quest.Request.12>
   <MinchoCandyWars.Quest.Request.13>このミントアイスクリームのバケツは出所が分かりません。預かってもらえますか？ 送り状も一緒に送ります。</MinchoCandyWars.Quest.Request.13>
   <MinchoCandyWars.Quest.Request.Issuer.1>しばらく滞在して世話を受けられる場所が必要な仲間がいるんです。ベッドをいくつか空けてもらえますか？ みんな仕事を手伝う気でいますけど、着いたらまず荷物を置いて、ゆっくり食事をさせてあげてくださいね。</MinchoCandyWars.Quest.Request.Issuer.1>
-  <MinchoCandyWars.Quest.Request.Issuer.8>新しく落ち着いた仲間は、まだお互いのことをよく知らないから、小さな試食会を開きたいの。おいしいクッキーを用意して、食べながらおしゃべりしようよ。実験用の試料も遺跡もいらないよ。今回は、みんなの好みを覚えるのが大事なんだから。</MinchoCandyWars.Quest.Request.Issuer.8>
+  <MinchoCandyWars.Quest.Request.Issuer.8>新しく落ち着いた仲間同士、まだあまり打ち解けてないんだよね。だから小さな試食会を開きたくて！おいしいクッキーを100個集めてくれたら、みんなで食べながら好きな味を覚え合えると思うんだ。</MinchoCandyWars.Quest.Request.Issuer.8>
   <MinchoCandyWars.Quest.Request.Issuer.11>組み立て図面はできましたが、コンポーネントが足りません。必要な分を集めるのに手を貸してもらえますか？ 組み立てたら動作を確認して、必要な仲間に渡します。そちらの修理用の分も残しておいてくださいね。</MinchoCandyWars.Quest.Request.Issuer.11>
 </LanguageData>

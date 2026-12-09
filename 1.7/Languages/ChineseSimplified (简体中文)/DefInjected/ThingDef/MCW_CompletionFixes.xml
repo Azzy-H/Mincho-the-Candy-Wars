@@ -5,7 +5,7 @@
   <!-- EN: on cooldown -->
   <MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>冷却中</MCW_Paralyzer.comps.CompApparelReloadable.cooldownGerund>
   <!-- EN: A reclamation tool of the Glitterworld Dessert Company. Its cold light swiftly drains the strength of any Mincho not hardened by ornament; in the company ledger this counts as nothing more than ordinary asset recovery. -->
-  <MCW_Paralyzer.description>闪耀世界甜品公司的回收工具。它发出的冷光能让未经糖饰强化的珉巧迅速失去力气；在公司账册里，这只算一次普通的资产回收。</MCW_Paralyzer.description>
+  <MCW_Paralyzer.description>闪耀世界甜品公司的回收工具，发出的冷光能让未经糖饰强化的珉巧瞬间失去力气。在公司账册里，这只算一次普通资产回收。</MCW_Paralyzer.description>
   <!-- EN: Mincho paralyzer -->
   <MCW_Paralyzer.label>珉巧瘫痪器</MCW_Paralyzer.label>
   <!-- EN: Can only be used on Mincho without ornament -->

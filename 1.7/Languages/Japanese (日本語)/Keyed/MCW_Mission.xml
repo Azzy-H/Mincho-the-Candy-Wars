@@ -1,7 +1,7 @@
 <LanguageData>
   <MinchoCandyWars.Mission.Rescue>解放した知性ミンチョを生かしたまま拘禁施設から脱出してください。</MinchoCandyWars.Mission.Rescue>
-  <MinchoCandyWars.Mission.Combat>マップ上でまだ戦闘可能な回収部隊の敵をすべて倒してください（倒れた敵を処刑する必要はありません）。</MinchoCandyWars.Mission.Combat>
-  <MinchoCandyWars.Mission.OutpostDefense>マップ上でまだ戦闘可能な回収部隊の敵をすべて倒し（倒れた敵を処刑する必要はありません）、珉巧の前哨基地の住民を少なくとも1人生存させてください。</MinchoCandyWars.Mission.OutpostDefense>
+  <MinchoCandyWars.Mission.Combat>戦える状態の回収部隊をすべて撃退してください。ダウンした敵にとどめを刺す必要はありません。</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>戦える状態の回収部隊をすべて撃退し、拠点のミンチョ住民を1人以上守り抜いてください。ダウンした敵にとどめは不要です。</MinchoCandyWars.Mission.OutpostDefense>
   <MinchoCandyWars.Mission.Sample>この遺跡のβ型ナノ成形液を持ち出すか、拠点マップへ送り返してください。</MinchoCandyWars.Mission.Sample>
   <MinchoCandyWars.Mission.Headquarters>目標：回収会社の通信コンピューター（耐久値10,000）を破壊する。同盟の援軍はマップの端から進入する。コンピューターが破壊されると、会社の惑星上の拠点は崩壊し、本部の守備隊は撤退する。マップを離れるだけでは任務は達成されない。</MinchoCandyWars.Mission.Headquarters>
   <MinchoCandyWars.Mission.Title>任務目標</MinchoCandyWars.Mission.Title>

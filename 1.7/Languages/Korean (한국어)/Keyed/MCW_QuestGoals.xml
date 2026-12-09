@@ -17,6 +17,6 @@
   <MinchoCandyWars.Quest.Repeat>{0}: 지난번과 비슷한 부탁이 하나 더 있어요.</MinchoCandyWars.Quest.Repeat>
   <MinchoCandyWars.Quest.Routine>이번에는 정착이나 지원을 위한 일반 의뢰입니다.</MinchoCandyWars.Quest.Routine>
   <MinchoCandyWars.Quest.Objective>목표: {0}</MinchoCandyWars.Quest.Objective>
-  <MinchoCandyWars.Quest.Delivery>수락 후 5일 안에 동맹 연락 메뉴에서 납품을 확인하세요. 물자가 부족하면 차감되지 않습니다.</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Delivery>수락 후 5일 이내에 동맹 통신 메뉴에서 납품을 확정하세요. 물자가 부족하면 차감되지 않습니다.</MinchoCandyWars.Quest.Delivery>
   <MinchoCandyWars.Quest.Details>장소, 관련 인원, 보상은 퀘스트 탭에서 확인할 수 있습니다.</MinchoCandyWars.Quest.Details>
 </LanguageData>

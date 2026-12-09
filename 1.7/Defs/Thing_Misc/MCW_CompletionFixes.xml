@@ -3,7 +3,7 @@
   <ThingDef ParentName="ApparelNoQualityBase">
     <defName>MCW_Paralyzer</defName>
     <label>Mincho paralyzer</label>
-    <description>A reclamation tool of the Glitterworld Dessert Company. Its cold light swiftly drains the strength of any Mincho not hardened by ornament; in the company ledger this counts as nothing more than ordinary asset recovery.</description>
+    <description>A recovery tool from the Glitterworld Dessert Corporation. Its cold beam quickly incapacitates unenhanced Mincho—just routine asset recovery on the company ledger.</description>
     <graphicData>
       <texPath>Things/Item/Paralyzer</texPath>
       <graphicClass>Graphic_Single</graphicClass>

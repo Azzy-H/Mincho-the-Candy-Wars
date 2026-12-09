@@ -96,8 +96,8 @@
   <!-- EN: Rescue -->
   <MinchoCandyWars.Mission.Rescue>营救</MinchoCandyWars.Mission.Rescue>
   <!-- EN: Combat -->
-  <MinchoCandyWars.Mission.Combat>击败地图上所有仍有战斗力的回收部队敌人（倒地敌人无需处决）。</MinchoCandyWars.Mission.Combat>
-  <MinchoCandyWars.Mission.OutpostDefense>击败地图上所有仍有战斗力的回收部队敌人（倒地敌人无需处决），并确保至少 1 名珉巧据点居民存活。</MinchoCandyWars.Mission.OutpostDefense>
+  <MinchoCandyWars.Mission.Combat>击退地图上所有还能作战的回收部队，不必处决倒地敌人。</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>击退地图上所有还能作战的回收部队，不必处决倒地敌人，并保住至少 1 名珉巧据点居民。</MinchoCandyWars.Mission.OutpostDefense>
   <!-- EN: Sample -->
   <MinchoCandyWars.Mission.Sample>取样</MinchoCandyWars.Mission.Sample>
   <!-- EN: Headquarters -->

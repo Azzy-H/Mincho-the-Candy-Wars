@@ -6,7 +6,7 @@
   <MCW_CookiesShield_UndraftedHediff.label>щит за спиной</MCW_CookiesShield_UndraftedHediff.label>
   <MCW_CookiesShield_UndraftedHediff.description>Щит из печенья убран за спину и не мешает движению.</MCW_CookiesShield_UndraftedHediff.description>
   <MCW_TowerShield_DraftedHediff.label>щит поднят</MCW_TowerShield_DraftedHediff.label>
-  <MCW_TowerShield_DraftedHediff.description>Поднятый щит защищает, но снижает точность стрельбы на 80%. Точность в ближнем бою сохраняется. Прицеливание с дальнобойным оружием в основной руке занимает вчетверо больше времени. Если убрать щит, защита и штрафы исчезнут.</MCW_TowerShield_DraftedHediff.description>
+  <MCW_TowerShield_DraftedHediff.description>Поднятый башенный щит даёт мощную защиту, но снижает точность стрельбы на 80% и увеличивает время прицеливания в 4 раза (+300%). На ближний бой не влияет; за спиной снимается.</MCW_TowerShield_DraftedHediff.description>
   <MCW_TowerShield_UndraftedHediff.label>щит за спиной</MCW_TowerShield_UndraftedHediff.label>
   <MCW_TowerShield_UndraftedHediff.description>Башенный щит убран за спину и не мешает движению.</MCW_TowerShield_UndraftedHediff.description>
 </LanguageData>

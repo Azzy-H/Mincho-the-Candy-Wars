@@ -3,7 +3,7 @@
   <RecipeDef ParentName="ButcherCorpseMechanoidBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>MCW_ShredMinchoMechs</defName>
     <label>Shred Mincho sub-unit / golem</label>
-    <description>Shred the remains of a Mincho mechanoid sub-unit or Mincho golem and recover the materials in its original definition. Friendly remains are allowed; shredding consumes the corpse, so it can no longer be resurrected.</description>
+    <description>Disassemble a Mincho sub-mech or golem corpse to recover materials. Friendly corpses can be shredded too, which destroys them permanently.</description>
     <jobString>Shredding a Mincho mechanoid.</jobString>
     <workAmount>300</workAmount>
     <soundWorking>Recipe_ButcherCorpseMechanoid</soundWorking>
@@ -64,7 +64,7 @@
   <RecipeDef ParentName="ButcherCorpseMechanoidBase" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>MCW_SmashMinchoMechs</defName>
     <label>Smash Mincho sub-unit / golem</label>
-    <description>Shred the remains of a Mincho mechanoid sub-unit or Mincho golem and recover the materials in its original definition. Friendly remains are allowed; shredding consumes the corpse, so it can no longer be resurrected.</description>
+    <description>Smash a Mincho sub-mech or golem corpse to salvage materials. Friendly corpses can be smashed too, which destroys them permanently.</description>
     <jobString>Shredding a Mincho mechanoid.</jobString>
     <workAmount>450</workAmount>
     <soundWorking>Recipe_SmashCorpseMechanoid</soundWorking>

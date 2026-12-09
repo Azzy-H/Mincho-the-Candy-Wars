@@ -4,5 +4,5 @@
   <MCW_Paralyzed047.label>паралич минчо</MCW_Paralyzed047.label>
   <MCW_Paralyzed047.description>Парализатор службы возврата подавляет сознание минчо. Эффект проходит через сутки.</MCW_Paralyzed047.description>
   <MCW_CookiesShield_DraftedHediff.label>щит поднят</MCW_CookiesShield_DraftedHediff.label>
-  <MCW_CookiesShield_DraftedHediff.description>Поднятый щит защищает, но снижает точность стрельбы на 80%. Точность в ближнем бою сохраняется. Прицеливание с дальнобойным оружием в основной руке занимает вдвое больше времени. Если убрать щит, защита и штрафы исчезнут.</MCW_CookiesShield_DraftedHediff.description>
+  <MCW_CookiesShield_DraftedHediff.description>Поднятый щит даёт защиту, но снижает точность стрельбы на 80% и удваивает время прицеливания (+100%). Ближний бой не страдает; за спиной оба эффекта снимаются.</MCW_CookiesShield_DraftedHediff.description>
 </LanguageData>

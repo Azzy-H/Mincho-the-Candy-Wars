@@ -4,7 +4,7 @@
   <MCW_NectarCandyAbility_MinchoBandage.label>ミンチョの包帯</MCW_NectarCandyAbility_MinchoBandage.label>
   <MCW_NectarCandyAbility_MinchoBandage.description>対象のすべての傷を即座に手当てします。</MCW_NectarCandyAbility_MinchoBandage.description>
   <MCW_NectarCandyAbility_IceCreamReshape.label>アイスクリームの再形成</MCW_NectarCandyAbility_IceCreamReshape.label>
-  <MCW_NectarCandyAbility_IceCreamReshape.description>対象のアイスクリームの肉体を作り変えて傷を癒やします。失敗すると、肉の触手の代わりにミンチョの触手が生えます。</MCW_NectarCandyAbility_IceCreamReshape.description>
+  <MCW_NectarCandyAbility_IceCreamReshape.description>対象のアイスクリーム肉体を再構築して傷を癒やしますが、失敗するとミンチョ触手が生えてしまう危険があります。</MCW_NectarCandyAbility_IceCreamReshape.description>
   <MCW_NectarCandyAbility_MannaFairy.label>妖精の派遣</MCW_NectarCandyAbility_MannaFairy.label>
   <MCW_NectarCandyAbility_MannaFairy.description>絆を結んだミンチョに妖精を送り、再生・回避・シールドを付与します。呼び戻すまで自分はその加護を失います。</MCW_NectarCandyAbility_MannaFairy.description>
 </LanguageData>

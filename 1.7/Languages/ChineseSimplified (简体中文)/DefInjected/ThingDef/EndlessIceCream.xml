@@ -24,7 +24,7 @@
   <!-- EN: 无尽冰淇淋桶：研究完成 -->
   <MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.label>无尽冰淇淋桶：研究完成</MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.label>
   <!-- EN: {PAWN_nameDef}找到了切断精神影响的方法。一个超凡碎片足以解除这桶冰淇淋造成的依赖。冰淇淋仍会再生，但每次食用只能获得原先五分之一的营养。\n\n选中冰淇淋桶即可解除影响。 -->
-  <MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.text>{PAWN_nameDef}找到了切断精神影响的方法。一个超凡碎片足以解除这桶冰淇淋造成的依赖。冰淇淋仍会再生，但每次食用只能获得原先五分之一的营养。\n\n选中冰淇淋桶即可解除影响。</MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.text>
+  <MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.text>{PAWN_nameDef}找到了切断精神影响的办法：用一颗超凡碎片就能解除这桶冰淇淋的精神依赖。冰淇淋仍会再生，但每次食用只提供原先五分之一的营养。\n\n选中冰淇淋桶即可解除影响。</MCW_EndlessIceCream.comps.CompStudyUnlocks.studyNotes.1.text>
   <!-- EN: A bucket of ice cream giving off a sweet mint scent. The barrel bears no production mark, and no sign of how it was sealed. -->
   <MCW_EndlessIceCream.description>一桶散发着薄荷甜香的冰淇淋。桶身没有生产标识，也找不到封口的痕迹。</MCW_EndlessIceCream.description>
   <!-- EN: Endless mint ice cream bucket -->

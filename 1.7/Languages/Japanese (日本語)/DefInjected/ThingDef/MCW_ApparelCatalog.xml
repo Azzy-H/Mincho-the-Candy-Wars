@@ -1,8 +1,8 @@
 <LanguageData>
   <MCW_NurseOutfit.label>ミンチョのナース服</MCW_NurseOutfit.label>
-  <MCW_NurseOutfit.description>マンナが人間の看護師を手本に縫った服。柔らかな布にはほのかな甘い香りが残る。優しい看護は初対面から始まると、彼女は信じている。</MCW_NurseOutfit.description>
+  <MCW_NurseOutfit.description>人間のナース服を参考にマンナが仕立てたやわらかな服。布地からほのかに甘い香りが漂い、見るだけで少しほっとします。</MCW_NurseOutfit.description>
   <MCW_NurseCap.label>ミンチョのナースキャップ</MCW_NurseCap.label>
-  <MCW_NurseCap.description>縁まで丁寧に整えた、小さく清潔な帽子。これをかぶると、マンナは無意識に少し声を落とす。</MCW_NurseCap.description>
+  <MCW_NurseCap.description>きれいに整えられた小さなナースキャップ。これをかぶると、マンナは自然と声がやさしくなります。</MCW_NurseCap.description>
   <MCW_Bikini.label>ミンチョのビキニ</MCW_Bikini.label>
   <MCW_Bikini.description>知っていましたか？ 実は、着るものが少ないほど防御力は上がるんです！</MCW_Bikini.description>
   <MCW_BikiniBW.label>ミンチョのビキニ（白黒）</MCW_BikiniBW.label>
@@ -10,13 +10,13 @@
   <MCW_GorgeousDress.label>ミンチョの礼装ドレス</MCW_GorgeousDress.label>
   <MCW_GorgeousDress.description>繊細な金縁をあしらったチョコレート色の裾が、歩くたび幾重にも揺れる。リンロンが着て人々の間を歩く姿は、甘い儀式を執り行うかのように厳かだ。</MCW_GorgeousDress.description>
   <MCW_Qipao.label>ミンチョのチャイナドレス</MCW_Qipao.label>
-  <MCW_Qipao.description>軽やかな仕立てで、動くたびに裾が伸びやかに揺れる。リウリはすっきりした線と、振り向いたときに走る小さな光が気に入っている。</MCW_Qipao.description>
+  <MCW_Qipao.description>動きやすくすっきり仕立てられたミンチョ用チャイナドレス。余計な飾りを嫌うリウリのお気に入りです。</MCW_Qipao.description>
   <MCW_MechaArmor.label>ミンチョのメカニターアーマー</MCW_MechaArmor.label>
-  <MCW_MechaArmor.description>チェンジーが人間のメカニター装備を手本に改造したアーマー。薄く見える外殻の下には、密にかみ合う防護構造と、彼女自慢の工夫が隠れている。</MCW_MechaArmor.description>
+  <MCW_MechaArmor.description>人間用メカノイド装甲をチェンジーが改修したアーマー。軽快な見た目の内側に、緻密な装甲構造と彼女自慢の仕掛けが詰まっています。</MCW_MechaArmor.description>
   <MCW_HoloVisor.label>ミンチョのメカニター用ホロバイザー</MCW_HoloVisor.label>
-  <MCW_HoloVisor.description>チェンジーが作ったホロバイザー。くっきりとした光の点が目の前に並ぶ。人間のヘルメットで視界が悪かったのは、絶対に前後を間違えたせいではないと彼女は言い張る。</MCW_HoloVisor.description>
+  <MCW_HoloVisor.description>チェンジー特製のホロバイザー。視界に鮮明な光点を投影します。人間用ヘルメットで前が見えなかった件について、彼女は逆向きにかぶったわけではないと言い張っています。</MCW_HoloVisor.description>
   <MCW_LinglonTiara.label>ミンチョのチョコレート礼冠</MCW_LinglonTiara.label>
-  <MCW_LinglonTiara.description>繊細なチョコレート模様を連ねた礼冠。リンロンの装飾によく似合う。彼女にとって、厳かさと甘さは自然に両立する。</MCW_LinglonTiara.description>
+  <MCW_LinglonTiara.description>繊細なチョコレート模様で仕立てたティアラ。リンロンの飾りにぴったり合う、上品さと甘さを兼ね備えた一品です。</MCW_LinglonTiara.description>
   <MCW_QinxinCrown.label>ミンチョのチョコレート小王冠</MCW_QinxinCrown.label>
   <MCW_QinxinCrown.description>チョコレートと金色の砂糖粒で飾った小さな王冠。チンシンのお気に入り。</MCW_QinxinCrown.description>
   <MCW_BrownDress.label>ミンチョの礼装</MCW_BrownDress.label>
@@ -26,5 +26,5 @@
   <MCW_CookiesShield.label>クッキーの盾</MCW_CookiesShield.label>
   <MCW_CookiesShield.description>歯が痛くなるほど硬い巨大なクッキー。アンベロンは仲間をかばって盾を構えるたび、これは本当に食べちゃだめだよと念を押します。</MCW_CookiesShield.description>
   <MCW_TowerShield.label>ミントアイスチョコレートのタワーシールド</MCW_TowerShield.label>
-  <MCW_TowerShield.description>厚いチョコレートがひんやりしたミントの芯を包む、頑丈な大盾。この陰に隠れると、戦場の煙さえ少し薄く感じられます。</MCW_TowerShield.description>
+  <MCW_TowerShield.description>分厚いチョコレートの枠で硬いミントの芯を包んだ重厚なタワーシールド。前線でしっかり弾を防ぎます。</MCW_TowerShield.description>
 </LanguageData>

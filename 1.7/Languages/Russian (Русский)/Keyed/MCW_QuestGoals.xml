@@ -17,6 +17,6 @@
   <MinchoCandyWars.Quest.Repeat>{0}: У нас ещё одна похожая просьба.</MinchoCandyWars.Quest.Repeat>
   <MinchoCandyWars.Quest.Routine>Это обычная просьба о размещении или помощи.</MinchoCandyWars.Quest.Routine>
   <MinchoCandyWars.Quest.Objective>Цель: {0}</MinchoCandyWars.Quest.Objective>
-  <MinchoCandyWars.Quest.Delivery>Подтвердите поставку через меню связи с Альянсом в течение 5 дней. Если припасов не хватает, их не заберут.</MinchoCandyWars.Quest.Delivery>
+  <MinchoCandyWars.Quest.Delivery>Подтвердите передачу через меню связи Альянса в течение 5 дней. При нехватке припасов ничего не спишется.</MinchoCandyWars.Quest.Delivery>
   <MinchoCandyWars.Quest.Details>Место, участники и награды указаны на вкладке заданий.</MinchoCandyWars.Quest.Details>
 </LanguageData>

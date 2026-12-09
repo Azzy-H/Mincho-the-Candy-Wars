@@ -1,20 +1,20 @@
 <LanguageData>
   <MCW_MechaCandyChangeItem.label>украшение Цяньцзи</MCW_MechaCandyChangeItem.label>
-  <MCW_MechaCandyChangeItem.description>Тонкое украшение, оставленное Цяньцзи. В холодных бороздках словно прячутся крошечные шестерёнки. Ровный гул механизмов всегда был её любимой мелодией.</MCW_MechaCandyChangeItem.description>
+  <MCW_MechaCandyChangeItem.description>Точное украшение работы Цяньцзи с микрошестернями и реле управления мехами. Открывает форму Меха-конфеты.</MCW_MechaCandyChangeItem.description>
   <MCW_NectarCandyChangeItem.label>украшение Манны</MCW_NectarCandyChangeItem.label>
-  <MCW_NectarCandyChangeItem.description>От украшения исходит лёгкий сладкий аромат. Стоит взять его в ладонь, и беспокойные мысли понемногу утихают.</MCW_NectarCandyChangeItem.description>
+  <MCW_NectarCandyChangeItem.description>Прохладное гладкое украшение с мягким сладким ароматом. Открывает разумной Минчо форму Нектарной конфеты.</MCW_NectarCandyChangeItem.description>
   <MCW_AmberonCandyChangeItem.label>украшение Амберон</MCW_AmberonCandyChangeItem.label>
-  <MCW_AmberonCandyChangeItem.description>Янтарное украшение тепло блестит на свету. Его увесистость напоминает о неизменно сдержанном обещании защитить.</MCW_AmberonCandyChangeItem.description>
+  <MCW_AmberonCandyChangeItem.description>Тяжёлое янтарное украшение с тёплым отблеском. Открывает разумной Минчо форму Янтарной конфеты.</MCW_AmberonCandyChangeItem.description>
   <MCW_PrismCandyChangeItem.label>украшение Люли</MCW_PrismCandyChangeItem.label>
-  <MCW_PrismCandyChangeItem.description>Прозрачное украшение преломляет свет в яркий острый луч. За изяществом скрывается несгибаемая воля.</MCW_PrismCandyChangeItem.description>
+  <MCW_PrismCandyChangeItem.description>Острогранное призматическое украшение с холодным блеском. Открывает разумной Минчо форму Призматической конфеты.</MCW_PrismCandyChangeItem.description>
   <MCW_LinglonCandyChangeItem.label>украшение Линлун</MCW_LinglonCandyChangeItem.label>
-  <MCW_LinglonCandyChangeItem.description>По тонкому узору струится слабый свет. Если всматриваться достаточно долго, можно уловить далёкий шёпот.</MCW_LinglonCandyChangeItem.description>
+  <MCW_LinglonCandyChangeItem.description>Полупрозрачное украшение с тонким пси-узором. Открывает разумной Минчо форму конфеты Линлун.</MCW_LinglonCandyChangeItem.description>
   <MCW_MinchoIntelBooster.label>набор развития разума Минчо</MCW_MinchoIntelBooster.label>
-  <MCW_MinchoIntelBooster.description>Циньсинь приготовила этот набор с особой заботой. Крошечные микросхемы мерцают в сиропе, словно огни в тумане мыслей.</MCW_MinchoIntelBooster.description>
+  <MCW_MinchoIntelBooster.description>Комплект пробуждения разума от Циньсинь с микрочипами, превращающий обычную Минчо в разумную.</MCW_MinchoIntelBooster.description>
   <MCW_MinchoCoreBoosterBasic.label>базовый набор улучшения ядра Минчо</MCW_MinchoCoreBoosterBasic.label>
-  <MCW_MinchoCoreBoosterBasic.description>Циньсинь погрузила крошечные детали в прозрачный сироп. Они складываются, как кусочки мозаики, и помогают разумной Минчо мыслить яснее.</MCW_MinchoCoreBoosterBasic.description>
+  <MCW_MinchoCoreBoosterBasic.description>Базовый комплект ядра, собранный Циньсинь. Миниатюрные модули в прозрачном сиропе позволяют развить ядро разумной Минчо до 3-го уровня.</MCW_MinchoCoreBoosterBasic.description>
   <MCW_MinchoCoreBoosterAdvanced.label>продвинутый набор улучшения ядра Минчо</MCW_MinchoCoreBoosterAdvanced.label>
-  <MCW_MinchoCoreBoosterAdvanced.description>Тщательно очищенный набор для улучшения ядра. За сладким ароматом скрываются точные схемы и надежда Циньсинь открыть разуму новые горизонты.</MCW_MinchoCoreBoosterAdvanced.description>
+  <MCW_MinchoCoreBoosterAdvanced.description>Улучшенный комплект ядра с гораздо более плотной архитектурой, позволяющий довести ядро разумной Минчо до 5-го уровня.</MCW_MinchoCoreBoosterAdvanced.description>
   <MCW_MinchoBodyBooster.label>набор улучшения тела Минчо</MCW_MinchoBodyBooster.label>
-  <MCW_MinchoBodyBooster.description>Набор для улучшения тела разумной Минчо. Гибкий материал медленно разворачивается в сосуде, готовый стать частью нового тела.</MCW_MinchoBodyBooster.description>
+  <MCW_MinchoBodyBooster.description>Комплект улучшения тела для разумных Минчо с прочным формовочным составом, заметно повышающим физические характеристики.</MCW_MinchoBodyBooster.description>
 </LanguageData>

@@ -1,9 +1,9 @@
 <LanguageData>
   <MCW_ShredMinchoMechs.label>Разобрать субъединицу или голема минчо</MCW_ShredMinchoMechs.label>
-  <MCW_ShredMinchoMechs.description>Извлечь материалы из останков субъединицы или голема минчо. Подойдут и останки союзников. При переработке останки уничтожаются, и восстановить механоид уже нельзя.</MCW_ShredMinchoMechs.description>
+  <MCW_ShredMinchoMechs.description>Разобрать останки меха Минчо или голема на материалы. Можно разбирать и союзные обломки, но корпус будет уничтожен без возможности воскрешения.</MCW_ShredMinchoMechs.description>
   <MCW_ShredMinchoMechs.jobString>Разбирает механоида минчо.</MCW_ShredMinchoMechs.jobString>
   <MCW_SmashMinchoMechs.label>Раздробить субъединицу или голема минчо</MCW_SmashMinchoMechs.label>
-  <MCW_SmashMinchoMechs.description>Извлечь материалы из останков субъединицы или голема минчо. Подойдут и останки союзников. При переработке останки уничтожаются, и восстановить механоид уже нельзя.</MCW_SmashMinchoMechs.description>
+  <MCW_SmashMinchoMechs.description>Разбить останки меха Минчо или голема на материалы. Союзные обломки тоже можно разобрать, но восстановить их потом не выйдет.</MCW_SmashMinchoMechs.description>
   <MCW_SmashMinchoMechs.jobString>Разбирает механоида минчо.</MCW_SmashMinchoMechs.jobString>
   <MCW_ResurrectMinchoMech.label>Восстановить механоида минчо</MCW_ResurrectMinchoMech.label>
   <MCW_ResurrectMinchoMech.description>Вернуть к жизни уничтоженную механическую субъединицу минчо.</MCW_ResurrectMinchoMech.description>

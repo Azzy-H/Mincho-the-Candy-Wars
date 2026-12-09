@@ -1,6 +1,7 @@
 ﻿using System.Linq;
 using RimWorld;
 using Verse;
+using Verse.AI;
 
 namespace MinchoCandyWars
 {
@@ -81,13 +82,42 @@ namespace MinchoCandyWars
                     continue;
                 }
 
-                IntVec3 cell = CellFinder.RandomEdgeCell(map);
-                if (!cell.IsValid)
-                {
-                    cell = CellFinder.RandomCell(map);
-                }
+                IntVec3 cell = FindReachableEdgeCell(map);
                 GenSpawn.Spawn(pawn, cell, map);
             }
+        }
+
+        private static IntVec3 FindReachableEdgeCell(Map map)
+        {
+            var traverse = TraverseParms.For(TraverseMode.PassDoors, Danger.Deadly);
+            if (RCellFinder.TryFindRandomPawnEntryCell(
+                out IntVec3 cell,
+                map,
+                CellFinder.EdgeRoadChance_Hostile,
+                extraValidator: c => c.Standable(map) && !c.Fogged(map) && map.reachability.CanReach(c, map.Center, PathEndMode.Touch, traverse)))
+            {
+                return cell;
+            }
+
+            if (CellFinder.TryFindRandomEdgeCellWith(
+                c => c.Standable(map) && !c.Fogged(map) && map.reachability.CanReach(c, map.Center, PathEndMode.Touch, traverse),
+                map,
+                CellFinder.EdgeRoadChance_Hostile,
+                out cell))
+            {
+                return cell;
+            }
+
+            if (CellFinder.TryFindRandomEdgeCellWith(
+                c => c.Standable(map) && !c.Fogged(map),
+                map,
+                CellFinder.EdgeRoadChance_Hostile,
+                out cell))
+            {
+                return cell;
+            }
+
+            return CellFinder.RandomClosewalkCellNear(map.Center, map, 35);
         }
     }
 }

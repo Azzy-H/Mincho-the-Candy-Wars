@@ -1,12 +1,12 @@
 <LanguageData>
   <AmberonCandy.label>アンバー</AmberonCandy.label>
-  <AmberonCandy.description>アンバーは身体を硬くし、盾を展開します。この飾りを持つミンチョは倒れにくく、近くの仲間を落ち着かせられます。</AmberonCandy.description>
+  <AmberonCandy.description>アンバーキャンディは体を硬化させて盾を張り、ミンチョを極めて頑丈にします。その糖心には周囲の仲間を落ち着かせる力もあります。</AmberonCandy.description>
   <LinglonCandy.label>リンロン</LinglonCandy.label>
-  <LinglonCandy.description>リンロンは瞑想の集中、精神感応性、神経熱の上限を高めます。近くの敵の精神を抑えることもできます。</LinglonCandy.description>
+  <LinglonCandy.description>リンロンキャンディは精神力を高め、瞑想効率・超能力感応度・ニューラルヒート上限を引き上げます。周囲の敵の精神を圧迫することも可能です。</LinglonCandy.description>
   <MechaCandy.label>チェンジー</MechaCandy.label>
-  <MechaCandy.description>チェンジーはメカ帯域幅と作業・製作速度を高めます。培養を加速し、メカを乗っ取ったり直接操縦したりできます。</MechaCandy.description>
+  <MechaCandy.description>チェンジーキャンディは機械制御に特化しており、メカ帯域・作業速度・工芸速度を高めます。メカノイドの育成加速やハッキング、搭乗制御も可能です。</MechaCandy.description>
   <NectarCandy.label>マンナ</NectarCandy.label>
-  <NectarCandy.description>マンナは医療、料理、アイスの生産量と魅力を高めます。傷を手当てし、アイスでできた身体を作り直せます。</NectarCandy.description>
+  <NectarCandy.description>マンナキャンディは治療とケアに長け、医療・料理・アイスクリーム生産量・魅力を高めます。傷の手当てやアイスクリーム肉体の再構築も可能です。</NectarCandy.description>
   <PrismCandy.label>リウリ</PrismCandy.label>
-  <PrismCandy.description>リウリは近接ダメージ、回避率、移動速度を高めます。悪路を自在に進み、砕け散る剣気で戦います。</PrismCandy.description>
+  <PrismCandy.description>リウリキャンディは近接戦に特化し、近接威力・回避率・移動速度を引き上げます。悪路を無視して踏み込み、砕けた琉璃の剣気で斬り裂きます。</PrismCandy.description>
 </LanguageData>

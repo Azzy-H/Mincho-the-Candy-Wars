@@ -11,7 +11,7 @@
   <!-- EN: Manna Fairy -->
   <MCW_MannaFairy.label>甘露妖精</MCW_MannaFairy.label>
   <!-- EN: Protected by a manna fairy — regenerating wounds and evading attacks. -->
-  <MCW_MannaFairyBuff.description>正受到甘露妖精的庇护——伤口持续再生，并能闪避攻击。</MCW_MannaFairyBuff.description>
+  <MCW_MannaFairyBuff.description>正受到甘露妖精庇护，伤口持续再生，闪避能力也会提升。</MCW_MannaFairyBuff.description>
   <!-- EN: Manna Fairy Buff -->
   <MCW_MannaFairyBuff.label>甘露妖精庇护</MCW_MannaFairyBuff.label>
   <!-- EN: Soothing presence of the Manna Candy brings peace to the colony. -->

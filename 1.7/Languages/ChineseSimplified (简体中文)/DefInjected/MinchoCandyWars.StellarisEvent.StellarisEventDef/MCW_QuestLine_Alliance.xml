@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LanguageData>
   <MCW_Event_QS1_AllianceContact.label>珉巧同盟联络</MCW_Event_QS1_AllianceContact.label>
-  <MCW_Event_QS1_CorpContact.desc>您好，我们在搜索一些像是冰淇淋的机器人，她们中的一位疑似进入了您的殖民地，麻烦您配合我们将他交出，否则我们不得不采取强制措施。</MCW_Event_QS1_CorpContact.desc>
+  <MCW_Event_QS1_CorpContact.desc>您好，我司正在回收几台形似冰淇淋的失控造物，其中一台疑似躲进了您的殖民地。请配合交出她，否则我司将不得不采取强制措施。</MCW_Event_QS1_CorpContact.desc>
   <MCW_Event_QS1_CorpContact.label>回收公司联络</MCW_Event_QS1_CorpContact.label>
   <MCW_Event_QS1_CorpContact.title>回收公司领队</MCW_Event_QS1_CorpContact.title>
 </LanguageData>

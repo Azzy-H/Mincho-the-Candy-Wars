@@ -7,7 +7,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_MechaCandyChangeItem</defName>
     <label>Mecha Candy ornament</label>
-    <description>The delicate ornament left by the mecha candy; countless tiny gears seem to hide in its cool patterns. The low hum of machinery is the melody she knows best.</description>
+    <description>A precision ornament built by Qianji, packed with micro-gears and mech-link relays. Unlocks the Mecha candy form.</description>
     <graphicData>
       <texPath>Things/Item/Mecha</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -42,7 +42,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_NectarCandyChangeItem</defName>
     <label>Nectar Candy ornament</label>
-    <description>A nectar candy ornament giving off a soft sweetness. Held in the palm, even scattered thoughts slowly settle.</description>
+    <description>A sweet-scented Nectar ornament, cool and smooth to the touch. Unlocks the Nectar candy form for an intelligent Mincho.</description>
     <graphicData>
       <texPath>Things/Item/Nectar</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -77,7 +77,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_AmberonCandyChangeItem</defName>
     <label>Amberon Candy ornament</label>
-    <description>The amber ornament shows a warm sheen in the light. Its steady weight is like a promise of protection never once broken.</description>
+    <description>A heavy amber ornament with a warm glow. Unlocks the Amberon candy form for an intelligent Mincho.</description>
     <!-- TODO(画师): 琥珀糖物品图标仍缺（其余 4 种已在 Textures/Things/Item/CandyChange 就位）。
          把物品图放到 Textures/Things/Item/CandyChange/MCW_AmberonCandyChangeItem.png
          后，取消下面 graphicData 的注释即可，无需改其它地方。 -->
@@ -119,7 +119,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_PrismCandyChangeItem</defName>
     <label>Prism Candy ornament</label>
-    <description>A clear prism candy ornament refracting sharp, bright light. Beneath the elegant surface hides a will that will not yield.</description>
+    <description>A sharply faceted prism ornament that catches the light like a blade. Unlocks the Prism candy form for an intelligent Mincho.</description>
     <graphicData>
       <texPath>Things/Item/Prism</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -154,7 +154,7 @@
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_LinglonCandyChangeItem</defName>
     <label>Linglon Candy ornament</label>
-    <description>A translucent linglon ornament; faint light drifts along its fine patterns. Stare long enough and you almost hear distant whispers.</description>
+    <description>A translucent ornament etched with fine psychic filigree. Unlocks the Linglon candy form for an intelligent Mincho.</description>
     <graphicData>
       <texPath>Things/Item/Linglon</texPath>
       <graphicClass>Graphic_Single</graphicClass>

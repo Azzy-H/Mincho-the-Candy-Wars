@@ -9,7 +9,7 @@
     <defName>MCW_MinchoBed</defName>
     <designationCategory>Mincho_Furniture</designationCategory>
     <label>mincho bed</label>
-    <description>A cozy bed tailored for Mincho.</description>
+    <description>A soft single bed in a dessert-styled frame—just the place for a Mincho to flop down after a long day.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/Bed/MCW_MinchoBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -42,7 +42,7 @@
     <defName>MCW_MinchoDoubleBed</defName>
     <designationCategory>Mincho_Furniture</designationCategory>
     <label>mincho double bed</label>
-    <description>A cozy double bed tailored for Mincho.</description>
+    <description>A roomy double bed with a light mint scent, wide enough for two Mincho to sleep soundly.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/Bed/MCW_MinchoDoubleBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -75,7 +75,7 @@
     <defName>MCW_MinchoLuxuryBed</defName>
     <designationCategory>Mincho_Furniture</designationCategory>
     <label>luxury mincho bed</label>
-    <description>A luxurious bed tailored for Mincho.</description>
+    <description>A plush single bed finished with fine trim—so soft it makes getting up in the morning harder than usual.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/Bed/MCW_MinchoLuxuryBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
@@ -111,7 +111,7 @@
     <defName>MCW_MinchoLuxuryDoubleBed</defName>
     <designationCategory>Mincho_Furniture</designationCategory>
     <label>luxury mincho double bed</label>
-    <description>A luxurious double bed tailored for Mincho.</description>
+    <description>A wide, plush double bed with ornate trim, giving two Mincho plenty of room to rest in style.</description>
     <graphicData>
       <texPath>Things/Building/Furniture/Bed/MCW_MinchoLuxuryDoubleBed</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

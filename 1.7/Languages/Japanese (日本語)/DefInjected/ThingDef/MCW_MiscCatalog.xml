@@ -2,13 +2,13 @@
   <MCW_CocoaMilkTea.label>ココアチョコレートミルクティー</MCW_CocoaMilkTea.label>
   <MCW_CocoaMilkTea.description>チョコレートとミンチョアイスで作った濃厚な飲み物。やさしいココアの香りに冷たいクリームが溶け合います。</MCW_CocoaMilkTea.description>
   <MCW_Paralyzer.label>ミンチョ麻痺装置</MCW_Paralyzer.label>
-  <MCW_Paralyzer.description>輝く世界の菓子会社が使う回収道具。冷たい光を浴びると、飾りで強化されていないミンチョはたちまち力を失います。会社の帳簿では、ありふれた資産回収の一件です。</MCW_Paralyzer.description>
+  <MCW_Paralyzer.description>グリッターワールド製菓企業の回収ツール。冷たい光で糖飾りのないミンチョを瞬時に無力化します。企業の帳簿上はありふれた資産回収に過ぎません。</MCW_Paralyzer.description>
   <MCW_Delicious_Cookies.label>おいしいクッキー</MCW_Delicious_Cookies.label>
   <MCW_Delicious_Cookies.description>ミンチョが米から焼き上げたクッキー。とてもおいしいものの、これだけではお腹はあまり満たされません。</MCW_Delicious_Cookies.description>
   <MCW_Beta_NanoShapingFluid.label>ベータ型ナノ成形液</MCW_Beta_NanoShapingFluid.label>
   <MCW_Beta_NanoShapingFluid.description>菓子会社が新型の対話型ロボット向けに開発したナノマシン。試験管一本で、約2立方メートルのミントアイスに知性を宿せます。</MCW_Beta_NanoShapingFluid.description>
   <MCW_Alpha_NanoShapingFluid.label>アルファ型ナノ成形液</MCW_Alpha_NanoShapingFluid.label>
-  <MCW_Alpha_NanoShapingFluid.description>菓子会社が残した初期の成形液。小さな機械は今もアイスを集めてエネルギーを求めますが、会社が期待した知性はついに芽生えませんでした。</MCW_Alpha_NanoShapingFluid.description>
+  <MCW_Alpha_NanoShapingFluid.description>グリッターワールド製菓企業の失敗作ナノマシン。コアに接続できず知性を持たないため、エネルギーを吸って分裂しミントアイスを増やすだけのスライムになります。</MCW_Alpha_NanoShapingFluid.description>
   <MCW_PrismSwordSlowZone.label>大剣のシロップだまり</MCW_PrismSwordSlowZone.label>
   <MCW_PrismSwordSlowZone.description>大剣が打ち込まれた跡に残る粘り気の強いシロップ。甘い香りが立ちのぼる中、踏み込んだ敵はなかなか抜け出せません。</MCW_PrismSwordSlowZone.description>
 </LanguageData>

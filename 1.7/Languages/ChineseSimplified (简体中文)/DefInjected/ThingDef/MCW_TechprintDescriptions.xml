@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <Techprint_MCW_Research_MechaCandy.description>千机糖的研究手稿，精细的机械图样挤满了纸面。页角偶尔还夹着一句对人类设计的小小抱怨。</Techprint_MCW_Research_MechaCandy.description>
-  <Techprint_MCW_Research_NectarCandy.description>记录甘露糖饰的研究手稿，字迹柔和而工整。复杂的灵能结构旁，还画着几朵小花。</Techprint_MCW_Research_NectarCandy.description>
-  <Techprint_MCW_Research_AmberonCandy.description>关于琥珀糖饰的研究手稿。反复描画的防护结构旁，认真写着那些值得保护的名字。</Techprint_MCW_Research_AmberonCandy.description>
-  <Techprint_MCW_Research_PrismCandy.description>关于琉璃糖饰的研究手稿，细密线条勾出清透而锐利的结构。每一笔都像经过仔细收势的剑锋。</Techprint_MCW_Research_PrismCandy.description>
-  <Techprint_MCW_Research_LinglonCandy.description>记录玲珑糖饰的研究手稿。层层相扣的花纹间，藏着难以用寻常语言说清的心灵回响。</Techprint_MCW_Research_LinglonCandy.description>
-  <Techprint_MCW_Research_BoosterIntel.description>沁心糖关于智慧改造的研究笔记。密密麻麻的批注围着一个简单的愿望：让每个朦胧的念头，都有机会成为自己的声音。</Techprint_MCW_Research_BoosterIntel.description>
-  <Techprint_MCW_Research_BoosterCoreBasic.description>沁心糖整理的基础核心研究资料。小巧组件依次排开，像是为复杂思绪铺好的一条条路。</Techprint_MCW_Research_BoosterCoreBasic.description>
-  <Techprint_MCW_Research_BoosterCoreAdvanced.description>关于高级智慧核心的精密研究资料。被反复修订的图样深处，隐约展现出更加广阔的思维空间。</Techprint_MCW_Research_BoosterCoreAdvanced.description>
-  <Techprint_MCW_Research_BoosterBody.description>沁心糖留下的躯体改造研究笔记。材料结构与动作草图交错排列，页边还留着几枚浅浅的巧克力指印。</Techprint_MCW_Research_BoosterBody.description>
+  <Techprint_MCW_Research_MechaCandy.description>千机糖写的机械糖饰手稿，满纸都是细密的零件图，页角还顺手吐槽了几句人类接口太反人类。</Techprint_MCW_Research_MechaCandy.description>
+  <Techprint_MCW_Research_NectarCandy.description>甘露糖的糖饰研究手稿，字迹工整柔和，灵能调理图旁边还随手画了几朵小花。</Techprint_MCW_Research_NectarCandy.description>
+  <Techprint_MCW_Research_AmberonCandy.description>琥珀糖的防护糖饰手稿，力场结构改了好几版，页边记着各据点的防线参数。</Techprint_MCW_Research_AmberonCandy.description>
+  <Techprint_MCW_Research_PrismCandy.description>琉璃糖的糖饰手稿，字少图多，只标了剑气折射角和发力要点，干脆利落。</Techprint_MCW_Research_PrismCandy.description>
+  <Techprint_MCW_Research_LinglonCandy.description>玲珑糖整理的灵能糖饰手稿，层层叠叠的共振花纹旁贴满小纸条，记着她试出来的各种窍门。</Techprint_MCW_Research_LinglonCandy.description>
+  <Techprint_MCW_Research_BoosterIntel.description>沁心糖的智慧改造笔记，密密麻麻记着神经唤醒参数和失败记录，翻得边角都卷起来了。</Techprint_MCW_Research_BoosterIntel.description>
+  <Techprint_MCW_Research_BoosterCoreBasic.description>沁心糖整理的基础核心装配资料，把低阶核心的接线与糖液配比一步步写得很明白。</Techprint_MCW_Research_BoosterCoreBasic.description>
+  <Techprint_MCW_Research_BoosterCoreAdvanced.description>高阶智慧核心的精密图纸，反复修订过多次，标注了稳定超频与散热的关键参数。</Techprint_MCW_Research_BoosterCoreAdvanced.description>
+  <Techprint_MCW_Research_BoosterBody.description>沁心糖的躯体改造笔记，材料配比和关节草图夹在一起，页边还沾着几枚巧克力指印。</Techprint_MCW_Research_BoosterBody.description>
 </LanguageData>

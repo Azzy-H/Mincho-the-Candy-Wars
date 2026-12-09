@@ -42,8 +42,8 @@
   <MinchoCandyWars.Hospitality.Title>Lodging Mincho</MinchoCandyWars.Hospitality.Title>
   <MinchoCandyWars.Mission.Title>Objective</MinchoCandyWars.Mission.Title>
   <MinchoCandyWars.Mission.Rescue>Rescue</MinchoCandyWars.Mission.Rescue>
-  <MinchoCandyWars.Mission.Combat>Defeat all remaining active reclamation force enemies on the map (downed enemies do not need to be executed).</MinchoCandyWars.Mission.Combat>
-  <MinchoCandyWars.Mission.OutpostDefense>Defeat all remaining active reclamation force enemies on the map (downed enemies do not need to be executed) while keeping at least 1 Mincho outpost resident alive.</MinchoCandyWars.Mission.OutpostDefense>
+  <MinchoCandyWars.Mission.Combat>Defeat all reclamation troops still able to fight. Downed enemies do not need to be finished off.</MinchoCandyWars.Mission.Combat>
+  <MinchoCandyWars.Mission.OutpostDefense>Defeat all reclamation troops still able to fight and keep at least 1 Mincho outpost resident alive. Downed enemies do not need to be finished off.</MinchoCandyWars.Mission.OutpostDefense>
   <MinchoCandyWars.Mission.Sample>Sample</MinchoCandyWars.Mission.Sample>
   <MinchoCandyWars.Mission.Headquarters>Headquarters</MinchoCandyWars.Mission.Headquarters>
   <MinchoCandyWars.Mission.BucketTitle>Ice cream bucket</MinchoCandyWars.Mission.BucketTitle>

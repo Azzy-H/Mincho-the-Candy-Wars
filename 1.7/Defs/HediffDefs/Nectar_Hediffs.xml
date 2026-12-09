@@ -83,7 +83,7 @@
   <HediffDef>
     <defName>MCW_MannaFairyBuff</defName>
     <label>Manna Fairy Buff</label>
-    <description>Protected by a manna fairy — regenerating wounds and evading attacks.</description>
+    <description>Protected by a Manna fairy, granting steady wound regeneration and better dodge.</description>
     <isBad>false</isBad>
     <defaultLabelColor>(0.8, 0.6, 1.0)</defaultLabelColor>
     <hediffClass>MinchoCandyWars.Abilities.NectarCandy.Hediff_MannaFairyBuff</hediffClass>

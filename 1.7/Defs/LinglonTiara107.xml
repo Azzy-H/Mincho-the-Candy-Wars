@@ -3,7 +3,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Hat">
     <defName>MCW_LinglonTiara</defName>
     <label>Mincho chocolate tiara</label>
-    <description>Fine chocolate patterns form a tiara, pairing well with the Linglon candy ornaments. To her, solemnity and sweetness were never in conflict.</description>
+    <description>A delicate tiara patterned in chocolate filigree, sized to match Linglon’s ornaments—formal without losing its sweet charm.</description>
     <graphicData>
       <texPath>MCWQ/Apparel/LinglonTiara/LinglonTiara</texPath>
       <graphicClass>Graphic_Single</graphicClass>

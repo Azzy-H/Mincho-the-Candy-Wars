@@ -4,7 +4,7 @@
   <ThingDef ParentName="BuildingBase">
     <defName>MCW_AmberonPositionShield</defName>
     <label>Amberon position shield</label>
-    <description>A standing amber shield that intercepts projectiles aimed at those sheltering behind it.</description>
+    <description>A solid amber barrier raised by an Amberon Mincho to soak up incoming fire for allies behind it.</description>
     <thingClass>Building</thingClass>
     <category>Building</category>
     <graphicData>

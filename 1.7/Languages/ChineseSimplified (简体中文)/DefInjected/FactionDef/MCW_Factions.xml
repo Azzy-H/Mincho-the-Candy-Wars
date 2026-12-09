@@ -2,7 +2,7 @@
 <LanguageData>
 
   <!-- EN: The Mincho Alliance founded by Qinxintang. They know how to create smart Mincho, and they take in and protect other Mincho. -->
-  <MCW_Alliance_Faction.description>由沁心糖组建的珉巧同盟，她们掌握了制作智慧珉巧的能力，以及收留和保护其他珉巧。</MCW_Alliance_Faction.description>
+  <MCW_Alliance_Faction.description>由沁心糖组建的同盟，掌握着唤醒智慧珉巧的技术，专门收留并保护逃出来的同伴。</MCW_Alliance_Faction.description>
   <!-- EN: Mincho Alliance -->
   <MCW_Alliance_Faction.fixedName>珉巧同盟</MCW_Alliance_Faction.fixedName>
   <!-- EN: Mincho Alliance -->
@@ -24,7 +24,7 @@
   <!-- EN: reclamation company leader -->
   <MCW_RecycleCorp_Faction.leaderTitle>回收公司领队</MCW_RecycleCorp_Faction.leaderTitle>
   <!-- EN: {0} from {1} are attacking your {2}. -->
-  <MCW_RecycleCorp_Faction.messageDefendersAttacking>{0} 来自 {1} 正在攻击你的 {2}。</MCW_RecycleCorp_Faction.messageDefendersAttacking>
+  <MCW_RecycleCorp_Faction.messageDefendersAttacking>来自 {1} 的 {0} 正在攻击你的 {2}。</MCW_RecycleCorp_Faction.messageDefendersAttacking>
   <!-- EN: reclamation trooper -->
   <MCW_RecycleCorp_Faction.pawnSingular>回收队员</MCW_RecycleCorp_Faction.pawnSingular>
   <!-- EN: reclamation troopers -->

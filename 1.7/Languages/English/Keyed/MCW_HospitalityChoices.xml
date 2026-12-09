@@ -2,5 +2,5 @@
   <MinchoCandyWars.HospitalityChoice.Accept>Send them over. We’ll make up the beds.</MinchoCandyWars.HospitalityChoice.Accept>
   <MinchoCandyWars.HospitalityChoice.Decline>We can’t take them in this time. (Alliance goodwill −10)</MinchoCandyWars.HospitalityChoice.Decline>
   <MinchoCandyWars.HospitalityChoice.Defer>Hold off on sending the coordinates. We need to clear some space.</MinchoCandyWars.HospitalityChoice.Defer>
-  <MinchoCandyWars.HospitalityChoice.DeferDesc>Close the call for now. You can contact the Alliance again.</MinchoCandyWars.HospitalityChoice.DeferDesc>
+  <MinchoCandyWars.HospitalityChoice.DeferDesc>Close this window for now. You can contact them again later.</MinchoCandyWars.HospitalityChoice.DeferDesc>
 </LanguageData>

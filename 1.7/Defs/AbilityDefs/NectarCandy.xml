@@ -95,7 +95,7 @@
     <defName>MCW_NectarCandyAbility_IceCreamReshape</defName>
     <abilityClass>MinchoCandyWars.Abilities.MinchoCandyAbility</abilityClass>
     <label>Ice Cream Reshape</label>
-    <description>Reshapes the target's ice cream flesh to heal its wounds, at the risk of failure. A failed reshaping grows a mincho tentacle instead of a flesh tentacle.</description>
+    <description>Reshapes the target’s ice cream flesh to heal wounds, though the process is unstable and can sprout a Mincho tentacle if it goes wrong.</description>
     <iconPath>UI/Gizmos/Abilities/Nectar/MCW_IceCreamReshape</iconPath>
     <warmupStartSound>Coagulate_Cast</warmupStartSound>
     <jobDef>CastAbilityOnThingMelee</jobDef>
