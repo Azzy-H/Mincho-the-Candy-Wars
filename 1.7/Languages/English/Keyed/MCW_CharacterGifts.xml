@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Gift.PickWho>Who would you like to send a gift to? Each alliance member has her own favorites.</MinchoCandyWars.Gift.PickWho>
+  <MinchoCandyWars.Gift.HubRoleOption>{0} (Affinity {1}/100 · Gifts {2}/{3})</MinchoCandyWars.Gift.HubRoleOption>
+  <MinchoCandyWars.Gift.ItemOption>{0}  [+{1} Affinity · {2}]</MinchoCandyWars.Gift.ItemOption>
+  <MinchoCandyWars.Gift.RoleButton>Give a favorite gift ({0}/{1} left today)</MinchoCandyWars.Gift.RoleButton>
+  <MinchoCandyWars.Gift.InStock>In stock</MinchoCandyWars.Gift.InStock>
+  <MinchoCandyWars.Gift.NoStock>Not enough</MinchoCandyWars.Gift.NoStock>
+  <MinchoCandyWars.Gift.RolePrompt>Choose a gift for {0} ({1}/{2} remaining today).
+Gifts raise her personal affinity only and do not change Alliance goodwill.</MinchoCandyWars.Gift.RolePrompt>
+  <MinchoCandyWars.Gift.RoleDailyMax>You have already sent enough gifts to {0} today. Come back tomorrow!</MinchoCandyWars.Gift.RoleDailyMax>
+  <MinchoCandyWars.Gift.AffinityMaxNote>(Her personal affinity is already 100/100, though you can still send gifts to see her reaction.)</MinchoCandyWars.Gift.AffinityMaxNote>
+  <MinchoCandyWars.Gift.NeedStock>Your colony does not have enough: {0} (must be unforbidden, untainted, Normal quality or above, and at least 80% HP).</MinchoCandyWars.Gift.NeedStock>
+  <MinchoCandyWars.Gift.ConfirmRole>Send the following gift to {0}?
+
+{1}
+
+Personal affinity +{2}</MinchoCandyWars.Gift.ConfirmRole>
+  <MinchoCandyWars.Gift.AffinityGain>({0}'s personal affinity: {1} → {2}/100)</MinchoCandyWars.Gift.AffinityGain>
+  <MinchoCandyWars.Gift.AffinityAlreadyMax>({0}'s personal affinity is already {1}/100, yet she is still delighted!)</MinchoCandyWars.Gift.AffinityAlreadyMax>
+  <MinchoCandyWars.Gift.GiveMore>Give another gift</MinchoCandyWars.Gift.GiveMore>
+  <MinchoCandyWars.Chat.TagMax>♥ Max</MinchoCandyWars.Chat.TagMax>
+  <MinchoCandyWars.Chat.TagIntimate>♥ Close</MinchoCandyWars.Chat.TagIntimate>
+  <MinchoCandyWars.Chat.HubStatusLine>{0} (Affinity {1}/100 {2}): Chats {3}/5 · Gifts {4}/{5}</MinchoCandyWars.Chat.HubStatusLine>
+  <MinchoCandyWars.Chat.HubRoleBtn>{0} (Affinity {1}/100)</MinchoCandyWars.Chat.HubRoleBtn>
+  <MinchoCandyWars.Chat.TodayDoneHint>(You've had plenty of chats with her today—come back tomorrow for more, or give a gift / replay scenes.)</MinchoCandyWars.Chat.TodayDoneHint>
+  <MinchoCandyWars.Chat.IntimateUnlockHint>(Reach {0} personal affinity to unlock ♥ close-heart scenes; reach 100 after the finale to invite her to live in your colony.)</MinchoCandyWars.Chat.IntimateUnlockHint>
+  <MinchoCandyWars.Chat.ReplayMenu>Replay today's chats</MinchoCandyWars.Chat.ReplayMenu>
+  <MinchoCandyWars.Chat.ReplayPrefix>[Replay] </MinchoCandyWars.Chat.ReplayPrefix>
+  <MinchoCandyWars.Chat.ReplayIntro>Pick a completed scene to replay and explore other dialogue branches (uses no daily chats and grants no extra affinity).</MinchoCandyWars.Chat.ReplayIntro>
+  <MinchoCandyWars.Chat.BranchAffinityGain>({0} is delighted · Affinity +{1} → {2}/100)</MinchoCandyWars.Chat.BranchAffinityGain>
+</LanguageData>

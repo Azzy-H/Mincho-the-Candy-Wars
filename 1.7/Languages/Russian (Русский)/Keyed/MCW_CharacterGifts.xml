@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Gift.PickWho>Кому из участниц Альянса отправить подарок? У каждой свои предпочтения.</MinchoCandyWars.Gift.PickWho>
+  <MinchoCandyWars.Gift.HubRoleOption>{0} (Симпатия {1}/100 · Подарки {2}/{3})</MinchoCandyWars.Gift.HubRoleOption>
+  <MinchoCandyWars.Gift.ItemOption>{0}  [+{1} симпатии · {2}]</MinchoCandyWars.Gift.ItemOption>
+  <MinchoCandyWars.Gift.RoleButton>Подарить любимую вещь (осталось {0}/{1})</MinchoCandyWars.Gift.RoleButton>
+  <MinchoCandyWars.Gift.InStock>В наличии</MinchoCandyWars.Gift.InStock>
+  <MinchoCandyWars.Gift.NoStock>Недостаточно</MinchoCandyWars.Gift.NoStock>
+  <MinchoCandyWars.Gift.RolePrompt>Выберите подарок для {0} (осталось {1}/{2} сегодня).
+Подарки повышают только её личную симпатию и не влияют на репутацию Альянса.</MinchoCandyWars.Gift.RolePrompt>
+  <MinchoCandyWars.Gift.RoleDailyMax>Сегодня вы уже отправили {0} достаточно подарков. Возвращайтесь завтра!</MinchoCandyWars.Gift.RoleDailyMax>
+  <MinchoCandyWars.Gift.AffinityMaxNote>(Личная симпатия уже 100/100, но подарок всё равно можно отправить ради реакции.)</MinchoCandyWars.Gift.AffinityMaxNote>
+  <MinchoCandyWars.Gift.NeedStock>В поселении не хватает: {0} (не запрещено, не с трупа, качество не ниже обычного и прочность ≥80%).</MinchoCandyWars.Gift.NeedStock>
+  <MinchoCandyWars.Gift.ConfirmRole>Отправить этот подарок для {0}?
+
+{1}
+
+Личная симпатия +{2}</MinchoCandyWars.Gift.ConfirmRole>
+  <MinchoCandyWars.Gift.AffinityGain>(Личная симпатия {0}: {1} → {2}/100)</MinchoCandyWars.Gift.AffinityGain>
+  <MinchoCandyWars.Gift.AffinityAlreadyMax>(Личная симпатия {0} уже {1}/100, но она всё равно рада!)</MinchoCandyWars.Gift.AffinityAlreadyMax>
+  <MinchoCandyWars.Gift.GiveMore>Подарить ещё</MinchoCandyWars.Gift.GiveMore>
+  <MinchoCandyWars.Chat.TagMax>♥ Макс.</MinchoCandyWars.Chat.TagMax>
+  <MinchoCandyWars.Chat.TagIntimate>♥ Близко</MinchoCandyWars.Chat.TagIntimate>
+  <MinchoCandyWars.Chat.HubStatusLine>{0} (Симпатия {1}/100 {2}): Беседы {3}/5 · Подарки {4}/{5}</MinchoCandyWars.Chat.HubStatusLine>
+  <MinchoCandyWars.Chat.HubRoleBtn>{0} (Симпатия {1}/100)</MinchoCandyWars.Chat.HubRoleBtn>
+  <MinchoCandyWars.Chat.TodayDoneHint>(На сегодня вы уже вдоволь пообщались — загляните завтра или подарите подарок / пересмотрите ветки.)</MinchoCandyWars.Chat.TodayDoneHint>
+  <MinchoCandyWars.Chat.IntimateUnlockHint>(При личной симпатии {0} откроются ♥ личные беседы, а при 100 после финала её можно пригласить в колонию.)</MinchoCandyWars.Chat.IntimateUnlockHint>
+  <MinchoCandyWars.Chat.ReplayMenu>Пересмотреть сегодняшние беседы</MinchoCandyWars.Chat.ReplayMenu>
+  <MinchoCandyWars.Chat.ReplayPrefix>[Повтор] </MinchoCandyWars.Chat.ReplayPrefix>
+  <MinchoCandyWars.Chat.ReplayIntro>Выберите пройденную беседу, чтобы посмотреть другие варианты ответа (не тратит попытки и не даёт повторной симпатии).</MinchoCandyWars.Chat.ReplayIntro>
+  <MinchoCandyWars.Chat.BranchAffinityGain>({0} в восторге · Симпатия +{1} → {2}/100)</MinchoCandyWars.Chat.BranchAffinityGain>
+</LanguageData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Gift.PickWho>想给哪位同盟成员送份礼物？每位成员都有自己偏爱的东西。</MinchoCandyWars.Gift.PickWho>
+  <MinchoCandyWars.Gift.HubRoleOption>{0}（好感 {1}/100 · 今日可赠 {2}/{3}）</MinchoCandyWars.Gift.HubRoleOption>
+  <MinchoCandyWars.Gift.ItemOption>{0}  [+{1} 好感 · {2}]</MinchoCandyWars.Gift.ItemOption>
+  <MinchoCandyWars.Gift.RoleButton>赠送专属礼物（今日剩余 {0}/{1}）</MinchoCandyWars.Gift.RoleButton>
+  <MinchoCandyWars.Gift.InStock>可赠送</MinchoCandyWars.Gift.InStock>
+  <MinchoCandyWars.Gift.NoStock>库存不足</MinchoCandyWars.Gift.NoStock>
+  <MinchoCandyWars.Gift.RolePrompt>挑选一份送给{0}的礼物吧（今日剩余 {1}/{2} 次）。
+赠礼仅提升她的个人好感度，不影响同盟友好度。</MinchoCandyWars.Gift.RolePrompt>
+  <MinchoCandyWars.Gift.RoleDailyMax>今天已经送给{0}足够多的礼物啦，明天再来吧。</MinchoCandyWars.Gift.RoleDailyMax>
+  <MinchoCandyWars.Gift.AffinityMaxNote>（她的个人好感度已满 100，仍可赠送礼物欣赏她的回应。）</MinchoCandyWars.Gift.AffinityMaxNote>
+  <MinchoCandyWars.Gift.NeedStock>殖民地里没有足够的：{0}（需未禁用、非死人衣、品质一般及以上且耐久 ≥80%）。</MinchoCandyWars.Gift.NeedStock>
+  <MinchoCandyWars.Gift.ConfirmRole>确定要把以下物品送给{0}吗？
+
+{1}
+
+预计提升个人好感度 +{2}</MinchoCandyWars.Gift.ConfirmRole>
+  <MinchoCandyWars.Gift.AffinityGain>（{0}的个人好感度：{1} → {2}/100）</MinchoCandyWars.Gift.AffinityGain>
+  <MinchoCandyWars.Gift.AffinityAlreadyMax>（{0}的个人好感度已满 {1}/100，但她依然很开心！）</MinchoCandyWars.Gift.AffinityAlreadyMax>
+  <MinchoCandyWars.Gift.GiveMore>继续赠送礼物</MinchoCandyWars.Gift.GiveMore>
+  <MinchoCandyWars.Chat.TagMax>♥ 已满</MinchoCandyWars.Chat.TagMax>
+  <MinchoCandyWars.Chat.TagIntimate>♥ 亲密</MinchoCandyWars.Chat.TagIntimate>
+  <MinchoCandyWars.Chat.HubStatusLine>{0}（好感 {1}/100 {2}）：今日聊天 {3}/5 · 赠礼 {4}/{5}</MinchoCandyWars.Chat.HubStatusLine>
+  <MinchoCandyWars.Chat.HubRoleBtn>{0}（好感 {1}/100）</MinchoCandyWars.Chat.HubRoleBtn>
+  <MinchoCandyWars.Chat.TodayDoneHint>（今天和她聊得很尽兴了，明天再来解锁新聊天次数吧；仍可赠送礼物或重温分支。）</MinchoCandyWars.Chat.TodayDoneHint>
+  <MinchoCandyWars.Chat.IntimateUnlockHint>（个人好感度达到 {0} 后，将解锁 ♥ 专属亲密剧情；满 100 且终局胜利后可邀请她常驻殖民地。）</MinchoCandyWars.Chat.IntimateUnlockHint>
+  <MinchoCandyWars.Chat.ReplayMenu>重温今日已聊话题</MinchoCandyWars.Chat.ReplayMenu>
+  <MinchoCandyWars.Chat.ReplayPrefix>[重温] </MinchoCandyWars.Chat.ReplayPrefix>
+  <MinchoCandyWars.Chat.ReplayIntro>选择一段已经聊过的话题重温（可尝试不同选项分支，不消耗今日聊天次数，也不重复加好感）。</MinchoCandyWars.Chat.ReplayIntro>
+  <MinchoCandyWars.Chat.BranchAffinityGain>（{0}很开心 · 好感度 +{1} → {2}/100）</MinchoCandyWars.Chat.BranchAffinityGain>
+</LanguageData>

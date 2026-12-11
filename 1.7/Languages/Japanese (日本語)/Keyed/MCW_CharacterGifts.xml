@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Gift.PickWho>どの同盟メンバーに贈り物をしますか？それぞれ好みの品が異なります。</MinchoCandyWars.Gift.PickWho>
+  <MinchoCandyWars.Gift.HubRoleOption>{0}（好感度 {1}/100 · 本日残り {2}/{3}）</MinchoCandyWars.Gift.HubRoleOption>
+  <MinchoCandyWars.Gift.ItemOption>{0}  [+{1} 好感度 · {2}]</MinchoCandyWars.Gift.ItemOption>
+  <MinchoCandyWars.Gift.RoleButton>好みの品を贈る（本日残り {0}/{1}）</MinchoCandyWars.Gift.RoleButton>
+  <MinchoCandyWars.Gift.InStock>在庫あり</MinchoCandyWars.Gift.InStock>
+  <MinchoCandyWars.Gift.NoStock>在庫不足</MinchoCandyWars.Gift.NoStock>
+  <MinchoCandyWars.Gift.RolePrompt>{0}への贈り物を選んでください（本日残り {1}/{2} 回）。
+贈り物は彼女の個人好感度のみを上げ、同盟友好度には影響しません。</MinchoCandyWars.Gift.RolePrompt>
+  <MinchoCandyWars.Gift.RoleDailyMax>{0}への贈り物は今日は十分です。また明日どうぞ。</MinchoCandyWars.Gift.RoleDailyMax>
+  <MinchoCandyWars.Gift.AffinityMaxNote>（個人好感度はすでに最大100ですが、反応を見るために贈ることはできます。）</MinchoCandyWars.Gift.AffinityMaxNote>
+  <MinchoCandyWars.Gift.NeedStock>コロニーに十分な在庫がありません：{0}（禁止解除・死人衣でないこと・標準品質以上・耐久80%以上が必要）。</MinchoCandyWars.Gift.NeedStock>
+  <MinchoCandyWars.Gift.ConfirmRole>{0}に次の品物を贈りますか？
+
+{1}
+
+個人好感度 +{2}</MinchoCandyWars.Gift.ConfirmRole>
+  <MinchoCandyWars.Gift.AffinityGain>（{0}の個人好感度：{1} → {2}/100）</MinchoCandyWars.Gift.AffinityGain>
+  <MinchoCandyWars.Gift.AffinityAlreadyMax>（{0}の個人好感度はすでに {1}/100 ですが、とても喜んでいます！）</MinchoCandyWars.Gift.AffinityAlreadyMax>
+  <MinchoCandyWars.Gift.GiveMore>続けて贈る</MinchoCandyWars.Gift.GiveMore>
+  <MinchoCandyWars.Chat.TagMax>♥ 最大</MinchoCandyWars.Chat.TagMax>
+  <MinchoCandyWars.Chat.TagIntimate>♥ 親密</MinchoCandyWars.Chat.TagIntimate>
+  <MinchoCandyWars.Chat.HubStatusLine>{0}（好感度 {1}/100 {2}）：本日の会話 {3}/5 · 贈り物 {4}/{5}</MinchoCandyWars.Chat.HubStatusLine>
+  <MinchoCandyWars.Chat.HubRoleBtn>{0}（好感度 {1}/100）</MinchoCandyWars.Chat.HubRoleBtn>
+  <MinchoCandyWars.Chat.TodayDoneHint>（今日はたくさん話しました。また明日どうぞ。贈り物や会話の振り返りはいつでも可能です。）</MinchoCandyWars.Chat.TodayDoneHint>
+  <MinchoCandyWars.Chat.IntimateUnlockHint>（個人好感度が {0} に達すると ♥ 親密イベントが解放され、100＆最終戦勝利でコロニーへ招待できます。）</MinchoCandyWars.Chat.IntimateUnlockHint>
+  <MinchoCandyWars.Chat.ReplayMenu>今日話した話題を振り返る</MinchoCandyWars.Chat.ReplayMenu>
+  <MinchoCandyWars.Chat.ReplayPrefix>[回想] </MinchoCandyWars.Chat.ReplayPrefix>
+  <MinchoCandyWars.Chat.ReplayIntro>すでに見た話題を振り返ります（別ルートも試せます。会話回数は消費せず、好感度も重複しません）。</MinchoCandyWars.Chat.ReplayIntro>
+  <MinchoCandyWars.Chat.BranchAffinityGain>（{0}は嬉しそうだ · 好感度 +{1} → {2}/100）</MinchoCandyWars.Chat.BranchAffinityGain>
+</LanguageData>

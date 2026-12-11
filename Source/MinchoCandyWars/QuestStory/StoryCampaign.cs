@@ -411,7 +411,7 @@ public static class StoryCampaign
     {
         RefreshChat();
         var s = Story.Current;
-        return s == null ? 0 : Math.Max(0, 3 - s.ChatUsed[role]);
+        return s == null ? 0 : Math.Max(0, 5 - s.ChatUsed[role]);
     }
 
     public static string ChatReason(int role)
@@ -420,7 +420,6 @@ public static class StoryCampaign
         var s = Story.Current;
         if (s == null) return "MinchoCandyWars.Chat.Unavailable".Translate().RawText;
         if (!CanTalk(role)) return "MinchoCandyWars.Chat.Unavailable".Translate().RawText;
-        if ((s.ChatDay + role) % CharacterData.Names.Length >= 4) return "MinchoCandyWars.Chat.Away".Translate().RawText;
         return ChatRemaining(role) == 0 ? "MinchoCandyWars.Chat.DailyLimit".Translate().RawText : null;
     }
 

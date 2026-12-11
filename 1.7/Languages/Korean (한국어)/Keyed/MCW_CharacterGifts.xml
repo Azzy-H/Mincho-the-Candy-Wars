@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Gift.PickWho>어느 동맹원에게 선물을 보낼까요? 각자 좋아하는 물건이 다릅니다.</MinchoCandyWars.Gift.PickWho>
+  <MinchoCandyWars.Gift.HubRoleOption>{0} (호감도 {1}/100 · 오늘 선물 {2}/{3})</MinchoCandyWars.Gift.HubRoleOption>
+  <MinchoCandyWars.Gift.ItemOption>{0}  [+{1} 호감도 · {2}]</MinchoCandyWars.Gift.ItemOption>
+  <MinchoCandyWars.Gift.RoleButton>선호 선물 보내기 (오늘 남은 횟수 {0}/{1})</MinchoCandyWars.Gift.RoleButton>
+  <MinchoCandyWars.Gift.InStock>재고 충분</MinchoCandyWars.Gift.InStock>
+  <MinchoCandyWars.Gift.NoStock>재고 부족</MinchoCandyWars.Gift.NoStock>
+  <MinchoCandyWars.Gift.RolePrompt>{0}에게 보낼 선물을 골라 주세요 (오늘 남은 횟수 {1}/{2}회).
+선물은 그녀의 개인 호감도만 올리며, 동맹 우호도에는 영향을 주지 않습니다.</MinchoCandyWars.Gift.RolePrompt>
+  <MinchoCandyWars.Gift.RoleDailyMax>오늘 {0}에게 선물을 충분히 보냈습니다. 내일 다시 찾아와 주세요.</MinchoCandyWars.Gift.RoleDailyMax>
+  <MinchoCandyWars.Gift.AffinityMaxNote>(개인 호감도가 이미 100이지만, 반응을 보기 위해 선물할 수 있습니다.)</MinchoCandyWars.Gift.AffinityMaxNote>
+  <MinchoCandyWars.Gift.NeedStock>정착지에 다음 물품이 부족합니다: {0} (금지 해제, 시체 오염 없음, 일반 품질 이상, 내구도 80% 이상 필요).</MinchoCandyWars.Gift.NeedStock>
+  <MinchoCandyWars.Gift.ConfirmRole>{0}에게 아래 선물을 보낼까요?
+
+{1}
+
+개인 호감도 +{2}</MinchoCandyWars.Gift.ConfirmRole>
+  <MinchoCandyWars.Gift.AffinityGain>({0}의 개인 호감도: {1} → {2}/100)</MinchoCandyWars.Gift.AffinityGain>
+  <MinchoCandyWars.Gift.AffinityAlreadyMax>({0}의 개인 호감도는 이미 {1}/100이지만 여전히 기뻐합니다!)</MinchoCandyWars.Gift.AffinityAlreadyMax>
+  <MinchoCandyWars.Gift.GiveMore>계속 선물하기</MinchoCandyWars.Gift.GiveMore>
+  <MinchoCandyWars.Chat.TagMax>♥ 최대</MinchoCandyWars.Chat.TagMax>
+  <MinchoCandyWars.Chat.TagIntimate>♥ 친밀</MinchoCandyWars.Chat.TagIntimate>
+  <MinchoCandyWars.Chat.HubStatusLine>{0} (호감도 {1}/100 {2}): 오늘 대화 {3}/5 · 선물 {4}/{5}</MinchoCandyWars.Chat.HubStatusLine>
+  <MinchoCandyWars.Chat.HubRoleBtn>{0} (호감도 {1}/100)</MinchoCandyWars.Chat.HubRoleBtn>
+  <MinchoCandyWars.Chat.TodayDoneHint>(오늘 대화를 충분히 나눴습니다. 내일 다시 오거나 선물/다시 보기를 이용해 보세요.)</MinchoCandyWars.Chat.TodayDoneHint>
+  <MinchoCandyWars.Chat.IntimateUnlockHint>(개인 호감도 {0} 달성 시 ♥ 친밀 대화가 열리며, 100 달성 및 결전 승리 후 정착지로 초대할 수 있습니다.)</MinchoCandyWars.Chat.IntimateUnlockHint>
+  <MinchoCandyWars.Chat.ReplayMenu>오늘 나눈 대화 다시 보기</MinchoCandyWars.Chat.ReplayMenu>
+  <MinchoCandyWars.Chat.ReplayPrefix>[회상] </MinchoCandyWars.Chat.ReplayPrefix>
+  <MinchoCandyWars.Chat.ReplayIntro>이미 본 대화를 다시 감상하며 다른 선택지를 확인합니다 (대화 횟수를 쓰지 않으며 호감도는 중복 상승하지 않습니다).</MinchoCandyWars.Chat.ReplayIntro>
+  <MinchoCandyWars.Chat.BranchAffinityGain>({0}이(가) 기뻐합니다 · 호감도 +{1} → {2}/100)</MinchoCandyWars.Chat.BranchAffinityGain>
+</LanguageData>
