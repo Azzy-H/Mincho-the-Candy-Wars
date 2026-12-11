@@ -28,15 +28,23 @@ public class Verb_BoostGolemJump : Verb_JumpAttack
     }
 }
 
-// The greatsword flyer reads damage from a held weapon. The unarmed golem uses its fists.
+// The greatsword flyer reads damage from a held weapon. Mincho golems (standard & advanced) stun on landing when boosted by Qianji.
 [HarmonyPatch(typeof(PawnJumpAttack), "AddDamage")]
 static class BoostGolemLanding
 {
+    internal static bool IsMinchoGolem(ThingDef? def) => def != null && (
+        def == MCW_ThingDefOf.MCW_Mech_Golem
+        || def.defName == "MCW_Mech_ShieldGolem"
+        || def.defName == "MCW_Mech_GreatswordGolem"
+        || def.defName == "MCW_Mech_UltraIceCreamCannonGolem");
+
     static bool Prefix(PawnJumpAttack __instance, Pawn pawn, int radius)
     {
-        if (pawn.def != MCW_ThingDefOf.MCW_Mech_Golem ||
+        if (!IsMinchoGolem(pawn.def) ||
             !pawn.health.hediffSet.HasHediff(MCW_HediffDefOf.MCW_MechBoost)) return true;
-        float power = pawn.def.tools?.Max(t => t.power) ?? 0;
+        float power = pawn.def.tools is { Count: > 0 }
+            ? pawn.def.tools.Max(t => t.power)
+            : (pawn.equipment?.Primary?.def?.tools is { Count: > 0 } eqTools ? eqTools.Max(t => t.power) : 60f);
         IntVec3 center = __instance.DestinationPos.ToIntVec3();
         foreach (var target in GenRadial.RadialDistinctThingsAround(center, __instance.Map, radius, true).ToList())
             if (target is Pawn enemy && enemy.HostileTo(pawn) && GenSight.LineOfSight(center, target.Position, __instance.Map))

@@ -7,19 +7,37 @@ public class HeadquartersBlueprintDef : Def
 {
     public List<HeadquartersBuilding> buildings = new();
     public List<HeadquartersCell> cells = new();
+    static ThingDef? ResolveBlueprintThing(string name)
+    {
+        var def = DefDatabase<ThingDef>.GetNamedSilentFail(name);
+        if (def != null) return def;
+        // 缺少 Royalty/Biotech DLC 时，用原版化合燃料发电机替代缺失电源，确保炮塔供电。
+        if (name is "UnstablePowerCell" or "ToxifierGenerator")
+            return DefDatabase<ThingDef>.GetNamedSilentFail("ChemfuelPoweredGenerator");
+        return null;
+    }
+
     public void Generate(Map map, Faction faction)
     {
         var center = map.Center;
         IntVec3 At(int x, int z) => center + new IntVec3(x, 0, z);
-        var clear = new HashSet<IntVec3>(cells.Select(c => At(c.x, c.z)));
+        var clear = new HashSet<IntVec3>();
+        foreach (var c in cells)
+        {
+            var cell = At(c.x, c.z);
+            if (cell.InBounds(map)) clear.Add(cell);
+        }
         foreach (var entry in buildings)
         {
-            var def = DefDatabase<ThingDef>.GetNamed(entry.thing);
-            foreach (var cell in GenAdj.OccupiedRect(At(entry.x, entry.z), new Rot4(entry.rotation), def.size)) clear.Add(cell);
+            var def = ResolveBlueprintThing(entry.thing);
+            if (def == null) continue;
+            var rect = GenAdj.OccupiedRect(At(entry.x, entry.z), new Rot4(entry.rotation), def.size);
+            if (!rect.Cells.All(c => c.InBounds(map))) continue;
+            foreach (var cell in rect) clear.Add(cell);
         }
-        if (clear.Any(c => !c.InBounds(map))) throw new InvalidOperationException("Map is too small for the headquarters blueprint.");
         void Clear(IntVec3 cell)
         {
+            if (!cell.InBounds(map)) return;
             foreach (var thing in cell.GetThingList(map).ToList())
                 if (thing is Building || thing is Plant || thing.def.category == ThingCategory.Item)
                 { if (thing.def.destroyable) thing.Destroy(DestroyMode.Vanish); else thing.DeSpawn(); }
@@ -31,16 +49,22 @@ public class HeadquartersBlueprintDef : Def
         foreach (var entry in cells)
         {
             var cell = At(entry.x, entry.z);
-            map.terrainGrid.SetTerrain(cell, DefDatabase<TerrainDef>.GetNamed(entry.terrain));
+            if (!cell.InBounds(map)) continue;
+            var terrain = DefDatabase<TerrainDef>.GetNamedSilentFail(entry.terrain) ?? TerrainDefOf.Concrete;
+            map.terrainGrid.SetTerrain(cell, terrain);
             if (entry.roof) map.roofGrid.SetRoof(cell, RoofDefOf.RoofConstructed);
         }
         foreach (var entry in buildings)
         {
-            var def = DefDatabase<ThingDef>.GetNamed(entry.thing);
-            var stuff = def == ThingDefOf.Wall ? ThingDefOf.Plasteel : def.MadeFromStuff ? DefDatabase<ThingDef>.GetNamed(entry.stuff) : null;
+            var def = ResolveBlueprintThing(entry.thing);
+            if (def == null) continue;
+            var pos = At(entry.x, entry.z);
+            var rot = new Rot4(entry.rotation);
+            if (!GenAdj.OccupiedRect(pos, rot, def.size).Cells.All(c => c.InBounds(map))) continue;
+            var stuff = def == ThingDefOf.Wall ? ThingDefOf.Plasteel : def.MadeFromStuff ? (DefDatabase<ThingDef>.GetNamedSilentFail(entry.stuff) ?? ThingDefOf.Steel) : null;
             var thing = ThingMaker.MakeThing(def, stuff);
             if (def.CanHaveFaction) thing.SetFaction(faction);
-            GenSpawn.Spawn(thing, At(entry.x, entry.z), map, new Rot4(entry.rotation));
+            GenSpawn.Spawn(thing, pos, map, rot);
         }
         // The same five-cell approaches continue from the user's perimeter to every map edge.
         foreach (var direction in GenAdj.CardinalDirections)

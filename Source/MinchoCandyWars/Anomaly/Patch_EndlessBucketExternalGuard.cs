@@ -1,5 +1,8 @@
+using System.Collections.Generic;
+using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
+using RimWorld.Planet;
 using Verse;
 
 namespace MinchoCandyWars.Anomaly;
@@ -103,6 +106,81 @@ public static class Patch_EndlessBucket_DropOnDeSpawn
             && EndlessBucket.IsExternalPawn(__instance))
         {
             EndlessBucket.DropAllFromExternalPawn(__instance);
+        }
+    }
+}
+
+/// <summary>
+/// 无尽薄荷冰淇淋桶不应归类为「远行物资」，而应留在「物品」页签中，避免外出组队时被当作常规路粮。
+/// </summary>
+[HarmonyPatch(typeof(CaravanUIUtility), "GetTransferableCategory")]
+public static class Patch_EndlessBucket_NotTravelSupply
+{
+    private static bool IsEndlessBucket(Transferable? t) => t?.AnyThing is EndlessBucket;
+
+    public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions, ILGenerator il)
+    {
+        var list = new List<CodeInstruction>(instructions);
+        if (list.Count == 0) return list;
+
+        var continueLabel = il.DefineLabel();
+        list[0].labels.Add(continueLabel);
+
+        var checkMethod = AccessTools.Method(typeof(Patch_EndlessBucket_NotTravelSupply), nameof(IsEndlessBucket));
+        // TransferableCategory.Item == 1 (Pawn = 0, Item = 1, TravelSupplies = 2)
+        list.InsertRange(0, new[]
+        {
+            new CodeInstruction(OpCodes.Ldarg_0),
+            new CodeInstruction(OpCodes.Call, checkMethod),
+            new CodeInstruction(OpCodes.Brfalse, continueLabel),
+            new CodeInstruction(OpCodes.Ldc_I4_1),
+            new CodeInstruction(OpCodes.Ret),
+        });
+        return list;
+    }
+}
+
+/// <summary>
+/// 禁止「自动选择远行必备的物资」将无尽薄荷冰淇淋桶选作远行食物。
+/// </summary>
+[HarmonyPatch(typeof(Dialog_FormCaravan), "GetFoodScore")]
+public static class Patch_EndlessBucket_ExcludeFromAutoTravelFood
+{
+    public static bool Prefix(Thing food, ref float __result)
+    {
+        if (food is not EndlessBucket) return true;
+        __result = 0f;
+        return false;
+    }
+}
+
+/// <summary>
+/// 保留玩家在「物品」页签对无尽薄荷冰淇淋桶的手动选择状态，避免自动重算远行物资时将其强行清零。
+/// </summary>
+[HarmonyPatch(typeof(Dialog_FormCaravan), "SelectApproximateBestTravelSupplies")]
+public static class Patch_EndlessBucket_PreserveManualCaravanSelection
+{
+    public static void Prefix(List<TransferableOneWay> ___transferables, out List<(TransferableOneWay Tr, int Count)>? __state)
+    {
+        __state = null;
+        if (___transferables == null) return;
+        for (int i = 0; i < ___transferables.Count; i++)
+        {
+            var tr = ___transferables[i];
+            if (tr.HasAnyThing && tr.AnyThing is EndlessBucket && tr.CountToTransfer > 0)
+            {
+                __state ??= new List<(TransferableOneWay, int)>();
+                __state.Add((tr, tr.CountToTransfer));
+            }
+        }
+    }
+
+    public static void Postfix(List<(TransferableOneWay Tr, int Count)>? __state)
+    {
+        if (__state == null) return;
+        for (int i = 0; i < __state.Count; i++)
+        {
+            __state[i].Tr.AdjustTo(__state[i].Count);
         }
     }
 }

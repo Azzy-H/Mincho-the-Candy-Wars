@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_GreatswordGolem_JumpAttack.label>прыжковый удар голема</MCW_GreatswordGolem_JumpAttack.label>
+  <MCW_GreatswordGolem_JumpAttack.description>Прыгнуть к цели и обрушить двуручник на вражеский строй всей массой.</MCW_GreatswordGolem_JumpAttack.description>
+  <MCW_GreatswordGolem_RotationSlash.label>вихрь колоссального меча</MCW_GreatswordGolem_RotationSlash.label>
+  <MCW_GreatswordGolem_RotationSlash.description>Резко провернуться на месте с вытянутым двуручником, сметая всех вокруг.</MCW_GreatswordGolem_RotationSlash.description>
+</LanguageData>

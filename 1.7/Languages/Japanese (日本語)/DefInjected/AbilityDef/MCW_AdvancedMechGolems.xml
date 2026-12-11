@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_GreatswordGolem_JumpAttack.label>ゴーレム跳躍斬り</MCW_GreatswordGolem_JumpAttack.label>
+  <MCW_GreatswordGolem_JumpAttack.description>目標地点へ飛び込み、自重ごと大剣を敵陣へ叩き下ろす。</MCW_GreatswordGolem_JumpAttack.description>
+  <MCW_GreatswordGolem_RotationSlash.label>超巨剣旋風斬</MCW_GreatswordGolem_RotationSlash.label>
+  <MCW_GreatswordGolem_RotationSlash.description>大剣を抱えたまま勢いよく回転し、周囲の敵をまとめて薙ぎ払う。</MCW_GreatswordGolem_RotationSlash.description>
+</LanguageData>

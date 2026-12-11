@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem_Recipe.label>培育巨盾珉巧魔像</MCW_Mech_ShieldGolem_Recipe.label>
+  <MCW_Mech_ShieldGolem_Recipe.description>培育一台自带团队护盾与厚重塔盾的巨盾珉巧魔像。</MCW_Mech_ShieldGolem_Recipe.description>
+  <MCW_Mech_GreatswordGolem_Recipe.label>培育巨剑珉巧魔像</MCW_Mech_GreatswordGolem_Recipe.label>
+  <MCW_Mech_GreatswordGolem_Recipe.description>培育一台拎着超巨型薄荷巧克力大剑的突击魔像。</MCW_Mech_GreatswordGolem_Recipe.description>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>培育超极巨薄荷冰淇淋大炮珉巧魔像</MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>培育一台扛着重型薄荷冰淇淋大炮的攻城魔像。</MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>
+  <MCW_ResurrectAdvancedGolem.label>复活高级珉巧魔像</MCW_ResurrectAdvancedGolem.label>
+  <MCW_ResurrectAdvancedGolem.description>利用对应的魔像残骸，重新唤醒巨盾、巨剑或超极巨薄荷冰淇淋大炮珉巧魔像。</MCW_ResurrectAdvancedGolem.description>
+</LanguageData>

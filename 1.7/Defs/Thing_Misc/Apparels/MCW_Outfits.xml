@@ -339,6 +339,7 @@
       </options>
     </colorGenerator>
     <comps>
+      <li Class="MinchoCandyWars.CompProperties_MechaArmorUpgrade" />
     </comps>
     <uiIconPath>Things/Apparel/Icons/MCW_MechaArmor</uiIconPath>
     <recipeMaker>
@@ -351,11 +352,11 @@
       </recipeUsers>
     </recipeMaker>
     <equippedStatOffsets>
-      <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">18</MechBandwidth>
-      <WorkSpeedGlobalOffsetMech MayRequire="Ludeon.RimWorld.Biotech">0.30</WorkSpeedGlobalOffsetMech>
-      <MoveSpeed>1.6</MoveSpeed>
-      <WorkSpeedGlobal>0.08</WorkSpeedGlobal>
-      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.32</VacuumResistance>
+      <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">6</MechBandwidth>
+      <WorkSpeedGlobalOffsetMech MayRequire="Ludeon.RimWorld.Biotech">0.10</WorkSpeedGlobalOffsetMech>
+      <MoveSpeed>0.40</MoveSpeed>
+      <WorkSpeedGlobal>0.04</WorkSpeedGlobal>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.35</VacuumResistance>
     </equippedStatOffsets>
     <costStuffCount>50</costStuffCount>
     <stuffCategories>
@@ -481,10 +482,10 @@
     </apparel>
     <uiIconPath>Things/Apparel/Icons/MCW_HoloVisor</uiIconPath>
     <equippedStatOffsets>
-      <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">16</MechBandwidth>
-      <WorkSpeedGlobalOffsetMech MayRequire="Ludeon.RimWorld.Biotech">0.20</WorkSpeedGlobalOffsetMech>
+      <MechBandwidth MayRequire="Ludeon.RimWorld.Biotech">6</MechBandwidth>
+      <WorkSpeedGlobalOffsetMech MayRequire="Ludeon.RimWorld.Biotech">0.10</WorkSpeedGlobalOffsetMech>
       <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
-      <WorkSpeedGlobal>0.08</WorkSpeedGlobal>
+      <WorkSpeedGlobal>0.06</WorkSpeedGlobal>
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.69</VacuumResistance>
     </equippedStatOffsets>
     <recipeMaker>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Weapon_GolemBastionShield.label>бастионный щит голема</MCW_Weapon_GolemBastionShield.label>
+  <MCW_Weapon_GolemBastionShield.description>Массивная плита из шоколадного сплава с мятным кристаллом по центру. Вне боя прижата к боку, а в бою прикрывает передний край.</MCW_Weapon_GolemBastionShield.description>
+  <MCW_Weapon_GolemGreatsword.label>колоссальный мятно-шоколадный двуручник</MCW_Weapon_GolemGreatsword.label>
+  <MCW_Weapon_GolemGreatsword.description>Обычный шоколадный меч минчо, увеличенный в несколько раз. Рукоять обмотана фольгой, по краю лезвия держится иней — человек его даже с места не сдвинет.</MCW_Weapon_GolemGreatsword.description>
+  <MCW_Bullet_UltraIceCreamCannon.label>гигантский мятный снаряд-мороженое</MCW_Bullet_UltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.label>гигантская пушка мятного мороженого</MCW_Weapon_GolemUltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.description>Тяжёлая оборонительная пушка мороженого, снятая со станка и переделанная под хват голема. Ствол толщиной с печную трубу швыряет вдаль ледяные шары.</MCW_Weapon_GolemUltraIceCreamCannon.description>
+  <MCW_Mech_ShieldGolem.label>щитовой голем минчо</MCW_Mech_ShieldGolem.label>
+  <MCW_Mech_ShieldGolem.description>МехаКэнди встроила в корпус голема генератор купольного щита и выдала ему тяжёлый шоколадный бастион. Он двигается проворнее центуриона и держит более плотный начальный щит, но восстанавливает его медленнее. Даже с разбитым ядром эта туша ещё какое-то время таранит всё подряд.</MCW_Mech_ShieldGolem.description>
+  <MCW_Feral_ShieldGolem.label>обезумевший щитовой голем минчо</MCW_Feral_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.description>Ядро разбито, индикаторы щита погасли, но привычка лезть вперёд осталась — теперь он таранит и своих, и чужих.</MCW_Feral_ShieldGolem.description>
+  <MCW_Mech_GreatswordGolem.label>голем минчо с двуручником</MCW_Mech_GreatswordGolem.label>
+  <MCW_Mech_GreatswordGolem.description>С него сняли лишнюю броню, чтобы он мог ворочать нелепо огромным мятно-шоколадным мечом. Он прыгает прямо в гущу врагов и сметает их круговым взмахом. После разрушения ядра обломок всё равно продолжает рубить всех вокруг.</MCW_Mech_GreatswordGolem.description>
+  <MCW_Feral_GreatswordGolem.label>обезумевший голем минчо с двуручником</MCW_Feral_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.description>Потерявший управление мечник, который машет своей огромной плитой в сторону любого шороха.</MCW_Feral_GreatswordGolem.description>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>осадный пушечный голем минчо</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.description>МехаКэнди просто уложила целую тяжёлую пушку мороженого прямо в руки голема. Залп отправляет два тяжёлых ледяных шара, от которых на позициях становится холодно и больно. Даже с разбитым ядром махина ещё какое-то время крушит всё на остатках заряда.</MCW_Mech_UltraIceCreamCannonGolem.description>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>обезумевший пушечный голем минчо</MCW_Feral_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.description>Система наведения давно выгорела; он больше не целится и просто лупит раскалённым стволом по всему живому.</MCW_Feral_UltraIceCreamCannonGolem.description>
+</LanguageData>

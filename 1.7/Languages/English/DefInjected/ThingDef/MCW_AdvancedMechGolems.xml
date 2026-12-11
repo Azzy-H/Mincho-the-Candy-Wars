@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Weapon_GolemBastionShield.label>golem bastion tower shield</MCW_Weapon_GolemBastionShield.label>
+  <MCW_Weapon_GolemBastionShield.description>A slab of chocolate-alloy plate with a mint crystal set in the middle. Kept tucked aside until combat starts, then raised to cover the front line.</MCW_Weapon_GolemBastionShield.description>
+  <MCW_Weapon_GolemGreatsword.label>colossal mint-chocolate bar greatsword</MCW_Weapon_GolemGreatsword.label>
+  <MCW_Weapon_GolemGreatsword.description>The classic Mincho chocolate-bar sword scaled up several times over. Foil wraps the hilt while frost clings to the thick blade; no human could even lift it.</MCW_Weapon_GolemGreatsword.description>
+  <MCW_Bullet_UltraIceCreamCannon.label>ultra mint ice cream shell</MCW_Bullet_UltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.label>ultra mint ice cream siege cannon</MCW_Weapon_GolemUltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.description>A heavy ice cream defense cannon pulled off its turret mount and fitted with golem grips. The barrel is as wide as a stovepipe and hurls rock-hard frozen shells downrange.</MCW_Weapon_GolemUltraIceCreamCannon.description>
+  <MCW_Mech_ShieldGolem.label>shield Mincho golem</MCW_Mech_ShieldGolem.label>
+  <MCW_Mech_ShieldGolem.description>MechaCandy built a wide-area shield generator into a golem chassis and handed it a slab of chocolate alloy. It keeps pace better than a centurion and starts with a thicker barrier, though the shield takes longer to recharge once broken. Even after its core shatters, the hulk keeps charging blindly for a while.</MCW_Mech_ShieldGolem.description>
+  <MCW_Feral_ShieldGolem.label>feral shield Mincho golem</MCW_Feral_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.description>Its core is gone and the shield lights are dead, yet it still remembers how to stand in front, ramming friend and foe alike.</MCW_Feral_ShieldGolem.description>
+  <MCW_Mech_GreatswordGolem.label>greatsword Mincho golem</MCW_Mech_GreatswordGolem.label>
+  <MCW_Mech_GreatswordGolem.description>Stripped of extra plating so it can swing an absurdly oversized mint-chocolate greatsword. It leaps straight into a crowd and whips the blade around in a freezing sweep. Shatter its core and the wreck keeps hacking wildly anyway.</MCW_Mech_GreatswordGolem.description>
+  <MCW_Feral_GreatswordGolem.label>feral greatsword Mincho golem</MCW_Feral_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.description>A headless greatsword golem running on leftover momentum, swinging its massive slab toward any sound it hears.</MCW_Feral_GreatswordGolem.description>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>ultra ice cream cannon Mincho golem</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.description>MechaCandy bolted an entire heavy ice cream cannon straight into a golem's arms. It spits two heavy frozen shells per burst that hit hard and cold. Even when the core breaks, the frame keeps thrashing around on residual power.</MCW_Mech_UltraIceCreamCannonGolem.description>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>feral ultra ice cream cannon Mincho golem</MCW_Feral_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.description>With its fire-control burned out, it stops aiming and simply clubs anything moving with the hot barrel.</MCW_Feral_UltraIceCreamCannonGolem.description>
+</LanguageData>

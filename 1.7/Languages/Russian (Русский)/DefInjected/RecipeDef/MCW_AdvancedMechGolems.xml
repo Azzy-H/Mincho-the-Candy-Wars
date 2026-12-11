@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem_Recipe.label>вырастить щитового голема минчо</MCW_Mech_ShieldGolem_Recipe.label>
+  <MCW_Mech_ShieldGolem_Recipe.description>Вырастить щитового голема минчо с командным щитом и тяжёлым бастионом.</MCW_Mech_ShieldGolem_Recipe.description>
+  <MCW_Mech_GreatswordGolem_Recipe.label>вырастить голема минчо с двуручником</MCW_Mech_GreatswordGolem_Recipe.label>
+  <MCW_Mech_GreatswordGolem_Recipe.description>Вырастить штурмового голема с колоссальным мятно-шоколадным двуручником.</MCW_Mech_GreatswordGolem_Recipe.description>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>вырастить пушечного голема минчо</MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>Вырастить осадного голема с тяжёлой пушкой мятного мороженого.</MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>
+  <MCW_ResurrectAdvancedGolem.label>воскресить старшего голема минчо</MCW_ResurrectAdvancedGolem.label>
+  <MCW_ResurrectAdvancedGolem.description>Поднять из соответствующих обломков щитового, мечного или пушечного голема минчо.</MCW_ResurrectAdvancedGolem.description>
+</LanguageData>

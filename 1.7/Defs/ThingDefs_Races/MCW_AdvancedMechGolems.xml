@@ -1,0 +1,1099 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  
+  <HediffDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_GreatswordGolem_RotationSlash_Hediff</defName>
+    <label>colossal rotation slash</label>
+    <description>Spinning the colossal mint-chocolate greatsword in a wide sweeping arc.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.45, 0.95, 0.80)</defaultLabelColor>
+    <comps>
+      <li Class="Mincho_The_Mint_Choco_Slime.HediffCompProperties_RotationSlash">
+        <radius>5.2</radius>
+        <damageDef>Cut</damageDef>
+        <pawnCooldownTicks>90</pawnCooldownTicks>
+        <soundDef>Execute_Cut</soundDef>
+        <rotationTicks>3</rotationTicks>
+        <slashMoteSetting>
+          <moteDefs>
+            <li>Mincho_RotationSlash_Slash_Mote_A</li>
+            <li>Mincho_RotationSlash_Slash_Mote_B</li>
+          </moteDefs>
+          <moteScale>1.3~1.8</moteScale>
+        </slashMoteSetting>
+        <slashFleshMoteSetting>
+          <moteDefs>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_A</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_B</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_C</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_D</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_E</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_F</li>
+            <li>Mincho_RotationSlash_Slash_Flesh_Mote_G</li>
+          </moteDefs>
+          <moteScale>1.2~1.7</moteScale>
+        </slashFleshMoteSetting>
+        <rotationMoteSetting>
+          <moteDefs>
+            <li>Mincho_RotationSlash_Rotation_Mote_A</li>
+            <li>Mincho_RotationSlash_Rotation_Mote_B</li>
+          </moteDefs>
+          <moteScale>7.0~8.5</moteScale>
+        </rotationMoteSetting>
+        <addedHediffDef>Mincho_RotationSlash_Debuff_Hediff</addedHediffDef>
+        <abilityDef>MCW_GreatswordGolem_RotationSlash</abilityDef>
+        <reduceCooltimeAfterKill>120</reduceCooltimeAfterKill>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <AbilityDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_GreatswordGolem_JumpAttack</defName>
+    <label>golem leap strike</label>
+    <description>Vault toward a target spot and bring the greatsword crashing down into the enemy line.</description>
+    <cooldownTicksRange>1200</cooldownTicksRange>
+    <iconPath>Mincho_UI/Mincho_JumpAttack</iconPath>
+    <aiCanUse>false</aiCanUse>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <verbProperties Class="Mincho_The_Mint_Choco_Slime.VerbProperties_JumpAttack">
+      <verbClass>Mincho_The_Mint_Choco_Slime.Verb_JumpAttack</verbClass>
+      <label>jump</label>
+      <violent>true</violent>
+      <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+      <warmupTime>0.5</warmupTime>
+      <range>12.9</range>
+      <requireLineOfSight>true</requireLineOfSight>
+      <soundCast>Longjump_Jump</soundCast>
+      <soundLanding>Longjump_Land</soundLanding>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+      </targetParams>
+      <abilityDef>MCW_GreatswordGolem_JumpAttack</abilityDef>
+      <pawnFlyerOverrideDef>Mincho_PawnJumpAttack</pawnFlyerOverrideDef>
+      <radius>4</radius>
+      <wallDef>Mincho_DummyWallBlocker</wallDef>
+      <landingPositionSpawnThingDef>Mincho_DummyForWall</landingPositionSpawnThingDef>
+    </verbProperties>
+    <jobDef>CastJump</jobDef>
+  </AbilityDef>
+
+  <AbilityDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_GreatswordGolem_RotationSlash</defName>
+    <label>colossal rotation slash</label>
+    <description>Spin in place with the greatsword extended, sweeping everything around the golem.</description>
+    <targetRequired>False</targetRequired>
+    <canUseAoeToGetTargets>False</canUseAoeToGetTargets>
+    <iconPath>Mincho_UI/Mincho_RotationSlash</iconPath>
+    <aiCanUse>false</aiCanUse>
+    <warmupStartSound>Excute</warmupStartSound>
+    <casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+    <showOnCharacterCard>false</showOnCharacterCard>
+    <cooldownTicksRange>1800</cooldownTicksRange>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>5.2</range>
+      <violent>true</violent>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>MCW_GreatswordGolem_RotationSlash_Hediff</hediffDef>
+        <onlyApplyToSelf>True</onlyApplyToSelf>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  
+  
+  <ThingDef ParentName="BaseMeleeWeapon_Blunt_Quality" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Weapon_GolemBastionShield</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechWeaponExtension">
+        <offsetNorth>(0.28, -0.38)</offsetNorth>
+        <offsetEast>(0.34, -0.35)</offsetEast>
+        <offsetSouth>(0.28, -0.38)</offsetSouth>
+        <offsetWest>(-0.34, -0.35)</offsetWest>
+      </li>
+    </modExtensions>
+    <label>golem bastion tower shield</label>
+    <description>A slab of chocolate-alloy plate with a mint crystal set in the middle. Kept tucked aside until combat starts, then raised to cover the front line.</description>
+    <graphicData>
+      <texPath>MCW/Weapons/MCW_Weapon_GolemBastionShield</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.35, 2.35)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1400</MarketValue>
+      <Mass>18</Mass>
+      <MaxHitPoints>600</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <equippedAngleOffset>-43</equippedAngleOffset>
+    <destroyOnDrop>true</destroyOnDrop>
+    <tradeability>None</tradeability>
+    <recipeMaker Inherit="False" IsNull="True" />
+    <weaponTags Inherit="False">
+      <li>MCW_GolemBastionShield</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Melee</li>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>bastion shield bash</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>42</power>
+        <cooldownTime>2.2</cooldownTime>
+        <armorPenetration>0.40</armorPenetration>
+        <extraMeleeDamages>
+          <li>
+            <def>Stun</def>
+            <amount>18</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+  </ThingDef>
+
+  
+  <ThingDef ParentName="BaseWeapon" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Weapon_GolemGreatsword</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechWeaponExtension">
+        <offsetNorth>(0.55, -0.55)</offsetNorth>
+        <offsetEast>(0.50, -0.45)</offsetEast>
+        <offsetSouth>(0.55, -0.55)</offsetSouth>
+        <offsetWest>(-0.50, -0.45)</offsetWest>
+        <idleAimAngle>125</idleAimAngle>
+      </li>
+    </modExtensions>
+    <label>colossal mint-chocolate bar greatsword</label>
+    <description>The classic Mincho chocolate-bar sword scaled up several times over. Foil wraps the hilt while frost clings to the thick blade; no human could even lift it.</description>
+    <graphicData>
+      <texPath>MCW/Weapons/MCW_Weapon_GolemGreatsword</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.5, 3.5)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>1600</MarketValue>
+      <Mass>16</Mass>
+    </statBases>
+    <equippedAngleOffset>0</equippedAngleOffset>
+    <equippedDistanceOffset>0.65</equippedDistanceOffset>
+    <destroyOnDrop>true</destroyOnDrop>
+    <tradeability>None</tradeability>
+    <weaponTags>
+      <li>MCW_GolemGreatsword</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>Melee</li>
+      <li>MeleePiercer</li>
+    </weaponClasses>
+    <tools>
+      <li>
+        <label>colossal mint edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>62</power>
+        <cooldownTime>1.85</cooldownTime>
+        <armorPenetration>0.68</armorPenetration>
+        <extraMeleeDamages>
+          <li>
+            <def>Frostbite</def>
+            <amount>12</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>chocolate bar point</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>54</power>
+        <cooldownTime>1.75</cooldownTime>
+        <armorPenetration>0.75</armorPenetration>
+      </li>
+    </tools>
+  </ThingDef>
+
+  
+  <ThingDef ParentName="BaseBullet" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Bullet_UltraIceCreamCannon</defName>
+    <label>ultra mint ice cream shell</label>
+    <thingClass>MinchoCandyWars.Buildings.Defense.Projectile_MintSnowball</thingClass>
+    <graphicData>
+      <texPath>Projectile/MCW_ChocoRailSlug</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.95, 0.95)</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>85</damageAmountBase>
+      <armorPenetrationBase>0.90</armorPenetrationBase>
+      <stoppingPower>3.5</stoppingPower>
+      <speed>110</speed>
+    </projectile>
+    <comps>
+      <li Class="MinchoCandyWars.Projectiles.CompProperties_CandyTrail" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseWeapon" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Weapon_GolemUltraIceCreamCannon</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechWeaponExtension">
+        <offsetNorth>(0.45, -0.25)</offsetNorth>
+        <offsetEast>(0.45, -0.20)</offsetEast>
+        <offsetSouth>(0.45, -0.25)</offsetSouth>
+        <offsetWest>(-0.45, -0.20)</offsetWest>
+        <idleAimAngle>55</idleAimAngle>
+      </li>
+    </modExtensions>
+    <label>ultra mint ice cream siege cannon</label>
+    <description>A heavy ice cream defense cannon pulled off its turret mount and fitted with golem grips. The barrel is as wide as a stovepipe and hurls rock-hard frozen shells downrange.</description>
+    <graphicData>
+      <texPath>MCW/Weapons/MCW_Weapon_GolemUltraIceCreamCannon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.8, 3.8)</drawSize>
+    </graphicData>
+    <equippedAngleOffset>0</equippedAngleOffset>
+    <statBases>
+      <MarketValue>2400</MarketValue>
+      <Mass>26</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.78</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.95</AccuracyLong>
+      <RangedWeapon_Cooldown>4.2</RangedWeapon_Cooldown>
+    </statBases>
+    <destroyOnDrop>true</destroyOnDrop>
+    <tradeability>None</tradeability>
+    <weaponTags>
+      <li>MCW_GolemUltraIceCreamCannon</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>MCW_Bullet_UltraIceCreamCannon</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>44.9</range>
+        <minRange>4.9</minRange>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>18</ticksBetweenBurstShots>
+        <soundCast>Shot_TurretSniper</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>waffle siege barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>32</power>
+        <cooldownTime>2.2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  
+  <ThingDef ParentName="HeavyMechanoid" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_ShieldGolem</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechExtension">
+        <weaponAimOffset>(0, 0.70)</weaponAimOffset>
+      </li>
+    </modExtensions>
+    <label>shield Mincho golem</label>
+    <description>MechaCandy built a wide-area shield generator into a golem chassis and handed it a slab of chocolate alloy. It keeps pace better than a centurion and starts with a thicker barrier, though the shield takes longer to recharge once broken. Even after its core shatters, the hulk keeps charging blindly for a while.</description>
+    <statBases>
+      <MoveSpeed>3.8</MoveSpeed>
+      <MarketValue>5800</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>35</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>2.0</ArmorRating_Heat>
+      <IncomingDamageFactor>0.18</IncomingDamageFactor>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <BandwidthCost>8</BandwidthCost>
+    </statBases>
+    <uiIconScale>1.75</uiIconScale>
+    <comps>
+      
+      <li Class="CompProperties_ProjectileInterceptor">
+        <radius>6</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <color>(0.35, 0.92, 0.78)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>520</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>3000</chargeDurationTicks>
+        <rechargeHitPointsIntervalTicks>240</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>1800</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+    </comps>
+    <race>
+      <body>MinchoGolem</body>
+      <baseBodySize>8.5</baseBodySize>
+      <baseHealthScale>16</baseHealthScale>
+      <hasCorpse>true</hasCorpse>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+      <mechEnabledWorkTypes Inherit="False">
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <deathAction Class="MinchoCandyWars.DeathAction.DeathActionProperties_MechGolem" Inherit="False">
+        <feralKindDef>MCW_Feral_ShieldGolem</feralKindDef>
+      </deathAction>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+    <tools Inherit="False">
+      <li>
+        <label>shield ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>45</power>
+        <cooldownTime>2.2</cooldownTime>
+        <linkedBodyPartsGroup>Hands</linkedBodyPartsGroup>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="HeavyMechanoidKind" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_ShieldGolem</defName>
+    <label>shield Mincho golem</label>
+    <race>MCW_Mech_ShieldGolem</race>
+    <combatPower>6200</combatPower>
+    <allowInMechClusters>false</allowInMechClusters>
+    <weaponMoney>99999~99999</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>MCW_GolemBastionShield</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/ShieldGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+          <shadowData>
+            <volume>(1.1,0.8,0.5)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/ShieldGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="AnimalThingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_ShieldGolem</defName>
+    <label>berserk shield Mincho golem</label>
+    <description>Its core is gone and the shield lights are dead, yet it still remembers how to stand in front, ramming friend and foe alike.</description>
+    <statBases>
+      <MoveSpeed>3.8</MoveSpeed>
+      <MarketValue>5800</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>35</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.25</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.2</ArmorRating_Heat>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <PainShockThreshold>5</PainShockThreshold>
+      <IncomingDamageFactor>0.22</IncomingDamageFactor>
+      <Wildness>1</Wildness>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </statBases>
+    <uiIconScale>1.75</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemRemains" />
+    </comps>
+    <tools>
+      <li>
+        <label>bastion shield slam</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>54</power>
+        <cooldownTime>2.1</cooldownTime>
+        <armorPenetration>0.42</armorPenetration>
+        <linkedBodyPartsGroup>Hands</linkedBodyPartsGroup>
+        <extraMeleeDamages>
+          <li>
+            <def>Stun</def>
+            <amount>18</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>fortress ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>46</power>
+        <cooldownTime>1.9</cooldownTime>
+        <linkedBodyPartsGroup>FullHead</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <useMeatFrom>Cassowary</useMeatFrom>
+      <deathAction>
+        <workerClass>MinchoWitch.DeathActionWorker_DestroyCorpse_MinchoGolem</workerClass>
+      </deathAction>
+      <body>MinchoGolem</body>
+      <fleshType>Mincho_FleshTypeDef</fleshType>
+      <bloodDef>Mincho_Filth_BloodDef</bloodDef>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
+      <baseBodySize>8.5</baseBodySize>
+      <baseHungerRate>3.5</baseHungerRate>
+      <baseHealthScale>12.0</baseHealthScale>
+      <foodType>VegetarianRoughAnimal, DendrovoreAnimal</foodType>
+      <leatherDef>Leather_Dog</leatherDef>
+      <trainability>None</trainability>
+      <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+      <lifeExpectancy>220</lifeExpectancy>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+          <soundCall>Pawn_MinchoGolem_Myack</soundCall>
+          <soundAngry>Pawn_MinchoGolem_Myack</soundAngry>
+          <soundWounded>Pawn_MinchoGolem_Wounded</soundWounded>
+          <soundDeath>Pawn_MinchoGolem_Death</soundDeath>
+        </li>
+      </lifeStageAges>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_ShieldGolem</defName>
+    <label>berserk shield Mincho golem</label>
+    <race>MCW_Feral_ShieldGolem</race>
+    <combatPower>6200</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/ShieldGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+          <shadowData>
+            <volume>(1.1,0.8,0.5)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/ShieldGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  
+  <ThingDef ParentName="HeavyMechanoid" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_GreatswordGolem</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechExtension">
+        <weaponAimOffset>(0, 0.55)</weaponAimOffset>
+      </li>
+    </modExtensions>
+    <label>greatsword Mincho golem</label>
+    <description>Stripped of extra plating so it can swing an absurdly oversized mint-chocolate greatsword. It leaps straight into a crowd and whips the blade around in a freezing sweep. Shatter its core and the wreck keeps hacking wildly anyway.</description>
+    <statBases>
+      <MoveSpeed>6.2</MoveSpeed>
+      <MarketValue>6000</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>35</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+      <ArmorRating_Heat>2.0</ArmorRating_Heat>
+      <IncomingDamageFactor>0.22</IncomingDamageFactor>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <BandwidthCost>8</BandwidthCost>
+    </statBases>
+    <uiIconScale>1.75</uiIconScale>
+    <race>
+      <body>MinchoGolem</body>
+      <baseBodySize>8.2</baseBodySize>
+      <baseHealthScale>14</baseHealthScale>
+      <hasCorpse>true</hasCorpse>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+      <mechEnabledWorkTypes Inherit="False">
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <deathAction Class="MinchoCandyWars.DeathAction.DeathActionProperties_MechGolem" Inherit="False">
+        <feralKindDef>MCW_Feral_GreatswordGolem</feralKindDef>
+      </deathAction>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+    
+    <tools Inherit="False" />
+  </ThingDef>
+
+  <PawnKindDef ParentName="HeavyMechanoidKind" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_GreatswordGolem</defName>
+    <label>greatsword Mincho golem</label>
+    <race>MCW_Mech_GreatswordGolem</race>
+    <combatPower>6500</combatPower>
+    <allowInMechClusters>false</allowInMechClusters>
+    <weaponMoney>99999~99999</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>MCW_GolemGreatsword</li>
+    </weaponTags>
+    <abilities>
+      <li>MCW_GreatswordGolem_JumpAttack</li>
+      <li>MCW_GreatswordGolem_RotationSlash</li>
+    </abilities>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/GreatswordGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+          <shadowData>
+            <volume>(1.05,0.8,0.5)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/GreatswordGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="AnimalThingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_GreatswordGolem</defName>
+    <label>berserk greatsword Mincho golem</label>
+    <description>A headless greatsword golem running on leftover momentum, swinging its massive slab toward any sound it hears.</description>
+    <statBases>
+      <MoveSpeed>6.2</MoveSpeed>
+      <MarketValue>6000</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>35</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.15</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.05</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.2</ArmorRating_Heat>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <PainShockThreshold>5</PainShockThreshold>
+      <IncomingDamageFactor>0.25</IncomingDamageFactor>
+      <Wildness>1</Wildness>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </statBases>
+    <uiIconScale>1.75</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemRemains" />
+    </comps>
+    <tools>
+      <li>
+        <label>colossal mint cleave</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>66</power>
+        <cooldownTime>1.85</cooldownTime>
+        <armorPenetration>0.68</armorPenetration>
+        <linkedBodyPartsGroup>Hands</linkedBodyPartsGroup>
+        <extraMeleeDamages>
+          <li>
+            <def>Frostbite</def>
+            <amount>12</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+    <race>
+      <useMeatFrom>Cassowary</useMeatFrom>
+      <deathAction>
+        <workerClass>MinchoWitch.DeathActionWorker_DestroyCorpse_MinchoGolem</workerClass>
+      </deathAction>
+      <body>MinchoGolem</body>
+      <fleshType>Mincho_FleshTypeDef</fleshType>
+      <bloodDef>Mincho_Filth_BloodDef</bloodDef>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
+      <baseBodySize>8.2</baseBodySize>
+      <baseHungerRate>3.5</baseHungerRate>
+      <baseHealthScale>11.5</baseHealthScale>
+      <foodType>VegetarianRoughAnimal, DendrovoreAnimal</foodType>
+      <leatherDef>Leather_Dog</leatherDef>
+      <trainability>None</trainability>
+      <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+      <lifeExpectancy>220</lifeExpectancy>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+          <soundCall>Pawn_MinchoGolem_Myack</soundCall>
+          <soundAngry>Pawn_MinchoGolem_Myack</soundAngry>
+          <soundWounded>Pawn_MinchoGolem_Wounded</soundWounded>
+          <soundDeath>Pawn_MinchoGolem_Death</soundDeath>
+        </li>
+      </lifeStageAges>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_GreatswordGolem</defName>
+    <label>berserk greatsword Mincho golem</label>
+    <race>MCW_Feral_GreatswordGolem</race>
+    <combatPower>6500</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/GreatswordGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+          <shadowData>
+            <volume>(1.05,0.8,0.5)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/GreatswordGolem/Texture</texPath>
+          <drawSize>5.2</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  
+  <ThingDef ParentName="HeavyMechanoid" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_UltraIceCreamCannonGolem</defName>
+    <modExtensions>
+      <li Class="MinchoCandyWars.Review.ChildMechExtension">
+        <weaponAimOffset>(0, 0.55)</weaponAimOffset>
+      </li>
+    </modExtensions>
+    <label>ultra mint ice cream cannon Mincho golem</label>
+    <description>MechaCandy bolted an entire heavy ice cream cannon straight into a golem's arms. It spits two heavy frozen shells per burst that hit hard and cold. Even when the core breaks, the frame keeps thrashing around on residual power.</description>
+    <statBases>
+      <MoveSpeed>4.4</MoveSpeed>
+      <MarketValue>8500</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>40</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.20</ArmorRating_Blunt>
+      <ArmorRating_Heat>2.0</ArmorRating_Heat>
+      <IncomingDamageFactor>0.20</IncomingDamageFactor>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <BandwidthCost>10</BandwidthCost>
+    </statBases>
+    <uiIconScale>1.85</uiIconScale>
+    <race>
+      <body>MinchoGolem</body>
+      <baseBodySize>9.0</baseBodySize>
+      <baseHealthScale>18</baseHealthScale>
+      <hasCorpse>true</hasCorpse>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+      <mechEnabledWorkTypes Inherit="False">
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <lifeStageAges Inherit="False">
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+      <deathAction Class="MinchoCandyWars.DeathAction.DeathActionProperties_MechGolem" Inherit="False">
+        <feralKindDef>MCW_Feral_UltraIceCreamCannonGolem</feralKindDef>
+      </deathAction>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+    <tools Inherit="False">
+      <li>
+        <label>heavy tank slam</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>55</power>
+        <cooldownTime>2.2</cooldownTime>
+        <linkedBodyPartsGroup>Hands</linkedBodyPartsGroup>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="HeavyMechanoidKind" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_UltraIceCreamCannonGolem</defName>
+    <label>ultra mint ice cream cannon Mincho golem</label>
+    <race>MCW_Mech_UltraIceCreamCannonGolem</race>
+    <combatPower>8000</combatPower>
+    <allowInMechClusters>false</allowInMechClusters>
+    <weaponMoney>99999~99999</weaponMoney>
+    <weaponTags Inherit="False">
+      <li>MCW_GolemUltraIceCreamCannon</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/UltraIceCreamCannonGolem/Texture</texPath>
+          <drawSize>5.5</drawSize>
+          <shadowData>
+            <volume>(1.2,0.85,0.55)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/UltraIceCreamCannonGolem/Texture</texPath>
+          <drawSize>5.5</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef ParentName="AnimalThingBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_UltraIceCreamCannonGolem</defName>
+    <label>berserk ultra mint ice cream cannon Mincho golem</label>
+    <description>With its fire-control burned out, it stops aiming and simply clubs anything moving with the hot barrel.</description>
+    <statBases>
+      <MoveSpeed>4.6</MoveSpeed>
+      <MarketValue>8500</MarketValue>
+      <ComfyTemperatureMin>-273</ComfyTemperatureMin>
+      <ComfyTemperatureMax>40</ComfyTemperatureMax>
+      <ArmorRating_Sharp>1.25</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.20</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.2</ArmorRating_Heat>
+      <PsychicSensitivity>0</PsychicSensitivity>
+      <PainShockThreshold>5</PainShockThreshold>
+      <IncomingDamageFactor>0.24</IncomingDamageFactor>
+      <Wildness>1</Wildness>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </statBases>
+    <uiIconScale>1.85</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemRemains" />
+    </comps>
+    <tools>
+      <li>
+        <label>pressurized fist smash</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>72</power>
+        <cooldownTime>2.1</cooldownTime>
+        <armorPenetration>0.55</armorPenetration>
+        <linkedBodyPartsGroup>Hands</linkedBodyPartsGroup>
+        <extraMeleeDamages>
+          <li>
+            <def>Stun</def>
+            <amount>18</amount>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>fortress ram</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>58</power>
+        <cooldownTime>2.0</cooldownTime>
+        <linkedBodyPartsGroup>FullHead</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+    <race>
+      <useMeatFrom>Cassowary</useMeatFrom>
+      <deathAction>
+        <workerClass>MinchoWitch.DeathActionWorker_DestroyCorpse_MinchoGolem</workerClass>
+      </deathAction>
+      <body>MinchoGolem</body>
+      <fleshType>Mincho_FleshTypeDef</fleshType>
+      <bloodDef>Mincho_Filth_BloodDef</bloodDef>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
+      <baseBodySize>9.0</baseBodySize>
+      <baseHungerRate>3.5</baseHungerRate>
+      <baseHealthScale>13.0</baseHealthScale>
+      <foodType>VegetarianRoughAnimal, DendrovoreAnimal</foodType>
+      <leatherDef>Leather_Dog</leatherDef>
+      <trainability>None</trainability>
+      <manhunterOnDamageChance>1.00</manhunterOnDamageChance>
+      <lifeExpectancy>220</lifeExpectancy>
+      <lifeStageAges>
+        <li>
+          <def>AnimalAdult</def>
+          <minAge>0</minAge>
+          <soundCall>Pawn_MinchoGolem_Myack</soundCall>
+          <soundAngry>Pawn_MinchoGolem_Myack</soundAngry>
+          <soundWounded>Pawn_MinchoGolem_Wounded</soundWounded>
+          <soundDeath>Pawn_MinchoGolem_Death</soundDeath>
+        </li>
+      </lifeStageAges>
+      <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+    </race>
+  </ThingDef>
+
+  <PawnKindDef ParentName="AnimalKindBase" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Feral_UltraIceCreamCannonGolem</defName>
+    <label>berserk ultra mint ice cream cannon Mincho golem</label>
+    <race>MCW_Feral_UltraIceCreamCannonGolem</race>
+    <combatPower>8000</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>MCW/Mechs/UltraIceCreamCannonGolem/Texture</texPath>
+          <drawSize>5.5</drawSize>
+          <shadowData>
+            <volume>(1.2,0.85,0.55)</volume>
+            <offset>(0,0,-0.5)</offset>
+          </shadowData>
+        </bodyGraphicData>
+        <dessicatedBodyGraphicData>
+          <texPath>MCW/Mechs/UltraIceCreamCannonGolem/Texture</texPath>
+          <drawSize>5.5</drawSize>
+        </dessicatedBodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  
+  <RecipeDef ParentName="HeavyMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_ShieldGolem_Recipe</defName>
+    <label>Incubate shield Mincho golem</label>
+    <description>Gestate a shield Mincho golem equipped with a team shield projector and heavy tower shield.</description>
+    <researchPrerequisite>HighMechtech</researchPrerequisite>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Mincho_BlocksMintchoco</li>
+          </thingDefs>
+        </filter>
+        <count>750</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>120</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PowerfocusChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <MCW_Mech_ShieldGolem>1</MCW_Mech_ShieldGolem>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>MCW_Mech_ShieldGolem</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="HeavyMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_GreatswordGolem_Recipe</defName>
+    <label>Incubate greatsword Mincho golem</label>
+    <description>Gestate a shock golem carrying a colossal mint-chocolate greatsword.</description>
+    <researchPrerequisite>HighMechtech</researchPrerequisite>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Mincho_BlocksMintchoco</li>
+          </thingDefs>
+        </filter>
+        <count>750</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>140</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>PowerfocusChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <MCW_Mech_GreatswordGolem>1</MCW_Mech_GreatswordGolem>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>MCW_Mech_GreatswordGolem</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="HeavyMechanoidRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_Mech_UltraIceCreamCannonGolem_Recipe</defName>
+    <label>Incubate ultra mint ice cream cannon Mincho golem</label>
+    <description>Gestate a siege golem carrying a heavy mint ice cream cannon.</description>
+    <researchPrerequisite>UltraMechtech</researchPrerequisite>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Mincho_BlocksMintchoco</li>
+          </thingDefs>
+        </filter>
+        <count>1000</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>200</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>7</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SubcoreRegular</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>NanostructuringChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <MCW_Mech_UltraIceCreamCannonGolem>1</MCW_Mech_UltraIceCreamCannonGolem>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>MCW_Mech_UltraIceCreamCannonGolem</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="BaseMechanoidResurrectionRecipe" MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_ResurrectAdvancedGolem</defName>
+    <label>Resurrect advanced Mincho golem</label>
+    <description>Bring a destroyed shield, greatsword, or ultra ice cream cannon Mincho golem back from its remains.</description>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Corpses</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Mincho_BlocksMintchoco</li>
+          </thingDefs>
+        </filter>
+        <count>300</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>40</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
+        <li>Mincho_BlocksMintchoco</li>
+        <li>Plasteel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+</Defs>

@@ -59,6 +59,7 @@
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>21600</disappearsAfterTicks>        <!-- 6 hours -->
+        <showRemainingTime>true</showRemainingTime>
       </li>
       <li Class="MinchoCandyWars.Abilities.AmberonCandy.HediffCompProperties_HardCandyMeleeDebuff">
         <debuffHediffDef>MCW_SplashedIceCream</debuffHediffDef>
@@ -90,6 +91,7 @@
     <comps>
       <li Class="HediffCompProperties_Disappears">
         <disappearsAfterTicks>3600</disappearsAfterTicks>        <!-- 1 hour -->
+        <showRemainingTime>true</showRemainingTime>
       </li>
     </comps>
   </HediffDef>

@@ -46,6 +46,7 @@
     <increasesPopulation>false</increasesPopulation>
     <handlesWorldObjectTimeoutInspectString>true</handlesWorldObjectTimeoutInspectString>
     <gravShipsCanLandOn>true</gravShipsCanLandOn>
+    <minMapSize>(200, 1, 200)</minMapSize>
     <tags>
       <li>MCW_RecycleHQ</li>
     </tags>

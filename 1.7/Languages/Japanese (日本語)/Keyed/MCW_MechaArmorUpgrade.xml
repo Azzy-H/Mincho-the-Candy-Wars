@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.MechaArmor.InspectTier>チップ強化段階：{0}</MCW.MechaArmor.InspectTier>
+  <MCW.MechaArmor.InspectMax>最大段階</MCW.MechaArmor.InspectMax>
+  <MCW.MechaArmor.InspectNextChip>次の強化に必要な素材：{0} ×1（{1} へ）</MCW.MechaArmor.InspectNextChip>
+  <MCW.MechaArmor.GizmoLabel>チップ装着強化 ({0})</MCW.MechaArmor.GizmoLabel>
+  <MCW.MechaArmor.GizmoDesc>{0}を1個差し込み、着用中のミンチョメカニター服を{1}から{2}へ強化する。帯域・メカ作業速度・移動速度・全体作業速度が上がる。</MCW.MechaArmor.GizmoDesc>
+  <MCW.MechaArmor.NeedChip>{0} ×1 が必要</MCW.MechaArmor.NeedChip>
+  <MCW.MechaArmor.NoChipFound>使用可能な {0} が見つかりません。</MCW.MechaArmor.NoChipFound>
+  <MCW.MechaArmor.UpgradeComplete>{0} は {1} にチップを組み込み、{2} へ強化しました！</MCW.MechaArmor.UpgradeComplete>
+  <MCW.MechaArmor.StatExplanation>チップ強化 ({0})</MCW.MechaArmor.StatExplanation>
+  <MCW.MechaArmor.FloatMenuInsert>{0} を {1} に装着して強化する</MCW.MechaArmor.FloatMenuInsert>
+</LanguageData>

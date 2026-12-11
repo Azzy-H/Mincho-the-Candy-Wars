@@ -74,6 +74,12 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         if (quest.State != QuestState.Ongoing) return;
         var map = Site?.Map;
         if (Kind == 5 && map != null) CheckOutpostGarrison(map);
+        if (Kind == 6 && map != null && !ComputerKilled && Computer == null)
+        {
+            // 旧存档兜底：若此前因地图尺寸或缺失DLC导致主脑电脑未生成，进图后自动补齐到中央。
+            Computer = map.listerThings.ThingsOfDef(MCW_ThingDefOf.MCWQ101_ContactComputer).FirstOrDefault()
+                ?? MissionBuildings.SpawnContactComputer(map, Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_RecycleCorp_Faction));
+        }
         if (map != null && !Entered) { Entered = true; EnteredAt = Find.TickManager.TicksGame; StoryUtility.Letter("MinchoCandyWars.Mission.Title".Translate().RawText, DescriptionPart); }
         if (map != null && Entered) Reinforce(map);
         bool success = Kind switch
@@ -205,10 +211,18 @@ public class MissionObjective : QuestPart, ITickableQuestPart
             0 or 5 or 10 or 14 => "MCW_Mech_Battle", _ => "MCW_Mech_Defender"
         };
         var entry = HeadquartersLayout.ReinforcementEntry(map, slot);
-        // One golem replaces a defender per rotation; do not increase wave size or cadence.
-        int golems = slot == 15 ? 1 : 0;
-        MissionBuildings.Spawn(map, faction, kind, FinalScale - golems, true, entry);
-        if (golems > 0) MissionBuildings.Spawn(map, faction, "MinchoWitch_MinchoGolem", golems, true, entry);
+        // 终局友军轮换加入高级珉巧魔像（仅替换 1 名常规单位，不增加波次规模与频率）。
+        string specialGolem = slot switch
+        {
+            3 when ModsConfig.BiotechActive => "MCW_Mech_ShieldGolem",
+            8 when ModsConfig.BiotechActive => "MCW_Mech_GreatswordGolem",
+            12 when ModsConfig.BiotechActive => "MCW_Mech_UltraIceCreamCannonGolem",
+            15 => "MinchoWitch_MinchoGolem",
+            _ => null
+        };
+        int golems = specialGolem != null ? 1 : 0;
+        MissionBuildings.Spawn(map, faction, kind, Math.Max(0, FinalScale - golems), true, entry);
+        if (golems > 0) MissionBuildings.Spawn(map, faction, specialGolem, golems, true, entry);
         WaveSlot++; NextWave = now + 1250;
     }
     public int WaveSlot;

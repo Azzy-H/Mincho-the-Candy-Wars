@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem.label>대방패 민초 골렘</MCW_Mech_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.label>폭주 대방패 민초 골렘</MCW_Feral_ShieldGolem.label>
+  <MCW_Mech_GreatswordGolem.label>대검 민초 골렘</MCW_Mech_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.label>폭주 대검 민초 골렘</MCW_Feral_GreatswordGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>초거대 민트 아이스크림 대포 민초 골렘</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>폭주 초거대 민트 아이스크림 대포 민초 골렘</MCW_Feral_UltraIceCreamCannonGolem.label>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.MechaArmor.InspectTier>芯片强化等级：{0}</MCW.MechaArmor.InspectTier>
+  <MCW.MechaArmor.InspectMax>已满级</MCW.MechaArmor.InspectMax>
+  <MCW.MechaArmor.InspectNextChip>下一阶需要：{0} ×1（升至 {1}）</MCW.MechaArmor.InspectNextChip>
+  <MCW.MechaArmor.GizmoLabel>植入芯片升级 ({0})</MCW.MechaArmor.GizmoLabel>
+  <MCW.MechaArmor.GizmoDesc>塞入 1 块{0}，把身上这件珉巧机械师服装从 {1} 升到 {2}，提高带宽、机械体工作速度、移动速度与全局工作速度。</MCW.MechaArmor.GizmoDesc>
+  <MCW.MechaArmor.NeedChip>需要 {0} ×1</MCW.MechaArmor.NeedChip>
+  <MCW.MechaArmor.NoChipFound>附近没有可用的{0}。</MCW.MechaArmor.NoChipFound>
+  <MCW.MechaArmor.UpgradeComplete>{0} 将芯片植入了{1}，服装已升级至 {2}！</MCW.MechaArmor.UpgradeComplete>
+  <MCW.MechaArmor.StatExplanation>芯片强化 ({0})</MCW.MechaArmor.StatExplanation>
+  <MCW.MechaArmor.FloatMenuInsert>将{0}植入{1}进行升级</MCW.MechaArmor.FloatMenuInsert>
+</LanguageData>

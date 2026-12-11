@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem_Recipe.label>gestate shield Mincho golem</MCW_Mech_ShieldGolem_Recipe.label>
+  <MCW_Mech_ShieldGolem_Recipe.description>Gestate a shield Mincho golem equipped with a team shield projector and heavy tower shield.</MCW_Mech_ShieldGolem_Recipe.description>
+  <MCW_Mech_GreatswordGolem_Recipe.label>gestate greatsword Mincho golem</MCW_Mech_GreatswordGolem_Recipe.label>
+  <MCW_Mech_GreatswordGolem_Recipe.description>Gestate a shock golem carrying a colossal mint-chocolate greatsword.</MCW_Mech_GreatswordGolem_Recipe.description>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>gestate ultra ice cream cannon Mincho golem</MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>Gestate a siege golem carrying a heavy mint ice cream cannon.</MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>
+  <MCW_ResurrectAdvancedGolem.label>resurrect advanced Mincho golem</MCW_ResurrectAdvancedGolem.label>
+  <MCW_ResurrectAdvancedGolem.description>Bring a destroyed shield, greatsword, or ultra ice cream cannon Mincho golem back from its remains.</MCW_ResurrectAdvancedGolem.description>
+</LanguageData>

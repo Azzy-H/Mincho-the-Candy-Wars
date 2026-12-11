@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem.label>голем Минчо с великим щитом</MCW_Mech_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.label>обезумевший голем Минчо с великим щитом</MCW_Feral_ShieldGolem.label>
+  <MCW_Mech_GreatswordGolem.label>голем-мечник Минчо</MCW_Mech_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.label>обезумевший голем-мечник Минчо</MCW_Feral_GreatswordGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>голем Минчо с ультрапушкой мятного мороженого</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>обезумевший голем Минчо с ультрапушкой</MCW_Feral_UltraIceCreamCannonGolem.label>
+</LanguageData>

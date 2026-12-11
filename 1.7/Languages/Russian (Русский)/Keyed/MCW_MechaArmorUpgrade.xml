@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.MechaArmor.InspectTier>Уровень усиления чипами: {0}</MCW.MechaArmor.InspectTier>
+  <MCW.MechaArmor.InspectMax>Макс. уровень</MCW.MechaArmor.InspectMax>
+  <MCW.MechaArmor.InspectNextChip>Для следующего уровня нужно: {0} x1 (до {1})</MCW.MechaArmor.InspectNextChip>
+  <MCW.MechaArmor.GizmoLabel>Вставить чип ({0})</MCW.MechaArmor.GizmoLabel>
+  <MCW.MechaArmor.GizmoDesc>Вставить 1 {0}, чтобы улучшить надетую броню механитора минчо с {1} до {2}, повысив полосу пропускания, скорость работы мехов, скорость передвижения и общую скорость работы.</MCW.MechaArmor.GizmoDesc>
+  <MCW.MechaArmor.NeedChip>Требуется {0} x1</MCW.MechaArmor.NeedChip>
+  <MCW.MechaArmor.NoChipFound>Поблизости нет доступного предмета: {0}.</MCW.MechaArmor.NoChipFound>
+  <MCW.MechaArmor.UpgradeComplete>{0} устанавливает чип в {1} и улучшает броню до {2}!</MCW.MechaArmor.UpgradeComplete>
+  <MCW.MechaArmor.StatExplanation>Усиление чипами ({0})</MCW.MechaArmor.StatExplanation>
+  <MCW.MechaArmor.FloatMenuInsert>Вставить {0} в {1} для улучшения</MCW.MechaArmor.FloatMenuInsert>
+</LanguageData>

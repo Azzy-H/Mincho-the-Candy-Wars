@@ -24,6 +24,8 @@ namespace MinchoCandyWars.Review
         public Vector2 offsetEast;
         public Vector2 offsetSouth;
         public Vector2 offsetWest;
+        /// <summary>可选：待机/非瞄准开火时的持枪朝向角（0 = 炮口垂直朝上，90 = 朝右）。开火瞄准时自动恢复真实目标角度。</summary>
+        public float? idleAimAngle;
 
         public Vector2 OffsetFor(Rot4 facing) => facing.AsInt switch
         {
@@ -61,6 +63,27 @@ namespace MinchoCandyWars.Review
 
             drawLoc.x += offset.x;
             drawLoc.z += offset.y;
+        }
+    }
+
+    /// <summary>
+    /// 单独修正待机/非瞄准状态下的武器持握角度（保持 ChildMechWeaponPosition.Prefix 原 2 参数签名不变以兼容枪口焰补丁）。
+    /// </summary>
+    [HarmonyPatch(typeof(PawnRenderUtility), nameof(PawnRenderUtility.DrawEquipmentAiming))]
+    public static class ChildMechWeaponIdleAngle
+    {
+        public static void Prefix(Thing eq, ref float aimAngle)
+        {
+            if (eq.ParentHolder is not Pawn_EquipmentTracker holder) return;
+
+            Pawn pawn = holder.pawn;
+            ChildMechWeaponExtension? weaponExt = eq.def.GetModExtension<ChildMechWeaponExtension>();
+            if (weaponExt?.idleAimAngle is not float idleAngle) return;
+
+            if (pawn.stances?.curStance is not Stance_Busy { neverAimWeapon: false, focusTarg.IsValid: true })
+            {
+                aimAngle = pawn.Rotation == Rot4.West ? (360f - idleAngle) % 360f : idleAngle;
+            }
         }
     }
 }

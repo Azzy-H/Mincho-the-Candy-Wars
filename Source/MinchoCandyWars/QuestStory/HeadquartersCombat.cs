@@ -102,8 +102,10 @@ public class HeadquartersCombat : MapComponent
                 cell = candidates.RandomElement();
             }
             else if (!CellFinderLoose.TryFindRandomNotEdgeCellWith(8, Valid, target, out cell)) continue;
-            var kind = DefDatabase<PawnKindDef>.GetNamed(i % 4 == 3 ? "MCW_RecycleCorp_Leader" : "MCW_RecycleCorp_Member");
-            var pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(kind,faction,forceGenerateNewPawn:true,canGeneratePawnRelations:false));
+            var kind = DefDatabase<PawnKindDef>.GetNamedSilentFail(i % 4 == 3 ? "MCW_RecycleCorp_Leader" : "MCW_RecycleCorp_Member");
+            if (kind == null) continue;
+            var pawn = MissionBuildings.SafeGeneratePawn(new PawnGenerationRequest(kind,faction,forceGenerateNewPawn:true,canGeneratePawnRelations:false));
+            if (pawn == null) continue;
             pawn.questTags ??= new List<string>(); pawn.questTags.Add(FighterTag);
             DropPodUtility.DropThingsNear(cell,target,new List<Thing>{pawn},openDelay:110,canInstaDropDuringInit:false,
                 leaveSlag:false,canRoofPunch:false,forbid:true,allowFogged:true,faction:faction);

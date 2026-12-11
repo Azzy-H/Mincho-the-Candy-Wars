@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Weapon_GolemBastionShield.label>ゴーレム要塞タワーシールド</MCW_Weapon_GolemBastionShield.label>
+  <MCW_Weapon_GolemBastionShield.description>中央にミント結晶をはめ込んだ分厚いチョコ合金の大盾。普段は脇に収め、戦闘になると前線を覆うように掲げる。</MCW_Weapon_GolemBastionShield.description>
+  <MCW_Weapon_GolemGreatsword.label>超巨大ミントチョコ大剣</MCW_Weapon_GolemGreatsword.label>
+  <MCW_Weapon_GolemGreatsword.description>ミンチョ定番の板チョコ大剣をそのまま何倍にもした一振り。銀紙を巻いた柄に霜の張った分厚い刃で、人間には持ち上げることもできない。</MCW_Weapon_GolemGreatsword.description>
+  <MCW_Bullet_UltraIceCreamCannon.label>超巨大ミントアイス砲弾</MCW_Bullet_UltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.label>超巨大ミントアイス大砲</MCW_Weapon_GolemUltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.description>防衛用の大型アイス砲を砲架から外し、ゴーレム向けに握りを付けた重砲。煙突ほど太い砲身から凍り付いた特大アイス弾を撃ち出す。</MCW_Weapon_GolemUltraIceCreamCannon.description>
+  <MCW_Mech_ShieldGolem.label>巨盾ミンチョゴーレム</MCW_Mech_ShieldGolem.label>
+  <MCW_Mech_ShieldGolem.description>千機糖がゴーレムの装甲に広域シールド発生器を組み込み、分厚いチョコ大盾を持たせた重装機。センチュリオンより足が速く初期シールドも硬いが、割れた後の回復は遅め。コアが砕けても惰性でしばらく暴れ回る。</MCW_Mech_ShieldGolem.description>
+  <MCW_Feral_ShieldGolem.label>暴走巨盾ミンチョゴーレム</MCW_Feral_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.description>コアは砕けシールドも消えたのに、前線に立つ癖だけは残っている。今では敵味方おかまいなしに突っ込んでくる。</MCW_Feral_ShieldGolem.description>
+  <MCW_Mech_GreatswordGolem.label>巨剣ミンチョゴーレム</MCW_Mech_GreatswordGolem.label>
+  <MCW_Mech_GreatswordGolem.description>余計な装甲を削ぎ落とし、途方もなく大きなミントチョコ大剣を振るうためだけに仕立てた突撃機。敵陣へ飛び込み、大剣を振り回して冷気ごと薙ぎ払う。コアが壊れても残骸が大剣を振り続ける。</MCW_Mech_GreatswordGolem.description>
+  <MCW_Feral_GreatswordGolem.label>暴走巨剣ミンチョゴーレム</MCW_Feral_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.description>制御を失った巨剣ゴーレム。物音がした方向へ、手にした巨大な板を闇雲に叩きつける。</MCW_Feral_GreatswordGolem.description>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>超巨大ミントアイス大砲ミンチョゴーレム</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.description>千機糖が大型アイス砲をそのままゴーレムの腕に抱えさせた攻城機。重い凍球を二連射し、着弾した陣地を冷たく叩き潰す。コアが砕けても残り電力でしばらく暴れ回る。</MCW_Mech_UltraIceCreamCannonGolem.description>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>暴走超巨大ミントアイス大砲ミンチョゴーレム</MCW_Feral_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.description>火器管制はとっくに焼き切れ、狙うのをやめて熱い砲身で周囲の動くものを殴りつけている。</MCW_Feral_UltraIceCreamCannonGolem.description>
+</LanguageData>

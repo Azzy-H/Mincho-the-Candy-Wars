@@ -21,6 +21,9 @@
             <li>Corpse_MCW_Mech_Defender_II</li>
             <li>Corpse_MCW_Mech_Gunner</li>
             <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
           </thingDefs>
           <specialFiltersToAllow>
             <li>AllowCorpsesMechFriendly</li>
@@ -39,6 +42,9 @@
         <li>Corpse_MCW_Mech_Defender_II</li>
         <li>Corpse_MCW_Mech_Gunner</li>
         <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
       </thingDefs>
       <specialFiltersToAllow>
         <li>AllowCorpsesMechFriendly</li>
@@ -54,6 +60,9 @@
         <li>Corpse_MCW_Mech_Defender_II</li>
         <li>Corpse_MCW_Mech_Gunner</li>
         <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
       </thingDefs>
       <specialFiltersToAllow>
         <li>AllowCorpsesMechFriendly</li>
@@ -82,6 +91,9 @@
             <li>Corpse_MCW_Mech_Defender_II</li>
             <li>Corpse_MCW_Mech_Gunner</li>
             <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
           </thingDefs>
           <specialFiltersToAllow>
             <li>AllowCorpsesMechFriendly</li>
@@ -100,6 +112,9 @@
         <li>Corpse_MCW_Mech_Defender_II</li>
         <li>Corpse_MCW_Mech_Gunner</li>
         <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
       </thingDefs>
       <specialFiltersToAllow>
         <li>AllowCorpsesMechFriendly</li>
@@ -115,6 +130,9 @@
         <li>Corpse_MCW_Mech_Defender_II</li>
         <li>Corpse_MCW_Mech_Gunner</li>
         <li>Corpse_MCW_Mech_Golem</li>
+        <li>Corpse_MCW_Mech_ShieldGolem</li>
+        <li>Corpse_MCW_Mech_GreatswordGolem</li>
+        <li>Corpse_MCW_Mech_UltraIceCreamCannonGolem</li>
       </thingDefs>
       <specialFiltersToAllow>
         <li>AllowCorpsesMechFriendly</li>

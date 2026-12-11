@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.MechaArmor.InspectTier>칩 강화 단계: {0}</MCW.MechaArmor.InspectTier>
+  <MCW.MechaArmor.InspectMax>최대 단계</MCW.MechaArmor.InspectMax>
+  <MCW.MechaArmor.InspectNextChip>다음 강화 필요 재료: {0} x1 ({1} 승급)</MCW.MechaArmor.InspectNextChip>
+  <MCW.MechaArmor.GizmoLabel>칩 장착 강화 ({0})</MCW.MechaArmor.GizmoLabel>
+  <MCW.MechaArmor.GizmoDesc>{0} 1개를 꽂아 착용 중인 민초 메카니터 복장을 {1}에서 {2}(으)로 강화합니다. 대역폭, 메카 작업 속도, 이동 속도와 전체 작업 속도가 오릅니다.</MCW.MechaArmor.GizmoDesc>
+  <MCW.MechaArmor.NeedChip>{0} x1 필요</MCW.MechaArmor.NeedChip>
+  <MCW.MechaArmor.NoChipFound>주변에 사용 가능한 {0}이(가) 없습니다.</MCW.MechaArmor.NoChipFound>
+  <MCW.MechaArmor.UpgradeComplete>{0}이(가) {1}에 칩을 장착해 {2}로 강화했습니다!</MCW.MechaArmor.UpgradeComplete>
+  <MCW.MechaArmor.StatExplanation>칩 강화 ({0})</MCW.MechaArmor.StatExplanation>
+  <MCW.MechaArmor.FloatMenuInsert>{0}을(를) {1}에 장착해 강화하기</MCW.MechaArmor.FloatMenuInsert>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <JobDef>
+    <defName>MCW_InsertMechaChip</defName>
+    <driverClass>MinchoCandyWars.JobDriver_InsertMechaChip</driverClass>
+    <reportString>upgrading mechanitor armor with TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+</Defs>

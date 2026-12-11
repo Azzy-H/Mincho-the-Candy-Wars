@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem_Recipe.label>거대 방패 민초 골렘 배양</MCW_Mech_ShieldGolem_Recipe.label>
+  <MCW_Mech_ShieldGolem_Recipe.description>광역 방어막과 타워 실드를 갖춘 거대 방패 민초 골렘을 배양합니다.</MCW_Mech_ShieldGolem_Recipe.description>
+  <MCW_Mech_GreatswordGolem_Recipe.label>대검 민초 골렘 배양</MCW_Mech_GreatswordGolem_Recipe.label>
+  <MCW_Mech_GreatswordGolem_Recipe.description>초거대 민트초코 대검을 든 돌격형 민초 골렘을 배양합니다.</MCW_Mech_GreatswordGolem_Recipe.description>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>초거대 민트 아이스크림 대포 민초 골렘 배양</MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>대형 민트 아이스크림 포를 메고 다니는 공성형 민초 골렘을 배양합니다.</MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>
+  <MCW_ResurrectAdvancedGolem.label>상급 민초 골렘 부활</MCW_ResurrectAdvancedGolem.label>
+  <MCW_ResurrectAdvancedGolem.description>해당 잔해를 사용해 파괴된 거대 방패, 대검 또는 초거대 민트 아이스크림 대포 민초 골렘을 되살립니다.</MCW_ResurrectAdvancedGolem.description>
+</LanguageData>

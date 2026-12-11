@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_GreatswordGolem_JumpAttack.label>골렘 도약 강타</MCW_GreatswordGolem_JumpAttack.label>
+  <MCW_GreatswordGolem_JumpAttack.description>목표 지점으로 뛰어올라 체중을 실어 대검을 적진에 내리꽂습니다.</MCW_GreatswordGolem_JumpAttack.description>
+  <MCW_GreatswordGolem_RotationSlash.label>초대검 회전 베기</MCW_GreatswordGolem_RotationSlash.label>
+  <MCW_GreatswordGolem_RotationSlash.description>대검을 쥔 채 제자리에서 크게 돌아 주변 적을 한꺼번에 베어 넘깁니다.</MCW_GreatswordGolem_RotationSlash.description>
+</LanguageData>

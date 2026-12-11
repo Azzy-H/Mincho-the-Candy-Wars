@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_GreatswordGolem_JumpAttack.label>golem leap slam</MCW_GreatswordGolem_JumpAttack.label>
+  <MCW_GreatswordGolem_JumpAttack.description>Vault toward a target spot and bring the greatsword crashing down into the enemy line.</MCW_GreatswordGolem_JumpAttack.description>
+  <MCW_GreatswordGolem_RotationSlash.label>colossal whirlwind slash</MCW_GreatswordGolem_RotationSlash.label>
+  <MCW_GreatswordGolem_RotationSlash.description>Spin in place with the greatsword extended, sweeping everything around the golem.</MCW_GreatswordGolem_RotationSlash.description>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.MechaArmor.InspectTier>Chip upgrade tier: {0}</MCW.MechaArmor.InspectTier>
+  <MCW.MechaArmor.InspectMax>Max tier</MCW.MechaArmor.InspectMax>
+  <MCW.MechaArmor.InspectNextChip>Next upgrade requires: {0} x1 (to {1})</MCW.MechaArmor.InspectNextChip>
+  <MCW.MechaArmor.GizmoLabel>Insert chip ({0})</MCW.MechaArmor.GizmoLabel>
+  <MCW.MechaArmor.GizmoDesc>Slot 1 {0} to upgrade the worn Mincho mechanitor armor from {1} to {2}, improving bandwidth, mech work speed, move speed, and global work speed.</MCW.MechaArmor.GizmoDesc>
+  <MCW.MechaArmor.NeedChip>Requires {0} x1</MCW.MechaArmor.NeedChip>
+  <MCW.MechaArmor.NoChipFound>No reachable {0} found.</MCW.MechaArmor.NoChipFound>
+  <MCW.MechaArmor.UpgradeComplete>{0} installed the chip into {1}, upgrading it to {2}!</MCW.MechaArmor.UpgradeComplete>
+  <MCW.MechaArmor.StatExplanation>Chip upgrade ({0})</MCW.MechaArmor.StatExplanation>
+  <MCW.MechaArmor.FloatMenuInsert>Insert {0} into {1} to upgrade</MCW.MechaArmor.FloatMenuInsert>
+</LanguageData>

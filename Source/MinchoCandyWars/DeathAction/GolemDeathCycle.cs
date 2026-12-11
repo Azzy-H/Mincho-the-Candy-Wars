@@ -11,6 +11,9 @@ namespace MinchoCandyWars.DeathAction
     /// <summary>机械傀儡的死亡动作配置。</summary>
     public class DeathActionProperties_MechGolem : DeathActionProperties
     {
+        /// <summary>可选：指定复活狂暴二阶段使用的 PawnKindDef；未填时回退为原版迷途傀儡。</summary>
+        public PawnKindDef? feralKindDef;
+
         public DeathActionProperties_MechGolem()
         {
             workerClass = typeof(DeathActionWorker_MechGolem);
@@ -42,7 +45,9 @@ namespace MinchoCandyWars.DeathAction
             if (map == null) return;
 
             IntVec3 cell = corpse.PositionHeld;
-            Pawn feral = PawnGenerator.GeneratePawn(MCW_DefOf.MinchoWitch_MinchoGolem);
+            PawnKindDef feralKind = (props as DeathActionProperties_MechGolem)?.feralKindDef
+                ?? MCW_DefOf.MinchoWitch_MinchoGolem;
+            Pawn feral = PawnGenerator.GeneratePawn(feralKind);
             CompGolemRemains holder = feral.TryGetComp<CompGolemRemains>();
             if (holder == null)
             {

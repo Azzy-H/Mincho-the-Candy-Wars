@@ -53,7 +53,7 @@ public class Hediff_MechBoost : Hediff, IThingHolder
     }
     public void EnsureHostAbility()
     {
-        if (pawn.def != MCW_ThingDefOf.MCW_Mech_Golem || Pilot == null) return;
+        if (!BoostGolemLanding.IsMinchoGolem(pawn.def) || Pilot == null) return;
         var jump = MCW_DefOf.MCW_BoostGolemJump;
         pawn.abilities ??= new Pawn_AbilityTracker(pawn);
         if (pawn.abilities.GetAbility(jump) == null)

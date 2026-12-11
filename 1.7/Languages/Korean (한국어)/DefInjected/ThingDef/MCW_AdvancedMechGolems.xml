@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Weapon_GolemBastionShield.label>골렘 방벽 타워 실드</MCW_Weapon_GolemBastionShield.label>
+  <MCW_Weapon_GolemBastionShield.description>한가운데 민트 결정을 박아 넣은 두꺼운 초콜릿 합금 대형 방패입니다. 평소에는 옆에 접어 두었다가 전투가 벌어지면 앞열을 가리듯 들어 올립니다.</MCW_Weapon_GolemBastionShield.description>
+  <MCW_Weapon_GolemGreatsword.label>초거대 민트초코 대검</MCW_Weapon_GolemGreatsword.label>
+  <MCW_Weapon_GolemGreatsword.description>민초들이 쓰는 초콜릿 바 대검을 통째로 몇 배나 키워 놓은 무기입니다. 은박지로 감싼 자루와 서리가 낀 두꺼운 칼날은 사람 힘으로는 들지도 못합니다.</MCW_Weapon_GolemGreatsword.description>
+  <MCW_Bullet_UltraIceCreamCannon.label>초거대 민트 아이스크림 포탄</MCW_Bullet_UltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.label>초거대 민트 아이스크림 대포</MCW_Weapon_GolemUltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.description>방어용 대형 아이스크림 포를 포가에서 떼어 내 골렘용 손잡이를 달았습니다. 굴뚝만큼 굵은 포신으로 꽁꽁 언 거대 아이스크림 탄을 멀리 날려 보냅니다.</MCW_Weapon_GolemUltraIceCreamCannon.description>
+  <MCW_Mech_ShieldGolem.label>거대 방패 민초 골렘</MCW_Mech_ShieldGolem.label>
+  <MCW_Mech_ShieldGolem.description>천기당이 골렘 장갑에 광역 방어막 생성기를 넣고 묵직한 초콜릿 타워 실드까지 들려 주었습니다. 센추리온보다 발이 빠르고 초기 방어막도 더 단단하지만, 깨진 뒤 회복은 다소 느립니다. 코어가 부서져도 관성으로 한동안 들이받으며 날뜁니다.</MCW_Mech_ShieldGolem.description>
+  <MCW_Feral_ShieldGolem.label>폭주 거대 방패 민초 골렘</MCW_Feral_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.description>코어는 깨지고 방어막 불빛도 꺼졌지만 맨 앞에 서던 습관만은 남아, 이제는 피아 구분 없이 들이받습니다.</MCW_Feral_ShieldGolem.description>
+  <MCW_Mech_GreatswordGolem.label>대검 민초 골렘</MCW_Mech_GreatswordGolem.label>
+  <MCW_Mech_GreatswordGolem.description>군더더기 장갑을 덜어 내고 터무니없이 큰 민트초코 대검을 휘두르는 데 힘을 몰아준 돌격형 골렘입니다. 적진 한복판으로 뛰어든 뒤 대검을 크게 돌려 주변을 휩씁니다. 코어가 깨져도 잔해가 검을 들고 마구 베어 댑니다.</MCW_Mech_GreatswordGolem.description>
+  <MCW_Feral_GreatswordGolem.label>폭주 대검 민초 골렘</MCW_Feral_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.description>통제를 잃은 대검 골렘입니다. 소리만 들리면 손에 쥔 커다란 칼판을 그쪽으로 휘둘러 댑니다.</MCW_Feral_GreatswordGolem.description>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>초거대 민트 아이스크림 대포 민초 골렘</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.description>천기당이 대형 아이스크림 포 한 문을 통째로 골렘 품에 얹어 버렸습니다. 쏠 때마다 무거운 얼음 탄 두 발을 연달아 뱉어 진지를 얼리고 짓누릅니다. 코어가 부서져도 남은 동력으로 한동안 마구 날뜁니다.</MCW_Mech_UltraIceCreamCannonGolem.description>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>폭주 초거대 민트 아이스크림 대포 민초 골렘</MCW_Feral_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.description>화력 관제가 타 버려 더는 조준하지 않고, 뜨거운 포신을 휘둘러 주변의 움직이는 모든 것을 내리칩니다.</MCW_Feral_UltraIceCreamCannonGolem.description>
+</LanguageData>

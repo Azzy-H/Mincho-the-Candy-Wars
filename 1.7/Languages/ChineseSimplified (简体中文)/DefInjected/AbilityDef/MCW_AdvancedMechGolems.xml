@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_GreatswordGolem_JumpAttack.label>魔像跳劈突袭</MCW_GreatswordGolem_JumpAttack.label>
+  <MCW_GreatswordGolem_JumpAttack.description>蓄力跃向目标落点，借着自重把巨剑直接砸进敌阵。</MCW_GreatswordGolem_JumpAttack.description>
+  <MCW_GreatswordGolem_RotationSlash.label>超巨剑旋风斩</MCW_GreatswordGolem_RotationSlash.label>
+  <MCW_GreatswordGolem_RotationSlash.description>拖着巨剑原地猛转一圈，大范围横扫身周的所有目标。</MCW_GreatswordGolem_RotationSlash.description>
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Weapon_GolemBastionShield.label>魔像壁垒塔盾</MCW_Weapon_GolemBastionShield.label>
+  <MCW_Weapon_GolemBastionShield.description>厚实的巧克力合金塔盾，正中镶着一块薄荷晶核，平时收在身侧，只有进战斗时才会举起来护住前排。</MCW_Weapon_GolemBastionShield.description>
+  <MCW_Weapon_GolemGreatsword.label>超巨型薄荷巧克力大剑</MCW_Weapon_GolemGreatsword.label>
+  <MCW_Weapon_GolemGreatsword.description>把珉巧常用的巧克力板大剑整个放大了好几号，银箔缠住剑柄，厚刃边缘凝着一层寒霜，普通人连抬都抬不动。</MCW_Weapon_GolemGreatsword.description>
+  <MCW_Bullet_UltraIceCreamCannon.label>超极巨薄荷冰淇淋炮弹</MCW_Bullet_UltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.label>超极巨薄荷冰淇淋大炮</MCW_Weapon_GolemUltraIceCreamCannon.label>
+  <MCW_Weapon_GolemUltraIceCreamCannon.description>从防御阵地拆下来重做握把的重型冰淇淋炮，炮管粗得像截烟囱，专门把冻硬的巨型冰淇淋球轰向远处。</MCW_Weapon_GolemUltraIceCreamCannon.description>
+  <MCW_Mech_ShieldGolem.label>巨盾珉巧魔像</MCW_Mech_ShieldGolem.label>
+  <MCW_Mech_ShieldGolem.description>千机糖在魔像外甲里嵌进了大型护盾发生器，再配上一面沉甸甸的巧克力塔盾。它跑得比百机长轻快，护盾初段也更耐打，只是打空后回充得慢些。真要被拆穿了核心，这副铁壳子还会凭惯性顶着残躯乱撞一阵。</MCW_Mech_ShieldGolem.description>
+  <MCW_Feral_ShieldGolem.label>狂暴巨盾珉巧魔像</MCW_Feral_ShieldGolem.label>
+  <MCW_Feral_ShieldGolem.description>核心已经碎了，护盾灯也熄了，但它还记得挡在最前面，只是现在不管敌我都一起撞。</MCW_Feral_ShieldGolem.description>
+  <MCW_Mech_GreatswordGolem.label>巨剑珉巧魔像</MCW_Mech_GreatswordGolem.label>
+  <MCW_Mech_GreatswordGolem.description>卸掉了多余的护甲件，腾出承重全用来抡那把大得离谱的薄荷巧克力巨剑。它能直接纵身扑进人堆，再把巨剑抡成一圈寒风扫过去。核心碎掉之后，残躯照样会提着剑胡乱劈砍。</MCW_Mech_GreatswordGolem.description>
+  <MCW_Feral_GreatswordGolem.label>狂暴巨剑珉巧魔像</MCW_Feral_GreatswordGolem.label>
+  <MCW_Feral_GreatswordGolem.description>失去控制的巨剑魔像，只要听见动静就会把手里那块大板子朝声音来源挥过去。</MCW_Feral_GreatswordGolem.description>
+  <MCW_Mech_UltraIceCreamCannonGolem.label>超极巨薄荷冰淇淋大炮珉巧魔像</MCW_Mech_UltraIceCreamCannonGolem.label>
+  <MCW_Mech_UltraIceCreamCannonGolem.description>千机糖干脆把整门重型冰淇淋炮架进了魔像的臂弯里。开火时会连吐两发沉重的冻球，砸在阵地里又冷又疼。哪怕核心被打碎，这台大家伙也还会靠着残余动力胡乱冲撞一阵。</MCW_Mech_UltraIceCreamCannonGolem.description>
+  <MCW_Feral_UltraIceCreamCannonGolem.label>狂暴超极巨薄荷冰淇淋大炮珉巧魔像</MCW_Feral_UltraIceCreamCannonGolem.label>
+  <MCW_Feral_UltraIceCreamCannonGolem.description>火控早已烧毁，它不再瞄准，只是拖着滚烫的炮管朝周围一切活物猛砸。</MCW_Feral_UltraIceCreamCannonGolem.description>
+</LanguageData>

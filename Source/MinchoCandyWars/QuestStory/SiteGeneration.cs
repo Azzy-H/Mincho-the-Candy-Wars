@@ -15,13 +15,26 @@ public class MissionBuildings : GenStep
     {
         var faction = Find.FactionManager.FirstFactionOfDef(DefDatabase<FactionDef>.GetNamed(kind == 5 ? "MCW_Alliance_Faction" : "MCW_RecycleCorp_Faction"));
         EnsureWar();
-        if (kind == 6) HeadquartersLayout.Generate(map, faction);
+        if (kind == 6)
+        {
+            try
+            {
+                HeadquartersLayout.Generate(map, faction);
+            }
+            catch (Exception ex)
+            {
+                Log.Error($"[MCW] HeadquartersLayout.Generate failed, falling back to safe spawn: {ex}");
+            }
+            // 先于守军生成中央联络电脑，确保即便第三方 Mod 导致刷兵异常，核心任务目标也必定在场。
+            var computer = SpawnContactComputer(map, faction);
+            var objective = MissionObjective.For(map); if (objective != null) objective.Computer = computer;
+        }
         else new GenStep_Outpost { size = 20, settlementDontGeneratePawns = true, overrideFaction = faction, generateLoot = true, allowGeneratingFarms = false }.Generate(map, parms);
         if (kind == 5) return; // Residents and 38+2 attackers come from the reviewed generator.
         int n = MissionObjective.For(map)?.Scale ?? CampaignPolicy.GuardScale(Find.AnyPlayerHomeMap?.wealthWatcher.WealthTotal ?? 0);
         if (kind == 6)
         {
-            int strength = MissionObjective.For(map).FinalScale;
+            int strength = MissionObjective.For(map)?.FinalScale ?? 4;
             // 外圈8N、内圈两翼预备队4N，核心2N领队；总兵力仍为14N。
             foreach (int x in new[] { -24, 24 }) foreach (int z in new[] { -24, 24 })
                 Spawn(map, faction, "MCW_RecycleCorp_Member", 2 * strength, false, map.Center + new IntVec3(x, 0, z));
@@ -35,16 +48,27 @@ public class MissionBuildings : GenStep
             Spawn(map, faction, "MCW_RecycleCorp_Member", kind == 3 ? 5 * n : kind == 9 ? 2 * n : n, false);
             Spawn(map, faction, "MCW_RecycleCorp_Leader", kind == 3 ? 3 : 1, false);
         }
-        if (kind == 6)
+    }
+
+    public static Thing SpawnContactComputer(Map map, Faction faction)
+    {
+        var computer = ThingMaker.MakeThing(MCW_ThingDefOf.MCWQ101_ContactComputer);
+        if (faction != null && computer.def.CanHaveFaction) computer.SetFaction(faction);
+        var cell = map.Center;
+        foreach (var p in GenAdj.OccupiedRect(cell, Rot4.North, computer.def.size))
         {
-            var computer = ThingMaker.MakeThing(MCW_ThingDefOf.MCWQ101_ContactComputer);
-            computer.SetFaction(faction);
-            bool Fits(IntVec3 c) => GenAdj.OccupiedRect(c, Rot4.North, computer.def.size).Cells.All(p => p.InBounds(map) && p.Walkable(map) && p.GetEdifice(map) == null);
-            var cell = map.Center;
-            if (!Fits(cell) || !cell.Roofed(map)) throw new InvalidOperationException("总部中央控制室不能放置联络电脑");
-            GenSpawn.Spawn(computer, cell, map, WipeMode.VanishOrMoveAside);
-            var objective = MissionObjective.For(map); if (objective != null) objective.Computer = computer;
+            if (!p.InBounds(map)) continue;
+            foreach (var thing in p.GetThingList(map).ToList())
+                if (thing is Building || thing is Plant)
+                {
+                    if (thing.def.destroyable) thing.Destroy(DestroyMode.Vanish);
+                    else thing.DeSpawn();
+                }
+            if (!p.Walkable(map)) map.terrainGrid.SetTerrain(p, TerrainDefOf.MetalTile);
+            if (!p.Roofed(map)) map.roofGrid.SetRoof(p, RoofDefOf.RoofConstructed);
         }
+        GenSpawn.Spawn(computer, cell, map, Rot4.North, WipeMode.VanishOrMoveAside);
+        return computer;
     }
     public static void EnsureWar()
     {
@@ -63,7 +87,8 @@ public class MissionBuildings : GenStep
     public static List<Pawn> Spawn(Map map, Faction faction, string kind, int count, bool edge, IntVec3? rally = null, LordJob orders = null)
     {
         var pawns = new List<Pawn>();
-        var def = DefDatabase<PawnKindDef>.GetNamed(kind);
+        var def = DefDatabase<PawnKindDef>.GetNamedSilentFail(kind);
+        if (def == null) return pawns;
         bool battleAlly = edge && faction.def == MCW_DefOf.MCW_Alliance_Faction;
         IntVec3 origin = rally ?? (edge && CellFinder.TryFindRandomEdgeCellWith(c => c.Standable(map) && !c.Fogged(map), map, CellFinder.EdgeRoadChance_Neutral, out var cell) ? cell : map.Center);
         // Edge arrivals must remain on the actual border, including waves with a rally anchor.
@@ -74,7 +99,8 @@ public class MissionBuildings : GenStep
         if (edge && entries.Count == 0) return pawns;
         for (int i = 0; i < count; i++)
         {
-            var pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(def, faction, forceGenerateNewPawn: true, canGeneratePawnRelations: faction.def != MCW_DefOf.MCW_RecycleCorp_Faction, mustBeCapableOfViolence: battleAlly, fixedBiologicalAge: battleAlly && def.race.race.Humanlike ? Rand.Range(20f,35f) : null));
+            Pawn pawn = SafeGeneratePawn(new PawnGenerationRequest(def, faction, forceGenerateNewPawn: true, canGeneratePawnRelations: faction.def != MCW_DefOf.MCW_RecycleCorp_Faction, mustBeCapableOfViolence: battleAlly, fixedBiologicalAge: battleAlly && def.race.race.Humanlike ? Rand.Range(20f,35f) : null));
+            if (pawn == null) continue;
             if (faction.def == MCW_DefOf.MCW_Alliance_Faction) AllianceBelief.Apply(pawn);
             if (battleAlly) { AllianceBattleLoadout.Apply(pawn); pawn.questTags ??= new List<string>(); pawn.questTags.Add(AllianceBattleOrders.FighterTag); }
             if (pawn.GetComp<CompMinchoCore>() is { Active: false } core) core.Active = true;
@@ -89,14 +115,41 @@ public class MissionBuildings : GenStep
         }
         return pawns;
     }
+
+    /// <summary>
+    /// 隔离第三方成瘾品/Mod 异常：若首次生成抛错（如损坏的 ChemicalDef），关闭成瘾重试一次，避免中断整个站点生成。
+    /// </summary>
+    public static Pawn SafeGeneratePawn(PawnGenerationRequest request)
+    {
+        try
+        {
+            return PawnGenerator.GeneratePawn(request);
+        }
+        catch (Exception ex)
+        {
+            Log.Warning($"[MCW] PawnGenerator.GeneratePawn failed for {request.KindDef?.defName}, retrying without addictions: {ex.Message}");
+            try
+            {
+                request.AllowAddictions = false;
+                return PawnGenerator.GeneratePawn(request);
+            }
+            catch (Exception retryEx)
+            {
+                Log.Error($"[MCW] PawnGenerator.GeneratePawn retry failed for {request.KindDef?.defName}: {retryEx}");
+                return null;
+            }
+        }
+    }
 }
 public class ContactComputer : Building
 {
     public override void Destroy(DestroyMode mode = DestroyMode.Vanish)
     {
         var objective = Spawned ? MissionObjective.For(Map) : null;
-        // Deconstruction, map removal and despawning are not combat destruction.
-        if (objective?.Computer == this && mode == DestroyMode.KillFinalize) objective.ComputerKilled = true;
+        // 战斗摧毁或拆除都视为击毁主脑，仅排除地图卸载/Vanish。
+        if (objective != null && (objective.Computer == this || objective.Computer == null)
+            && (mode == DestroyMode.KillFinalize || mode == DestroyMode.Deconstruct))
+            objective.ComputerKilled = true;
         base.Destroy(mode);
     }
 }

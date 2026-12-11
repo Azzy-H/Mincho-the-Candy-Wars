@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Mech_ShieldGolem_Recipe.label>巨盾ミンチョゴーレムを培養</MCW_Mech_ShieldGolem_Recipe.label>
+  <MCW_Mech_ShieldGolem_Recipe.description>広域シールドと大盾を備えた巨盾ミンチョゴーレムを培養する。</MCW_Mech_ShieldGolem_Recipe.description>
+  <MCW_Mech_GreatswordGolem_Recipe.label>巨剣ミンチョゴーレムを培養</MCW_Mech_GreatswordGolem_Recipe.label>
+  <MCW_Mech_GreatswordGolem_Recipe.description>超巨大ミントチョコ大剣を振るう巨剣ミンチョゴーレムを培養する。</MCW_Mech_GreatswordGolem_Recipe.description>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>超巨大ミントアイス大砲ミンチョゴーレムを培養</MCW_Mech_UltraIceCreamCannonGolem_Recipe.label>
+  <MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>大型ミントアイス砲を抱えた攻城ミンチョゴーレムを培養する。</MCW_Mech_UltraIceCreamCannonGolem_Recipe.description>
+  <MCW_ResurrectAdvancedGolem.label>上級ミンチョゴーレムを蘇生</MCW_ResurrectAdvancedGolem.label>
+  <MCW_ResurrectAdvancedGolem.description>対応する残骸から巨盾・巨剣・超巨大ミントアイス大砲ミンチョゴーレムを蘇生する。</MCW_ResurrectAdvancedGolem.description>
+</LanguageData>
