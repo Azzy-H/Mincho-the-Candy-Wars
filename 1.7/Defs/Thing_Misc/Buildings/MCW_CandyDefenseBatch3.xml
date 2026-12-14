@@ -8,7 +8,6 @@
     <designationCategory>Security</designationCategory>
     <designatorDropdown>MCW_CandyDefenseGuns</designatorDropdown>
     <uiOrder>6410</uiOrder>
-    <thingCategories><li>BuildingsSecurity</li></thingCategories>
     <size>(2,2)</size>
     <rotatable>false</rotatable>
     <graphicData>
@@ -159,7 +158,6 @@
     <designationCategory>Security</designationCategory>
     <designatorDropdown>MCW_CandyDefenseWorks</designatorDropdown>
     <uiOrder>6420</uiOrder>
-    <thingCategories><li>BuildingsSecurity</li></thingCategories>
     <size>(1,1)</size>
     <rotatable>false</rotatable>
     <graphicData>
