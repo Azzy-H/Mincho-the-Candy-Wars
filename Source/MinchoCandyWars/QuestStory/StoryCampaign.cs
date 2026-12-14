@@ -61,13 +61,35 @@ public static class StoryCampaign
             }
         }
 
-        // QuestPart 的周期驱动已统一交给 Story.GameComponentTick 的 ITickableQuestPart 遍历。
+        if (s.State.ActiveQuest < 0 && s.ContactReady)
+        {
+            if (s.Offer == 4 && !BucketMissions.Available(4))
+            {
+                // 旧档待接的遗迹提案改为重抽，不影响已接任务或终局倒计时。
+                s.ContactReady = false;
+                s.OfferIssuer = -1;
+                if (s.FinalAt < 0) s.State.Schedule(now, 0);
+            }
+            // 角色未生成时 CanTalk 会遍历世界角色，已有发信人只需定期复核。
+            else if (s.Offer == 6 && (s.OfferIssuer < 0 || now % 600 == 0 && !CanTalk(s.OfferIssuer)))
+            {
+                s.ContactReady = false;
+                s.FinalAt = now;
+            }
+        }
+
         if (s.FinalAt >= 0 && now >= s.FinalAt && s.State.ActiveQuest < 0)
         {
-            s.FinalAt = -1;
             s.State.NextContactTick = -1;
             s.Offer = 6;
             AssignOffer();
+            if (s.OfferIssuer < 0)
+            {
+                s.ContactReady = false;
+                s.FinalAt = now + 2500;
+                return;
+            }
+            s.FinalAt = -1;
             s.ContactReady = true;
             s.OfferNumber++;
             ContactLetter.Send(s.OfferEvent);
@@ -111,7 +133,9 @@ public static class StoryCampaign
     {
         var s = Story.Current;
         if (s == null) return;
-        s.OfferIssuer = s.AssignedOffer
+        // 终局优先沁心糖，失联时按固定顺序选可联络的同盟成员。
+        s.OfferIssuer = s.Offer == 6 ? OfferPolicy.Issuers(6).FirstOrDefault(CanTalk, -1)
+            : s.AssignedOffer
             ? OfferPolicy.Issuers(s.Offer).Where(CanTalk).DefaultIfEmpty(-1).RandomElement()
             : (CanTalk(0) ? 0 : -1);
         if (s.OfferIssuer >= 0) s.AssignedOffer = true;
@@ -472,13 +496,13 @@ public static class StoryCampaign
     public static bool CanTalk(int role)
     {
         var s = Story.Current;
-        if (s == null) return false;
+        if (s == null || role < 0 || role >= CharacterData.Names.Length) return false;
         var pawn = Chief(role);
         bool ambiguous = pawn == null && PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead
             .Count(p => p.GetComp<MinchoCandyWars.CompMinchoCore>() != null && p.Name?.ToStringShort == CharacterData.Names[role]) > 1;
         return !ambiguous && (pawn == null
             ? !s.ChiefCreated[role]
-            : !pawn.Dead && !pawn.Downed && !pawn.IsPrisoner && !pawn.Suspended
+            : !pawn.Destroyed && !pawn.Dead && !pawn.Downed && !pawn.IsPrisoner && !pawn.Suspended
               && (pawn.Faction == Faction.OfPlayer || pawn.Faction?.def == MCW_DefOf.MCW_Alliance_Faction));
     }
 

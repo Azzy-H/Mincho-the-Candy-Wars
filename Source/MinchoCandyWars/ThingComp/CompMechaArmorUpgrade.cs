@@ -105,6 +105,8 @@ public class CompMechaArmorUpgrade : Verse.ThingComp
             chip.Destroy();
 
         tier = Mathf.Clamp(tier + 1, 0, MaxTier);
+        // 刷新机械师带宽缓存，使超载机械体与暂停的培育订单立即生效。
+        pawn.mechanitor?.Notify_BandwidthChanged();
 
         if (pawn.Spawned && pawn.Map != null)
         {
@@ -259,6 +261,31 @@ internal static class Patch_MechaArmor_StatOffsetFromGear
         if (comp == null || comp.Tier <= 0) return;
 
         __result += comp.GetEquippedOffsetBonus(stat);
+    }
+}
+
+/// <summary>
+/// 脱下已插芯片升级的机械师服装时，将额外芯片带宽计入原版断连警告计算，避免低估带宽损失。
+/// </summary>
+[HarmonyPatch(typeof(MechanitorUtility), nameof(MechanitorUtility.TryGetBandwidthLostFromDroppingThing))]
+internal static class Patch_MechaArmor_BandwidthLostWarning
+{
+    public static void Postfix(Pawn pawn, Thing thing, ref int bandwidthLost, ref bool __result)
+    {
+        if (!ModsConfig.BiotechActive || pawn?.mechanitor == null || thing == null) return;
+        var comp = thing.TryGetComp<CompMechaArmorUpgrade>();
+        if (comp == null || comp.Tier <= 0) return;
+
+        int extra = Mathf.RoundToInt(comp.GetEquippedOffsetBonus(StatDefOf.MechBandwidth));
+        if (extra <= 0) return;
+
+        int totalItemBandwidth = Mathf.RoundToInt(thing.def.equippedStatOffsets.GetStatOffsetFromList(StatDefOf.MechBandwidth)) + extra;
+        int freeBandwidth = pawn.mechanitor.TotalBandwidth - pawn.mechanitor.UsedBandwidth;
+        if (totalItemBandwidth > freeBandwidth)
+        {
+            bandwidthLost = totalItemBandwidth;
+            __result = true;
+        }
     }
 }
 

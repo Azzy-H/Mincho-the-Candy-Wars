@@ -47,6 +47,7 @@ public static class OfferPolicy
     public static int[] Issuers(int kind) => kind switch
     {
         1 => [0, 2], 2 or 5 => [0, 1], 3 or 9 => [0, 4],
+        6 => [0, 1, 2, 3, 4, 5],
         12 => [0, 1, 2], 13 => [0, 2], 4 or 11 => [0, 3], 8 or 10 => [0, 5], _ => [0]
     };
 }

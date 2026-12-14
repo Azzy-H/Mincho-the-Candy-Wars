@@ -1,4 +1,5 @@
 using RimWorld;
+using System.Collections.Generic;
 using Verse;
 
 namespace MinchoCandyWars.StellarisEvent
@@ -19,52 +20,56 @@ namespace MinchoCandyWars.StellarisEvent
     /// </summary>
     public class MCW_PermanentEnemyRestorer : GameComponent
     {
-        /// <summary>本次进入游戏后是否已经施加过</summary>
-        private bool applied;
+        // Def 跨存档共享，只记录本模组实际覆盖过的值，包括原本就永久敌对的派系。
+        private static readonly Dictionary<FactionDef, bool> Originals = new();
 
         public MCW_PermanentEnemyRestorer(Game game)
         {
+            // 在新世界初始化派系关系前，先撤销上一局的覆盖。
+            ResetDefs();
+        }
+
+        internal static void MarkEnemy(FactionDef def)
+        {
+            if (!Originals.ContainsKey(def)) Originals.Add(def, def.permanentEnemy);
+            def.permanentEnemy = true;
+        }
+
+        private static void ResetDefs()
+        {
+            foreach (var pair in Originals) pair.Key.permanentEnemy = pair.Value;
+            Originals.Clear();
         }
 
         public override void ExposeData()
         {
             base.ExposeData();
-
-            // 读档后需要重新施加（Def 的改动不随存档恢复）。
-            // GameComponent 实例在同一会话内读另一个存档时会被复用，
-            // 这里把标志清掉，保证换存档后也会重新施加一次。
-            if (Scribe.mode == LoadSaveMode.PostLoadInit)
-            {
-                applied = false;
-            }
+            if (Scribe.mode == LoadSaveMode.LoadingVars) ResetDefs();
         }
 
-        public override void GameComponentTick()
+        public override void StartedNewGame() => ApplyAll();
+
+        public override void LoadedGame()
         {
-            if (applied)
-            {
-                return;
-            }
-
-            if (Current.ProgramState != ProgramState.Playing || Find.FactionManager == null)
-            {
-                return;
-            }
-
-            applied = true;
+            // 已通关的旧存档可能仍保留公司敌对标记。
+            if (QuestStory.Story.Current?.Victory == true) ClearCompanyEnemy();
             ApplyAll();
         }
+
+        internal static void ClearCompanyEnemy() =>
+            StellarisEventFlagManager.RemoveFlag(Effect_SetFactionRelation.PermanentEnemyFlagPrefix + "MCW_RecycleCorp_Faction");
 
         /// <summary>
         /// 扫描所有以永久敌对前缀命名的 flag，恢复对应派系的 permanentEnemy。
         /// </summary>
         public static void ApplyAll()
         {
+            ResetDefs();
             const string prefix = Effect_SetFactionRelation.PermanentEnemyFlagPrefix;
 
             foreach (StellarisEventFlag flag in StellarisEventFlagManager.AllFlags())
             {
-                if (flag?.name == null || !flag.name.StartsWith(prefix))
+                if (flag?.name == null || !flag.boolValue || !flag.name.StartsWith(prefix))
                 {
                     continue;
                 }
@@ -77,7 +82,7 @@ namespace MinchoCandyWars.StellarisEvent
                     continue;
                 }
 
-                def.permanentEnemy = true;
+                MarkEnemy(def);
             }
         }
     }

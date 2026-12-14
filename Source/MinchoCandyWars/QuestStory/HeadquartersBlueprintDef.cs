@@ -65,6 +65,9 @@ public class HeadquartersBlueprintDef : Def
             var thing = ThingMaker.MakeThing(def, stuff);
             if (def.CanHaveFaction) thing.SetFaction(faction);
             GenSpawn.Spawn(thing, pos, map, rot);
+            if (entry.thing != def.defName && def.defName == "ChemfuelPoweredGenerator"
+                && thing.TryGetComp<CompRefuelable>() is { } fuel)
+                fuel.Refuel(fuel.Props.fuelCapacity - fuel.Fuel);
         }
         // The same five-cell approaches continue from the user's perimeter to every map edge.
         foreach (var direction in GenAdj.CardinalDirections)

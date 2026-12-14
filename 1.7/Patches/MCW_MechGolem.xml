@@ -28,6 +28,10 @@
           <value>
             <li>MCW_Mech_Golem_Recipe</li>
             <li>MCW_ResurrectGolem</li>
+            <li>MCW_Mech_ShieldGolem_Recipe</li>
+            <li>MCW_Mech_GreatswordGolem_Recipe</li>
+            <li>MCW_Mech_UltraIceCreamCannonGolem_Recipe</li>
+            <li>MCW_ResurrectAdvancedGolem</li>
           </value>
         </li>
       </operations>

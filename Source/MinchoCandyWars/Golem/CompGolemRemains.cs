@@ -20,7 +20,7 @@ namespace MinchoCandyWars.Golem
 
         public CompGolemRemains() => remains = new ThingOwner<Thing>(this);
 
-        public bool HasRemains => remains.Count > 0;
+        public bool HasRemains => remains != null && remains.Count > 0;
 
         IThingHolder IThingHolder.ParentHolder => (IThingHolder)parent;
 
@@ -33,6 +33,10 @@ namespace MinchoCandyWars.Golem
         {
             base.PostExposeData();
             Scribe_Deep.Look(ref remains, "mcwMechanicalRemains", this);
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && remains == null)
+            {
+                remains = new ThingOwner<Thing>(this);
+            }
         }
 
         public override void Notify_Killed(Map prevMap, DamageInfo? dinfo)

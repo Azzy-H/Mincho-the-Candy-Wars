@@ -82,7 +82,11 @@ public class HeadquartersCombat : MapComponent
         if (home == null) return; // Keep a single due wave; do not accumulate a burst while no home exists.
         var company = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_RecycleCorp_Faction);
         int count = Math.Max(4, (Objective?.FinalScale ?? 4) * 2);
-        if (DropCompany(home, company, count) == 0) return;
+        if (DropCompany(home, company, count) == 0)
+        {
+            NextHomeRaid = now + 600;
+            return;
+        }
         NextHomeRaid = now + 20000;
         Find.LetterStack.ReceiveLetter("MinchoCandyWars.Finale.CounterattackTitle".Translate(),
             "MinchoCandyWars.Finale.CounterattackArrived".Translate(), LetterDefOf.ThreatBig, new TargetInfo(home.Center,home));

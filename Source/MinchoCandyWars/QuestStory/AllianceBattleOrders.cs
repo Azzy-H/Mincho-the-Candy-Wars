@@ -24,16 +24,37 @@ public class AllianceBattleOrders : MapComponent
 {
     public const string FighterTag = "MCW_AllianceBattle";
     public AllianceBattleOrders(Map map) : base(map) { }
-    public static bool IsFighter(Pawn pawn) => pawn?.Faction?.def == MCW_DefOf.MCW_Alliance_Faction && !pawn.IsPrisoner && pawn.GetLord()?.LordJob is not LordJob_ExitMapBest
-        && (pawn.questTags?.Contains(FighterTag) == true || pawn.GetLord()?.LordJob is LordJob_AllianceBattle or LordJob_AssistColony);
+    public static bool IsFighter(Pawn pawn) => pawn?.questTags?.Contains(FighterTag) == true
+        && pawn.Faction?.def == MCW_DefOf.MCW_Alliance_Faction && !pawn.Faction.defeated
+        && !pawn.Faction.HostileTo(Faction.OfPlayer) && !pawn.IsPrisoner && pawn.GetLord()?.LordJob is not LordJob_ExitMapBest;
+
+    internal static void StandDown(Map map)
+    {
+        var leavers = new List<Pawn>();
+        foreach (var pawn in map.mapPawns.AllPawnsSpawned.ToList())
+        {
+            if (pawn.questTags?.Remove(FighterTag) != true || pawn.Faction?.def != MCW_DefOf.MCW_Alliance_Faction
+                || pawn.Dead || pawn.IsPrisoner || pawn.GetLord()?.LordJob is LordJob_ExitMapBest) continue;
+            pawn.GetLord()?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
+            pawn.mindState.enemyTarget = null;
+            if (pawn.Downed) continue;
+            pawn.jobs.StopAll();
+            leavers.Add(pawn);
+        }
+        foreach (var group in leavers.GroupBy(p => p.Faction))
+            LordMaker.MakeNewLord(group.Key, new LordJob_ExitMapBest(LocomotionUrgency.Jog, canDig: false, canDefendSelf: true), map, group.ToList());
+    }
     public override void MapComponentTick() { if (Find.TickManager.TicksGame % 120 == 0) Enforce(); }
     public void Enforce()
     {
+        if (Story.Current.Victory)
+        {
+            if (map.mapPawns.AllPawnsSpawned.Any(p => p.questTags?.Contains(FighterTag) == true)) StandDown(map);
+            return;
+        }
         var pawns = map.mapPawns.AllPawnsSpawned.Where(p => IsFighter(p) && !p.Dead && !p.Downed).ToList();
         foreach (var pawn in pawns)
         {
-            pawn.questTags ??= new List<string>();
-            if (!pawn.questTags.Contains(FighterTag)) pawn.questTags.Add(FighterTag);
             // Old generated support squads may still hold the previously assigned charge rifles.
             if (pawn.RaceProps.Humanlike && (pawn.equipment?.Primary == null || !pawn.equipment.Primary.def.defName.StartsWith("MCW_")))
                 AllianceBattleLoadout.Apply(pawn);

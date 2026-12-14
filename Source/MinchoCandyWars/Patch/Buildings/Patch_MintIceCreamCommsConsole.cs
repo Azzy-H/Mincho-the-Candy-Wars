@@ -4,6 +4,7 @@ using MinchoCandyWars.StellarisEvent;
 using RimWorld;
 using UnityEngine;
 using Verse;
+using Verse.AI;
 
 namespace MinchoCandyWars.Buildings
 {
@@ -47,6 +48,8 @@ namespace MinchoCandyWars.Buildings
         {
             if (!canUseNow || console == null || myPawn == null) return null;
             if (console.Faction != Faction.OfPlayer) return null;
+            if (!myPawn.CanReach(console, PathEndMode.InteractionCell, Danger.Some)) return null;
+            if (myPawn.health?.capacities == null || !myPawn.health.capacities.CapableOf(PawnCapacityDefOf.Talking)) return null;
 
             var eventDef = MCW_EventDefOf.MCW_Event_AllianceGreeting;
             if (eventDef == null) return null;
@@ -84,6 +87,8 @@ namespace MinchoCandyWars.Buildings
             if (option == null) return;
 
             var list = new List<FloatMenuOption>(__result);
+            // 若原版通讯台已因不可达/失语/停电等返回唯一禁用项，不绕过原版限制。
+            if (list.Count == 1 && list[0].action == null) return;
             list.Insert(0, option);
             __result = list;
         }

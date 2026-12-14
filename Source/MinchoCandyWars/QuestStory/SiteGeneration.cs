@@ -15,6 +15,8 @@ public class MissionBuildings : GenStep
     {
         var faction = Find.FactionManager.FirstFactionOfDef(DefDatabase<FactionDef>.GetNamed(kind == 5 ? "MCW_Alliance_Faction" : "MCW_RecycleCorp_Faction"));
         EnsureWar();
+        var objective = MissionObjective.For(map);
+        objective?.EnsureScales();
         if (kind == 6)
         {
             try
@@ -27,14 +29,14 @@ public class MissionBuildings : GenStep
             }
             // 先于守军生成中央联络电脑，确保即便第三方 Mod 导致刷兵异常，核心任务目标也必定在场。
             var computer = SpawnContactComputer(map, faction);
-            var objective = MissionObjective.For(map); if (objective != null) objective.Computer = computer;
+            if (objective != null) objective.Computer = computer;
         }
         else new GenStep_Outpost { size = 20, settlementDontGeneratePawns = true, overrideFaction = faction, generateLoot = true, allowGeneratingFarms = false }.Generate(map, parms);
         if (kind == 5) return; // Residents and 38+2 attackers come from the reviewed generator.
-        int n = MissionObjective.For(map)?.Scale ?? CampaignPolicy.GuardScale(Find.AnyPlayerHomeMap?.wealthWatcher.WealthTotal ?? 0);
+        int n = objective?.Scale ?? CampaignPolicy.GuardScale(Find.AnyPlayerHomeMap?.wealthWatcher.WealthTotal ?? 0);
         if (kind == 6)
         {
-            int strength = MissionObjective.For(map)?.FinalScale ?? 4;
+            int strength = objective?.FinalScale ?? 4;
             // 外圈8N、内圈两翼预备队4N，核心2N领队；总兵力仍为14N。
             foreach (int x in new[] { -24, 24 }) foreach (int z in new[] { -24, 24 })
                 Spawn(map, faction, "MCW_RecycleCorp_Member", 2 * strength, false, map.Center + new IntVec3(x, 0, z));
@@ -74,7 +76,7 @@ public class MissionBuildings : GenStep
     {
         var faction = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_RecycleCorp_Faction);
         var alliance = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
-        if (faction.HostileTo(alliance)) return;
+        if (faction == null || alliance == null || alliance.defeated || faction.HostileTo(alliance)) return;
         if (faction.HasGoodwill && alliance.HasGoodwill)
         {
             // 两个有好感度的派系不能调用SetRelationDirect；永久敌对状态也会拒绝TryAffectGoodwill。

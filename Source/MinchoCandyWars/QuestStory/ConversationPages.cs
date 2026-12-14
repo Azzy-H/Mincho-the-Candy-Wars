@@ -36,7 +36,7 @@ static class ConversationPages
                 continue;
             }
             int chatRem = StoryCampaign.ChatRemaining(role);
-            int giftRem = Gifts.Remaining(role);
+            int giftRem = Gifts.AllianceJoined ? Gifts.Remaining(role) : 0;
             string tag = aff >= 100
                 ? ("MinchoCandyWars.Chat.TagMax".TryTranslate(out var tm) ? tm.RawText : "♥ 已满")
                 : aff >= GalgameChats.IntimateAffinityThreshold
@@ -59,6 +59,16 @@ static class ConversationPages
         Page(0, hubIntro, CharacterData.Portraits[0], choices.ToArray());
     }
 
+    static void AddGiftChoice(int role, List<(string, Action)> choices)
+    {
+        if (!Gifts.CanGift(role)) return;
+        int remaining = Gifts.Remaining(role);
+        string label = "MinchoCandyWars.Gift.RoleButton".TryTranslate(out var gb)
+            ? string.Format(gb.RawText, remaining, Gifts.DailyLimitPerRole)
+            : $"赠送专属礼物（今日剩余 {remaining}/{Gifts.DailyLimitPerRole}）";
+        choices.Add((label, () => Gifts.OpenForRole(role, returnToTopics: true)));
+    }
+
     public static void Topics(int role)
     {
         if (!StoryCampaign.CanTalk(role))
@@ -70,7 +80,6 @@ static class ConversationPages
 
         int aff = StoryCampaign.Affinity(role);
         int chatRem = StoryCampaign.ChatRemaining(role);
-        int giftRem = Gifts.Remaining(role);
         var scenes = GalgameChats.All[role];
 
         var choices = new List<(string, Action)>();
@@ -101,11 +110,7 @@ static class ConversationPages
             }
         }
 
-        // 常驻专属赠礼按钮（同盟满 100 也能一直给个人送礼）
-        string giftBtn = "MinchoCandyWars.Gift.RoleButton".TryTranslate(out var gb)
-            ? string.Format(gb.RawText, giftRem, Gifts.DailyLimitPerRole)
-            : $"赠送专属礼物（今日剩余 {giftRem}/{Gifts.DailyLimitPerRole}）";
-        choices.Add((giftBtn, () => Gifts.OpenForRole(role, returnToTopics: true)));
+        AddGiftChoice(role, choices);
 
         // 重温已聊话题（不消耗次数，可随时体验其他 Galgame 分支）
         if (readIds.Count > 0)
@@ -177,14 +182,11 @@ static class ConversationPages
 
         if (node.Choices == null || node.Choices.Length == 0)
         {
-            string endGiftBtn = "MinchoCandyWars.Gift.RoleButton".TryTranslate(out var egb)
-                ? string.Format(egb.RawText, Gifts.Remaining(role), Gifts.DailyLimitPerRole)
-                : $"赠送专属礼物（今日剩余 {Gifts.Remaining(role)}/{Gifts.DailyLimitPerRole}）";
-            Page(role, body, node.Portrait,
-                ("MinchoCandyWars.Chat.Another".Translate().RawText, () => Topics(role)),
-                (endGiftBtn, () => Gifts.OpenForRole(role, returnToTopics: true)),
-                ("MinchoCandyWars.Chat.Switch".Translate().RawText, Hub),
-                ("MinchoCandyWars.Chat.EndCall".Translate().RawText, () => Window.Close()));
+            var endChoices = new List<(string, Action)> { ("MinchoCandyWars.Chat.Another".Translate().RawText, () => Topics(role)) };
+            AddGiftChoice(role, endChoices);
+            endChoices.Add(("MinchoCandyWars.Chat.Switch".Translate().RawText, Hub));
+            endChoices.Add(("MinchoCandyWars.Chat.EndCall".Translate().RawText, () => Window.Close()));
+            Page(role, body, node.Portrait, endChoices.ToArray());
             return;
         }
 
@@ -234,7 +236,7 @@ public class ContactAvailable : StellarisEventTrigger
     {
         "invite" => Enumerable.Range(0, CharacterData.Names.Length).Any(Invitations.CanInvite),
         // 只要加入同盟，送礼入口永远可用（即使同盟总友好度已满 100，仍可给个人送礼攒个人好感）
-        "gift" => StellarisEventFlagManager.HasFlag("MCW_QS1_AllianceJoined"),
+        "gift" => Gifts.AllianceJoined,
         _ => false
     };
 }

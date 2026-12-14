@@ -1,4 +1,5 @@
 ﻿using RimWorld;
+using MinchoCandyWars.StellarisEvent;
 using RimWorld.Planet;
 using Verse;
 using Verse.AI.Group;
@@ -10,6 +11,9 @@ public static class HeadquartersVictory
 {
     public static void Apply(Map headquarters)
     {
+        MCW_PermanentEnemyRestorer.ClearCompanyEnemy();
+        MCW_PermanentEnemyRestorer.ApplyAll();
+        if (headquarters != null) AllianceBattleOrders.StandDown(headquarters);
         var company = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_RecycleCorp_Faction);
         if (company == null) return;
         company.defeated = true;

@@ -73,7 +73,7 @@ namespace MinchoCandyWars.StellarisEvent
             if (permanent)
             {
                 StellarisEventFlagManager.SetFlag(PermanentEnemyFlagPrefix + factionDef.defName, true);
-                faction.def.permanentEnemy = true;
+                MCW_PermanentEnemyRestorer.MarkEnemy(faction.def);
             }
         }
 

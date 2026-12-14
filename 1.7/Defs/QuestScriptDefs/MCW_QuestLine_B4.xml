@@ -21,7 +21,7 @@
   <!-- 给原版 AncientComplex 遗迹附加本 mod 的任务物品 -->
   <GenStepDef>
     <defName>MCW_BetaFluidOnAncientComplex</defName>
-    <linkWithSite>AncientComplex</linkWithSite>
+    <linkWithSite MayRequire="Ludeon.RimWorld.Ideology">AncientComplex</linkWithSite>
     <order>1700</order>
     <genStep Class="MinchoCandyWars.GenStep_MCW_BetaFluid">
       <count>1</count>
@@ -29,7 +29,7 @@
   </GenStepDef>
 
   <!-- 触发任务的 IncidentDef -->
-  <IncidentDef>
+  <IncidentDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>MCW_GiveQuest_QuestB4</defName>
     <category>GiveQuest</category>
     <label>Obtain beta nano-shaping fluid</label>

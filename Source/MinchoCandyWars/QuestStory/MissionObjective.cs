@@ -19,8 +19,8 @@ public class MissionNode : QuestNode
     protected override void RunInt()
     {
         var site = QuestGen.slate.Get<Site>("site");
-        float wealth = Find.AnyPlayerHomeMap?.wealthWatcher.WealthTotal ?? 0;
-        var objective = new MissionObjective { Kind = kind, Site = site, Prisoner = QuestGen.slate.Get<Pawn>("prisoner"), Scale = CampaignPolicy.GuardScale(wealth), FinalScale = Math.Clamp((int)(wealth / 8000f) + 1, 4, 10) };
+        var objective = new MissionObjective { Kind = kind, Site = site, Prisoner = QuestGen.slate.Get<Pawn>("prisoner") };
+        objective.EnsureScales();
         site.SetFaction(Find.FactionManager.FirstFactionOfDef(DefDatabase<FactionDef>.GetNamed(kind == 5 ? "MCW_Alliance_Faction" : "MCW_RecycleCorp_Faction")));
         QuestGen.quest.AddPart(objective);
     }
@@ -63,7 +63,18 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         Scribe_Collections.Look(ref OutpostResidents, "outpostResidents", LookMode.Reference);
         Scribe_Values.Look(ref OutpostResidentsRecorded, "outpostResidentsRecorded");
         Scribe_Values.Look(ref outpostGarrisonChecked, "outpostGarrisonChecked");
-        if (Scribe.mode == LoadSaveMode.PostLoadInit) OutpostResidents ??= new List<Pawn>();
+        if (Scribe.mode == LoadSaveMode.PostLoadInit)
+        {
+            OutpostResidents ??= new List<Pawn>();
+            EnsureScales();
+        }
+    }
+    internal void EnsureScales()
+    {
+        if (Scale > 0 && FinalScale > 0) return;
+        float wealth = Find.AnyPlayerHomeMap?.wealthWatcher?.WealthTotal ?? 0;
+        if (Scale <= 0) Scale = CampaignPolicy.GuardScale(wealth);
+        if (FinalScale <= 0) FinalScale = Math.Clamp((int)(wealth / 8000f) + 1, 4, 10);
     }
     public override void Cleanup()
     {
@@ -74,7 +85,8 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         if (quest.State != QuestState.Ongoing) return;
         var map = Site?.Map;
         if (Kind == 5 && map != null) CheckOutpostGarrison(map);
-        if (Kind == 6 && map != null && !ComputerKilled && Computer == null)
+        if (Kind == 6 && map != null && !ComputerKilled &&
+            (Computer == null || Computer.Destroyed || !Computer.Spawned || Computer.Map != map))
         {
             // 旧存档兜底：若此前因地图尺寸或缺失DLC导致主脑电脑未生成，进图后自动补齐到中央。
             Computer = map.listerThings.ThingsOfDef(MCW_ThingDefOf.MCWQ101_ContactComputer).FirstOrDefault()
@@ -106,7 +118,7 @@ public class MissionObjective : QuestPart, ITickableQuestPart
             map.mapPawns.AllPawnsSpawned.Any(p => !p.Dead && !p.Downed && !p.IsPrisoner && p.Faction?.def == MCW_DefOf.MCW_RecycleCorp_Faction))
         {
             var alliance = Site.Faction;
-            if (alliance?.def != MCW_DefOf.MCW_Alliance_Faction || alliance.HostileTo(Faction.OfPlayer)) return;
+            if (alliance?.def != MCW_DefOf.MCW_Alliance_Faction || alliance.defeated || alliance.HostileTo(Faction.OfPlayer)) return;
             var missing = SitePartWorker_MCWAllianceOutpost.GenerateMissingResidents(alliance, OutpostResidents).ToList();
             foreach (var pawn in missing) GenStep_MCWAllianceOutpost.SpawnResident(map, this, pawn);
             if (missing.Count > 0) LordMaker.MakeNewLord(alliance, new LordJob_DefendPoint(map.Center), map, missing);
@@ -189,19 +201,22 @@ public class MissionObjective : QuestPart, ITickableQuestPart
 
     void Reinforce(Map map)
     {
+        if (Kind is not (3 or 6) || (Kind == 3 && ReinforcementsSent)) return;
         int now = Find.TickManager.TicksGame;
         if (now < EnteredAt + (Kind == 6 ? 500 : 2500)) return;
+        if (Kind == 6 && (!map.GetComponent<HeadquartersLifecycle>().PlayerEntered || ComputerKilled || now < NextWave)) return;
         var faction = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_Alliance_Faction);
-        if (Kind == 3 && !ReinforcementsSent)
+        if (faction == null || faction.defeated || faction.HostileTo(Faction.OfPlayer)) return;
+        EnsureScales();
+        if (Kind == 3)
         {
             ReinforcementsSent = true;
             int n = Scale;
             MissionBuildings.Spawn(map, faction, "Mincho_Mercenary", 2 * n, true);
             MissionBuildings.Spawn(map, faction, "Mincho_Knight_Elite", n, true);
             MissionBuildings.Spawn(map, faction, "MCW_SmartMincho", 1, true);
+            return;
         }
-        if (Kind != 6 || !map.GetComponent<HeadquartersLifecycle>().PlayerEntered || ComputerKilled || NextWave >= 0 && now < NextWave) return;
-        if (FinalScale == 0) FinalScale = Math.Clamp((int)((Find.AnyPlayerHomeMap?.wealthWatcher.WealthTotal ?? 0) / 8000f) + 1, 4, 10);
         // Continue rotating the reviewed human/mechanical formation until the computer is destroyed.
         int slot = WaveSlot % 16;
         string kind = slot switch

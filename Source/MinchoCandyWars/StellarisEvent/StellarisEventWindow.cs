@@ -329,7 +329,9 @@ namespace MinchoCandyWars.StellarisEvent
 
         public override void Close(bool doCloseSound = true)
         {
-            StellarisEventManager.PendingWindowEventDefName = null;
+            var pending = StellarisEventManager.PendingWindowEventDefName;
+            if (pending != null && (pending == eventDef?.defName || pending == rootEvent?.defName))
+                StellarisEventManager.PendingWindowEventDefName = null;
             base.Close(doCloseSound);
         }
 

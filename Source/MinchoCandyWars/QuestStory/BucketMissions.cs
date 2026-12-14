@@ -11,6 +11,7 @@ public static class BucketMissions
 {
     public static bool Available(int kind) => kind switch
     {
+        4 => ModsConfig.IdeologyActive,
         12 => ModsConfig.OdysseyActive && (ModsConfig.RoyaltyActive || ModsConfig.IdeologyActive)
             && Find.Storyteller.difficulty.allowViolentQuests
             && DefDatabase<ThingDef>.GetNamedSilentFail("MCW_BucketShuttle") != null,

@@ -173,10 +173,16 @@ public static class Gifts
         return plan;
     }
 
+    internal static bool AllianceJoined => StellarisEventFlagManager.GetFlag("MCW_QS1_AllianceJoined")?.boolValue == true;
+    internal static bool CanGift(int role) =>
+        AllianceJoined && role >= 0 && role < RoleMenus.Length && StoryCampaign.CanTalk(role);
+
+    static int AffinityGain(GiftOption opt, int affinity) => Math.Min(opt.AffinityPoints, Math.Max(0, 100 - affinity));
+
     // 从同盟联络菜单点“赠送礼物”时弹出选人菜单
     public static void Open()
     {
-        if (!StellarisEventFlagManager.HasFlag("MCW_QS1_AllianceJoined"))
+        if (!AllianceJoined)
         {
             StoryUtility.Letter("MinchoCandyWars.Gift.Title".Translate(), "MinchoCandyWars.Gift.Locked".Translate());
             return;
@@ -188,7 +194,7 @@ public static class Gifts
             for (int i = 0; i < CharacterData.Names.Length; i++)
             {
                 int role = i;
-                if (!StoryCampaign.CanTalk(role)) continue;
+                if (!CanGift(role)) continue;
                 int aff = StoryCampaign.Affinity(role);
                 int rem = Remaining(role);
                 choices.Add(("MinchoCandyWars.Gift.HubRoleOption".TryTranslate(out var ho)
@@ -206,12 +212,13 @@ public static class Gifts
         }
         Find.WindowStack.Add(new FloatMenu(CharacterData.Names.Select((name, i) =>
             new FloatMenuOption($"{CharacterData.DisplayName(i)}（{StoryCampaign.Affinity(i)}/100）",
-                StoryCampaign.CanTalk(i) ? () => OpenForRole(i, returnToTopics: false) : null)).ToList()));
+                CanGift(i) ? () => OpenForRole(i, returnToTopics: false) : null)).ToList()));
     }
 
     // 在角色个人对话界面里直接打开专属赠礼清单（Galgame 式大立绘界面）
     public static void OpenForRole(int role, bool returnToTopics = true)
     {
+        if (!CanGift(role)) return;
         var win = Find.WindowStack.Windows.OfType<StellarisEventWindow>().LastOrDefault();
         int rem = Remaining(role);
         int aff = StoryCampaign.Affinity(role);
@@ -220,7 +227,7 @@ public static class Gifts
         if (win == null)
         {
             Find.WindowStack.Add(new FloatMenu(menu.Select((opt, idx) =>
-                new FloatMenuOption($"{GiftItems(opt.Defs, opt.Counts)}（+{opt.AffinityPoints} 好感）",
+                new FloatMenuOption($"{GiftItems(opt.Defs, opt.Counts)}（+{AffinityGain(opt, aff)} 好感）",
                     () => ConfirmAndGive(role, idx, returnToTopics))).ToList()));
             return;
         }
@@ -232,13 +239,14 @@ public static class Gifts
             {
                 int idx = i;
                 var opt = menu[idx];
+                int gainAff = AffinityGain(opt, aff);
                 bool hasStock = Collect(opt) != null;
                 string tag = hasStock
                     ? ("MinchoCandyWars.Gift.InStock".TryTranslate(out var s1) ? s1.RawText : "可赠送")
                     : ("MinchoCandyWars.Gift.NoStock".TryTranslate(out var s2) ? s2.RawText : "库存不足");
                 string label = "MinchoCandyWars.Gift.ItemOption".TryTranslate(out var io)
-                    ? string.Format(io.RawText, GiftItems(opt.Defs, opt.Counts), opt.AffinityPoints, tag)
-                    : $"{GiftItems(opt.Defs, opt.Counts)}  [+{opt.AffinityPoints} 好感 · {tag}]";
+                    ? string.Format(io.RawText, GiftItems(opt.Defs, opt.Counts), gainAff, tag)
+                    : $"{GiftItems(opt.Defs, opt.Counts)}  [+{gainAff} 好感 · {tag}]";
                 choices.Add((label, () => ConfirmAndGive(role, idx, returnToTopics)));
             }
         }
@@ -270,6 +278,7 @@ public static class Gifts
 
     static void ConfirmAndGive(int role, int index, bool returnToTopics)
     {
+        if (!CanGift(role)) return;
         var opt = RoleMenus[role][index];
         var plan = Collect(opt);
         var win = Find.WindowStack.Windows.OfType<StellarisEventWindow>().LastOrDefault();
@@ -296,14 +305,14 @@ public static class Gifts
 
         bool used = false;
         string itemsText = string.Join("\n", plan.Select(p => $"{p.thing.LabelCap} ×{p.count}"));
-        int gainAff = Math.Min(opt.AffinityPoints, 100 - StoryCampaign.Affinity(role));
+        int gainAff = AffinityGain(opt, StoryCampaign.Affinity(role));
         string confirmText = "MinchoCandyWars.Gift.ConfirmRole".TryTranslate(out var cf)
-            ? string.Format(cf.RawText, CharacterData.DisplayName(role), itemsText, opt.AffinityPoints)
-            : $"确定要把以下物品送给{CharacterData.DisplayName(role)}吗？\n\n{itemsText}\n\n预计提升个人好感度 +{opt.AffinityPoints}（当前 {StoryCampaign.Affinity(role)}/100）";
+            ? string.Format(cf.RawText, CharacterData.DisplayName(role), itemsText, gainAff)
+            : $"确定要把以下物品送给{CharacterData.DisplayName(role)}吗？\n\n{itemsText}\n\n预计提升个人好感度 +{gainAff}（当前 {StoryCampaign.Affinity(role)}/100）";
 
         Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(confirmText, () =>
         {
-            if (used || Remaining(role) <= 0 || !StoryCampaign.CanTalk(role)) return;
+            if (used || !CanGift(role) || Remaining(role) <= 0) return;
             if (plan.Any(p => !p.thing.Spawned || !Eligible(p.thing) || p.thing.stackCount < p.count)) return;
             used = true;
 
