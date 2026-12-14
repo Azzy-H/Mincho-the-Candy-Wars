@@ -29,8 +29,11 @@ namespace MinchoCandyWars.StellarisEvent
         // ──────────────────── 数据 ────────────────────
         private StellarisEventDef eventDef;
         private readonly StellarisEventDef rootEvent;
-        private readonly Building_MintIceCreamCommsConsole contactConsole;
-        private bool LostContact => rootEvent == MCW_EventDefOf.MCW_Event_AllianceGreeting && contactConsole?.CanUseCommsNow != true;
+        private readonly Building contactConsole;
+        private static bool IsConsolePowered(Building console) =>
+            console is Building_MintIceCreamCommsConsole mint && mint.CanUseCommsNow
+            || console is RimWorld.Building_CommsConsole vanilla && vanilla.CanUseCommsNow;
+        private bool LostContact => rootEvent == MCW_EventDefOf.MCW_Event_AllianceGreeting && !IsConsolePowered(contactConsole);
         private int pageVersion;
         private readonly Dictionary<StellarisEventOption, System.Action> pageActions = new();
         private List<OptionDrawInfo> optionDrawInfos = new List<OptionDrawInfo>();
@@ -68,10 +71,14 @@ namespace MinchoCandyWars.StellarisEvent
             rootEvent = eventDef = def;
             if (def == MCW_EventDefOf.MCW_Event_AllianceGreeting)
             {
-                // A restored contact window can open before its console is selected.
-                contactConsole = Find.Selector.SingleSelectedThing as Building_MintIceCreamCommsConsole
-                    ?? Find.CurrentMap?.listerBuildings.AllBuildingsColonistOfClass<Building_MintIceCreamCommsConsole>()
-                        .FirstOrDefault(console => console.CanUseCommsNow);
+                // 兼容原版通讯台与薄荷冰淇淋通讯台，且支持读档恢复窗口时自动查找可用通讯台。
+                var selected = Find.Selector.SingleSelectedThing as Building;
+                contactConsole = IsConsolePowered(selected)
+                    ? selected
+                    : Find.CurrentMap?.listerBuildings.AllBuildingsColonistOfClass<Building_MintIceCreamCommsConsole>()
+                        .Cast<Building>()
+                        .Concat(Find.CurrentMap.listerBuildings.AllBuildingsColonistOfClass<RimWorld.Building_CommsConsole>().Cast<Building>())
+                        .FirstOrDefault(IsConsolePowered);
             }
             doCloseX = !def.forceChoose;
             closeOnCancel = !def.forceChoose;

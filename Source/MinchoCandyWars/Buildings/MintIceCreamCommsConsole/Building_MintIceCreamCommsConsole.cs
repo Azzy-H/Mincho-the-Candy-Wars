@@ -89,6 +89,12 @@ namespace MinchoCandyWars.Buildings
                 yield break;
             }
 
+            FloatMenuOption? allianceOption = Patch_MintIceCreamCommsConsole.TryCreateAllianceContactOption(this, CanUseCommsNow, myPawn);
+            if (allianceOption != null)
+            {
+                yield return allianceOption;
+            }
+
             foreach (ICommunicable commTarget in GetCommTargets(myPawn))
             {
                 FloatMenuOption option = CreateCommFloatMenuOption(commTarget, myPawn);

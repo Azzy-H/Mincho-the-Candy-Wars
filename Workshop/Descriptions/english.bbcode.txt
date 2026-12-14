@@ -1,94 +1,93 @@
 [img]https://images.steamusercontent.com/ugc/15661924270802639538/CB8DE7F98BC6484EB7BE681C55E8EB9BA57777E5/[/img]
 [h1]Welcome to Mincho, the Candy Wars![/h1]
-[b]A big content expansion for Mincho, The Mint Choco Slime ~ HAR ver. on RimWorld 1.7 (requires original Mincho & prerequisites below).[/b]
+[b]A major expansion for Mincho, The Mint Choco Slime ~ HAR ver. Supports RimWorld 1.7 (requires original Mincho and dependencies below).[/b]
 
-We packed in a five-path candy progression system, a six-character alliance storyline with its own finale, a new Smart Mincho start, plus custom weapons, outfits, mini mech helpers and mint-choco furniture. Want the story? Enable the Mincho Alliance at game start, shelter a runaway and take on the Reclamation Company. Just want a chill base-builder? Toggle it off and enjoy outfits, farming and cocoa baths at your own pace.
+Includes 5 candy-deco progression paths, a 6-character Alliance storyline leading to a final battle against the Reclamation Company, the Smart Mincho start, custom gear, candy defense turrets, advanced Mincho mechanoids, and mint-chocolate furniture. You can toggle the story off at start for cozy colony building.
 
-[h2]Updates and fixes[/h2]
-[b]2026-12-08[/b]
-• Added 7 candy base defenses (vanilla defense research) with devilstrand fireproofing and 5-language copy.
+[h2]Updates & Fixes[/h2]
+[b]2026-12-14[/b]
+• Added 3 advanced Mincho golems (Shield, Greatsword, Ultra Ice Cream Cannon) and added them to finale allied waves; added 3-tier chip upgrades for Mincho mechanitor armor; added 'Call Mincho Alliance' to vanilla comms console right-click menu; fixed HQ computer spawn, Endless Bucket caravan auto-pick, and Hard Candy timer.
 
 [img]https://images.steamusercontent.com/ugc/15776138690336470325/C3B0FE5B2125C7FD2B09075A8BF6D7CECE754715/[/img]
 [img]https://images.steamusercontent.com/ugc/11973490303525245474/5C8D7BC10B0F9A75F0E5D69F5EDB054FF5E56E86/[/img]
-[h1]Candy Specializations & Growth[/h1]
-Try the new [b]Smart Mincho[/b] start and build around core upgrades, body upgrades, Coolness and five ornament paths with unique passives & abilities:
+
+New [b]Smart Mincho[/b] scenario. Five candy-deco branches scale with core, body tier, and coolness:
 [list]
-[*][b]Mecha Candy (Qianji)[/b]: Mech bandwidth, faster work & gestators, enemy mech hijacking and mech fusion. Pair with 6 new Mincho sub-unit mechs (maids, defenders, fighters—tiny ice-cream knights!) for a full candy mech squad.
-[*][b]Nectar Candy (Manna)[/b]: Fast doctoring, virtually zero food poisoning, higher ice-cream yield, Ice Cream Reshape healing and a Manna Fairy at high tiers.
-[*][b]Amberon Candy[/b]: Tough frontline tank with shields, damage reduction, "Stand Behind Me" cover and ally mood buffs.
-[*][b]Prism Candy (Liuli)[/b]: Fast, dodgy melee fighter with Thousand Blades, Frost Sword Shadow and a giant slowing Chocolate Ice Cream Greatsword.
-[*][b]Linglon Candy[/b]: Every meditation focus type, huge psy sensitivity & entropy cap, mental suppression, nanoamoeba tricks and Mincho infection.
+[*][b]MechaCandy[/b]: Mech bandwidth, crafting, gestator boost, mech hijacking, plus 6 mini Mincho sub-mechs.
+[*][b]NectarCandy[/b]: Medical, safe cooking, ice cream yield, body restoration, and Nectar Fairy support.
+[*][b]AmberonCandy[/b]: Tough frontliner with shields, damage reduction, and squad morale aura.
+[*][b]LiuliCandy[/b]: High speed, melee dodge, sword waves, and mint-chocolate greatsword strikes.
+[*][b]ExquisiteCandy[/b]: Universal meditation, psychic sensitivity, neural heat, and psychic control.
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/11939580147888722885/DFE95C685CFAEE956D53F21353F784BD856D588B/[/img]
 [img]https://images.steamusercontent.com/ugc/13854477866638558749/24B593FC6BBFF4A9F8B82822D233CDE736DBFB97/[/img]
-[h1]The Mincho Alliance[/h1]
-The [b]Reclamation Company[/b] hunts runaway Mincho. With the storyline enabled, sheltering a fugitive puts you in touch with Qinxin, who sends over a mint ice cream comms console.
 
-Get to know [b]Qinxin, Amberon, Manna, Qianji, Liuli and Linglon[/b] through chats plus hosting, rescue, scouting and supply jobs. Expect friendly caravans, combat reinforcements and a final showdown with the Reclamation Company. Daily requests keep rolling after victory, and once conditions & affinity line up, you can invite members to live in your colony.
+Sheltering runaway Minchos unlocks contact with Qinxintang and the Mint Ice Cream Comms Console (you can also call the Mincho Alliance by right-clicking any vanilla Comms Console). Chat, gift items, and complete missions for [b]Qinxintang, Amberon, Nectar, Mecha, Liuli, and Exquisite[/b] toward the final HQ battle. After victory, daily missions continue and high-affinity members can be invited to join your colony.
 
 [img]https://images.steamusercontent.com/ugc/12517343465851652509/14A7EFDCFB5BD05B3310AA608CC368E802A9EFEA/[/img]
 [img]https://images.steamusercontent.com/ugc/10437905852046918377/2538CB2647AB1831C655B83E29A43473FE5FB066/[/img]
-[h1]Weapons & Outfits[/h1]
-Wandering and visiting Mincho wear the new gear too:
+
 [list]
-[*][b]Weapons & Shields[/b]: Mint candy cane, dash-capable mint chocolate longsword, rapid-fire turbine lollipop launcher, tower shield and cookie shield.
-[*][b]Outfits & Headgear[/b]: Qipaos, nurse outfits & caps, gowns & formal gowns, mechanitor armor / holo visor / jump wings, Linglon's tiara, Qinxin's small crown—plus two metallic Mincho bikinis (you know the rule: less fabric, more defense).
+[*][b]Weapons & Shields[/b]: Mint candy cane, dash mint-choco sword, turbine lollipop launcher, bastion chocolate tower shield, cookie shield.
+[*][b]Apparel[/b]: Qipao, nurse outfit, gowns, mechanitor suit/visor/jump wings, crowns, and metallic Mincho bikinis.
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/16520647810919297843/EBC9934389F8417591E9C2809D74D8412744EEDD/[/img]
 [img]https://images.steamusercontent.com/ugc/17347959928610749363/E3F56CF8FE51E57E884468AA6AF12F789355FFD0/[/img]
-[h1]Candy Base Defenses[/h1]
-7 vanilla-tech candy defenses (turrets support devilstrand fireproofing):
+
+7 candy defense structures unlocked along vanilla defense tech (turrets support devilstrand fireproofing):
 [list]
-[*][b]Popping Candy IED / Candy Launcher / Chocolate Bar Launcher[/b]: Non-incendiary chain mine, portable turret & over-wall triple mortar.
-[*][b]Mint Ice Cream Splasher / Ball Cannon[/b]: Firefighting glaze sprayer & heavy mint-snow cannon (speeds up Mincho).
-[*][b]Mega Turbine Lollipop Launcher / Amber Candy Shield[/b]: 6-barrel anti-mech EMP turret & self-mending barrier.
+[*][b]Popping Candy IED / Candy Launcher / Choco Bar Mortar[/b]: Fire-safe multi-blast mine, portable mini-turret, and unmanned triple mortar.
+[*][b]Mint Ice Cream Splasher / Cannon[/b]: Firefighting crowd-control turret and long-range cannon laying mint snow (slows foes, speeds up Minchos).
+[*][b]Ultra Turbine Lollipop Turret / Amberon Shield[/b]: 6-barrel EMP turret vs mechanoids and self-repairing shield pylon.
+[/list]
+
+[img]https://images.steamusercontent.com/ugc/16557417001147102694/0B140AB6D6426B419B214625E1B929570329863C/[/img]
+[img]https://images.steamusercontent.com/ugc/12399247922869739518/A274E16906BC5DFF2D9EA60C544B0E1021EEC45C/[/img]
+
+Beyond the 6 mini sub-mechs, gestate 3 advanced Mincho golems with regular subcores and mech chips:
+[list]
+[*][b]Shield Mincho Golem[/b]: Raises a tower shield when drafted with a wide team barrier—faster than a centurion with higher initial shield, slower recharge.
+[*][b]Greatsword Mincho Golem[/b]: Swings a colossal mint-choco greatsword with leap slam and wide whirlwind slash.
+[*][b]Ultra Ice Cream Cannon Mincho Golem[/b]: Fires 2-round frozen siege bursts. All 3 fight feral after core break, drop unique remains for resurrection, and gain a 3-charge leap when MechaCandy-boosted.
+[*][b]Mechanitor Armor Chip Upgrades[/b]: Insert Signal, Powerfocus, and Nanostructuring chips while worn to upgrade Mk.I → Mk.IV for bandwidth, mech work speed, and move speed.
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/16384978294611734474/F8B23E56F0889C5C3A6EFEEAA38973E6C7B3D87D/[/img]
 [img]https://images.steamusercontent.com/ugc/18164268280009322383/E5915BDAE80AF575D4F2A37C297CEAC45F37A988/[/img]
-[h1]Colony Life[/h1]
+
 [list]
-[*][b]Cocoa Bathtub[/b]: Fill with bubbles, soak for recreation and walk out with a mood boost.
-[*][b]Psychic Mint Choco Conversion Beacon[/b]: Tired of tainted raider junk? Drop a beacon and turn scrap gear straight into fresh mint ice cream.
-[*][b]Build, Decor & Crops[/b]: Tougher mint chocolate steel & walls, Mincho beds, couches, tables & ice-cream cabinets; ice mint, chocolate bushes, cold-hardy frozen rice, cryo devilstrand and cocoa milk tea.
-[*][b]Optional DLCs[/b]: [b]Odyssey[/b] adds the Mincho ice cream bucket shuttle; [b]Anomaly[/b] adds the strange Endless mint ice cream bucket. Neither is required.
+[*][b]Cocoa Bathtub & Conversion Beacon[/b]: Bubble baths restore recreation and mood; beacon turns tainted clutter into mint ice cream.
+[*][b]Materials, Furniture & Crops[/b]: Mint-choco steel walls, full Mincho furniture, cold-hardy crops (cryo rice, subzero devilstrand).
+[*][b]Optional DLC[/b]: Odyssey adds the Ice Cream Bucket Shuttle; Anomaly adds the Endless Mint Ice Cream Bucket.
 [/list]
 
 [img]https://images.steamusercontent.com/ugc/9542616402007600924/AE9CCC1DA3E31AEFB236DFFE9E8C1D81004BD363/[/img]
 [img]https://images.steamusercontent.com/ugc/11982544194317656855/AFAE19AF353D4919AC9B5F385802E10807DE9814/[/img]
-[h1]New Storyteller: CiaoMin[/h1]
-Classic Cassandra-style pacing without unfair curveballs, except she brings way more Mincho to your doorstep. Great pick for a lively Mincho colony.
+
+Storyteller [b]CiaoMin[/b] follows Cassandra's pacing while bringing more Mincho encounters to your colony.
 
 [img]https://images.steamusercontent.com/ugc/12897183378346758002/14FF3BB1ABA58D72D97F52F80F7187198638DDE8/[/img]
-[h1]Requirements & Compatibility[/h1]
+
 [list]
-[*][b]Required[/b]: Harmony, Royalty, Biotech, Mincho HAR, Marilyn Witch HAR & their dependencies (including HAR). Load this mod after them.
-[*][b]Optional DLCs[/b]: Anomaly, Odyssey. [b]Languages[/b]: CN, EN, JP, KR, RU (auto-follows game language).
-[*][b]Note[/b]: The standalone Mincho coating mod is separate in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841231006]CiaoMin's Mincho Mods collection[/url].
+[*][b]Required[/b]: Harmony, Royalty, Biotech, Mincho HAR ver., Marilyn Witch HAR ver., and their prerequisites (incl. HAR). Load after them.
+[*][b]Optional & Languages[/b]: Anomaly, Odyssey; Simplified Chinese, English, Japanese, Korean, Russian. Standalone skins: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3841231006]CiaoMin Collection[/url].
 [/list]
 
 [h1]Saves & Feedback[/h1]
-Back up before adding mid-save; removing mid-save isn't recommended. Old saves keep Alliance quests, finale progress & rewards. Include game version, mod list & log for bug reports.
+Back up before adding mid-save; mid-save removal is not recommended. Please include game version, mod list, repro steps, and logs.
 
 [h1]Credits[/h1]
-Mascot & Lead: 巧茗艾斯梅尔可莉姆金 ([url=https://space.bilibili.com/629027729]Bilibili[/url] · [url=https://afdian.com/a/ciaomin]Afdian[/url])
-Code: Azzy、鲨雕（Tourswen）、极光薄荷糖 | Art: 深海水母灯、盒子CSH、易青
-[b]珉巧同盟阵线 — Bug Reports (QQ): 179498239[/b]
-Original Mincho & Marilyn: SutSutMan. Huge thanks to our testers & translators! (Graphics use mod art & game textures; decorative backgrounds are AI-assisted.)
+Mascot & Organizer: CiaoMin ([url=https://space.bilibili.com/629027729]Bilibili[/url] · [url=https://afdian.com/a/ciaomin]Afdian[/url])
+Code: Azzy, Tourswen, AuroraMint ｜ Art: DeepSeaJellyfishLamp, HeziCSH, YiQing
+[b]QQ Bug Group: 179498239[/b] ｜ Original Mincho & Marilyn: SutSutMan.
 
-[h1]CE Compatible?[/h1]
-Yep! Subscribe separately to [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3797954892]CiaoMin's Mincho CE Patch[/url].
+[h1]Combat Extended?[/h1]
+Yes! Subscribe to the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3797954892]Mincho Candy Wars CE Patch[/url].
 
-Enjoying the mod? Support the team on Afdian so we can keep drawing and building more!
-[h1][url=https://afdian.com/a/ciaomin]Support Mincho, the Candy Wars on Afdian[/url][/h1]
 [url=https://afdian.com/a/ciaomin][img]https://images.steamusercontent.com/ugc/15020289018451229479/0DC311366301B914738EEDBB7ADEFC037970480D/[/img][/url]
-[b]Steam Workshop[/b]  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668]https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668[/url]
+[url=https://afdian.com/a/ciaomin]CiaoMin Afdian[/url] · [b]Workshop[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846123668]3846123668[/url]
 
-[h2]On the dessert menu — future plans[/h2]
-• More mint-chocolate and dessert-shaped buildings
-• A mint ice cream biome
-• Two CiaoMin colonists: present-day CiaoMin and CiaoMin as she looked 700 years ago
-• More cute mint-chocolate animals
-• A mint-chocolate ship for Odyssey
+[h2]Roadmap[/h2]
+• More dessert buildings & animals · Mint ice cream biome · Recruitable CiaoMin & 700-year-old form · Mint-choco Odyssey ship
