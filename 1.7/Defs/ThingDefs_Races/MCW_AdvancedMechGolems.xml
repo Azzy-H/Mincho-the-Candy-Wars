@@ -117,6 +117,14 @@
         <offsetSouth>(0.28, -0.38)</offsetSouth>
         <offsetWest>(-0.34, -0.35)</offsetWest>
       </li>
+      <li Class="CombatMotion.WeaponMotionExtension" MayRequire="choco.combatmotion">
+        <family>Club</family>
+        <gripX>0.50</gripX>
+        <gripY>0.25</gripY>
+        <tipX>0.50</tipX>
+        <tipY>0.75</tipY>
+        <preserveEffects>true</preserveEffects>
+      </li>
     </modExtensions>
     <label>golem bastion tower shield</label>
     <description>A slab of chocolate-alloy plate with a mint crystal set in the middle. Kept tucked aside until combat starts, then raised to cover the front line.</description>
@@ -125,6 +133,8 @@
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2.35, 2.35)</drawSize>
     </graphicData>
+    <uiIconPath>MCW/Weapons/MCW_Weapon_GolemBastionShield</uiIconPath>
+    <uiIconScale>1</uiIconScale>
     <statBases>
       <MarketValue>1400</MarketValue>
       <Mass>18</Mass>
@@ -171,6 +181,15 @@
         <offsetSouth>(0.55, -0.55)</offsetSouth>
         <offsetWest>(-0.50, -0.45)</offsetWest>
         <idleAimAngle>125</idleAimAngle>
+        <combatOffsetScale>0</combatOffsetScale>
+      </li>
+      <li Class="CombatMotion.WeaponMotionExtension" MayRequire="choco.combatmotion">
+        <family>Sword</family>
+        <gripX>0.19</gripX>
+        <gripY>0.20</gripY>
+        <tipX>0.94</tipX>
+        <tipY>0.95</tipY>
+        <preserveEffects>false</preserveEffects>
       </li>
     </modExtensions>
     <label>colossal mint-chocolate bar greatsword</label>
@@ -180,12 +199,14 @@
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3.5, 3.5)</drawSize>
     </graphicData>
+    <uiIconPath>MCW/Weapons/MCW_Weapon_GolemGreatsword</uiIconPath>
+    <uiIconScale>1</uiIconScale>
     <statBases>
       <MarketValue>1600</MarketValue>
       <Mass>16</Mass>
     </statBases>
     <equippedAngleOffset>0</equippedAngleOffset>
-    <equippedDistanceOffset>0.65</equippedDistanceOffset>
+    <equippedDistanceOffset>0.20</equippedDistanceOffset>
     <destroyOnDrop>true</destroyOnDrop>
     <tradeability>None</tradeability>
     <weaponTags>
@@ -263,6 +284,8 @@
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(3.8, 3.8)</drawSize>
     </graphicData>
+    <uiIconPath>MCW/Weapons/MCW_Weapon_GolemUltraIceCreamCannon</uiIconPath>
+    <uiIconScale>1</uiIconScale>
     <equippedAngleOffset>0</equippedAngleOffset>
     <statBases>
       <MarketValue>2400</MarketValue>

@@ -15,6 +15,10 @@
   <MCW_Chocolate_Console.description>用薄荷冰淇淋和巧克力外壳拼成的通讯台，可以直接呼叫珉巧同盟、接委托或聊聊天。</MCW_Chocolate_Console.description>
   <!-- EN: Mint ice cream comms console -->
   <MCW_Chocolate_Console.label>薄荷冰淇通讯台</MCW_Chocolate_Console.label>
+  <!-- EN: A small square table made from rice and mint ice cream blocks. Rotate four of them into different directions to piece together a full round crepe—just don't eat the table along with your meal. -->
+  <MCW_CrepeTable1x1c.description>用稻米和薄荷冰淇淋砖拼成的小方桌。摆四张再转成不同朝向，就能拼出一整张圆可丽饼——请别吃饭时顺口把桌子啃了。</MCW_CrepeTable1x1c.description>
+  <!-- EN: crepe table (1x1) -->
+  <MCW_CrepeTable1x1c.label>可丽饼桌（1×1）</MCW_CrepeTable1x1c.label>
   <!-- EN: Open your eyes and there is delicious mint ice cream. Is there anything happier in the world? -->
   <MCW_EndTable.description>睁眼就能见到美味的薄荷冰淇淋，天下还有比这更幸福的事情吗？</MCW_EndTable.description>
   <!-- EN: Mint ice cream end table -->

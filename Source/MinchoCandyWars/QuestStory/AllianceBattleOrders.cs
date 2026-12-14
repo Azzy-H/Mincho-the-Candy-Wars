@@ -47,24 +47,56 @@ public class AllianceBattleOrders : MapComponent
     public override void MapComponentTick() { if (Find.TickManager.TicksGame % 120 == 0) Enforce(); }
     public void Enforce()
     {
+        var all = map.mapPawns.AllPawnsSpawned;
+        if (all.Count == 0) return;
         if (Story.Current.Victory)
         {
-            if (map.mapPawns.AllPawnsSpawned.Any(p => p.questTags?.Contains(FighterTag) == true)) StandDown(map);
+            for (int i = 0; i < all.Count; i++)
+            {
+                if (all[i].questTags?.Contains(FighterTag) == true) { StandDown(map); return; }
+            }
             return;
         }
-        var pawns = map.mapPawns.AllPawnsSpawned.Where(p => IsFighter(p) && !p.Dead && !p.Downed).ToList();
-        foreach (var pawn in pawns)
+        Dictionary<Faction, List<Pawn>>? joinByFaction = null;
+        for (int i = 0; i < all.Count; i++)
         {
+            var pawn = all[i];
+            if (pawn.Dead || pawn.Downed || !IsFighter(pawn)) continue;
             // Old generated support squads may still hold the previously assigned charge rifles.
             if (pawn.RaceProps.Humanlike && (pawn.equipment?.Primary == null || !pawn.equipment.Primary.def.defName.StartsWith("MCW_")))
                 AllianceBattleLoadout.Apply(pawn);
-            if (pawn.MentalStateDef == MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit) pawn.MentalState.RecoverFromState();
-            if (pawn.GetLord()?.LordJob is LordJob_AllianceBattle) continue;
-            pawn.GetLord()?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
+            if (pawn.MentalStateDef == MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit)
+                pawn.MentalState.RecoverFromState();
+            var curLord = pawn.GetLord();
+            if (curLord != null && curLord.faction == pawn.Faction && curLord.LordJob is LordJob_AllianceBattle && pawn.mindState?.duty != null)
+                continue;
+            curLord?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
             pawn.jobs.StopAll();
-            var lord = map.lordManager.lords.FirstOrDefault(l => l.faction == pawn.Faction && l.LordJob is LordJob_AllianceBattle);
-            if (lord != null) lord.AddPawn(pawn);
-            else LordMaker.MakeNewLord(pawn.Faction, new LordJob_AllianceBattle(pawn.Faction), map, new[] { pawn });
+            joinByFaction ??= new Dictionary<Faction, List<Pawn>>();
+            if (!joinByFaction.TryGetValue(pawn.Faction, out var batch))
+            {
+                batch = new List<Pawn>();
+                joinByFaction[pawn.Faction] = batch;
+            }
+            batch.Add(pawn);
+        }
+        if (joinByFaction == null) return;
+        var lords = map.lordManager.lords;
+        foreach (var kv in joinByFaction)
+        {
+            var faction = kv.Key;
+            var batch = kv.Value;
+            Lord? existingLord = null;
+            for (int l = 0; l < lords.Count; l++)
+            {
+                if (lords[l].faction == faction && lords[l].LordJob is LordJob_AllianceBattle)
+                {
+                    existingLord = lords[l];
+                    break;
+                }
+            }
+            if (existingLord != null) existingLord.AddPawns(batch);
+            else LordMaker.MakeNewLord(faction, new LordJob_AllianceBattle(faction), map, batch);
         }
     }
 }
@@ -82,7 +114,6 @@ public class LegacyWarMarkerCleanup : MapComponent
 {
     public LegacyWarMarkerCleanup(Map map) : base(map) { }
     public override void FinalizeInit() { base.FinalizeInit(); RemoveMarkers(); }
-    public override void MapComponentTick() { if (Find.TickManager.TicksGame % 120 == 0) RemoveMarkers(); }
     public void RemoveMarkers()
     {
         foreach (var name in new[] { "MCW_RecyclePortal", "MCW_MinchoBeacon" })

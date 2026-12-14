@@ -43,11 +43,20 @@ static class MinchoDiademHair
 {
     static void Postfix(PawnRenderTree __instance, ref PawnDrawParms parms)
     {
-        if (Current.Game == null) return;
+        if (Current.Game == null || (parms.skipFlags & (ulong)RenderSkipFlagDefOf.Hair) == 0) return;
         var pawn = __instance.pawn;
         if (pawn.def != MCW_ThingDefOf.Mincho_ThingDef) return;
-        var hats = pawn.apparel.WornApparel.Where(a => a.def.apparel.layers.Contains(ApparelLayerDefOf.Overhead)).ToList();
-        if (hats.Count == 1 && (hats[0].def == MCW_ThingDefOf.Mincho_MintchocoDonutTiara || hats[0].def == MCW_ThingDefOf.Mincho_KnightlyTiara || hats[0].def == MCW_ThingDefOf.MCW_LinglonTiara || hats[0].def == MCW_ThingDefOf.MCW_QinxinCrown))
+        var worn = pawn.apparel?.WornApparel;
+        if (worn == null || worn.Count == 0) return;
+        Apparel? singleHat = null;
+        for (int i = 0; i < worn.Count; i++)
+        {
+            var layers = worn[i].def.apparel?.layers;
+            if (layers == null || !layers.Contains(ApparelLayerDefOf.Overhead)) continue;
+            if (singleHat != null) return;
+            singleHat = worn[i];
+        }
+        if (singleHat != null && (singleHat.def == MCW_ThingDefOf.Mincho_MintchocoDonutTiara || singleHat.def == MCW_ThingDefOf.Mincho_KnightlyTiara || singleHat.def == MCW_ThingDefOf.MCW_LinglonTiara || singleHat.def == MCW_ThingDefOf.MCW_QinxinCrown))
             parms.skipFlags &= ~(ulong)RenderSkipFlagDefOf.Hair;
     }
 }

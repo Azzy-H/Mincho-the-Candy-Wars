@@ -29,8 +29,21 @@ public static class HeadquartersVictory
                 }
         foreach (var battlefield in Find.Maps.ToList())
         {
-            var leavers = battlefield.mapPawns.AllPawnsSpawned.Where(p => p.Faction == company && !p.Dead && !p.Downed && !p.IsPrisoner
-                && p.GetLord()?.LordJob is not LordJob_ExitMapBest).ToList();
+            var combat = battlefield.GetComponent<HeadquartersCombat>();
+            var leavers = new List<Pawn>();
+            var pawns = battlefield.mapPawns.AllPawnsSpawned;
+            for (int i = 0; i < pawns.Count; i++)
+            {
+                var p = pawns[i];
+                if (p.Faction != company || p.Dead || p.IsPrisoner) continue;
+                if (p.Downed)
+                {
+                    combat?.TrackDownedRetreat(p);
+                    continue;
+                }
+                if (p.GetLord()?.LordJob is LordJob_ExitMapBest) continue;
+                leavers.Add(p);
+            }
             foreach (var pawn in leavers)
             {
                 pawn.GetLord()?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
@@ -39,6 +52,7 @@ public static class HeadquartersVictory
             }
             if (leavers.Count > 0)
                 LordMaker.MakeNewLord(company, new LordJob_ExitMapBest(LocomotionUrgency.Sprint, canDig: false, canDefendSelf: false), battlefield, leavers);
+            combat?.MarkPostVictorySynced();
         }
         foreach (var parent in Find.WorldObjects.AllWorldObjects.OfType<MapParent>().Where(p => p.Faction == company).ToList())
         {

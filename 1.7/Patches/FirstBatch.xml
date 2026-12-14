@@ -1823,7 +1823,7 @@
             <li Class="QuestNode_SubScript">
               <def>Util_GenerateSite</def>
               <parms>
-                <hiddenSitePartsPossible>true</hiddenSitePartsPossible>
+                <hiddenSitePartsPossible>false</hiddenSitePartsPossible>
               </parms>
             </li>
             <li Class="QuestNode_SpawnWorldObjects">

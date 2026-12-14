@@ -86,18 +86,24 @@ public class MissionBuildings : GenStep
         }
         else faction.SetRelationDirect(alliance, FactionRelationKind.Hostile, false);
     }
-    public static List<Pawn> Spawn(Map map, Faction faction, string kind, int count, bool edge, IntVec3? rally = null, LordJob orders = null)
+    public static List<IntVec3> FindEdgeEntries(Map map, IntVec3 origin)
+    {
+        return CellRect.WholeMap(map).EdgeCells
+            .Where(c => c.Standable(map)).OrderBy(c => c.DistanceToSquared(origin))
+            .Where(c => map.reachability.CanReach(c, map.Center, Verse.AI.PathEndMode.OnCell,
+                TraverseParms.For(TraverseMode.PassDoors))).Take(12).ToList();
+    }
+
+    public static List<Pawn> Spawn(Map map, Faction faction, string kind, int count, bool edge, IntVec3? rally = null, LordJob orders = null, List<IntVec3> precomputedEntries = null)
     {
         var pawns = new List<Pawn>();
+        if (count <= 0) return pawns;
         var def = DefDatabase<PawnKindDef>.GetNamedSilentFail(kind);
         if (def == null) return pawns;
         bool battleAlly = edge && faction.def == MCW_DefOf.MCW_Alliance_Faction;
         IntVec3 origin = rally ?? (edge && CellFinder.TryFindRandomEdgeCellWith(c => c.Standable(map) && !c.Fogged(map), map, CellFinder.EdgeRoadChance_Neutral, out var cell) ? cell : map.Center);
         // Edge arrivals must remain on the actual border, including waves with a rally anchor.
-        var entries = edge ? CellRect.WholeMap(map).EdgeCells
-            .Where(c => c.Standable(map)).OrderBy(c => c.DistanceToSquared(origin))
-            .Where(c => map.reachability.CanReach(c, map.Center, Verse.AI.PathEndMode.OnCell,
-                TraverseParms.For(TraverseMode.PassDoors))).Take(12).ToList() : null;
+        var entries = edge ? (precomputedEntries ?? FindEdgeEntries(map, origin)) : null;
         if (edge && entries.Count == 0) return pawns;
         for (int i = 0; i < count; i++)
         {
@@ -112,7 +118,7 @@ public class MissionBuildings : GenStep
         {
             bool support = edge && faction.def == MCW_DefOf.MCW_Alliance_Faction;
             var lord = support ? map.lordManager.lords.FirstOrDefault(l => l.faction == faction && l.LordJob is LordJob_AllianceBattle) : null;
-            if (lord != null) foreach (var pawn in pawns) lord.AddPawn(pawn);
+            if (lord != null) lord.AddPawns(pawns);
             else LordMaker.MakeNewLord(faction, HeadquartersLifecycle.IsHeadquarters(map.Parent) && faction.def == MCW_DefOf.MCW_RecycleCorp_Faction ? new LordJob_CompanyGuard(origin) : orders ?? (support ? new LordJob_AllianceBattle(faction) : edge ? new LordJob_AssaultColony(faction) : new LordJob_DefendPoint(origin)), map, pawns);
         }
         return pawns;

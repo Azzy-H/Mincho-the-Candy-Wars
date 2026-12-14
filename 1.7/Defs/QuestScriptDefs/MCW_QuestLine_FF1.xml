@@ -34,6 +34,30 @@
     <requireColonistsPresent>true</requireColonistsPresent>
   </IncidentDef>
 
+  <!-- 终局专用干净地图生成器：屏蔽古代废墟、远古威胁、文化/生物科技杂物、间歇泉与野生动物，保留河流/海岸与自然地形；重力船步骤由原版进场流程带参自动注入 -->
+  <MapGeneratorDef>
+    <defName>MCW_RecycleHQ_MapGenerator</defName>
+    <genSteps>
+      <li>ElevationFertility</li>
+      <li>MutatorPostElevationFertility</li>
+      <li>RocksFromGrid_NoMinerals</li>
+      <li>Terrain</li>
+      <li>MutatorPostTerrain</li>
+      <li>FindPlayerStartSpot</li>
+      <li>Plants</li>
+      <li>Snow</li>
+      <li>Fog</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+  <!-- 在 Odyssey 重力船预留着陆区（order 600）之前注册总部占地，避免大型重力船降落压毁基地与联络电脑 -->
+  <GenStepDef>
+    <defName>MCW_RecycleHQ_ReserveFootprint</defName>
+    <linkWithSite>MCW_RecycleHQ</linkWithSite>
+    <order>550</order>
+    <genStep Class="MinchoCandyWars.QuestStory.HeadquartersReserveFootprint" />
+  </GenStepDef>
+
   <!-- 决战据点：回收部队总部（Outpost 建筑；传送点与信标已退役，增援改走空投舱） -->
   <SitePartDef>
     <defName>MCW_RecycleHQ</defName>
@@ -135,7 +159,7 @@ This is the decisive battle that will decide the fate of this world.</li>
         <li Class="QuestNode_SubScript">
           <def>Util_GenerateSite</def>
           <parms>
-            <hiddenSitePartsPossible>true</hiddenSitePartsPossible>
+            <hiddenSitePartsPossible>false</hiddenSitePartsPossible>
           </parms>
         </li>
 

@@ -120,7 +120,6 @@
         <warmupTime>0</warmupTime>
         <minRange>0</minRange>
         <range>40.9</range>
-        <forcedMissRadius>2.2</forcedMissRadius>
         <burstShotCount>50</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
         <consumeFuelPerShot>1</consumeFuelPerShot>

@@ -34,6 +34,33 @@ public class HeadquartersCombat : MapComponent
 {
     public const string FighterTag = "MCW_FinaleFighter";
     public int StartedAt = -1, NextHomeRaid = -1, NextHeadquartersDrop = -1;
+    private static readonly IntVec3[] GuardPostOffsets =
+    {
+        new IntVec3(-24,0,-24), new IntVec3(-24,0,24), new IntVec3(24,0,-24),
+        new IntVec3(24,0,24), new IntVec3(-12,0,0), new IntVec3(12,0,0), IntVec3.Zero
+    };
+    private RimWorld.Planet.MapParent cachedParent;
+    private bool isHqCached;
+    private HeadquartersLifecycle cachedLifecycle;
+    private List<Pawn> pendingOrderPawns = new List<Pawn>();
+    private HashSet<Pawn> pendingOrderSet = new HashSet<Pawn>();
+    private List<Pawn> workingOrderPawns = new List<Pawn>();
+    private List<Pawn> pendingDownedRetreats = new List<Pawn>();
+    private bool postVictoryRetreatSynced;
+    private bool IsHqMap
+    {
+        get
+        {
+            var parent = map.Parent;
+            if (!ReferenceEquals(cachedParent, parent))
+            {
+                cachedParent = parent;
+                isHqCached = HeadquartersLifecycle.IsHeadquarters(parent);
+            }
+            return isHqCached;
+        }
+    }
+    private HeadquartersLifecycle Lifecycle => cachedLifecycle ??= map.GetComponent<HeadquartersLifecycle>();
     public HeadquartersCombat(Map map) : base(map) { }
     private MissionObjective cachedObjective;
     private MissionObjective Objective
@@ -45,8 +72,11 @@ public class HeadquartersCombat : MapComponent
             return cachedObjective;
         }
     }
-    public static bool IsActive(Map map) => HeadquartersLifecycle.IsHeadquarters(map.Parent) && !Story.Current.Victory
-        && map.GetComponent<HeadquartersCombat>().Objective is { ComputerKilled: false };
+    public static bool IsActive(Map map)
+    {
+        var combat = map.GetComponent<HeadquartersCombat>();
+        return combat != null && combat.IsHqMap && !Story.Current.Victory && combat.Objective is { ComputerKilled: false };
+    }
     public static bool IsFighter(Pawn pawn) => pawn?.Faction?.def == MCW_DefOf.MCW_RecycleCorp_Faction
         && !pawn.Faction.defeated && !Story.Current.Victory && !pawn.IsPrisoner
         && (pawn.questTags?.Contains(FighterTag) == true || pawn.Map != null && IsActive(pawn.Map));
@@ -56,13 +86,192 @@ public class HeadquartersCombat : MapComponent
         Scribe_Values.Look(ref NextHomeRaid,"companyNextHomeRaid",-1);
         Scribe_Values.Look(ref NextHeadquartersDrop,"companyNextHeadquartersDrop",-1);
     }
+    public override void MapRemoved()
+    {
+        base.MapRemoved();
+        pendingOrderPawns.Clear();
+        pendingOrderSet.Clear();
+        workingOrderPawns.Clear();
+        pendingDownedRetreats.Clear();
+        postVictoryRetreatSynced = false;
+    }
+    internal void TrackDownedRetreat(Pawn pawn)
+    {
+        if (pawn == null || pawn.Dead || pawn.IsPrisoner || pawn.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction) return;
+        if (!pendingDownedRetreats.Contains(pawn)) pendingDownedRetreats.Add(pawn);
+    }
+    internal void MarkPostVictorySynced() => postVictoryRetreatSynced = true;
+    private void SyncPostVictoryRetreatsOnce()
+    {
+        if (postVictoryRetreatSynced) return;
+        var company = Find.FactionManager.FirstFactionOfDef(MCW_DefOf.MCW_RecycleCorp_Faction);
+        if (!Story.Current.Victory && company is not { defeated: true }) return;
+        postVictoryRetreatSynced = true;
+
+        var pawns = map.mapPawns.AllPawnsSpawned;
+        Dictionary<Faction, List<Pawn>> retreatByFaction = null;
+        for (int i = 0; i < pawns.Count; i++)
+        {
+            var p = pawns[i];
+            if (p == null || p.Dead || p.IsPrisoner || p.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction) continue;
+            if (p.Downed)
+            {
+                if (!pendingDownedRetreats.Contains(p)) pendingDownedRetreats.Add(p);
+                continue;
+            }
+            var curLord = p.GetLord();
+            if (curLord != null && curLord.faction == p.Faction && curLord.LordJob is LordJob_ExitMapBest && p.mindState?.duty != null)
+                continue;
+            curLord?.Notify_PawnLost(p, PawnLostCondition.ForcedToJoinOtherLord);
+            p.jobs?.StopAll();
+            if (p.mindState != null) p.mindState.enemyTarget = null;
+            retreatByFaction ??= new Dictionary<Faction, List<Pawn>>();
+            if (!retreatByFaction.TryGetValue(p.Faction, out var retreatList))
+            {
+                retreatList = new List<Pawn>();
+                retreatByFaction[p.Faction] = retreatList;
+            }
+            retreatList.Add(p);
+        }
+        if (retreatByFaction != null) AssignRetreatLords(retreatByFaction);
+    }
+    public void QueueSpawnedPawn(Pawn pawn)
+    {
+        if (pawn == null || !pendingOrderSet.Add(pawn)) return;
+        pendingOrderPawns.Add(pawn);
+    }
+    private void AssignRetreatLords(Dictionary<Faction, List<Pawn>> retreatByFaction)
+    {
+        var lords = map.lordManager.lords;
+        foreach (var kv in retreatByFaction)
+        {
+            var faction = kv.Key;
+            var retreatList = kv.Value;
+            Lord exitLord = null;
+            for (int l = 0; l < lords.Count; l++)
+            {
+                if (lords[l].faction == faction && lords[l].LordJob is LordJob_ExitMapBest)
+                {
+                    exitLord = lords[l];
+                    break;
+                }
+            }
+            if (exitLord != null) exitLord.AddPawns(retreatList);
+            else LordMaker.MakeNewLord(faction, new LordJob_ExitMapBest(LocomotionUrgency.Sprint, canDig: false, canDefendSelf: false), map, retreatList);
+        }
+    }
+    private void FlushPendingDownedRetreats()
+    {
+        if (pendingDownedRetreats.Count == 0) return;
+        Dictionary<Faction, List<Pawn>> retreatByFaction = null;
+        for (int i = pendingDownedRetreats.Count - 1; i >= 0; i--)
+        {
+            var p = pendingDownedRetreats[i];
+            if (p == null || !p.Spawned || p.Map != map || p.Dead || p.IsPrisoner
+                || p.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction)
+            {
+                pendingDownedRetreats.RemoveAt(i);
+                continue;
+            }
+            if (p.Downed) continue;
+            pendingDownedRetreats.RemoveAt(i);
+            var curLord = p.GetLord();
+            if (curLord != null && curLord.faction == p.Faction && curLord.LordJob is LordJob_ExitMapBest && p.mindState?.duty != null)
+                continue;
+            curLord?.Notify_PawnLost(p, PawnLostCondition.ForcedToJoinOtherLord);
+            p.jobs?.StopAll();
+            if (p.mindState != null) p.mindState.enemyTarget = null;
+            retreatByFaction ??= new Dictionary<Faction, List<Pawn>>();
+            if (!retreatByFaction.TryGetValue(p.Faction, out var retreatList))
+            {
+                retreatList = new List<Pawn>();
+                retreatByFaction[p.Faction] = retreatList;
+            }
+            retreatList.Add(p);
+        }
+        if (retreatByFaction != null) AssignRetreatLords(retreatByFaction);
+    }
+    private void FlushPendingOrderPawns(bool skipActiveOrders)
+    {
+        if (pendingOrderPawns.Count == 0) return;
+        // 交换缓冲区后再处理，避免回调期间新生成的同批单位被 Clear 吞掉。
+        var batch = pendingOrderPawns;
+        pendingOrderPawns = workingOrderPawns;
+        workingOrderPawns = batch;
+        pendingOrderPawns.Clear();
+        pendingOrderSet.Clear();
+
+        bool victory = Story.Current.Victory;
+        bool activeHq = !victory && IsActive(map);
+        bool playerEntered = activeHq && Lifecycle.PlayerEntered;
+        List<Pawn> activeBatch = null;
+        Dictionary<Faction, List<Pawn>> retreatByFaction = null;
+
+        for (int i = 0; i < batch.Count; i++)
+        {
+            var p = batch[i];
+            if (p == null || !p.Spawned || p.Map != map || p.Dead || p.IsPrisoner
+                || p.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction)
+                continue;
+
+            bool hasFighterTag = p.questTags?.Contains(FighterTag) == true;
+            if (victory || p.Faction.defeated)
+            {
+                if (p.Downed)
+                {
+                    if (!pendingDownedRetreats.Contains(p)) pendingDownedRetreats.Add(p);
+                    continue;
+                }
+                var curLord = p.GetLord();
+                if (curLord != null && curLord.faction == p.Faction && curLord.LordJob is LordJob_ExitMapBest && p.mindState?.duty != null)
+                    continue;
+                curLord?.Notify_PawnLost(p, PawnLostCondition.ForcedToJoinOtherLord);
+                p.jobs?.StopAll();
+                if (p.mindState != null) p.mindState.enemyTarget = null;
+                retreatByFaction ??= new Dictionary<Faction, List<Pawn>>();
+                if (!retreatByFaction.TryGetValue(p.Faction, out var retreatList))
+                {
+                    retreatList = new List<Pawn>();
+                    retreatByFaction[p.Faction] = retreatList;
+                }
+                retreatList.Add(p);
+                continue;
+            }
+
+            if (p.Downed || skipActiveOrders || (!hasFighterTag && !playerEntered)) continue;
+            bool fleeing = p.MentalStateDef == MentalStateDefOf.PanicFlee || p.MentalStateDef == MCW_DefOf.GiveUpExit;
+            if (!fleeing)
+            {
+                var curLord = p.GetLord();
+                if (curLord != null && curLord.faction == p.Faction && p.mindState?.duty != null &&
+                    (activeHq ? curLord.LordJob is LordJob_CompanyGuard : curLord.LordJob is LordJob_CompanyLastStand))
+                    continue;
+            }
+            (activeBatch ??= new List<Pawn>()).Add(p);
+        }
+        batch.Clear();
+
+        if (retreatByFaction != null) AssignRetreatLords(retreatByFaction);
+        if (activeBatch != null) ApplyOrders(activeBatch);
+    }
     public override void MapComponentTick()
     {
         int now = Find.TickManager.TicksGame;
-        if (now % 60 == 0) EnforceOrders();
-        if (!IsActive(map)) return;
-        map.GetComponent<HeadquartersLifecycle>().ObservePlayer();
-        if (!map.GetComponent<HeadquartersLifecycle>().PlayerEntered) return;
+        bool fullCheckTick = now % 60 == 0;
+        SyncPostVictoryRetreatsOnce();
+        FlushPendingOrderPawns(skipActiveOrders: fullCheckTick);
+        if (fullCheckTick)
+        {
+            FlushPendingDownedRetreats();
+            EnforceOrders();
+        }
+        if (!IsHqMap || Story.Current.Victory || Objective is not { ComputerKilled: false }) return;
+        var lifecycle = Lifecycle;
+        if (!lifecycle.PlayerEntered)
+        {
+            lifecycle.ObservePlayer();
+            if (!lifecycle.PlayerEntered) return;
+        }
         if (NextHeadquartersDrop < 0) NextHeadquartersDrop = now + 2500;
         if (now >= NextHeadquartersDrop)
         {
@@ -93,52 +302,148 @@ public class HeadquartersCombat : MapComponent
     }
     public static int DropCompany(Map target, Faction faction, int count, IntVec3? anchor = null)
     {
-        if (faction == null || faction.defeated || Story.Current.Victory) return 0;
-        int sent = 0;
-        for (int i=0;i<count;i++)
+        if (faction == null || faction.defeated || Story.Current.Victory || count <= 0) return 0;
+        var memberKind = DefDatabase<PawnKindDef>.GetNamedSilentFail("MCW_RecycleCorp_Member");
+        var leaderKind = DefDatabase<PawnKindDef>.GetNamedSilentFail("MCW_RecycleCorp_Leader");
+        if (memberKind == null && leaderKind == null) return 0;
+        bool Valid(IntVec3 c) => c.Standable(target) && !c.Roofed(target) && c.GetEdifice(target) == null;
+
+        // 同一方向/同批最多 4 人合乘一个空投舱，避免单波刷出 16 个独立空投舱与重复扫图造成卡顿。
+        List<IntVec3> anchorCandidates = null;
+        if (anchor.HasValue)
         {
-            bool Valid(IntVec3 c) => c.Standable(target) && !c.Roofed(target) && c.GetEdifice(target) == null;
+            anchorCandidates = new List<IntVec3>(256);
+            foreach (var c in CellRect.CenteredOn(anchor.Value, 12))
+                if (c.InBounds(target) && Valid(c)) anchorCandidates.Add(c);
+            if (anchorCandidates.Count == 0) return 0;
+        }
+
+        int sent = 0;
+        const int podCapacity = 4;
+        for (int batchStart = 0; batchStart < count; batchStart += podCapacity)
+        {
+            int batchSize = Math.Min(podCapacity, count - batchStart);
             IntVec3 cell;
-            if (anchor.HasValue)
+            if (anchorCandidates != null)
             {
-                var candidates = CellRect.CenteredOn(anchor.Value,12).Cells.Where(c => c.InBounds(target) && Valid(c)).ToList();
-                if (candidates.Count == 0) continue;
-                cell = candidates.RandomElement();
+                cell = anchorCandidates.RandomElement();
             }
-            else if (!CellFinderLoose.TryFindRandomNotEdgeCellWith(8, Valid, target, out cell)) continue;
-            var kind = DefDatabase<PawnKindDef>.GetNamedSilentFail(i % 4 == 3 ? "MCW_RecycleCorp_Leader" : "MCW_RecycleCorp_Member");
-            if (kind == null) continue;
-            var pawn = MissionBuildings.SafeGeneratePawn(new PawnGenerationRequest(kind,faction,forceGenerateNewPawn:true,canGeneratePawnRelations:false));
-            if (pawn == null) continue;
-            pawn.questTags ??= new List<string>(); pawn.questTags.Add(FighterTag);
-            DropPodUtility.DropThingsNear(cell,target,new List<Thing>{pawn},openDelay:110,canInstaDropDuringInit:false,
-                leaveSlag:false,canRoofPunch:false,forbid:true,allowFogged:true,faction:faction);
-            sent++;
+            else if (!CellFinderLoose.TryFindRandomNotEdgeCellWith(8, Valid, target, out cell))
+            {
+                continue;
+            }
+
+            var podThings = new List<Thing>(batchSize);
+            for (int j = 0; j < batchSize; j++)
+            {
+                int i = batchStart + j;
+                var kind = (i % 4 == 3 ? leaderKind : memberKind) ?? memberKind ?? leaderKind;
+                var pawn = MissionBuildings.SafeGeneratePawn(new PawnGenerationRequest(kind, faction, forceGenerateNewPawn: true, canGeneratePawnRelations: false));
+                if (pawn == null) continue;
+                pawn.questTags ??= new List<string>();
+                pawn.questTags.Add(FighterTag);
+                podThings.Add(pawn);
+            }
+            if (podThings.Count == 0) continue;
+
+            // 必须用 DropThingGroupsNear 传入单组 List<List<Thing>>，原版 DropThingsNear 会把每个 Thing 拆成独立单人舱。
+            DropPodUtility.DropThingGroupsNear(cell, target, new List<List<Thing>> { podThings }, openDelay: 110, instaDrop: false,
+                leaveSlag: false, canRoofPunch: false, forbid: true, allowFogged: true, canTransfer: false, faction: faction);
+            sent += podThings.Count;
         }
         return sent;
     }
     void RestoreGarrison(List<Pawn> pawns)
     {
-        var posts = new[] { new IntVec3(-24,0,-24), new IntVec3(-24,0,24), new IntVec3(24,0,-24),
-            new IntVec3(24,0,24), new IntVec3(-12,0,0), new IntVec3(12,0,0), IntVec3.Zero };
-        foreach(var pawn in pawns)
+        var center = map.Center;
+        var lords = map.lordManager.lords;
+        Dictionary<(Faction, IntVec3), List<Pawn>> pendingByPost = null;
+
+        for (int idx = 0; idx < pawns.Count; idx++)
         {
-            if(pawn.MentalStateDef==MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit) pawn.MentalState.RecoverFromState();
-            if(pawn.GetLord()?.LordJob is LordJob_CompanyGuard) continue;
-            var post = pawn.kindDef == MCW_DefOf.MCW_RecycleCorp_Leader ? map.Center
-                : posts.Select(offset=>map.Center+offset).OrderBy(cell=>cell.DistanceToSquared(pawn.Position)).First();
-            pawn.GetLord()?.Notify_PawnLost(pawn,PawnLostCondition.ForcedToJoinOtherLord);
+            var pawn = pawns[idx];
+            if (pawn.MentalStateDef == MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit)
+                pawn.MentalState.RecoverFromState();
+            var curLord = pawn.GetLord();
+            if (curLord != null && curLord.faction == pawn.Faction && curLord.LordJob is LordJob_CompanyGuard && pawn.mindState?.duty != null)
+                continue;
+
+            IntVec3 post;
+            if (pawn.kindDef == MCW_DefOf.MCW_RecycleCorp_Leader)
+            {
+                post = center;
+            }
+            else
+            {
+                post = center + GuardPostOffsets[0];
+                int bestDist = post.DistanceToSquared(pawn.Position);
+                for (int k = 1; k < GuardPostOffsets.Length; k++)
+                {
+                    var cand = center + GuardPostOffsets[k];
+                    int dist = cand.DistanceToSquared(pawn.Position);
+                    if (dist < bestDist) { bestDist = dist; post = cand; }
+                }
+            }
+
+            curLord?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
             pawn.jobs.StopAll();
-            if(pawn.carryTracker.CarriedThing!=null) pawn.carryTracker.TryDropCarriedThing(pawn.Position,ThingPlaceMode.Near,out _);
-            var lord=map.lordManager.lords.FirstOrDefault(l=>l.faction==pawn.Faction&&l.LordJob is LordJob_CompanyGuard guard&&guard.Post==post);
-            if(lord!=null) lord.AddPawn(pawn);
-            else LordMaker.MakeNewLord(pawn.Faction,new LordJob_CompanyGuard(post),map,new[]{pawn});
+            if (pawn.carryTracker.CarriedThing != null)
+                pawn.carryTracker.TryDropCarriedThing(pawn.Position, ThingPlaceMode.Near, out _);
+
+            var key = (pawn.Faction, post);
+            pendingByPost ??= new Dictionary<(Faction, IntVec3), List<Pawn>>();
+            if (!pendingByPost.TryGetValue(key, out var batch))
+            {
+                batch = new List<Pawn>();
+                pendingByPost[key] = batch;
+            }
+            batch.Add(pawn);
+        }
+
+        if (pendingByPost == null) return;
+        foreach (var kv in pendingByPost)
+        {
+            var (faction, post) = kv.Key;
+            var batch = kv.Value;
+            Lord lord = null;
+            for (int l = 0; l < lords.Count; l++)
+            {
+                var candLord = lords[l];
+                if (candLord.faction == faction && candLord.LordJob is LordJob_CompanyGuard guard && guard.Post == post)
+                {
+                    lord = candLord;
+                    break;
+                }
+            }
+            if (lord != null) lord.AddPawns(batch);
+            else LordMaker.MakeNewLord(faction, new LordJob_CompanyGuard(post), map, batch);
         }
     }
     public void EnforceOrders()
     {
-        var pawns=map.mapPawns.AllPawnsSpawned.Where(p=>IsFighter(p)&&!p.Dead&&!p.Downed).ToList();
-        ApplyOrders(pawns);
+        if (Story.Current.Victory) return;
+        var all = map.mapPawns.AllPawnsSpawned;
+        if (all.Count == 0) return;
+        bool activeHq = IsHqMap && Objective is { ComputerKilled: false };
+        List<Pawn> needy = null;
+        for (int i = 0; i < all.Count; i++)
+        {
+            var p = all[i];
+            if (p.Dead || p.Downed || p.IsPrisoner || p.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction || p.Faction.defeated)
+                continue;
+            if (!activeHq && p.questTags?.Contains(FighterTag) != true)
+                continue;
+            bool fleeing = p.MentalStateDef == MentalStateDefOf.PanicFlee || p.MentalStateDef == MCW_DefOf.GiveUpExit;
+            if (!fleeing)
+            {
+                var curLord = p.GetLord();
+                if (curLord != null && curLord.faction == p.Faction && p.mindState?.duty != null &&
+                    (activeHq ? curLord.LordJob is LordJob_CompanyGuard : curLord.LordJob is LordJob_CompanyLastStand))
+                    continue;
+            }
+            (needy ??= new List<Pawn>()).Add(p);
+        }
+        if (needy != null) ApplyOrders(needy);
     }
     public void EnforcePawnOrders(Pawn pawn)
     {
@@ -146,21 +451,47 @@ public class HeadquartersCombat : MapComponent
     }
     private void ApplyOrders(List<Pawn> pawns)
     {
-        if(pawns.Count==0)return;
-        if(IsActive(map)) { RestoreGarrison(pawns); return; }
-        var faction=pawns[0].Faction;
-        var lord=map.lordManager.lords.FirstOrDefault(l=>l.faction==faction&&l.LordJob is LordJob_CompanyLastStand);
-        var join=new List<Pawn>();
-        foreach(var pawn in pawns)
+        if (pawns.Count == 0) return;
+        if (IsActive(map)) { RestoreGarrison(pawns); return; }
+        var lords = map.lordManager.lords;
+        Dictionary<Faction, List<Pawn>> joinByFaction = null;
+        for (int i = 0; i < pawns.Count; i++)
         {
-            if(pawn.MentalStateDef==MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit) pawn.MentalState.RecoverFromState();
-            if(pawn.GetLord()?.LordJob is LordJob_CompanyLastStand)continue;
-            pawn.GetLord()?.Notify_PawnLost(pawn,PawnLostCondition.ForcedToJoinOtherLord);
+            var pawn = pawns[i];
+            if (pawn.MentalStateDef == MentalStateDefOf.PanicFlee || pawn.MentalStateDef == MCW_DefOf.GiveUpExit)
+                pawn.MentalState.RecoverFromState();
+            var curLord = pawn.GetLord();
+            if (curLord != null && curLord.faction == pawn.Faction && curLord.LordJob is LordJob_CompanyLastStand && pawn.mindState?.duty != null)
+                continue;
+            curLord?.Notify_PawnLost(pawn, PawnLostCondition.ForcedToJoinOtherLord);
             pawn.jobs.StopAll();
-            if(pawn.carryTracker.CarriedThing!=null)pawn.carryTracker.TryDropCarriedThing(pawn.Position,ThingPlaceMode.Near,out _);
-            if(lord!=null)lord.AddPawn(pawn);else join.Add(pawn);
+            if (pawn.carryTracker.CarriedThing != null)
+                pawn.carryTracker.TryDropCarriedThing(pawn.Position, ThingPlaceMode.Near, out _);
+            joinByFaction ??= new Dictionary<Faction, List<Pawn>>();
+            if (!joinByFaction.TryGetValue(pawn.Faction, out var batch))
+            {
+                batch = new List<Pawn>();
+                joinByFaction[pawn.Faction] = batch;
+            }
+            batch.Add(pawn);
         }
-        if(join.Count>0)LordMaker.MakeNewLord(faction,new LordJob_CompanyLastStand(faction),map,join);
+        if (joinByFaction == null) return;
+        foreach (var kv in joinByFaction)
+        {
+            var faction = kv.Key;
+            var batch = kv.Value;
+            Lord lord = null;
+            for (int l = 0; l < lords.Count; l++)
+            {
+                if (lords[l].faction == faction && lords[l].LordJob is LordJob_CompanyLastStand)
+                {
+                    lord = lords[l];
+                    break;
+                }
+            }
+            if (lord != null) lord.AddPawns(batch);
+            else LordMaker.MakeNewLord(faction, new LordJob_CompanyLastStand(faction), map, batch);
+        }
     }
 }
 [HarmonyPatch(typeof(Pawn),nameof(Pawn.SpawnSetup))]
@@ -168,9 +499,12 @@ static class CompanyDropOrders
 {
     static void Postfix(Pawn __instance)
     {
-        if(HeadquartersCombat.IsFighter(__instance) && (__instance.questTags?.Contains(HeadquartersCombat.FighterTag) == true || __instance.Map?.GetComponent<HeadquartersLifecycle>().PlayerEntered == true)) __instance.Map?.GetComponent<HeadquartersCombat>().EnforcePawnOrders(__instance);
-        else if (__instance.Spawned && __instance.questTags?.Contains(HeadquartersCombat.FighterTag) == true && __instance.Faction?.defeated == true)
-            LordMaker.MakeNewLord(__instance.Faction, new LordJob_ExitMapBest(LocomotionUrgency.Sprint, canDig:false, canDefendSelf:false), __instance.Map, new[]{__instance});
+        if (__instance == null || !__instance.Spawned || __instance.Map == null || __instance.IsPrisoner
+            || __instance.Faction?.def != MCW_DefOf.MCW_RecycleCorp_Faction)
+            return;
+        if (__instance.questTags?.Contains(HeadquartersCombat.FighterTag) == true
+            || __instance.Map.GetComponent<HeadquartersLifecycle>()?.PlayerEntered == true)
+            __instance.Map.GetComponent<HeadquartersCombat>()?.QueueSpawnedPawn(__instance);
     }
 }
 [HarmonyPatch(typeof(MentalStateHandler),nameof(MentalStateHandler.TryStartMentalState))]

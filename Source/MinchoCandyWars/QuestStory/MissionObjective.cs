@@ -236,8 +236,12 @@ public class MissionObjective : QuestPart, ITickableQuestPart
             _ => null
         };
         int golems = specialGolem != null ? 1 : 0;
-        MissionBuildings.Spawn(map, faction, kind, Math.Max(0, FinalScale - golems), true, entry);
-        if (golems > 0) MissionBuildings.Spawn(map, faction, specialGolem, golems, true, entry);
+        var entries = MissionBuildings.FindEdgeEntries(map, entry);
+        if (entries.Count > 0)
+        {
+            MissionBuildings.Spawn(map, faction, kind, Math.Max(0, FinalScale - golems), true, entry, precomputedEntries: entries);
+            if (golems > 0) MissionBuildings.Spawn(map, faction, specialGolem, golems, true, entry, precomputedEntries: entries);
+        }
         WaveSlot++; NextWave = now + 1250;
     }
     public int WaveSlot;

@@ -11,7 +11,7 @@ namespace MinchoCandyWars.Patch.Temperature
         [HarmonyPatch(nameof(GenTemperature.TryGetTemperatureForCell))]
         private static bool Prefix_TryGetTemperatureForCell(IntVec3 c, Map map, ref float tempResult, ref bool __result)
         {
-            if (map == null || !c.InBounds(map))
+            if (map == null || !MapComponent_CellTemperatureOverrideRegistry.HasOverridesOnMap(map) || !c.InBounds(map))
             {
                 return true;
             }

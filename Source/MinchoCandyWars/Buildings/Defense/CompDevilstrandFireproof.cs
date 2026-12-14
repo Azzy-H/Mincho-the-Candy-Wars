@@ -164,6 +164,35 @@ public class CompDevilstrandFireproof : ThingComp
         return "MCW_FireproofAvailable".Translate(Props.clothCost);
     }
 
+    private static HashSet<ThingDef>? supportedDefs;
+    private static int cachedDefCount = -1;
+
+    internal static bool IsSupportedDef(ThingDef? def)
+    {
+        if (def == null) return false;
+        var all = DefDatabase<ThingDef>.AllDefsListForReading;
+        if (supportedDefs == null || cachedDefCount != all.Count)
+        {
+            var set = new HashSet<ThingDef>();
+            for (int i = 0; i < all.Count; i++)
+            {
+                var comps = all[i].comps;
+                if (comps == null) continue;
+                for (int j = 0; j < comps.Count; j++)
+                {
+                    if (typeof(CompDevilstrandFireproof).IsAssignableFrom(comps[j].compClass))
+                    {
+                        set.Add(all[i]);
+                        break;
+                    }
+                }
+            }
+            supportedDefs = set;
+            cachedDefCount = all.Count;
+        }
+        return supportedDefs.Contains(def);
+    }
+
     public override void PostExposeData()
     {
         Scribe_Values.Look(ref upgradeRequested, "upgradeRequested", false);
@@ -179,6 +208,7 @@ internal static class DevilstrandBuildingGraphic
 {
     private static void Postfix(Thing __instance, ref Graphic __result)
     {
+        if (__instance == null || !CompDevilstrandFireproof.IsSupportedDef(__instance.def)) return;
         var comp = __instance.TryGetComp<CompDevilstrandFireproof>();
         if (comp?.Upgraded == true) __result = comp.UpgradedGraphic;
     }

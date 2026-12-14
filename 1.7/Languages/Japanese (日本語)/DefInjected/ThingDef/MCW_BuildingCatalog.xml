@@ -27,6 +27,8 @@
   <MCW_Table2x4c.description>食事中にテーブルまで食べないでください！</MCW_Table2x4c.description>
   <MCW_MinchoTable2x2c.label>ミンチョのテーブル（2×2）</MCW_MinchoTable2x2c.label>
   <MCW_MinchoTable2x2c.description>お菓子模様の縁取りがついた四角いチョコレートテーブル。食事の時間が少し楽しくなります。</MCW_MinchoTable2x2c.description>
+  <MCW_CrepeTable1x1c.label>クレープテーブル（1×1）</MCW_CrepeTable1x1c.label>
+  <MCW_CrepeTable1x1c.description>お米とミントアイスクリームブロックで作った小さな四角テーブル。4つ並べて向きを合わせると丸いクレープ模様になります。食事中にテーブルまで食べないように。</MCW_CrepeTable1x1c.description>
   <MCW_MinchoStool.label>ミンチョのスツール</MCW_MinchoStool.label>
   <MCW_MinchoStool.description>軽くて丈夫なミンチョ用のスツール。作業台や食卓のそばにさっと運んで座れます。</MCW_MinchoStool.description>
   <MCW_MinchoCouch.label>ミンチョのソファ</MCW_MinchoCouch.label>

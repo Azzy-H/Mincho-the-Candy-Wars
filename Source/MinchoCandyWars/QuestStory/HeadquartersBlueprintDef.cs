@@ -81,22 +81,56 @@ public class HeadquartersBlueprintDef : Def
                     if (cell.InBounds(map)) Clear(cell);
                 }
             }
-        // Connect all equipment to buried trunks, outside the later portal-clearing pads.
-        var wires = new HashSet<IntVec3>();
-        for (int x = -56; x <= 56; x++) foreach (int z in new[] { -8, 8 }) wires.Add(At(x,z));
-        var equipment = map.listerThings.AllThings.OfType<Building>().Where(t => t.Faction == faction && t.TryGetComp<CompPowerTrader>() != null).ToList();
-        foreach (var building in equipment)
-        {
-            int trunk = building.Position.z >= center.z ? center.z + 8 : center.z - 8;
-            for (int z = Math.Min(building.Position.z, trunk); z <= Math.Max(building.Position.z, trunk); z++) wires.Add(new IntVec3(building.Position.x,0,z));
-        }
-        for (int z = -8; z <= 8; z++) wires.Add(At(0,z));
-        var conduit = MCW_ThingDefOf.HiddenConduit;
-        foreach (var cell in wires)
-            if (cell.InBounds(map) && !cell.GetThingList(map).Any(t => t.TryGetComp<CompPower>()?.Props.transmitsPower == true))
-            { var wire = ThingMaker.MakeThing(conduit); wire.SetFaction(faction); GenSpawn.Spawn(wire,cell,map); }
+        // 蓝图本身已自带主电网，先建立一次电网连接并按整网收支核算：只对未入网、孤立电源网或总发电量不足的子网补齐暗线，避免无谓铺设重复导线。
+        var equipment = map.listerThings.AllThings.OfType<Building>()
+            .Where(t => t.Faction == faction && t.TryGetComp<CompPowerTrader>() != null).ToList();
         map.powerNetManager.UpdatePowerNetsAndConnections_First();
-        foreach (var plant in equipment.Select(b => b.TryGetComp<CompPowerPlant>()).OfType<CompPowerPlant>()) plant.UpdateDesiredPowerOutput();
+        foreach (var plant in equipment.Select(b => b.TryGetComp<CompPowerPlant>()).OfType<CompPowerPlant>())
+            plant.UpdateDesiredPowerOutput();
+
+        var netBalance = new Dictionary<PowerNet, float>();
+        PowerNet? mainNet = null;
+        int mainNetSize = 0;
+        foreach (var b in equipment)
+        {
+            var trader = b.TryGetComp<CompPowerTrader>();
+            var net = trader?.PowerNet;
+            if (trader == null || net == null) continue;
+            float delta = b.TryGetComp<CompPowerPlant>() is { } plant ? plant.PowerOutput : -trader.Props.PowerConsumption;
+            netBalance[net] = (netBalance.TryGetValue(net, out float cur) ? cur : 0f) + delta;
+            if (net.powerComps.Count > mainNetSize) { mainNetSize = net.powerComps.Count; mainNet = net; }
+        }
+
+        var needBridge = new List<Building>();
+        foreach (var b in equipment)
+        {
+            var trader = b.TryGetComp<CompPowerTrader>();
+            if (trader == null) continue;
+            var net = trader.PowerNet;
+            bool isolatedPlant = net != null && net != mainNet && b.TryGetComp<CompPowerPlant>() != null;
+            bool deficitNet = net == null || (netBalance.TryGetValue(net, out float bal) && bal < 0f);
+            if (isolatedPlant || deficitNet)
+                needBridge.Add(b);
+        }
+        if (needBridge.Count > 0)
+        {
+            var wires = new HashSet<IntVec3>();
+            for (int x = -56; x <= 56; x++) foreach (int z in new[] { -8, 8 }) wires.Add(At(x, z));
+            for (int z = -8; z <= 8; z++) wires.Add(At(0, z));
+            foreach (var building in needBridge)
+            {
+                int trunk = building.Position.z >= center.z ? center.z + 8 : center.z - 8;
+                for (int z = Math.Min(building.Position.z, trunk); z <= Math.Max(building.Position.z, trunk); z++)
+                    wires.Add(new IntVec3(building.Position.x, 0, z));
+            }
+            var conduit = MCW_ThingDefOf.HiddenConduit;
+            foreach (var cell in wires)
+                if (cell.InBounds(map) && !cell.GetThingList(map).Any(t => t.TryGetComp<CompPower>()?.Props.transmitsPower == true))
+                { var wire = ThingMaker.MakeThing(conduit); wire.SetFaction(faction); GenSpawn.Spawn(wire, cell, map); }
+            map.powerNetManager.UpdatePowerNetsAndConnections_First();
+            foreach (var plant in equipment.Select(b => b.TryGetComp<CompPowerPlant>()).OfType<CompPowerPlant>())
+                plant.UpdateDesiredPowerOutput();
+        }
         if (!map.gameConditionManager.ElectricityDisabled(map))
             foreach (var consumer in equipment.Select(b => b.TryGetComp<CompPowerTrader>()).OfType<CompPowerTrader>())
                 if (consumer.PowerNet?.CanPowerNow(consumer) == true) consumer.PowerOn = true;

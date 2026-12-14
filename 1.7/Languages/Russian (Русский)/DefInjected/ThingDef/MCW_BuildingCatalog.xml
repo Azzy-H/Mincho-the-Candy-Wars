@@ -27,6 +27,8 @@
   <MCW_Table2x4c.description>Пожалуйста, не ешьте стол во время обеда!</MCW_Table2x4c.description>
   <MCW_MinchoTable2x2c.label>стол минчо (2x2)</MCW_MinchoTable2x2c.label>
   <MCW_MinchoTable2x2c.description>Аккуратный квадратный шоколадный стол с десертным узором по краю.</MCW_MinchoTable2x2c.description>
+  <MCW_CrepeTable1x1c.label>блинный столик (1x1)</MCW_CrepeTable1x1c.label>
+  <MCW_CrepeTable1x1c.description>Небольшой квадратный столик из риса и блоков мятного мороженого. Если поставить четыре штуки в разных направлениях, сложится целый круглый креп — только не съешьте сам стол за обедом.</MCW_CrepeTable1x1c.description>
   <MCW_MinchoStool.label>табурет минчо</MCW_MinchoStool.label>
   <MCW_MinchoStool.description>Лёгкий и крепкий табурет Минчо — удобно подставить к столу или верстаку.</MCW_MinchoStool.description>
   <MCW_MinchoCouch.label>диван минчо</MCW_MinchoCouch.label>

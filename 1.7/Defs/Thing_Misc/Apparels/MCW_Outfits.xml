@@ -370,45 +370,13 @@
     <description>The head attachment and wing components of the mechanitor armor.</description>
     <isBad>false</isBad>
     <priceImpact>false</priceImpact>
-    <renderNodeProperties>
-      <!-- 头部附加物 -->
-      <li>
-        <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
-        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
-        <texPath>Things/Apparel/MCW_MechaArmor/MCW_MechaArmor_HeadAddon</texPath>
-        <parentTagDef>Head</parentTagDef>
-        <colorType>Custom</colorType>
-        <color>(1,1,1,1)</color>
-        <useSkinShader>false</useSkinShader>
-        <useRottenColor>false</useRottenColor>
-        <drawData>
-          <dataNorth>
-            <offset>(0, 0, -0.08)</offset>
-            <layer>65</layer>
-          </dataNorth>
-          <dataEast>
-            <offset>(0, 0, -0.08)</offset>
-            <layer>65</layer>
-          </dataEast>
-          <dataSouth>
-            <offset>(0, 0, -0.08)</offset>
-            <layer>65</layer>
-          </dataSouth>
-          <dataWest>
-            <offset>(0, 0, -0.08)</offset>
-            <layer>65</layer>
-          </dataWest>
-        </drawData>
-      </li>
-      <!-- 翅膀 -->
-    </renderNodeProperties>
-    <!-- 脱下全息面罩时自动移除该视觉 Hediff（配合 MCW_CompProperties_CauseHediffAtPart） -->
+    <!-- 旧档兼容保留：头部机械猫耳附加物已迁移至 MCW_HoloVisor.apparel.renderNodeProperties，读档后自动清理残留 Hediff -->
     <comps>
       <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+      <li Class="MinchoCandyWars.Render.HediffCompProperties_RetireLegacyVisual" />
     </comps>
     <stages>
       <li>
-        <!-- 纯视觉 Hediff：不进入健康面板显示（DevMode 的"Show hidden Hediffs"仍可见） -->
         <becomeVisible>false</becomeVisible>
       </li>
     </stages>
@@ -479,6 +447,37 @@
         <li>Overhead</li>
       </layers>
       <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>MCW_MechaArmor_HeadAddon</debugLabel>
+          <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+          <workerClass>PawnRenderNodeWorker_Apparel_Head</workerClass>
+          <texPath>Things/Apparel/MCW_MechaArmor/MCW_MechaArmor_HeadAddon</texPath>
+          <parentTagDef>Head</parentTagDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <useSkinShader>false</useSkinShader>
+          <useRottenColor>false</useRottenColor>
+          <drawData>
+            <dataNorth>
+              <offset>(0, 0, -0.08)</offset>
+              <layer>71</layer>
+            </dataNorth>
+            <dataEast>
+              <offset>(0, 0, -0.08)</offset>
+              <layer>71</layer>
+            </dataEast>
+            <dataSouth>
+              <offset>(0, 0, -0.08)</offset>
+              <layer>71</layer>
+            </dataSouth>
+            <dataWest>
+              <offset>(0, 0, -0.08)</offset>
+              <layer>71</layer>
+            </dataWest>
+          </drawData>
+        </li>
+      </renderNodeProperties>
     </apparel>
     <uiIconPath>Things/Apparel/Icons/MCW_HoloVisor</uiIconPath>
     <equippedStatOffsets>
@@ -497,11 +496,5 @@
         <li>FabricationBench</li>
       </recipeUsers>
     </recipeMaker>
-    <comps>
-      <li Class="Mincho_The_Mint_Choco_Slime.CompProperties_CauseRemoveHediff_Apparel">
-        <hediff>MCW_MechaArmor_AddonHediff</hediff>
-        <part>Head</part>
-      </li>
-    </comps>
   </ThingDef>
 </Defs>

@@ -36,6 +36,37 @@
       <abilities>
         <li>MCW_MechaWingsJump</li>
       </abilities>
+      <renderNodeProperties>
+        <li>
+          <debugLabel>MCW_MechaWings</debugLabel>
+          <nodeClass>PawnRenderNode</nodeClass>
+          <workerClass>MinchoCandyWars.Render.PawnRenderNodeWorker_ApparelAttachment</workerClass>
+          <texPath>Things/Apparel/MCW_MechaArmor/MCW_MechaArmor_Wing</texPath>
+          <parentTagDef>Body</parentTagDef>
+          <colorType>Custom</colorType>
+          <color>(1,1,1,1)</color>
+          <useSkinShader>false</useSkinShader>
+          <useRottenColor>false</useRottenColor>
+          <drawData>
+            <dataNorth>
+              <offset>(0, 0, 0)</offset>
+              <layer>64</layer>
+            </dataNorth>
+            <dataEast>
+              <offset>(0, 0, 0)</offset>
+              <layer>55</layer>
+            </dataEast>
+            <dataSouth>
+              <offset>(0, 0, 0)</offset>
+              <layer>-5</layer>
+            </dataSouth>
+            <dataWest>
+              <offset>(0, 0, 0)</offset>
+              <layer>55</layer>
+            </dataWest>
+          </drawData>
+        </li>
+      </renderNodeProperties>
     </apparel>
     <colorGenerator Class="ColorGenerator_Options">
       <options>
@@ -71,10 +102,6 @@
         <soundReload>Standard_Reload</soundReload>
         <chargeNoun>booster</chargeNoun>
       </li>
-      <li Class="Mincho_The_Mint_Choco_Slime.CompProperties_CauseRemoveHediff_Apparel">
-        <hediff>MCW_MechaWings_Visual</hediff>
-        <part>Mincho_Torso</part>
-      </li>
     </comps>
     <uiIconPath>Things/Apparel/Icons/MechaWings</uiIconPath>
   </ThingDef>
@@ -91,40 +118,13 @@
     <hediffClass>HediffWithComps</hediffClass>
     <isBad>false</isBad>
     <priceImpact>false</priceImpact>
+    <!-- 旧档兼容保留：飞翼外观已迁移至 MCW_MechaWings.apparel.renderNodeProperties，读档后自动清理残留 Hediff -->
     <comps>
       <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+      <li Class="MinchoCandyWars.Render.HediffCompProperties_RetireLegacyVisual" />
     </comps>
-    <renderNodeProperties>
-      <li>
-        <nodeClass>PawnRenderNode</nodeClass>
-        <workerClass>PawnRenderNodeWorker_FlipWhenCrawling</workerClass>
-        <texPath>Things/Apparel/MCW_MechaArmor/MCW_MechaArmor_Wing</texPath>
-        <parentTagDef>Body</parentTagDef>
-        <useSkinShader>false</useSkinShader>
-        <useRottenColor>false</useRottenColor>
-        <drawData>
-          <dataNorth>
-            <offset>(0, 0, 0)</offset>
-            <layer>55</layer>
-          </dataNorth>
-          <dataEast>
-            <offset>(0, 0, 0)</offset>
-            <layer>55</layer>
-          </dataEast>
-          <dataSouth>
-            <offset>(0, 0, 0)</offset>
-            <layer>-5</layer>
-          </dataSouth>
-          <dataWest>
-            <offset>(0, 0, 0)</offset>
-            <layer>55</layer>
-          </dataWest>
-        </drawData>
-      </li>
-    </renderNodeProperties>
     <stages>
       <li>
-        <!-- 纯视觉 Hediff：不进入健康面板显示（DevMode 的"Show hidden Hediffs"仍可见） -->
         <becomeVisible>false</becomeVisible>
       </li>
     </stages>

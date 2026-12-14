@@ -85,25 +85,25 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/uiOrder</xpath>
+    <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/uiOrder</xpath>
     <match Class="PatchOperationRemove">
-      <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/uiOrder</xpath>
+      <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/uiOrder</xpath>
     </match>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]</xpath>
+    <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]</xpath>
     <value>
       <uiOrder>2000</uiOrder>
     </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
-    <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/designatorDropdown</xpath>
+    <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/designatorDropdown</xpath>
     <match Class="PatchOperationRemove">
-      <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/designatorDropdown</xpath>
+      <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]/designatorDropdown</xpath>
     </match>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]</xpath>
+    <xpath>Defs/ThingDef[defName="MCW_CrepeTable1x1c" or defName="MCW_MinchoTable2x2c" or defName="MCW_Table2x4c"]</xpath>
     <value>
       <designatorDropdown>MCW_Tables</designatorDropdown>
     </value>
