@@ -84,12 +84,19 @@ namespace MinchoCandyWars.Abilities
             }
         }
 
+        /// <summary>
+        /// 执行瞬间的二次校验：防止施法前摇期间切糖导致已移除或冷却中的旧技能实例绕过限制。
+        /// </summary>
+        private bool CanActivateNow => IsReady
+            && base.CanCast.Accepted
+            && pawn?.abilities?.abilities?.Contains(this) == true;
+
         /// <summary>兜底：绕过 Gizmo 直接调用 Activate 时同样不放行（两个重载都要拦）。</summary>
         public override bool Activate(LocalTargetInfo target, LocalTargetInfo dest)
-            => IsReady && base.Activate(target, dest);
+            => CanActivateNow && base.Activate(target, dest);
 
         public override bool Activate(GlobalTargetInfo target)
-            => IsReady && base.Activate(target);
+            => CanActivateNow && base.Activate(target);
 
         //检查Gizmo是否禁用，如果糖果值不够则禁用
         public override bool GizmoDisabled(out string reason)

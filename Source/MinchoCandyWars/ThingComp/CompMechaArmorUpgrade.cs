@@ -45,6 +45,11 @@ public class CompMechaArmorUpgrade : Verse.ThingComp
     public bool IsMaxTier => Tier >= MaxTier;
     public string TierLabel => TierTags[Tier];
 
+    public void SetTier(int value)
+    {
+        tier = Mathf.Clamp(value, 0, MaxTier);
+    }
+
     public ThingDef? NextChipDef
     {
         get

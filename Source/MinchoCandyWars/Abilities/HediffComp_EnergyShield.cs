@@ -57,6 +57,21 @@ namespace MinchoCandyWars.Abilities
             energy = EnergyMax;
         }
 
+        /// <summary>恢复离场前保存的护盾能量或破盾重置倒计时。</summary>
+        public void RestoreShieldState(float savedEnergy, int savedTicksToReset)
+        {
+            if (savedTicksToReset > 0)
+            {
+                energy = 0f;
+                ticksToReset = savedTicksToReset;
+            }
+            else
+            {
+                ticksToReset = -1;
+                energy = Mathf.Clamp(savedEnergy, 0f, EnergyMax);
+            }
+        }
+
         public override void CompPostTick(ref float severityAdjustment)
         {
             if (Pawn == null || Pawn.Dead || Pawn.Downed)

@@ -26,9 +26,20 @@ namespace MinchoCandyWars.Abilities.LinglonCandy
         private const int HourlyIntervalTicks = 2500; // 1 hour
         private int tickCounter;
 
+        public override bool CompShouldRemove
+        {
+            get
+            {
+                CompMinchoCore? core = Pawn?.GetComp<CompMinchoCore>();
+                return core == null || !core.Active || core.CurrentCandyType != MCW_DefOf.LinglonCandy;
+            }
+        }
+
         public override void CompPostTick(ref float severityAdjustment)
         {
             base.CompPostTick(ref severityAdjustment);
+
+            if (CompShouldRemove) return;
 
             Pawn caster = Pawn;
             Map map = caster.Map;

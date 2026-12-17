@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="Mincho_ApparelBase_Body">
+    <defName>MCW_DevilstrandFireSuit</defName>
+    <label>Mincho devilstrand fireproof undersuit</label>
+    <description>A sleek, strapless fireproof bandeau bra finely woven from a hefty batch of devilstrand cloth. Light and form-fitting beneath any outer dress or armor without peeking out, it offers little protection against blades or impacts but sharply cuts down a Mincho's high natural flammability.</description>
+    <graphicData>
+      <texPath>Things/Apparel/Icons/MCW_DevilstrandFireSuit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <uiIconPath>Things/Apparel/Icons/MCW_DevilstrandFireSuit</uiIconPath>
+    <costList Inherit="False">
+      <DevilstrandCloth>250</DevilstrandCloth>
+    </costList>
+    <generateCommonality>0</generateCommonality>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <WorkToMake>8000</WorkToMake>
+      <Mass>1.2</Mass>
+      <Flammability>0</Flammability>
+      <ArmorRating_Sharp>0.10</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.15</ArmorRating_Heat>
+      <Insulation_Cold>2</Insulation_Cold>
+      <Insulation_Heat>10</Insulation_Heat>
+      <EquipDelay>3</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <Flammability>-1.25</Flammability>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Apparel/MCW_DevilstrandFireSuit/MCW_DevilstrandFireSuit</wornGraphicPath>
+      <layers Inherit="False">
+        <li>OnSkin</li>
+      </layers>
+      <tags Inherit="False" />
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(1,1,1,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+  </ThingDef>
+</Defs>

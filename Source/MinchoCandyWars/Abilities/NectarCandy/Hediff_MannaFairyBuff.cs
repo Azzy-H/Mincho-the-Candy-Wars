@@ -4,6 +4,8 @@ namespace MinchoCandyWars.Abilities.NectarCandy
 {
     public class Hediff_MannaFairyBuff : HediffWithComps
     {
+        public Pawn? sourcePawn;
+
         internal static bool HasIncomingProtection(Pawn target)
         {
             if (target.Map == null) return false;
@@ -26,6 +28,12 @@ namespace MinchoCandyWars.Abilities.NectarCandy
                 if (ownFairy is { IsValid: true, dispatchedTo: null }) return false;
                 return !HasIncomingProtection(pawn);
             }
+        }
+
+        public override void ExposeData()
+        {
+            base.ExposeData();
+            Scribe_References.Look(ref sourcePawn, "sourcePawn");
         }
     }
 }

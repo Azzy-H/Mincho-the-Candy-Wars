@@ -3,6 +3,8 @@
   <MinchoCandyWars.ChiefCommand.ChatDesc>{0}와 근황을 나눕니다.</MinchoCandyWars.ChiefCommand.ChatDesc>
   <MinchoCandyWars.ChiefCommand.Gift>동맹 선물</MinchoCandyWars.ChiefCommand.Gift>
   <MinchoCandyWars.ChiefCommand.GiftDesc>동맹에 물자를 기부합니다. 우호도와 선물 한도는 공유됩니다.</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchMenu>장식 변경</MinchoCandyWars.ChiefCommand.SwitchMenu>
+  <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0} (현재)</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <MinchoCandyWars.ChiefCommand.Switch>{0}(으)로 변경</MinchoCandyWars.ChiefCommand.Switch>
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>친신은 자유롭게 장식을 바꿀 수 있습니다. 새 장식의 최고 단계 효과를 적용하고 청량치를 모두 회복합니다.</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>친신의 장식을 변경합니다. 변경 후 새 장식의 능력은 일반 재사용 대기시간에 들어갑니다.</MinchoCandyWars.ChiefCommand.SwitchDesc>
 </LanguageData>

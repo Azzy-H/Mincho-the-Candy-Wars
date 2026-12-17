@@ -52,7 +52,7 @@ public static class HeadquartersVictory
             }
             if (leavers.Count > 0)
                 LordMaker.MakeNewLord(company, new LordJob_ExitMapBest(LocomotionUrgency.Sprint, canDig: false, canDefendSelf: false), battlefield, leavers);
-            combat?.MarkPostVictorySynced();
+            combat?.OnVictory();
         }
         foreach (var parent in Find.WorldObjects.AllWorldObjects.OfType<MapParent>().Where(p => p.Faction == company).ToList())
         {

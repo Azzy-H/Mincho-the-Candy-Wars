@@ -92,6 +92,38 @@ namespace MinchoCandyWars.Abilities.NectarCandy
                     Recall();
                 }
             }
+            else if (LevelMet)
+            {
+                Hediff? existingBuff = pawn.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff);
+                if (existingBuff == null)
+                {
+                    ApplySelfBuff();
+                }
+                else if (existingBuff is Hediff_MannaFairyBuff fb
+                    && fb.sourcePawn != pawn
+                    && !Hediff_MannaFairyBuff.HasIncomingProtection(pawn))
+                {
+                    if (fb.sourcePawn != null)
+                    {
+                        // 外部派遣来源已失效：先按原归属移除旧 Buff 以保存派遣者残盾，再重挂自身 Buff。
+                        pawn.health!.RemoveHediff(fb);
+                        ApplySelfBuff();
+                    }
+                    else if (!HasAnyDispatcher(pawn))
+                    {
+                        fb.sourcePawn = pawn;
+                        buffHediff = fb;
+                    }
+                }
+            }
+        }
+
+        public void EnsureSelfBuff()
+        {
+            if (dispatchedTo == null && IsValid)
+            {
+                ApplySelfBuff();
+            }
         }
 
         public void DispatchTo(Pawn target)
@@ -104,8 +136,9 @@ namespace MinchoCandyWars.Abilities.NectarCandy
 
         public void Recall()
         {
-            RemoveTargetBuff();
+            Pawn? prevTarget = dispatchedTo;
             dispatchedTo = null;
+            RemoveTargetBuff(prevTarget);
             ApplySelfBuff();
         }
 
@@ -115,7 +148,10 @@ namespace MinchoCandyWars.Abilities.NectarCandy
             if (host == null || host.Dead || !LevelMet) return;
 
             if (host.health.hediffSet.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff) == null)
+            {
                 buffHediff = host.health.AddHediff(MCW_HediffDefOf.MCW_MannaFairyBuff);
+                InitFairyBuff(buffHediff);
+            }
         }
 
         private void RemoveSelfBuff()
@@ -125,14 +161,35 @@ namespace MinchoCandyWars.Abilities.NectarCandy
 
             if (buffHediff != null)
             {
-                host.health.RemoveHediff(buffHediff);
+                if (host.health.hediffSet.hediffs.Contains(buffHediff))
+                {
+                    if (buffHediff is Hediff_MannaFairyBuff ownFb)
+                    {
+                        if (ownFb.sourcePawn == null) ownFb.sourcePawn = pawn;
+                        if (ownFb.sourcePawn == pawn) host.health.RemoveHediff(buffHediff);
+                    }
+                    else
+                    {
+                        host.health.RemoveHediff(buffHediff);
+                    }
+                }
                 buffHediff = null;
             }
             else
             {
                 Hediff? existing = host.health.hediffSet.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff);
                 if (existing != null && !Hediff_MannaFairyBuff.HasIncomingProtection(host))
-                    host.health.RemoveHediff(existing);
+                {
+                    if (existing is Hediff_MannaFairyBuff existingFb)
+                    {
+                        if (existingFb.sourcePawn == null) existingFb.sourcePawn = pawn;
+                        if (existingFb.sourcePawn == pawn) host.health.RemoveHediff(existing);
+                    }
+                    else
+                    {
+                        host.health.RemoveHediff(existing);
+                    }
+                }
             }
         }
 
@@ -141,15 +198,72 @@ namespace MinchoCandyWars.Abilities.NectarCandy
             if (dispatchedTo == null || dispatchedTo.Dead) return;
 
             if (dispatchedTo.health.hediffSet.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff) == null)
-                dispatchedTo.health.AddHediff(MCW_HediffDefOf.MCW_MannaFairyBuff);
+            {
+                Hediff buff = dispatchedTo.health.AddHediff(MCW_HediffDefOf.MCW_MannaFairyBuff);
+                InitFairyBuff(buff);
+            }
         }
 
-        private void RemoveTargetBuff()
+        private void InitFairyBuff(Hediff? buff)
         {
-            if (dispatchedTo == null) return;
+            if (buff is Hediff_MannaFairyBuff fairyBuff)
+            {
+                fairyBuff.sourcePawn = pawn;
+            }
+            if (Core != null
+                && buff is HediffWithComps withComps
+                && withComps.GetComp<HediffComp_MannaFairyShield>() is { } shield
+                && Core.TryConsumeMannaFairyShieldState(out float savedEnergy, out int savedTicksToReset))
+            {
+                shield.RestoreShieldState(savedEnergy, savedTicksToReset);
+            }
+        }
 
-            Hediff? existing = dispatchedTo.health.hediffSet.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff);
-            if (existing != null) dispatchedTo.health.RemoveHediff(existing);
+        private void RemoveTargetBuff(Pawn? target)
+        {
+            if (target == null) return;
+
+            Hediff? existing = target.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff);
+            bool removedOurs = false;
+            if (existing is Hediff_MannaFairyBuff fairyBuff)
+            {
+                if (fairyBuff.sourcePawn == null)
+                {
+                    // 旧档缺 sourcePawn：当前已存在明确派遣关系，先补齐派遣来源再移除。
+                    fairyBuff.sourcePawn = pawn;
+                }
+                if (fairyBuff.sourcePawn == pawn)
+                {
+                    target.health!.RemoveHediff(existing);
+                    removedOurs = true;
+                }
+            }
+            else if (existing != null)
+            {
+                target.health!.RemoveHediff(existing);
+                removedOurs = true;
+            }
+
+            // 若目标本身也拥有有效的未派遣甘露妖精，撤回派遣护盾后立即恢复其自身 Buff 与残盾缓存。
+            if (removedOurs && !target.Dead)
+            {
+                var targetOwnFairy = target.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairy) as Hediff_MannaFairy;
+                targetOwnFairy?.EnsureSelfBuff();
+            }
+        }
+
+        private static bool HasAnyDispatcher(Pawn target)
+        {
+            if (target.MapHeld != null)
+            {
+                foreach (Pawn candidate in target.MapHeld.mapPawns.AllPawns)
+                {
+                    if (candidate == target) continue;
+                    var fairy = candidate.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairy) as Hediff_MannaFairy;
+                    if (fairy?.dispatchedTo == target) return true;
+                }
+            }
+            return false;
         }
 
         public override IEnumerable<Gizmo> GetGizmos()
@@ -171,14 +285,33 @@ namespace MinchoCandyWars.Abilities.NectarCandy
         public override void PostRemoved()
         {
             base.PostRemoved();
+            Pawn? prevTarget = dispatchedTo;
+            dispatchedTo = null;
             RemoveSelfBuff();
-            RemoveTargetBuff();
+            RemoveTargetBuff(prevTarget);
         }
 
         public override void ExposeData()
         {
             base.ExposeData();
             Scribe_References.Look(ref dispatchedTo, "dispatchedTo");
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                if (dispatchedTo != null)
+                {
+                    if (dispatchedTo.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff) is Hediff_MannaFairyBuff targetBuff
+                        && targetBuff.sourcePawn == null)
+                    {
+                        targetBuff.sourcePawn = pawn;
+                    }
+                }
+                else if (pawn?.health?.hediffSet?.GetFirstHediffOfDef(MCW_HediffDefOf.MCW_MannaFairyBuff) is Hediff_MannaFairyBuff selfBuff
+                    && selfBuff.sourcePawn == null
+                    && !HasAnyDispatcher(pawn))
+                {
+                    selfBuff.sourcePawn = pawn;
+                }
+            }
         }
     }
 }

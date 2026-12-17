@@ -22,6 +22,8 @@ namespace MinchoCandyWars.Abilities.AmberonCandy
     /// </summary>
     public class HediffComp_AmberonShield : HediffComp_EnergyShield
     {
+        private bool stateSaved;
+
         public HediffCompProperties_AmberonShield Props => (HediffCompProperties_AmberonShield)props;
 
         public override float EnergyMax
@@ -39,6 +41,25 @@ namespace MinchoCandyWars.Abilities.AmberonCandy
         protected override bool BreaksOnEmp => false;
         public override int StartingTicksToReset => Props.startingTicksToReset;
         protected override float EnergyOnReset => Props.hitpointsOnReset > 0 ? Props.hitpointsOnReset : EnergyMax * 0.2f;
+
+        public override void CompPostPostAdd(DamageInfo? dinfo)
+        {
+            base.CompPostPostAdd(dinfo);
+            if (Pawn?.GetComp<CompMinchoCore>()?.TryConsumeAmberonShieldState(out float savedEnergy, out int savedTicksToReset) == true)
+            {
+                RestoreShieldState(savedEnergy, savedTicksToReset);
+            }
+        }
+
+        public override void CompPostPostRemoved()
+        {
+            if (!stateSaved)
+            {
+                stateSaved = true;
+                Pawn?.GetComp<CompMinchoCore>()?.SaveAmberonShieldState(energy, ticksToReset);
+            }
+            base.CompPostPostRemoved();
+        }
     }
 
     /// <summary>护盾说明：把自定义护盾的「伤害点数」换算成原版风格的显示值。</summary>

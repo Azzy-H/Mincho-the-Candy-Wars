@@ -38,6 +38,20 @@ namespace MinchoCandyWars
             }
         }
 
+        /// <summary>切离糖饰时保存技能冷却截止 Tick（defName → TicksGame），防止切糖清空 CD。</summary>
+        private Dictionary<string, int> savedAbilityCooldownUntilTick = new Dictionary<string, int>();
+
+        /// <summary>标记当前一次技能刷新来源于「主动切换糖饰」，以便新切入技能进入正常冷却。</summary>
+        private bool pendingSwitchCooldownApply;
+
+        /// <summary>切离琥珀糖 / 甘露妖精时保存护盾状态，防止来回切糖或派遣召回白嫖满盾。</summary>
+        private bool hasSavedAmberonShield;
+        private float savedAmberonShieldEnergy;
+        private int savedAmberonShieldTicksToReset = -1;
+        private bool hasSavedMannaFairyShield;
+        private float savedMannaFairyShieldEnergy;
+        private int savedMannaFairyShieldTicksToReset = -1;
+
         public override void Initialize(CompProperties props)
         {
             base.Initialize(props);
@@ -92,6 +106,10 @@ namespace MinchoCandyWars
         public override void PostExposeData()
         {
             base.PostExposeData();
+            if (Scribe.mode == LoadSaveMode.Saving)
+            {
+                PruneExpiredAbilityCooldowns();
+            }
             Scribe_Values.Look(ref active, "active", false);
             Scribe_Values.Look(ref GeneratedCandyRolled, "generatedCandyRolled", false);
             Scribe_Values.Look(ref minchoCoreGrade, "minchoCoreGrade", 0);
@@ -100,6 +118,18 @@ namespace MinchoCandyWars
             Scribe_Values.Look(ref minchoCandyValue, "minchoCandyValue", 0);
             Scribe_Values.Look(ref intellectualPassion, "intellectualPassion", 1);
             Scribe_Values.Look(ref showAbilityGizmos, "showAbilityGizmos", true);
+            Scribe_Collections.Look(ref savedAbilityCooldownUntilTick, "savedAbilityCooldownUntilTick", LookMode.Value, LookMode.Value);
+            Scribe_Values.Look(ref hasSavedAmberonShield, "hasSavedAmberonShield", false);
+            Scribe_Values.Look(ref savedAmberonShieldEnergy, "savedAmberonShieldEnergy", 0f);
+            Scribe_Values.Look(ref savedAmberonShieldTicksToReset, "savedAmberonShieldTicksToReset", -1);
+            Scribe_Values.Look(ref hasSavedMannaFairyShield, "hasSavedMannaFairyShield", false);
+            Scribe_Values.Look(ref savedMannaFairyShieldEnergy, "savedMannaFairyShieldEnergy", 0f);
+            Scribe_Values.Look(ref savedMannaFairyShieldTicksToReset, "savedMannaFairyShieldTicksToReset", -1);
+            savedAbilityCooldownUntilTick ??= new Dictionary<string, int>();
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                PruneExpiredAbilityCooldowns();
+            }
         }
 
         //核心等级
@@ -145,8 +175,118 @@ namespace MinchoCandyWars
             get => currentCandyType;
             set
             {
+                CandyTypeDef? previous = currentCandyType;
                 currentCandyType = value;
+                if (previous == MCW_DefOf.LinglonCandy && value != MCW_DefOf.LinglonCandy)
+                {
+                    RemoveLinglonAmoebaBoonHediff();
+                }
                 parent.BroadcastCompSignal(CompSignals.MinchoCoreDataChange);
+            }
+        }
+
+        /// <summary>
+        /// 沁心糖主动切换糖饰：切离前保存旧技能残留冷却，切入新糖饰后新技能按自身正常冷却进入 CD（并与残留 CD 取较大值）。
+        /// </summary>
+        public void SwitchCandyTypeWithCooldown(CandyTypeDef targetCandy)
+        {
+            if (targetCandy == null || currentCandyType == targetCandy) return;
+            CandyTypeDef? previous = currentCandyType;
+            bool switched = previous != null;
+            currentCandyType = targetCandy;
+            if (previous == MCW_DefOf.LinglonCandy && targetCandy != MCW_DefOf.LinglonCandy)
+            {
+                RemoveLinglonAmoebaBoonHediff();
+            }
+            if (switched)
+            {
+                pendingSwitchCooldownApply = true;
+            }
+            try
+            {
+                parent.BroadcastCompSignal(CompSignals.MinchoCoreDataChange);
+            }
+            finally
+            {
+                pendingSwitchCooldownApply = false;
+            }
+        }
+
+        private void RemoveLinglonAmoebaBoonHediff()
+        {
+            var hediffs = pawn?.health?.hediffSet?.hediffs;
+            if (hediffs == null) return;
+            for (int i = hediffs.Count - 1; i >= 0; i--)
+            {
+                if (hediffs[i] is HediffWithComps hwc && hwc.GetComp<Abilities.LinglonCandy.HediffComp_LinglonAmoebaBoon>() != null)
+                {
+                    pawn!.health.RemoveHediff(hwc);
+                }
+            }
+        }
+
+        public void SaveAmberonShieldState(float energy, int ticksToReset)
+        {
+            hasSavedAmberonShield = true;
+            savedAmberonShieldEnergy = energy;
+            savedAmberonShieldTicksToReset = ticksToReset;
+        }
+
+        public bool TryConsumeAmberonShieldState(out float energy, out int ticksToReset)
+        {
+            if (!hasSavedAmberonShield)
+            {
+                energy = 0f;
+                ticksToReset = -1;
+                return false;
+            }
+            energy = savedAmberonShieldEnergy;
+            ticksToReset = savedAmberonShieldTicksToReset;
+            hasSavedAmberonShield = false;
+            return true;
+        }
+
+        public void SaveMannaFairyShieldState(float energy, int ticksToReset)
+        {
+            hasSavedMannaFairyShield = true;
+            savedMannaFairyShieldEnergy = energy;
+            savedMannaFairyShieldTicksToReset = ticksToReset;
+        }
+
+        public bool TryConsumeMannaFairyShieldState(out float energy, out int ticksToReset)
+        {
+            if (!hasSavedMannaFairyShield)
+            {
+                energy = 0f;
+                ticksToReset = -1;
+                return false;
+            }
+            energy = savedMannaFairyShieldEnergy;
+            ticksToReset = savedMannaFairyShieldTicksToReset;
+            hasSavedMannaFairyShield = false;
+            return true;
+        }
+
+        private void PruneExpiredAbilityCooldowns()
+        {
+            savedAbilityCooldownUntilTick ??= new Dictionary<string, int>();
+            if (savedAbilityCooldownUntilTick.Count == 0 || Find.TickManager == null) return;
+            int now = Find.TickManager.TicksGame;
+            List<string>? expired = null;
+            foreach (KeyValuePair<string, int> kv in savedAbilityCooldownUntilTick)
+            {
+                if (kv.Value <= now)
+                {
+                    expired ??= new List<string>();
+                    expired.Add(kv.Key);
+                }
+            }
+            if (expired != null)
+            {
+                for (int i = 0; i < expired.Count; i++)
+                {
+                    savedAbilityCooldownUntilTick.Remove(expired[i]);
+                }
             }
         }
 
@@ -224,6 +364,7 @@ namespace MinchoCandyWars
 
         /// <summary>
         /// 根据当前状态同步 Mincho 技能的赋予/移除：满足条件则添加，不满足则删除。
+        /// 切离前保存剩余冷却；切换糖饰时新切入技能按自身正常冷却进入 CD（并与残留 CD 取较大值）。
         /// </summary>
         private void RefreshMinchoAbilities()
         {
@@ -234,23 +375,58 @@ namespace MinchoCandyWars
                 return;
             }
 
+            savedAbilityCooldownUntilTick ??= new Dictionary<string, int>();
+            int now = Find.TickManager?.TicksGame ?? 0;
+
             foreach (AbilityDef abilityDef in DefDataPreloading.MinchoCandyAbilityDefs)
             {
                 MinchoAbilityDefModExtension? extension = abilityDef.GetModExtension<MinchoAbilityDefModExtension>();
                 if (extension == null) continue;
 
                 bool shouldHave = extension.IsAvailableFor(pawn);
-                bool hasIt = pawn.abilities.GetAbility(abilityDef, includeTemporary: false) != null;
+                Ability? existing = pawn.abilities.GetAbility(abilityDef, includeTemporary: false);
+                bool hasIt = existing != null;
 
                 if (shouldHave && !hasIt)
                 {
                     pawn.abilities.GainAbility(abilityDef);
+                    Ability? gained = pawn.abilities.GetAbility(abilityDef, includeTemporary: false);
+
+                    int savedRemaining = 0;
+                    if (savedAbilityCooldownUntilTick.TryGetValue(abilityDef.defName, out int savedUntil))
+                    {
+                        savedRemaining = savedUntil - now;
+                        savedAbilityCooldownUntilTick.Remove(abilityDef.defName);
+                    }
+
+                    int switchCooldown = 0;
+                    if (pendingSwitchCooldownApply && abilityDef.cooldownTicksRange.max > 0)
+                    {
+                        switchCooldown = abilityDef.cooldownTicksRange.RandomInRange;
+                    }
+
+                    int applyCooldown = Math.Max(savedRemaining, switchCooldown);
+                    if (gained != null && applyCooldown > 0)
+                    {
+                        gained.StartCooldown(applyCooldown);
+                    }
                 }
                 else if (!shouldHave && hasIt)
                 {
+                    int remaining = existing!.CooldownTicksRemaining;
+                    if (remaining > 0 && Find.TickManager != null)
+                    {
+                        int untilTick = now + remaining;
+                        if (!savedAbilityCooldownUntilTick.TryGetValue(abilityDef.defName, out int prevUntil) || untilTick > prevUntil)
+                        {
+                            savedAbilityCooldownUntilTick[abilityDef.defName] = untilTick;
+                        }
+                    }
                     pawn.abilities.RemoveAbility(abilityDef);
                 }
             }
+
+            PruneExpiredAbilityCooldowns();
         }
 
         /// <summary>

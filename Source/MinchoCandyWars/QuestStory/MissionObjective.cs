@@ -239,8 +239,17 @@ public class MissionObjective : QuestPart, ITickableQuestPart
         var entries = MissionBuildings.FindEdgeEntries(map, entry);
         if (entries.Count > 0)
         {
-            MissionBuildings.Spawn(map, faction, kind, Math.Max(0, FinalScale - golems), true, entry, precomputedEntries: entries);
-            if (golems > 0) MissionBuildings.Spawn(map, faction, specialGolem, golems, true, entry, precomputedEntries: entries);
+            int regularCount = Math.Max(0, FinalScale - golems);
+            var combat = map.GetComponent<HeadquartersCombat>();
+            if (combat != null)
+            {
+                combat.EnqueueAllianceWave(kind, regularCount, specialGolem, golems, entry, entries);
+            }
+            else
+            {
+                MissionBuildings.Spawn(map, faction, kind, regularCount, true, entry, precomputedEntries: entries);
+                if (golems > 0) MissionBuildings.Spawn(map, faction, specialGolem, golems, true, entry, precomputedEntries: entries);
+            }
         }
         WaveSlot++; NextWave = now + 1250;
     }

@@ -33,5 +33,9 @@
   <MCW_Qipao.description>剪裁贴身又利落的珉巧旗袍，开衩顺着动作舒展，很合琉璃糖动起手来嫌累赘的脾气。</MCW_Qipao.description>
   <!-- EN: Mincho qipao -->
   <MCW_Qipao.label>珉巧旗袍</MCW_Qipao.label>
+  <!-- EN: A sleek, strapless fireproof bandeau bra finely woven from a hefty batch of devilstrand cloth. Light and form-fitting beneath any outer dress or armor without peeking out, it offers little protection against blades or impacts but sharply cuts down a Mincho's high natural flammability. -->
+  <MCW_DevilstrandFireSuit.description>用大量蘑菇布精细织成的无肩带贴身防火文胸，轻薄合体，穿在旗袍、礼服或装甲下面也不露边。虽然对刀剑与钝击的防护有限，却能大幅降低珉巧天生极高的易燃性。</MCW_DevilstrandFireSuit.description>
+  <!-- EN: Mincho devilstrand fireproof undersuit -->
+  <MCW_DevilstrandFireSuit.label>珉巧蘑菇布防火衣</MCW_DevilstrandFireSuit.label>
 
 </LanguageData>

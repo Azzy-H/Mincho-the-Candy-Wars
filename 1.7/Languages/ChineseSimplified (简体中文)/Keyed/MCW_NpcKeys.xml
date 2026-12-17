@@ -37,10 +37,14 @@
   <MinchoCandyWars.ChiefCommand.Gift>赠送</MinchoCandyWars.ChiefCommand.Gift>
   <!-- EN: Donate supplies to increase Alliance goodwill. -->
   <MinchoCandyWars.ChiefCommand.GiftDesc>赠送物资，提升同盟友好度。</MinchoCandyWars.ChiefCommand.GiftDesc>
+  <!-- EN: Switch candy -->
+  <MinchoCandyWars.ChiefCommand.SwitchMenu>切换糖饰</MinchoCandyWars.ChiefCommand.SwitchMenu>
+  <!-- EN: {0} (current) -->
+  <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0}（当前）</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <!-- EN: Switch to {0} -->
   <MinchoCandyWars.ChiefCommand.Switch>切换为 {0}</MinchoCandyWars.ChiefCommand.Switch>
-  <!-- EN: Let Qinxintang change her current candy ornament. -->
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>让沁心糖更换当前的糖饰。</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <!-- EN: Switch Qinxintang's current candy ornament. Newly switched-in candy abilities enter their normal cooldown. -->
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>更换沁心糖的糖饰，切换后新糖饰的技能会进入正常冷却。</MinchoCandyWars.ChiefCommand.SwitchDesc>
 
   <!-- 赠送 -->
   <!-- EN: Gift -->

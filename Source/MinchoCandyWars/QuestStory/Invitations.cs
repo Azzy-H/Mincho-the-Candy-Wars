@@ -19,9 +19,19 @@ public static class Invitations
         [1,2,0,1,0,1,1,1,0,1,0,0], [1,0,0,0,1,0,1,0,2,1,2,2]];
     static readonly string[] Skills = ["Shooting","Melee","Construction","Mining","Cooking","Plants","Animals","Crafting","Artistic","Medicine","Social","Intellectual"];
     static readonly string[][] Clothes = [
-        ["Mincho_Knitwear","MCW_QinxinCrown"], ["Mincho_KnightlyTiara","Mincho_KnightlyCloak","Mincho_KnightlyDress","MCW_TowerShield"],
-        ["MCW_NurseOutfit","MCW_NurseCap"], ["MCW_MechaArmor","MCW_HoloVisor","MCW_MechaWings"], ["MCW_Qipao"], ["MCW_GorgeousDress","MCW_LinglonTiara"]];
-    static readonly string[] Weapons = ["", "MeleeWeapon_Mace", "", "MCW_RW_VrocanGatling", "MCW_MW_CandyCane", ""];
+        ["MCW_DevilstrandFireSuit","Mincho_Knitwear","MCW_QinxinCrown"],
+        ["MCW_DevilstrandFireSuit","Mincho_KnightlyTiara","Mincho_KnightlyCloak","Mincho_KnightlyDress","MCW_TowerShield"],
+        ["MCW_DevilstrandFireSuit","MCW_NurseOutfit","MCW_NurseCap"],
+        ["MCW_DevilstrandFireSuit","MCW_MechaArmor","MCW_HoloVisor","MCW_MechaWings"],
+        ["MCW_DevilstrandFireSuit","MCW_Qipao"],
+        ["MCW_DevilstrandFireSuit","MCW_GorgeousDress","MCW_LinglonTiara"]];
+    static readonly string[] Weapons = [
+        "Mincho_PlateMintchocoBlade",
+        "MeleeWeapon_Mace",
+        "Mincho_MintchocoPunch",
+        "MCW_RW_VrocanGatling",
+        "MCW_MintChocolateLongsword",
+        "Mincho_MintchocoPunch"];
     public static void Open()
     {
         var s = Story.Current;
@@ -53,8 +63,18 @@ public static class Invitations
         var s = Story.Current; var map = Find.AnyPlayerHomeMap;
         if (!CanInvite(role)) return;
         var pawn = StoryCampaign.Chief(role);
-        if (pawn != null) UpgradeEquipment(pawn);
-        if (pawn?.Spawned == true) { pawn.SetFaction(Faction.OfPlayer); NotifyAccepted(role); return; }
+        if (pawn != null)
+        {
+            UpgradeEquipment(pawn);
+            EnsureMissingJoinGear(pawn, role);
+        }
+        if (pawn?.Spawned == true)
+        {
+            pawn.SetFaction(Faction.OfPlayer);
+            GiveJoinSupplies(pawn, role);
+            NotifyAccepted(role);
+            return;
+        }
         if (pawn == null)
         {
             pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(MCW_DefOf.MCW_SmartMincho, Faction.OfPlayer, forceGenerateNewPawn: true, fixedGender: Gender.Female, fixedBiologicalAge: 30, canGeneratePawnRelations: false));
@@ -62,6 +82,7 @@ public static class Invitations
             Configure(pawn, role); s.Chiefs[role] = pawn; s.ChiefCreated[role] = true;
         }
         else { Find.WorldPawns.RemovePawn(pawn); pawn.SetFaction(Faction.OfPlayer); }
+        GiveJoinSupplies(pawn, role);
         PodDelivery.Send([pawn], map);
         NotifyAccepted(role);
     }
@@ -94,22 +115,99 @@ public static class Invitations
         pawn.apparel.DestroyAll(); pawn.equipment.DestroyAllEquipment();
         foreach (string id in Clothes[role])
         {
-            var apparel = (Apparel)Make(id, QualityCategory.Legendary);
+            if (Make(id, QualityCategory.Legendary) is not Apparel apparel) continue;
+            if (id == "MCW_MechaArmor")
+                apparel.TryGetComp<CompMechaArmorUpgrade>()?.SetTier(CompMechaArmorUpgrade.MaxTier);
             pawn.apparel.Wear(apparel, false);
             if (id is "MCW_LinglonTiara" or "MCW_QinxinCrown") pawn.outfits.forcedHandler.SetForced(apparel, true);
         }
-        if (Weapons[role] != "") pawn.equipment.AddEquipment((ThingWithComps)Make(Weapons[role], QualityCategory.Legendary));
+        if (role == 3 && ModsConfig.BiotechActive) pawn.mechanitor?.Notify_BandwidthChanged();
+        if (Weapons[role] != "" && Make(Weapons[role], QualityCategory.Legendary) is ThingWithComps weapon)
+            pawn.equipment.AddEquipment(weapon);
         Appearance.Apply(pawn, role);
         pawn.skills.Notify_SkillDisablesChanged();
     }
     static void UpgradeEquipment(Pawn pawn)
     {
-        foreach (var item in pawn.apparel.WornApparel.Cast<Thing>().Concat(pawn.equipment.AllEquipmentListForReading))
-            item.TryGetComp<CompQuality>()?.SetQuality(QualityCategory.Legendary, ArtGenerationContext.Outsider);
+        bool upgradedMechaArmor = false;
+        if (pawn.apparel != null)
+        {
+            foreach (var apparel in pawn.apparel.WornApparel)
+            {
+                apparel.TryGetComp<CompQuality>()?.SetQuality(QualityCategory.Legendary, ArtGenerationContext.Outsider);
+                var upgrade = apparel.TryGetComp<CompMechaArmorUpgrade>();
+                if (upgrade != null && !upgrade.IsMaxTier)
+                {
+                    upgrade.SetTier(CompMechaArmorUpgrade.MaxTier);
+                    upgradedMechaArmor = true;
+                }
+            }
+        }
+        if (upgradedMechaArmor && ModsConfig.BiotechActive)
+            pawn.mechanitor?.Notify_BandwidthChanged();
+        if (pawn.equipment != null)
+        {
+            foreach (var eq in pawn.equipment.AllEquipmentListForReading)
+                eq.TryGetComp<CompQuality>()?.SetQuality(QualityCategory.Legendary, ArtGenerationContext.Outsider);
+        }
+    }
+    static void EnsureMissingJoinGear(Pawn pawn, int role)
+    {
+        if (role < 0 || role >= Weapons.Length) return;
+        if (Weapons[role] != "" && pawn.equipment != null && pawn.equipment.Primary == null
+            && Make(Weapons[role], QualityCategory.Legendary) is ThingWithComps weapon)
+        {
+            pawn.equipment.AddEquipment(weapon);
+        }
+        if (pawn.apparel != null && !pawn.apparel.WornApparel.Any(a => a.def?.defName == "MCW_DevilstrandFireSuit"))
+        {
+            var fireSuitDef = DefDatabase<ThingDef>.GetNamedSilentFail("MCW_DevilstrandFireSuit");
+            if (fireSuitDef != null
+                && ApparelUtility.HasPartsToWear(pawn, fireSuitDef)
+                && pawn.apparel.CanWearWithoutDroppingAnything(fireSuitDef)
+                && Make("MCW_DevilstrandFireSuit", QualityCategory.Legendary) is Apparel fireSuit)
+            {
+                pawn.apparel.Wear(fireSuit, false);
+            }
+        }
+    }
+    static void GiveJoinSupplies(Pawn pawn, int role)
+    {
+        if (role == 2)
+        {
+            AddInventoryItems(pawn, ThingDefOf.MedicineUltratech, 20);
+        }
+        else if (role == 5 && ModsConfig.RoyaltyActive)
+        {
+            AddInventoryItems(pawn, DefDatabase<ThingDef>.GetNamedSilentFail("Mincho_MinchoPsychicAmplifier"), 5);
+        }
+    }
+    static void AddInventoryItems(Pawn pawn, ThingDef def, int count)
+    {
+        if (pawn?.inventory?.innerContainer == null || def == null || count <= 0) return;
+        int remaining = count;
+        int maxStack = Math.Max(1, def.stackLimit);
+        while (remaining > 0)
+        {
+            int take = Math.Min(remaining, maxStack);
+            var item = ThingMaker.MakeThing(def);
+            item.stackCount = take;
+            if (!pawn.inventory.innerContainer.TryAdd(item))
+            {
+                item.Destroy();
+                break;
+            }
+            remaining -= take;
+        }
     }
     static Thing Make(string id, QualityCategory quality)
     {
-        var def = DefDatabase<ThingDef>.GetNamed(id);
+        var def = DefDatabase<ThingDef>.GetNamedSilentFail(id);
+        if (def == null)
+        {
+            Log.WarningOnce($"[MCW] Invitations.Make: ThingDef '{id}' not found.", 7193401 ^ id.GetHashCode());
+            return null;
+        }
         var stuff = def.MadeFromStuff ? def.stuffCategories.Contains(StuffCategoryDefOf.Fabric) ? MCW_ThingDefOf.Hyperweave : GenStuff.DefaultStuffFor(def) : null;
         var plasteel = ThingDefOf.Plasteel;
         if (def.MadeFromStuff && plasteel.stuffProps.categories.Any(def.stuffCategories.Contains)) stuff = plasteel;
@@ -117,7 +215,8 @@ public static class Invitations
         if (id == "MeleeWeapon_Mace" && mint.stuffProps.categories.Any(def.stuffCategories.Contains)) stuff = mint;
         var item = ThingMaker.MakeThing(def, stuff);
         if (item is Apparel) { item.SetColor(UnityEngine.Color.clear); item.SetColor(UnityEngine.Color.white); }
-        item.TryGetComp<CompQuality>()?.SetQuality(quality, ArtGenerationContext.Outsider);return item;
+        item.TryGetComp<CompQuality>()?.SetQuality(quality, ArtGenerationContext.Outsider);
+        return item;
     }
     static void NotifyAccepted(int role)
     {
