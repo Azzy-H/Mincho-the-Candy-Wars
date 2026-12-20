@@ -31,6 +31,7 @@ public sealed partial class Story
     internal List<Pawn> Chiefs = new();
     internal List<bool> ChiefCreated = new();
     internal List<string> chiefDefaultNames = new();
+    internal List<string> chiefDefaultSurnames = new();
     void CharactersExpose()
     {
         ChatExpose();
@@ -38,11 +39,13 @@ public sealed partial class Story
         Scribe_Collections.Look(ref Chiefs, "chiefs101", LookMode.Reference);
         Scribe_Collections.Look(ref ChiefCreated, "chiefCreated101", LookMode.Value);
         Scribe_Collections.Look(ref chiefDefaultNames, "chiefDefaultNames", LookMode.Value);
+        Scribe_Collections.Look(ref chiefDefaultSurnames, "chiefDefaultSurnames", LookMode.Value);
         if (Scribe.mode == LoadSaveMode.PostLoadInit)
         {
             Chiefs ??= new();
             ChiefCreated ??= new();
             chiefDefaultNames ??= new();
+            chiefDefaultSurnames ??= new();
         }
     }
     // 角色/联系人的查询逻辑已迁到 StoryCampaign

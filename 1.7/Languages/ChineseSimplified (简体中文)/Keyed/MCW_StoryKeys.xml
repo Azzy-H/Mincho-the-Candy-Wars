@@ -21,10 +21,10 @@
   <MinchoCandyWars.AllianceContact.Unavailable>现在无法联络同盟。</MinchoCandyWars.AllianceContact.Unavailable>
 
   <!-- 终局流程 -->
-  <!-- EN: Generating the finale map, please wait. -->
-  <MinchoCandyWars.Campaign.GenerationBody>终局地图正在生成，请稍候。</MinchoCandyWars.Campaign.GenerationBody>
-  <!-- EN: Generating the finale -->
-  <MinchoCandyWars.Campaign.GenerationTitle>正在生成终局</MinchoCandyWars.Campaign.GenerationTitle>
+  <!-- EN: The quest could not be generated and was not accepted. You can try again. If the problem persists, keep Player.log for troubleshooting. -->
+  <MinchoCandyWars.Campaign.GenerationBody>未能生成任务，本次未接取。你可以再次尝试。若问题反复出现，请保留 Player.log 以便排查。</MinchoCandyWars.Campaign.GenerationBody>
+  <!-- EN: Quest generation failed -->
+  <MinchoCandyWars.Campaign.GenerationTitle>任务生成失败</MinchoCandyWars.Campaign.GenerationTitle>
   <!-- EN: The finale is not ready yet. -->
   <MinchoCandyWars.Campaign.PrepareBody>终局尚未就绪。</MinchoCandyWars.Campaign.PrepareBody>
   <!-- EN: Finale preparation -->

@@ -1,6 +1,6 @@
 <LanguageData>
   <MinchoCandyWars.Campaign.GenerationTitle>Задание не создано</MinchoCandyWars.Campaign.GenerationTitle>
-  <MinchoCandyWars.Campaign.GenerationBody>Не удалось создать место задания. Задание не принято, предметы и репутация не списаны. Сохраните Player.log для диагностики.</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.GenerationBody>Не удалось создать задание. Вы его не приняли и можете повторить попытку. Если ошибка повторится, сохраните файл Player.log для диагностики.</MinchoCandyWars.Campaign.GenerationBody>
   <MinchoCandyWars.Campaign.ReplyTitle>Ответ от {0}</MinchoCandyWars.Campaign.ReplyTitle>
   <MinchoCandyWars.Campaign.VictoryTitle>Благодарность Альянса минчо</MinchoCandyWars.Campaign.VictoryTitle>
   <MinchoCandyWars.Campaign.VictoryBody>Циньсинь: На этот раз отряд не нужен. Мы оборвали их связь и наконец можем строить планы на будущее. Спасибо, что были рядом.\n\nКогда личная симпатия участницы достигнет 100, с ней можно связаться и пригласить её в колонию. Мы по-прежнему будем обращаться по поводу жилья, разведки и припасов.</MinchoCandyWars.Campaign.VictoryBody>

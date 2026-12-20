@@ -29,12 +29,6 @@
       <li Class="CompProperties_SelfhealHitpoints">
         <ticksPerHeal>2000</ticksPerHeal>
       </li>
-      <li Class="CompProperties_AffectedByFacilities">
-        <linkableFacilities>
-          <li>MCW_EndTable</li>
-          <li>MCW_Cabinet</li>
-        </linkableFacilities>
-      </li>
     </comps>
     <designatorDropdown>MCW_SingleBeds</designatorDropdown>
   </ThingDef>
@@ -58,12 +52,6 @@
       </li>
       <li Class="CompProperties_SelfhealHitpoints">
         <ticksPerHeal>2000</ticksPerHeal>
-      </li>
-      <li Class="CompProperties_AffectedByFacilities">
-        <linkableFacilities>
-          <li>MCW_EndTable</li>
-          <li>MCW_Cabinet</li>
-        </linkableFacilities>
       </li>
     </comps>
     <statBases>
@@ -95,12 +83,6 @@
       <li Class="MinchoCandyWars.Buildings.CompProperties_BedJoyGain">
         <joyKind>MCW_MinchoBedJoy</joyKind>
       </li>
-      <li Class="CompProperties_AffectedByFacilities">
-        <linkableFacilities>
-          <li>MCW_EndTable</li>
-          <li>MCW_Cabinet</li>
-        </linkableFacilities>
-      </li>
     </comps>
     <statBases>
       <BedHungerRateFactor>1.5</BedHungerRateFactor>
@@ -130,12 +112,6 @@
       </li>
       <li Class="MinchoCandyWars.Buildings.CompProperties_BedJoyGain">
         <joyKind>MCW_MinchoBedJoy</joyKind>
-      </li>
-      <li Class="CompProperties_AffectedByFacilities">
-        <linkableFacilities>
-          <li>MCW_EndTable</li>
-          <li>MCW_Cabinet</li>
-        </linkableFacilities>
       </li>
     </comps>
     <statBases>

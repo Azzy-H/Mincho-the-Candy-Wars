@@ -1,6 +1,7 @@
 using System;
 using System.Linq;
 using HarmonyLib;
+using MinchoCandyWars.Review;
 using MinchoCandyWars.StellarisEvent;
 using RimWorld;
 using RimWorld.QuestGen;
@@ -145,22 +146,16 @@ public static class StoryCampaign
     {
         var s = Story.Current;
         if (s == null || !s.CanAccept || s.Offer != kind) return;
-        s.ActiveIssuer = AvailableContact();
-        if (s.ActiveIssuer < 0) return;
         if (kind == 1)
         {
-            s.ActiveKind = 1;
-            s.KitchenViewed = false;
             AcceptGuests();
             return;
         }
+        s.ActiveIssuer = AvailableContact();
+        if (s.ActiveIssuer < 0) return;
 
         var map = Find.AnyPlayerHomeMap;
         if (map == null) return;
-
-        void ReportGenerationFailure() => StoryUtility.Letter(
-            "MinchoCandyWars.Campaign.GenerationTitle".Translate().RawText,
-            "MinchoCandyWars.Campaign.GenerationBody".Translate().RawText);
 
         if (kind == 12 && !BucketCrashRoot.CanStart(map))
         {
@@ -299,32 +294,113 @@ public static class StoryCampaign
         return s.Series;
     }
 
+    static void ReportGenerationFailure() => StoryUtility.Letter(
+        "MinchoCandyWars.Campaign.GenerationTitle".Translate().RawText,
+        "MinchoCandyWars.Campaign.GenerationBody".Translate().RawText);
+
     public static void AcceptGuests()
     {
         var s = Story.Current;
-        if (s == null || !CanAccept) return;
+        if (s == null || !CanAccept || s.Offer != 1) return;
         var map = Find.AnyPlayerHomeMap;
         if (map == null) return;
-        EnsureSeries();
-        var slate = new Slate();
-        slate.Set("map", map);
-        slate.Set("points", StorytellerUtility.DefaultThreatPointsNow(map));
-        var quest = QuestUtility.GenerateQuestAndMakeAvailable(DefDatabase<QuestScriptDef>.GetNamed(Story.GuestDef), slate);
-        if (quest == null)
+        int issuer = AvailableContact();
+        if (issuer < 0) return;
+
+        Quest? quest = null;
+        GuestSettlement? settlement;
+        int nextContact = s.State.NextContactTick;
+        int previousKind = s.ActiveKind;
+        int previousIssuer = s.ActiveIssuer;
+        bool previousKitchen = s.KitchenViewed;
+        bool began = false;
+        s.Guests = new();
+        s.DepartAt = -1;
+        try
         {
-            Log.Error("[MCWQ097] 庇护任务生成失败，请保留日志");
+            EnsureSeries();
+            var slate = new Slate();
+            slate.Set("map", map);
+            slate.Set("points", StorytellerUtility.DefaultThreatPointsNow(map));
+            // GenerateQuestAndMakeAvailable 会立即 Add 并触发自动接受。先校验，避免残缺任务发出入场信号。
+            quest = QuestGen.Generate(DefDatabase<QuestScriptDef>.GetNamed(Story.GuestDef), slate);
+            settlement = quest?.PartsListForReading.OfType<GuestSettlement>().SingleOrDefault();
+            if (quest == null || settlement?.Plan == null || s.Guests.NullOrEmpty() || !s.Guests.Any(IsLiveGuest))
+                throw new InvalidOperationException("任务、结算部件、奖励方案或暂住者缺失");
+
+            began = s.State.Begin(quest.id);
+            if (!began) throw new InvalidOperationException("无法登记庇护任务");
+            s.ActiveKind = 1;
+            s.ActiveIssuer = issuer;
+            s.KitchenViewed = false;
+            Find.QuestManager.Add(quest);
+            if (quest.State == QuestState.NotYetAccepted) quest.Accept(null);
+        }
+        catch (Exception ex)
+        {
+            if (quest != null && Find.QuestManager.Contains(quest)) Find.QuestManager.Remove(quest);
+            if (began)
+            {
+                s.State.ActiveQuest = -1;
+                s.State.NextContactTick = nextContact;
+                s.ActiveKind = previousKind;
+                s.ActiveIssuer = previousIssuer;
+                s.KitchenViewed = previousKitchen;
+            }
+            s.Guests = new();
+            s.DepartAt = -1;
+            Log.Error($"[MCWQ097] 庇护任务生成失败，已撤销本次请求，可重试。{ex}");
+            ReportGenerationFailure();
             return;
         }
-        if (!s.State.Begin(quest.id)) throw new InvalidOperationException("已有正在进行的庇护任务");
-        if (quest.State == QuestState.NotYetAccepted) quest.Accept(null);
+
         s.ContactReady = false;
         s.HasAcceptedHospitality = true;
-        s.RefreshHospitalityText(quest, quest.PartsListForReading.OfType<GuestSettlement>().Single().Plan);
-        // QuestManager.Add initiates auto-accepted quests.
+        s.RefreshHospitalityText(quest, settlement.Plan);
         s.Result = "B1庇护进行中";
         StoryUtility.Letter(
             "MinchoCandyWars.StoryLetter.GuestsArrivedTitle".Translate().RawText,
             "MinchoCandyWars.StoryLetter.GuestsArrivedBody".Translate().RawText);
+    }
+
+    static bool IsLiveGuest(Pawn? pawn) => pawn is { Destroyed: false, Dead: false };
+
+    internal static bool HasHospitalityHistory(Quest quest) =>
+        quest.root?.defName == Story.GuestDef && (quest.State == QuestState.EndedSuccess
+            || quest.PartsListForReading.OfType<GuestSettlement>().Any());
+
+    internal static void RepairBrokenHospitality(Story s)
+    {
+        var manager = Find.QuestManager;
+        var quests = manager.QuestsListForReading;
+        bool removed = false;
+        foreach (var quest in quests.Where(q => q.root?.defName == Story.GuestDef
+                     && q.State is QuestState.Ongoing or QuestState.NotYetAccepted
+                     && !q.PartsListForReading.OfType<GuestSettlement>().Any()).ToList())
+        {
+            bool active = s.State.ActiveQuest == quest.id;
+            // Guests 只对应当前任务。其他任务要查各自的原版入场和难民交互部件。
+            if ((active && s.Guests.Any(IsLiveGuest))
+                || quest.PartsListForReading.OfType<QuestPart_PawnsArrive>().Any(p => p.pawns?.Any(IsLiveGuest) == true)
+                || quest.PartsListForReading.OfType<QuestPart_RefugeeInteractions>().Any(p => p.pawns?.Any(IsLiveGuest) == true))
+                continue;
+
+            manager.Remove(quest);
+            removed = true;
+            if (active)
+            {
+                s.State.ActiveQuest = -1;
+                s.ActiveKind = 0;
+                s.Guests = new();
+                s.DepartAt = -1;
+                s.Offer = 1;
+                s.ContactReady = true;
+                if (s.Result == "B1庇护进行中") s.Result = "";
+            }
+            Log.Message($"[MCWQ097] 已移除缺少结算部件且无存活暂住者的残缺任务 {quest.id}。");
+        }
+        if (removed && (s.Succeeded & (1 << 1)) == 0 && !quests.Any(HasHospitalityHistory))
+            s.HasAcceptedHospitality = false;
     }
 
     public static void FinishMission(int kind, bool success)
@@ -480,26 +556,35 @@ public static class StoryCampaign
         return s.OfferIssuer;
     }
 
-    public static Pawn Chief(int role)
+    public static Pawn? Chief(int role) => FindChief(role, out _);
+
+    static Pawn? FindChief(int role, out bool ambiguous)
     {
+        ambiguous = false;
         var s = Story.Current;
-        if (s == null) return null;
+        if (s == null || role < 0 || role >= CharacterData.Names.Length) return null;
         while (s.Chiefs.Count < CharacterData.Names.Length) s.Chiefs.Add(null);
         while (s.ChiefCreated.Count < CharacterData.Names.Length) s.ChiefCreated.Add(false);
         if (s.Chiefs[role] != null) return s.Chiefs[role];
+
+        string previous = s.chiefDefaultNames.ElementAtOrDefault(role) ?? CharacterData.Names[role];
+        string current = CharacterData.DisplayName(role);
         var candidates = PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead
-            .Where(p => p.GetComp<MinchoCandyWars.CompMinchoCore>() != null && p.Name?.ToStringShort == CharacterData.Names[role]).ToList();
-        if (candidates.Count == 1) { s.ChiefCreated[role] = true; return s.Chiefs[role] = candidates[0]; }
-        return null;
+            .Where(p => NameCompatibility.IsHumanlikeMincho(p) && p.Name?.ToStringShort is string name
+                && (name == previous || name == current || name == CharacterData.Names[role])
+                && Invitations.MatchesChief(p, role) && !s.Chiefs.Contains(p))
+            .Take(2).ToList();
+        ambiguous = candidates.Count > 1;
+        if (candidates.Count != 1) return null;
+        s.ChiefCreated[role] = true;
+        return s.Chiefs[role] = candidates[0];
     }
 
     public static bool CanTalk(int role)
     {
         var s = Story.Current;
         if (s == null || role < 0 || role >= CharacterData.Names.Length) return false;
-        var pawn = Chief(role);
-        bool ambiguous = pawn == null && PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead
-            .Count(p => p.GetComp<MinchoCandyWars.CompMinchoCore>() != null && p.Name?.ToStringShort == CharacterData.Names[role]) > 1;
+        var pawn = FindChief(role, out bool ambiguous);
         return !ambiguous && (pawn == null
             ? !s.ChiefCreated[role]
             : !pawn.Destroyed && !pawn.Dead && !pawn.Downed && !pawn.IsPrisoner && !pawn.Suspended
@@ -523,19 +608,30 @@ public static class StoryCampaign
         for (int role = 0; role < Math.Min(s.Chiefs.Count, CharacterData.Names.Length); role++)
         {
             var pawn = s.Chiefs[role];
-            string previousDefault = role < s.chiefDefaultNames.Count ? s.chiefDefaultNames[role] ?? CharacterData.Names[role] : CharacterData.Names[role];
-            if (pawn?.Name is NameSingle name && name.ToStringShort == previousDefault && previousDefault != CharacterData.DisplayName(role))
-                SetChiefDefaultName(pawn, role);
+            if (!NameCompatibility.IsHumanlikeMincho(pawn) || pawn.Name is not (NameTriple or NameSingle)) continue;
+            string previous = s.chiefDefaultNames.ElementAtOrDefault(role) ?? CharacterData.Names[role];
+            if (pawn.Name.ToStringShort != previous) continue;
+            // 旧档没有姓氏记录，首次迁移时也记住默认姓，供下次切换语言时比较。
+            while (s.chiefDefaultSurnames.Count <= role) s.chiefDefaultSurnames.Add(null);
+            string oldDefault = s.chiefDefaultSurnames[role] ??= NameCompatibility.BuildCandyNameTriple(previous).Last;
+            if (previous == CharacterData.DisplayName(role)) continue;
+
+            string? last = (pawn.Name as NameTriple)?.Last;
+            SetChiefDefaultName(pawn, role, last == oldDefault ? null : last);
         }
     }
 
-    public static void SetChiefDefaultName(Pawn pawn, int role)
+    public static void SetChiefDefaultName(Pawn pawn, int role) => SetChiefDefaultName(pawn, role, null);
+
+    static void SetChiefDefaultName(Pawn pawn, int role, string? customLast)
     {
         var s = Story.Current;
-        if (s == null) return;
+        if (s == null || !NameCompatibility.IsHumanlikeMincho(pawn)) return;
         while (s.chiefDefaultNames.Count <= role) s.chiefDefaultNames.Add(null);
-        string name = CharacterData.DisplayName(role);
-        pawn.Name = new NameSingle(name);
-        s.chiefDefaultNames[role] = name;
+        while (s.chiefDefaultSurnames.Count <= role) s.chiefDefaultSurnames.Add(null);
+        var name = NameCompatibility.BuildCandyNameTriple(CharacterData.DisplayName(role));
+        pawn.Name = customLast.NullOrEmpty() ? name : NameCompatibility.BuildCandyNameTriple(name.First, customLast);
+        s.chiefDefaultNames[role] = name.ToStringShort;
+        s.chiefDefaultSurnames[role] = name.Last;
     }
 }

@@ -1,51 +1,66 @@
-using System;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
 namespace MinchoCandyWars.Review;
 
-/// <summary>
-/// Keeps Mincho names compatible with RimWorld 1.7's name dialog.
-/// Older generated Mincho pawns can contain a NameTriple whose first and
-/// last pieces are empty while nick contains the visible candy name.
-/// </summary>
 public static class NameCompatibility
 {
-    public static bool IsMinchoPawn(Pawn pawn)
-    {
-        if (pawn?.def == null) return false;
+    public static bool IsHumanlikeMincho(Pawn? pawn) =>
+        pawn?.def != null && pawn.def == MCW_ThingDefOf.Mincho_ThingDef && pawn.RaceProps?.Humanlike == true;
 
-        ThingDef def = pawn.def;
-        return def == MCW_ThingDefOf.Mincho_ThingDef
-            || def == MCW_ThingDefOf.MCW_MinchoSlime
-            || def.defName.StartsWith("MCW_Mech_", StringComparison.Ordinal);
+    public static NameTriple BuildCandyNameTriple(string candyName, string? forcedLastName = null)
+    {
+        string first = string.IsNullOrWhiteSpace(candyName) ? "Mincho" : candyName.Trim();
+        string? last = forcedLastName?.Trim();
+        if (string.IsNullOrEmpty(last) && LanguageDatabase.activeLanguage != null &&
+            "MinchoCandyWars.Name.MinchoSurname".TryTranslate(out var translated))
+            last = translated.RawText?.Trim();
+        return new NameTriple(first, first, string.IsNullOrEmpty(last) ? "Mincho" : last);
     }
 
-    public static void NormalizePawnName(Pawn pawn)
+    public static void NormalizePawnName(Pawn pawn, string? forcedLastName = null)
     {
-        if (!IsMinchoPawn(pawn) || pawn.Name is not NameTriple triple || triple.IsValid) return;
-
-        string nickname = triple.Nick?.Trim();
-        if (!nickname.NullOrEmpty()) pawn.Name = new NameSingle(nickname);
+        if (!IsHumanlikeMincho(pawn)) return;
+        var name = Normalize(pawn.Name, forcedLastName);
+        if (!ReferenceEquals(name, pawn.Name)) pawn.Name = name;
     }
 
-    public static Name NormalizeGeneratedName(Pawn pawn, Name name)
+    internal static Name Normalize(Name name, string? forcedLastName)
     {
-        if (!IsMinchoPawn(pawn) || name is not NameTriple triple || triple.IsValid) return name;
-
-        string nickname = triple.Nick?.Trim();
-        return nickname.NullOrEmpty() ? name : new NameSingle(nickname);
+        switch (name)
+        {
+            case NameTriple triple when !triple.IsValid:
+                // 没有显式昵称时 Nick 会对 First / Last 求哈希，残缺旧档可能含 null。
+                var text = triple.NickSet ? triple.Nick : null;
+                if (string.IsNullOrWhiteSpace(text)) text = triple.First;
+                if (string.IsNullOrWhiteSpace(text)) text = triple.Last;
+                return BuildCandyNameTriple(text, forcedLastName);
+            case NameSingle single when !single.Numerical:
+                return BuildCandyNameTriple(single.Name, forcedLastName);
+            default:
+                return name;
+        }
     }
 }
 
 [HarmonyPatch(typeof(PawnBioAndNameGenerator), nameof(PawnBioAndNameGenerator.GeneratePawnName))]
 public static class NormalizeGeneratedMinchoName
 {
-    public static void Postfix(Pawn pawn, ref Name __result)
+    [HarmonyPriority(Priority.First), HarmonyBefore("rimworld.rimpawnchinesename.patch")]
+    public static void Postfix(Pawn pawn, string? forcedLastName, ref Name __result)
     {
-        __result = NameCompatibility.NormalizeGeneratedName(pawn, __result);
+        if (NameCompatibility.IsHumanlikeMincho(pawn))
+            __result = NameCompatibility.Normalize(__result, forcedLastName);
     }
+}
+
+[HarmonyPatch(typeof(PawnBioAndNameGenerator), nameof(PawnBioAndNameGenerator.GiveAppropriateBioAndNameTo))]
+public static class NormalizeMinchoBioName
+{
+    [HarmonyPriority(Priority.First), HarmonyBefore("rimworld.rimpawnchinesename.patch")]
+    public static void Postfix(Pawn pawn, PawnGenerationRequest request) =>
+        NameCompatibility.NormalizePawnName(pawn, request.FixedLastName);
 }
 
 [HarmonyPatch]

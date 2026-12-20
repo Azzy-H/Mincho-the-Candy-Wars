@@ -9,8 +9,8 @@
   <MinchoCandyWars.AllianceContact.OfferTitle>{0} (Alliance goodwill {1} · Personal affinity {2})</MinchoCandyWars.AllianceContact.OfferTitle>
   <MinchoCandyWars.AllianceContact.ShopGreeting>{0}: Care to look at some blueprints?</MinchoCandyWars.AllianceContact.ShopGreeting>
   <MinchoCandyWars.AllianceContact.Unavailable>The alliance cannot be reached right now.</MinchoCandyWars.AllianceContact.Unavailable>
-  <MinchoCandyWars.Campaign.GenerationBody>Generating the finale map, please wait.</MinchoCandyWars.Campaign.GenerationBody>
-  <MinchoCandyWars.Campaign.GenerationTitle>Generating the finale</MinchoCandyWars.Campaign.GenerationTitle>
+  <MinchoCandyWars.Campaign.GenerationBody>The quest could not be generated and was not accepted. You can try again. If the problem persists, keep Player.log for troubleshooting.</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.GenerationTitle>Quest generation failed</MinchoCandyWars.Campaign.GenerationTitle>
   <MinchoCandyWars.Campaign.PrepareBody>The finale is not ready yet.</MinchoCandyWars.Campaign.PrepareBody>
   <MinchoCandyWars.Campaign.PrepareTitle>Finale preparation</MinchoCandyWars.Campaign.PrepareTitle>
   <MinchoCandyWars.Campaign.ReplyTitle>Reply from {0}</MinchoCandyWars.Campaign.ReplyTitle>

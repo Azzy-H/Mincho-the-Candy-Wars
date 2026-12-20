@@ -194,7 +194,7 @@
           <Comfort>0.25</Comfort>
         </statOffsets>
         <maxSimultaneous>1</maxSimultaneous>
-        <mustBePlacedAdjacentCardinalToBedHead>true</mustBePlacedAdjacentCardinalToBedHead>
+        <maxDistance>6</maxDistance>
       </li>
     </comps>
   </ThingDef>

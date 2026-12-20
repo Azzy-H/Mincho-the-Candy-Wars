@@ -1,6 +1,6 @@
 <LanguageData>
   <MinchoCandyWars.Campaign.GenerationTitle>任務を生成できませんでした</MinchoCandyWars.Campaign.GenerationTitle>
-  <MinchoCandyWars.Campaign.GenerationBody>任務地点を生成できなかったため、任務は受諾されていません。物品や友好度は消費されていません。調査のために Player.log を保管してください。</MinchoCandyWars.Campaign.GenerationBody>
+  <MinchoCandyWars.Campaign.GenerationBody>任務を生成できなかったため、受諾されていません。もう一度お試しください。問題が続く場合は、調査のために Player.log を保管してください。</MinchoCandyWars.Campaign.GenerationBody>
   <MinchoCandyWars.Campaign.ReplyTitle>{0}からの返事</MinchoCandyWars.Campaign.ReplyTitle>
   <MinchoCandyWars.Campaign.VictoryTitle>ミンチョ同盟からの感謝</MinchoCandyWars.Campaign.VictoryTitle>
   <MinchoCandyWars.Campaign.VictoryBody>チンシン：今回は部隊を送る必要はありません。相手の通信を断ったので、ようやくこれからの暮らしを考えられます。ずっと力を貸してくれて、ありがとう。\n\n個人好感度が100に達したメンバーには、連絡して加入を申し込めます。滞在先や探索、物資の依頼については、これからも連絡します。</MinchoCandyWars.Campaign.VictoryBody>

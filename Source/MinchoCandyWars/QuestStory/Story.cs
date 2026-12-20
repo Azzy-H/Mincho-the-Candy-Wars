@@ -102,6 +102,7 @@ public sealed partial class Story : GameComponent
             Chiefs = new List<Pawn>();
             ChiefCreated = new List<bool>();
             chiefDefaultNames = new List<string>();
+            chiefDefaultSurnames = new List<string>();
             PendingRewards = new List<RewardPlan>();
             GiftTicks = new List<int>();
             GiftPoints = new List<int>();
@@ -154,7 +155,7 @@ public sealed partial class Story : GameComponent
     }
 
     public bool IsFirstHospitality => !HasAcceptedHospitality && (Succeeded & (1 << 1)) == 0 &&
-        !Find.QuestManager.QuestsListForReading.Any(q => q.root?.defName == GuestDef);
+        !Find.QuestManager.QuestsListForReading.Any(StoryCampaign.HasHospitalityHistory);
     internal void RefreshHospitalityText(Quest quest, RewardPlan plan)
     {
         quest.name = "MinchoCandyWars.Hospitality.Title".Translate().RawText;

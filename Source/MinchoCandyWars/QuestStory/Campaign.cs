@@ -114,6 +114,9 @@ public sealed partial class Story
     {
         base.LoadedGame();
         RestoreLegacyFlags();
+        StoryCampaign.RepairBrokenHospitality(this);
+        foreach (var pawn in PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead)
+            Review.NameCompatibility.NormalizePawnName(pawn);
         StoryCampaign.RefreshChiefDefaultNames();
         if (State.ActiveQuest < 0 || ActiveIssuer < 0 || ActiveIssuer >= CharacterData.Names.Length) return;
         var quest = Find.QuestManager.QuestsListForReading.FirstOrDefault(q => q.id == State.ActiveQuest);

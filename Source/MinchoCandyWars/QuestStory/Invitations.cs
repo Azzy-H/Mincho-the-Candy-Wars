@@ -9,6 +9,17 @@ namespace MinchoCandyWars.QuestStory;
 public static class Invitations
 {
     static readonly string[] Candy = ["MechaCandy", "AmberonCandy", "NectarCandy", "MechaCandy", "PrismCandy", "LinglonCandy"];
+    // 沁心糖能切换糖饰，初始 MechaCandy 与千机糖相同。只有她拥有专属祝福。
+    internal static bool MatchesChief(Pawn pawn, int role)
+    {
+        if (pawn.GetComp<CompMinchoCore>() is not { Active: true } core) return false;
+        bool blessed = pawn.health?.hediffSet?.HasHediff(MCW_HediffDefOf.MCW_QinxintangBlessing) == true;
+        if (role == 0) return blessed;
+        // GeneratedCandy 也会为随机珉巧分配同款糖饰，最高 4 级。Configure 将领袖的两项等级均设为 5。
+        return !blessed && core.MinchoCoreGrade == 5 && core.MinchoBodyGrade == 5
+            && core.CurrentCandyType?.defName == Candy[role];
+    }
+
     static readonly int[][] Levels = [
         [12,19,8,8,8,8,8,19,12,19,19,19], [12,19,16,8,8,8,6,12,6,10,12,10],
         [6,8,8,4,19,14,12,10,8,19,18,16], [16,8,19,14,6,8,4,19,12,10,8,19],
