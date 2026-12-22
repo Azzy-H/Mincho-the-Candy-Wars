@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.Bricks.Title>薄荷巧克力砖</MCW.Bricks.Title>
+  <MCW.Bricks.Tip>目标储量：{0} 块。拖动标线调整目标，殖民者和搬运机械体会把砖补到这个数量。设为 0 可停止搬运。\n\n每 0.5 秒消耗 1 块砖，合计修复最多 35 点外伤，余量用于下一处伤口。外伤愈合后，每 1.5 秒消耗 10 块砖再生一个缺损部位。征召时两种修复间隔均加倍。</MCW.Bricks.Tip>
+  <MCW.Bricks.Toggle>巧克力砖自动修复</MCW.Bricks.Toggle>
+  <MCW.Bricks.ToggleDesc>用仓内的薄荷巧克力砖修复外伤、再生缺损部位。关闭自动修复不影响搬运目标。</MCW.Bricks.ToggleDesc>
+  <MCW.Bricks.Unload>卸出巧克力砖</MCW.Bricks.Unload>
+  <MCW.Bricks.UnloadDesc>将仓内的薄荷巧克力砖全部卸在脚下，并把目标装填量设为 0。</MCW.Bricks.UnloadDesc>
+  <MCW.Bricks.Inspect>薄荷巧克力砖：{0} / {1}　自动修复：{2}</MCW.Bricks.Inspect>
+  <MCW.Bricks.On>开启</MCW.Bricks.On>
+  <MCW.Bricks.Off>关闭</MCW.Bricks.Off>
+  <MCW.Bricks.NoBricks>没有可搬运的薄荷巧克力砖。</MCW.Bricks.NoBricks>
+</LanguageData>

@@ -41,8 +41,8 @@ namespace MinchoCandyWars
         /// <summary>切离糖饰时保存技能冷却截止 Tick（defName → TicksGame），防止切糖清空 CD。</summary>
         private Dictionary<string, int> savedAbilityCooldownUntilTick = new Dictionary<string, int>();
 
-        /// <summary>标记当前一次技能刷新来源于「主动切换糖饰」，以便新切入技能进入正常冷却。</summary>
-        private bool pendingSwitchCooldownApply;
+        // 逐次充能与普通 CD 共用原版的同一个计时器。未耗尽的整组充能可能没有 CD。
+        private Dictionary<string, int> savedAbilityCharges = new();
 
         /// <summary>切离琥珀糖 / 甘露妖精时保存护盾状态，防止来回切糖或派遣召回白嫖满盾。</summary>
         private bool hasSavedAmberonShield;
@@ -119,6 +119,8 @@ namespace MinchoCandyWars
             Scribe_Values.Look(ref intellectualPassion, "intellectualPassion", 1);
             Scribe_Values.Look(ref showAbilityGizmos, "showAbilityGizmos", true);
             Scribe_Collections.Look(ref savedAbilityCooldownUntilTick, "savedAbilityCooldownUntilTick", LookMode.Value, LookMode.Value);
+            Scribe_Collections.Look(ref savedAbilityCharges, "savedAbilityCharges", LookMode.Value, LookMode.Value);
+            savedAbilityCharges ??= new();
             Scribe_Values.Look(ref hasSavedAmberonShield, "hasSavedAmberonShield", false);
             Scribe_Values.Look(ref savedAmberonShieldEnergy, "savedAmberonShieldEnergy", 0f);
             Scribe_Values.Look(ref savedAmberonShieldTicksToReset, "savedAmberonShieldTicksToReset", -1);
@@ -186,30 +188,12 @@ namespace MinchoCandyWars
         }
 
         /// <summary>
-        /// 沁心糖主动切换糖饰：切离前保存旧技能残留冷却，切入新糖饰后新技能按自身正常冷却进入 CD（并与残留 CD 取较大值）。
+        /// 保留原有切换入口，技能状态由刷新逻辑统一保存和恢复。
         /// </summary>
         public void SwitchCandyTypeWithCooldown(CandyTypeDef targetCandy)
         {
             if (targetCandy == null || currentCandyType == targetCandy) return;
-            CandyTypeDef? previous = currentCandyType;
-            bool switched = previous != null;
-            currentCandyType = targetCandy;
-            if (previous == MCW_DefOf.LinglonCandy && targetCandy != MCW_DefOf.LinglonCandy)
-            {
-                RemoveLinglonAmoebaBoonHediff();
-            }
-            if (switched)
-            {
-                pendingSwitchCooldownApply = true;
-            }
-            try
-            {
-                parent.BroadcastCompSignal(CompSignals.MinchoCoreDataChange);
-            }
-            finally
-            {
-                pendingSwitchCooldownApply = false;
-            }
+            CurrentCandyType = targetCandy;
         }
 
         private void RemoveLinglonAmoebaBoonHediff()
@@ -275,7 +259,7 @@ namespace MinchoCandyWars
             List<string>? expired = null;
             foreach (KeyValuePair<string, int> kv in savedAbilityCooldownUntilTick)
             {
-                if (kv.Value <= now)
+                if (kv.Value <= now && !savedAbilityCharges.ContainsKey(kv.Key))
                 {
                     expired ??= new List<string>();
                     expired.Add(kv.Key);
@@ -366,6 +350,43 @@ namespace MinchoCandyWars
         /// 根据当前状态同步 Mincho 技能的赋予/移除：满足条件则添加，不满足则删除。
         /// 切离前保存剩余冷却；切换糖饰时新切入技能按自身正常冷却进入 CD（并与残留 CD 取较大值）。
         /// </summary>
+        private void SaveAbilityState(Ability ability, int now)
+        {
+            string key = ability.def.defName;
+            if (ability.UsesCharges) savedAbilityCharges[key] = ability.RemainingCharges;
+            else savedAbilityCharges.Remove(key);
+
+            int remaining = ability.CooldownTicksRemaining;
+            if (remaining > 0 || (ability.UsesCharges && ability.OnCooldown))
+                savedAbilityCooldownUntilTick[key] = now + remaining;
+            else
+                savedAbilityCooldownUntilTick.Remove(key);
+        }
+
+        private void RestoreAbilityState(Ability ability, int now)
+        {
+            string key = ability.def.defName;
+            bool timed = savedAbilityCooldownUntilTick.Remove(key, out int until);
+            bool charged = savedAbilityCharges.Remove(key, out int charges) && ability.UsesCharges;
+            if (charged)
+            {
+                charges = Math.Clamp(charges, 0, ability.maxCharges);
+                // 每次到期只补一发，离开糖饰期间已经走完的周期也要结算。
+                if (timed && ability.def.cooldownPerCharge)
+                {
+                    while (until <= now && charges < ability.maxCharges)
+                    {
+                        if (++charges == ability.maxCharges) break;
+                        until += Math.Max(1, ability.def.cooldownTicksRange.RandomInRange);
+                    }
+                }
+                else if (timed && until <= now) charges = ability.maxCharges;
+            }
+            if (timed && until > now) ability.StartCooldown(until - now);
+            // 1.7 StartCooldown 对整组充能会写满 charges，最后再还原实际数量。
+            if (charged) ability.RemainingCharges = charges;
+        }
+
         private void RefreshMinchoAbilities()
         {
             SyncCandyDecorationRender();
@@ -392,36 +413,11 @@ namespace MinchoCandyWars
                     pawn.abilities.GainAbility(abilityDef);
                     Ability? gained = pawn.abilities.GetAbility(abilityDef, includeTemporary: false);
 
-                    int savedRemaining = 0;
-                    if (savedAbilityCooldownUntilTick.TryGetValue(abilityDef.defName, out int savedUntil))
-                    {
-                        savedRemaining = savedUntil - now;
-                        savedAbilityCooldownUntilTick.Remove(abilityDef.defName);
-                    }
-
-                    int switchCooldown = 0;
-                    if (pendingSwitchCooldownApply && abilityDef.cooldownTicksRange.max > 0)
-                    {
-                        switchCooldown = abilityDef.cooldownTicksRange.RandomInRange;
-                    }
-
-                    int applyCooldown = Math.Max(savedRemaining, switchCooldown);
-                    if (gained != null && applyCooldown > 0)
-                    {
-                        gained.StartCooldown(applyCooldown);
-                    }
+                    if (gained != null) RestoreAbilityState(gained, now);
                 }
                 else if (!shouldHave && hasIt)
                 {
-                    int remaining = existing!.CooldownTicksRemaining;
-                    if (remaining > 0 && Find.TickManager != null)
-                    {
-                        int untilTick = now + remaining;
-                        if (!savedAbilityCooldownUntilTick.TryGetValue(abilityDef.defName, out int prevUntil) || untilTick > prevUntil)
-                        {
-                            savedAbilityCooldownUntilTick[abilityDef.defName] = untilTick;
-                        }
-                    }
+                    SaveAbilityState(existing!, now);
                     pawn.abilities.RemoveAbility(abilityDef);
                 }
             }

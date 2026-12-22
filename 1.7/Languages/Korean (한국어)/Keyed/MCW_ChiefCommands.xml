@@ -6,5 +6,5 @@
   <MinchoCandyWars.ChiefCommand.SwitchMenu>장식 변경</MinchoCandyWars.ChiefCommand.SwitchMenu>
   <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0} (현재)</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <MinchoCandyWars.ChiefCommand.Switch>{0}(으)로 변경</MinchoCandyWars.ChiefCommand.Switch>
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>친신의 장식을 변경합니다. 변경 후 새 장식의 능력은 일반 재사용 대기시간에 들어갑니다.</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>친신의 사탕 장식을 바꿉니다. 사용하지 않은 능력은 즉시 쓸 수 있으며, 이미 사용한 능력은 각자 남은 재사용 대기시간이 유지됩니다.</MinchoCandyWars.ChiefCommand.SwitchDesc>
 </LanguageData>

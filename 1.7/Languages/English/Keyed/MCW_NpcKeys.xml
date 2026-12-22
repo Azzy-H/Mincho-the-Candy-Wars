@@ -20,7 +20,7 @@
   <MinchoCandyWars.ChiefCommand.SwitchMenu>Switch candy</MinchoCandyWars.ChiefCommand.SwitchMenu>
   <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0} (current)</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <MinchoCandyWars.ChiefCommand.Switch>Switch to {0}</MinchoCandyWars.ChiefCommand.Switch>
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>Switch Qinxintang's current candy ornament. Newly switched-in candy abilities enter their normal cooldown.</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>Switch Qinxin's candy ornament. Unused abilities are ready immediately. Abilities already used keep their own remaining cooldowns.</MinchoCandyWars.ChiefCommand.SwitchDesc>
   <MinchoCandyWars.Gift.Title>Give a gift</MinchoCandyWars.Gift.Title>
   <MinchoCandyWars.Gift.Locked>Gifts are not unlocked yet.</MinchoCandyWars.Gift.Locked>
   <MinchoCandyWars.Gift.Max>Alliance goodwill is already at its maximum.</MinchoCandyWars.Gift.Max>

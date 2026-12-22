@@ -145,17 +145,11 @@ namespace MinchoCandyWars.StellarisEvent
                 ApplySkillCustomizations(pawn, skillCustomizationsValue);
             }
 
-            // 与玩家主文化同步
+            // 同盟访客先保留原信仰，首位访客在 JoinFirst 正式留居时再同步。
             if (value2?.def == MCW_DefOf.MCW_Alliance_Faction)
                 MinchoCandyWars.QuestStory.AllianceBelief.Apply(pawn);
-            else if (syncWithPlayerIdeo.GetValue(slate) && ModsConfig.IdeologyActive && pawn.ideo != null)
-            {
-                Ideo? playerPrimaryIdeo = Faction.OfPlayer.ideos?.PrimaryIdeo;
-                if (playerPrimaryIdeo != null)
-                {
-                    pawn.ideo.SetIdeo(playerPrimaryIdeo);
-                }
-            }
+            else if (syncWithPlayerIdeo.GetValue(slate))
+                MinchoCandyWars.QuestStory.Invitations.ApplyPlayerPrimaryIdeo(pawn);
 
             if (giveDependentDrugs.GetValue(slate) && ModsConfig.BiotechActive && pawn.genes != null)
             {

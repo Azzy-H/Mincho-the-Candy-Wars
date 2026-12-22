@@ -17,6 +17,13 @@
       <BandwidthCost>6</BandwidthCost>
     </statBases>
     <uiIconScale>1.75</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemBrickRepair" MayRequire="Ludeon.RimWorld.Biotech">
+        <maxIngredientCount>200</maxIngredientCount>
+        <defaultTargetCount>100</defaultTargetCount>
+        <startingIngredientCount>0</startingIngredientCount>
+      </li>
+    </comps>
     <race>
       <body>MinchoGolem</body>
       <baseBodySize>8</baseBodySize>

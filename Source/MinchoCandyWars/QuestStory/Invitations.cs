@@ -38,11 +38,60 @@ public static class Invitations
         ["MCW_DevilstrandFireSuit","MCW_GorgeousDress","MCW_LinglonTiara"]];
     static readonly string[] Weapons = [
         "Mincho_PlateMintchocoBlade",
-        "MeleeWeapon_Mace",
+        "Mincho_CandyCane",
         "Mincho_MintchocoPunch",
         "MCW_RW_VrocanGatling",
         "MCW_MintChocolateLongsword",
         "Mincho_MintchocoPunch"];
+    static readonly string[] BackstoryIds = ["Qinxintang", "Amberon", "Nectar", "Mecha", "Prism", "Linglon"];
+    const string AmberonWeaponMigrated = "MCW_Story_AmberonWeaponMigrated_CandyCane";
+
+    internal static void EnsureChiefBackstories(Pawn pawn, int role)
+    {
+        if (pawn?.story == null || (uint)role >= BackstoryIds.Length) return;
+        string prefix = "MCW_Backstory_" + BackstoryIds[role];
+        var child = DefDatabase<BackstoryDef>.GetNamed(prefix + "_Child");
+        var adult = DefDatabase<BackstoryDef>.GetNamed(prefix + "_Adult");
+        if (pawn.story.Childhood == child && pawn.story.Adulthood == adult) return;
+        pawn.story.Childhood = child;
+        pawn.story.Adulthood = adult;
+        // 1.7 同时调用 skills?.Notify_SkillDisablesChanged()，不改技能与激情。
+        pawn.Notify_DisabledWorkTypesChanged();
+    }
+
+    internal static void EnsureLinglonPsylink(Pawn pawn)
+    {
+        if (pawn == null || pawn.Dead || !ModsConfig.RoyaltyActive) return;
+        // 1.7 的初装分支会在 PostAdd 前设置 suppressPostAddLetter，并在 finally 复原。
+        for (int level = pawn.GetPsylinkLevel(); level < 6; level++)
+            pawn.ChangePsylinkLevel(1, sendLetter: false);
+    }
+
+    static void SyncChief(Pawn pawn, int role)
+    {
+        EnsureChiefBackstories(pawn, role);
+        if (role == 5) EnsureLinglonPsylink(pawn);
+    }
+
+    internal static void SyncExistingChiefs()
+    {
+        for (int role = 0; role < BackstoryIds.Length; role++)
+        {
+            var pawn = StoryCampaign.Chief(role);
+            if (pawn == null || pawn.Destroyed) continue;
+            SyncChief(pawn, role);
+            if (role != 1 || pawn.Dead || StoryFlags.GetBool(AmberonWeaponMigrated)) continue;
+            var old = pawn.equipment?.Primary;
+            if (old?.def?.defName == "MeleeWeapon_Mace")
+            {
+                if (Make(Weapons[1], QualityCategory.Legendary) is not ThingWithComps cane) continue;
+                pawn.equipment.DestroyEquipment(old);
+                pawn.equipment.AddEquipment(cane);
+            }
+            StoryFlags.SetBool(AmberonWeaponMigrated, true);
+        }
+    }
+
     public static void Open()
     {
         var s = Story.Current;
@@ -69,6 +118,20 @@ public static class Invitations
     {
         Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("MinchoCandyWars.Invite.Confirm".Translate(CharacterData.DisplayName(role)), () => Join(role)));
     }
+
+    static Ideo PlayerPrimaryIdeo => ModsConfig.IdeologyActive && !Find.IdeoManager.classicMode
+        ? Faction.OfPlayer?.ideos?.PrimaryIdeo : null;
+
+    // 只在正式加入时调用。读档补齐领袖资料时保留玩家后续的信仰选择。
+    internal static void ApplyPlayerPrimaryIdeo(Pawn pawn) => SetJoinIdeo(pawn, PlayerPrimaryIdeo);
+
+    static void SetJoinIdeo(Pawn pawn, Ideo playerIdeo)
+    {
+        if (playerIdeo == null || pawn?.ideo == null || pawn.Faction != Faction.OfPlayer ||
+            pawn.ideo.Ideo == playerIdeo) return;
+        pawn.ideo.SetIdeo(playerIdeo);
+    }
+
     static void Join(int role)
     {
         var s = Story.Current; var map = Find.AnyPlayerHomeMap;
@@ -76,25 +139,23 @@ public static class Invitations
         var pawn = StoryCampaign.Chief(role);
         if (pawn != null)
         {
+            SyncChief(pawn, role);
             UpgradeEquipment(pawn);
             EnsureMissingJoinGear(pawn, role);
-        }
-        if (pawn?.Spawned == true)
-        {
+            // SetFaction 会重新统计派系信徒人数，先记下邀请时的主信仰。
+            var playerIdeo = PlayerPrimaryIdeo;
+            if (!pawn.Spawned) Find.WorldPawns.RemovePawn(pawn);
             pawn.SetFaction(Faction.OfPlayer);
-            GiveJoinSupplies(pawn, role);
-            NotifyAccepted(role);
-            return;
+            SetJoinIdeo(pawn, playerIdeo);
         }
-        if (pawn == null)
+        else
         {
             pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(MCW_DefOf.MCW_SmartMincho, Faction.OfPlayer, forceGenerateNewPawn: true, fixedGender: Gender.Female, fixedBiologicalAge: 30, canGeneratePawnRelations: false));
             StoryCampaign.SetChiefDefaultName(pawn, role);
             Configure(pawn, role); s.Chiefs[role] = pawn; s.ChiefCreated[role] = true;
         }
-        else { Find.WorldPawns.RemovePawn(pawn); pawn.SetFaction(Faction.OfPlayer); }
         GiveJoinSupplies(pawn, role);
-        PodDelivery.Send([pawn], map);
+        if (!pawn.Spawned) PodDelivery.Send([pawn], map);
         NotifyAccepted(role);
     }
     public static void Configure(Pawn pawn, int role)
@@ -102,6 +163,7 @@ public static class Invitations
         var core = pawn.GetComp<CompMinchoCore>(); core.Active = true; core.MinchoCoreGrade = 5; core.MinchoBodyGrade = 5;
         core.CurrentCandyType = DefDatabase<CandyTypeDef>.GetNamed(Candy[role]); core.MinchoCandyValue = core.CurrentMaxCandyValue;
         CharacterPersonality.Apply(pawn, role);
+        SyncChief(pawn, role);
         for (int i = 0; i < Skills.Length; i++)
         {
             var skill = pawn.skills.GetSkill(DefDatabase<SkillDef>.GetNamed(Skills[i]));
@@ -109,7 +171,8 @@ public static class Invitations
                 ? Rand.RangeInclusive(16, 20) : Math.Clamp(Levels[role][i] + Rand.RangeInclusive(-2, 2), 0, 20);
             skill.passion = (Passion)Passions[role][i];
         }
-        AllianceBelief.Apply(pawn);
+        if (pawn.Faction == Faction.OfPlayer) ApplyPlayerPrimaryIdeo(pawn);
+        else AllianceBelief.Apply(pawn);
         pawn.health.AddHediff(MCW_HediffDefOf.Mincho_SupplementaryCore, pawn.RaceProps.body.corePart);
         if (role != 5)
         {
@@ -136,7 +199,7 @@ public static class Invitations
         if (Weapons[role] != "" && Make(Weapons[role], QualityCategory.Legendary) is ThingWithComps weapon)
             pawn.equipment.AddEquipment(weapon);
         Appearance.Apply(pawn, role);
-        pawn.skills.Notify_SkillDisablesChanged();
+        if (role == 1) StoryFlags.SetBool(AmberonWeaponMigrated, true);
     }
     static void UpgradeEquipment(Pawn pawn)
     {
@@ -222,8 +285,6 @@ public static class Invitations
         var stuff = def.MadeFromStuff ? def.stuffCategories.Contains(StuffCategoryDefOf.Fabric) ? MCW_ThingDefOf.Hyperweave : GenStuff.DefaultStuffFor(def) : null;
         var plasteel = ThingDefOf.Plasteel;
         if (def.MadeFromStuff && plasteel.stuffProps.categories.Any(def.stuffCategories.Contains)) stuff = plasteel;
-        var mint = MCW_ThingDefOf.Mincho_BlocksMintchoco;
-        if (id == "MeleeWeapon_Mace" && mint.stuffProps.categories.Any(def.stuffCategories.Contains)) stuff = mint;
         var item = ThingMaker.MakeThing(def, stuff);
         if (item is Apparel) { item.SetColor(UnityEngine.Color.clear); item.SetColor(UnityEngine.Color.white); }
         item.TryGetComp<CompQuality>()?.SetQuality(quality, ArtGenerationContext.Outsider);

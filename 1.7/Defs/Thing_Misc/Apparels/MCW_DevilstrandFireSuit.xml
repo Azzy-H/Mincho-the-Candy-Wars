@@ -3,7 +3,7 @@
   <ThingDef ParentName="Mincho_ApparelBase_Body">
     <defName>MCW_DevilstrandFireSuit</defName>
     <label>Mincho devilstrand fireproof undersuit</label>
-    <description>A sleek, strapless fireproof bandeau bra finely woven from a hefty batch of devilstrand cloth. Light and form-fitting beneath any outer dress or armor without peeking out, it offers little protection against blades or impacts but sharply cuts down a Mincho's high natural flammability.</description>
+    <description>This backless set of fireproof underwear has three heart-shaped panels woven from devilstrand. It stays hidden under a gown, a qipao or armor. It offers little protection against cuts or blows but greatly reduces a Mincho's natural tendency to catch fire.</description>
     <graphicData>
       <texPath>Things/Apparel/Icons/MCW_DevilstrandFireSuit</texPath>
       <graphicClass>Graphic_Single</graphicClass>

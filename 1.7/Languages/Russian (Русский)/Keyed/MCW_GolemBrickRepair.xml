@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.Bricks.Title>Мятный шоколад в брикетах</MCW.Bricks.Title>
+  <MCW.Bricks.Tip>Целевой запас: {0} шт. Перетащите отметку, чтобы изменить его. Поселенцы и механоиды-перевозчики пополняют запас до отметки. При нуле доставка прекращается.\n\nКаждые 0,5 с один брикет восстанавливает до 35 ед. здоровья. Остаток идёт на следующую рану. Когда раны зажили, каждые 1,5 с расходуется 10 брикетов на восстановление одной утраченной части тела. В боевом режиме оба интервала удваиваются.</MCW.Bricks.Tip>
+  <MCW.Bricks.Toggle>Авторемонт шоколадом</MCW.Bricks.Toggle>
+  <MCW.Bricks.ToggleDesc>Расходовать брикеты мятного шоколада для лечения ран и восстановления утраченных частей тела. Отключение ремонта не меняет объём поставок.</MCW.Bricks.ToggleDesc>
+  <MCW.Bricks.Unload>Выгрузить брикеты</MCW.Bricks.Unload>
+  <MCW.Bricks.UnloadDesc>Выложить все брикеты мятного шоколада на землю и обнулить целевой запас.</MCW.Bricks.UnloadDesc>
+  <MCW.Bricks.Inspect>Брикеты мятного шоколада: {0} / {1}. Авторемонт: {2}</MCW.Bricks.Inspect>
+  <MCW.Bricks.On>вкл.</MCW.Bricks.On>
+  <MCW.Bricks.Off>выкл.</MCW.Bricks.Off>
+  <MCW.Bricks.NoBricks>Нет доступных брикетов мятного шоколада.</MCW.Bricks.NoBricks>
+</LanguageData>

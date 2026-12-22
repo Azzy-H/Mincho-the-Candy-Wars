@@ -13,6 +13,7 @@ public sealed partial class Story
                 if (quest.root == MCW_DefOf.MCW_QS1_HuntedMincho && part.affectedPawns.Remove(First))
                     part.extraFaction.faction.Notify_MemberLeftExtraFaction(First);
         FirstTemporary = false;
+        Invitations.ApplyPlayerPrimaryIdeo(First);
         StoryUtility.Letter("MinchoCandyWars.StoryLetter.FirstJoinedTitle".Translate().RawText,
             "MinchoCandyWars.StoryLetter.FirstJoinedBody".Translate(First.LabelShortCap).RawText);
     }

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.Bricks.Title>민트초코 벽돌</MCW.Bricks.Title>
+  <MCW.Bricks.Tip>목표 보유량은 {0}개입니다. 표시선을 끌어 목표를 정하면 정착민과 운반 메카노이드가 그만큼 채웁니다. 0으로 설정하면 운반을 멈춥니다.\n\n0.5초마다 벽돌 1개로 여러 상처를 합계 최대 35 HP까지 수리합니다. 상처가 모두 나으면 1.5초마다 10개로 잃은 부위 하나를 재생합니다. 징집 중에는 두 간격 모두 두 배가 됩니다.</MCW.Bricks.Tip>
+  <MCW.Bricks.Toggle>벽돌 자동 수리</MCW.Bricks.Toggle>
+  <MCW.Bricks.ToggleDesc>보관 중인 민트초코 벽돌로 상처를 수리하고 잃은 부위를 재생합니다. 꺼도 보급 목표는 유지됩니다.</MCW.Bricks.ToggleDesc>
+  <MCW.Bricks.Unload>벽돌 내리기</MCW.Bricks.Unload>
+  <MCW.Bricks.UnloadDesc>민트초코 벽돌을 모두 발밑에 내려놓고 보급 목표를 0으로 설정합니다.</MCW.Bricks.UnloadDesc>
+  <MCW.Bricks.Inspect>민트초코 벽돌 {0} / {1}　자동 수리 {2}</MCW.Bricks.Inspect>
+  <MCW.Bricks.On>켜짐</MCW.Bricks.On>
+  <MCW.Bricks.Off>꺼짐</MCW.Bricks.Off>
+  <MCW.Bricks.NoBricks>운반할 수 있는 민트초코 벽돌이 없습니다.</MCW.Bricks.NoBricks>
+</LanguageData>

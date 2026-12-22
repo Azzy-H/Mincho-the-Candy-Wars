@@ -83,6 +83,16 @@ public class GuestSettlement : QuestPart, ITickableQuestPart
     public RewardPlan Plan;
     bool settled;
     bool checkedMutiny;
+
+    public override void Notify_QuestSignalReceived(Signal signal)
+    {
+        base.Notify_QuestSignalReceived(signal);
+        // 本部件排在原版 JoinPlayer 之后。只处理本人留居获准的信号，暂住抵达时不改信仰。
+        foreach (var part in quest.PartsListForReading)
+            if (part is QuestPart_PawnJoinOffer offer && offer.outSignalPawnAccepted == signal.tag)
+                Invitations.ApplyPlayerPrimaryIdeo(offer.pawn);
+    }
+
     public override void ExposeData()
     {
         base.ExposeData();

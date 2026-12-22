@@ -123,6 +123,7 @@ namespace MinchoCandyWars
 
             // 仿生体
             AddBionics(pawn);
+            QuestStory.Invitations.ApplyPlayerPrimaryIdeo(pawn);
 
             // 空投到玩家主地图
             IntVec3 cell = DropCellFinder.RandomDropSpot(map);

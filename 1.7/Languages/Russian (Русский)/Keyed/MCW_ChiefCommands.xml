@@ -6,5 +6,5 @@
   <MinchoCandyWars.ChiefCommand.SwitchMenu>Сменить украшение</MinchoCandyWars.ChiefCommand.SwitchMenu>
   <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0} (текущее)</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <MinchoCandyWars.ChiefCommand.Switch>Сменить на {0}</MinchoCandyWars.ChiefCommand.Switch>
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>Сменить украшение Циньсинь. После смены способности нового украшения уходят на обычную перезарядку.</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>Сменить сахарное украшение Циньсинь. Неиспользованные способности доступны сразу. У каждой применённой способности сохраняется оставшееся время перезарядки.</MinchoCandyWars.ChiefCommand.SwitchDesc>
 </LanguageData>

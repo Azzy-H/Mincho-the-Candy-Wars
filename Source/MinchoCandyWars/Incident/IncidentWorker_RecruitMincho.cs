@@ -149,6 +149,7 @@ namespace MinchoCandyWars
                 return null;
             }
 
+            QuestStory.Invitations.ApplyPlayerPrimaryIdeo(pawn);
             IntVec3 cell = CellFinder.RandomEdgeCell(map);
             if (!cell.IsValid)
             {

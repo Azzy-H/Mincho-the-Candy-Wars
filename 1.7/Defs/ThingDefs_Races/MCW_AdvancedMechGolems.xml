@@ -355,6 +355,11 @@
     </statBases>
     <uiIconScale>1.75</uiIconScale>
     <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemBrickRepair" MayRequire="Ludeon.RimWorld.Biotech">
+        <maxIngredientCount>300</maxIngredientCount>
+        <defaultTargetCount>150</defaultTargetCount>
+        <startingIngredientCount>0</startingIngredientCount>
+      </li>
       
       <li Class="CompProperties_ProjectileInterceptor">
         <radius>6</radius>
@@ -362,7 +367,7 @@
         <color>(0.35, 0.92, 0.78)</color>
         <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
         <activeSound>BulletShield_Ambience</activeSound>
-        <hitPoints>520</hitPoints>
+        <hitPoints>1040</hitPoints>
         <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
         <chargeDurationTicks>3000</chargeDurationTicks>
         <rechargeHitPointsIntervalTicks>240</rechargeHitPointsIntervalTicks>
@@ -565,6 +570,13 @@
       <BandwidthCost>8</BandwidthCost>
     </statBases>
     <uiIconScale>1.75</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemBrickRepair" MayRequire="Ludeon.RimWorld.Biotech">
+        <maxIngredientCount>250</maxIngredientCount>
+        <defaultTargetCount>125</defaultTargetCount>
+        <startingIngredientCount>0</startingIngredientCount>
+      </li>
+    </comps>
     <race>
       <body>MinchoGolem</body>
       <baseBodySize>8.2</baseBodySize>
@@ -743,6 +755,13 @@
       <BandwidthCost>10</BandwidthCost>
     </statBases>
     <uiIconScale>1.85</uiIconScale>
+    <comps>
+      <li Class="MinchoCandyWars.Golem.CompProperties_GolemBrickRepair" MayRequire="Ludeon.RimWorld.Biotech">
+        <maxIngredientCount>300</maxIngredientCount>
+        <defaultTargetCount>150</defaultTargetCount>
+        <startingIngredientCount>0</startingIngredientCount>
+      </li>
+    </comps>
     <race>
       <body>MinchoGolem</body>
       <baseBodySize>9.0</baseBodySize>

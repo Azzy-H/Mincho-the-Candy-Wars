@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_HaulToGolemRepair</defName>
+    <label>load mint chocolate bricks into golems</label>
+    <giverClass>MinchoCandyWars.Golem.WorkGiver_HaulToGolemRepair</giverClass>
+    <workType>Hauling</workType>
+    <priorityInType>90</priorityInType>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+    <directOrderable>true</directOrderable>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <verb>load mint chocolate bricks into</verb>
+    <gerund>loading mint chocolate bricks into</gerund>
+  </WorkGiverDef>
+  <JobDef MayRequire="Ludeon.RimWorld.Biotech">
+    <defName>MCW_HaulBricksToGolem</defName>
+    <driverClass>MinchoCandyWars.Golem.JobDriver_HaulBricksToGolem</driverClass>
+    <reportString>loading mint chocolate bricks into TargetB.</reportString>
+  </JobDef>
+</Defs>

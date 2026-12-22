@@ -6,5 +6,5 @@
   <MinchoCandyWars.ChiefCommand.SwitchMenu>飾りを切替</MinchoCandyWars.ChiefCommand.SwitchMenu>
   <MinchoCandyWars.ChiefCommand.SwitchCurrent>{0}（現在）</MinchoCandyWars.ChiefCommand.SwitchCurrent>
   <MinchoCandyWars.ChiefCommand.Switch>{0}に切り替える</MinchoCandyWars.ChiefCommand.Switch>
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>チンシンの飾りを切り替えます。切り替え後、新しい飾りの能力は通常のクールダウンに入ります。</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>チンシンの糖飾を切り替えます。未使用の能力はすぐに使えます。使用済みの能力はそれぞれのクールダウンが続きます。</MinchoCandyWars.ChiefCommand.SwitchDesc>
 </LanguageData>

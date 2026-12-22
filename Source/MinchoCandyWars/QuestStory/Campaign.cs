@@ -118,6 +118,7 @@ public sealed partial class Story
         foreach (var pawn in PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead)
             Review.NameCompatibility.NormalizePawnName(pawn);
         StoryCampaign.RefreshChiefDefaultNames();
+        Invitations.SyncExistingChiefs();
         if (State.ActiveQuest < 0 || ActiveIssuer < 0 || ActiveIssuer >= CharacterData.Names.Length) return;
         var quest = Find.QuestManager.QuestsListForReading.FirstOrDefault(q => q.id == State.ActiveQuest);
         if (quest?.State != QuestState.Ongoing) return;

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW_Backstory_Qinxintang_Child.title>Юная умница</MCW_Backstory_Qinxintang_Child.title>
+  <MCW_Backstory_Qinxintang_Child.titleShort>Умница</MCW_Backstory_Qinxintang_Child.titleShort>
+  <MCW_Backstory_Qinxintang_Child.description>В 5430 году планетарный архотек заинтересовался минчо. Много ли можно сообразить с ядром из желе? Как выяснилось, совсем немного. Однажды ночью он тайком перестроил ядро спящей малышки.\n\nПроснувшись, Циньсинь отправилась в путь. Она пересекла степи и ледяные поля, погостила в колониях слизней и грибов и добралась до людских городов. За полдня в библиотеке она освоила математический анализ. За полгода свела воедино все знания человечества.</MCW_Backstory_Qinxintang_Child.description>
+
+  <MCW_Backstory_Qinxintang_Adult.title>Основательница Альянса</MCW_Backstory_Qinxintang_Adult.title>
+  <MCW_Backstory_Qinxintang_Adult.titleShort>Глава</MCW_Backstory_Qinxintang_Adult.titleShort>
+  <MCW_Backstory_Qinxintang_Adult.description>Друзья помогли Циньсинь добыть три капсулы архотеков. Она придумала, как пробуждать минчо, прокладывая в ядре мостики из нанитов. Первыми очнулись Амберон, Линлун и Люли.\n\nВ 5432 году компания «Сладкий лёд» начала массовый отзыв минчо. В 5435 году подруги основали «Банку разноцветных леденцов», она же Альянс минчо. В 5436 году они учредили пять путей сахарных украшений. Тогда же Циньсинь раскрыла, что компания держит минчо в загонах как живые автоматы для мороженого.\n\nВ 5453 году Циньсинь вывела своих из осаждённого штаба и отступила в полярные льды на севере. Там она занялась разработкой новых технологий, а затем возглавила контрнаступление и отрезала компанию от внешнего мира.</MCW_Backstory_Qinxintang_Adult.description>
+
+  <MCW_Backstory_Amberon_Child.title>С наветренной стороны</MCW_Backstory_Amberon_Child.title>
+  <MCW_Backstory_Amberon_Child.titleShort>Заслон</MCW_Backstory_Amberon_Child.titleShort>
+  <MCW_Backstory_Amberon_Child.description>Амберон была одной из трёх минчо, которых Циньсинь пробудила первыми. И в пустошах, и среди руин она всегда шла с краю. Подруги думали, что ей нравится любоваться пейзажем. Потом ветер переменился, и Амберон перешла на другую сторону.</MCW_Backstory_Amberon_Child.description>
+
+  <MCW_Backstory_Amberon_Adult.title>Основательница Пути защиты</MCW_Backstory_Amberon_Adult.title>
+  <MCW_Backstory_Amberon_Adult.titleShort>Защитница</MCW_Backstory_Amberon_Adult.titleShort>
+  <MCW_Backstory_Amberon_Adult.description>Амберон стояла у истоков Альянса и проложила Путь защиты. Она сплавила щит из янтарной карамели с собственным мороженым и заняла место в первом ряду.\n\nПрежде, когда ей предлагали смену, она лишь расширяла щит. Теперь порой отступает на полшага в сторону, оставляя место для второго щита.</MCW_Backstory_Amberon_Adult.description>
+
+  <MCW_Backstory_Nectar_Child.title>Аптекарша</MCW_Backstory_Nectar_Child.title>
+  <MCW_Backstory_Nectar_Child.titleShort>Аптекарша</MCW_Backstory_Nectar_Child.titleShort>
+  <MCW_Backstory_Nectar_Child.description>Задолго до основания Альянса за успокаивающей мятной мазью Манны приезжали издалека. У неё были ласковые руки. Она спрашивала, не больно ли, даже у врага, который только что в неё стрелял.\n\nВ те годы они с любимым мужем жили тихо и счастливо. Вечером она убирала баночки с лекарствами, и они подолгу ужинали вдвоём на крыльце.</MCW_Backstory_Nectar_Child.description>
+
+  <MCW_Backstory_Nectar_Adult.title>Хранительница Пути нектара</MCW_Backstory_Nectar_Adult.title>
+  <MCW_Backstory_Nectar_Adult.titleShort>Лекарь</MCW_Backstory_Nectar_Adult.titleShort>
+  <MCW_Backstory_Nectar_Adult.description>Манна проложила Путь нектара и возглавила медицинскую службу Альянса. Она проводила ночи рядом с теми, кому страх мешал уснуть. К приходу беженцев всегда были готовы постели и горячая еда.\n\nУ каждой койки Манна напоминала, как важно вовремя есть и отдыхать. Когда засыпал последний больной, она замечала свой завтрак на подоконнике.</MCW_Backstory_Nectar_Adult.description>
+
+  <MCW_Backstory_Mecha_Child.title>Стол в чертежах</MCW_Backstory_Mecha_Child.title>
+  <MCW_Backstory_Mecha_Child.titleShort>Умелица</MCW_Backstory_Mecha_Child.titleShort>
+  <MCW_Backstory_Mecha_Child.description>Цяньцзи была одной из разумных минчо. Её завораживали шестерёнки, электрические цепи и наноформовочная жидкость β. На верстаке повсюду лежали эскизы, даже под кружкой. Своим изобретениям она давала такие длинные и мудрёные имена, что порой приходилось склеивать два листа для одного заголовка.</MCW_Backstory_Mecha_Child.description>
+
+  <MCW_Backstory_Mecha_Adult.title>Инженер полярной мастерской</MCW_Backstory_Mecha_Adult.title>
+  <MCW_Backstory_Mecha_Adult.titleShort>Инженер</MCW_Backstory_Mecha_Adult.titleShort>
+  <MCW_Backstory_Mecha_Adult.description>В 5453 году, когда Альянс искал выход из ледяной ловушки, технический прорыв обеспечила Цяньцзи, глава Пути тысячи механизмов. Под её началом в мастерской создали оборонительные турели, механизированную броню и големов минчо.\n\nСтоит зажечься свету в мастерской, и она забывает про обед. Приходится отбирать у неё гаечный ключ и тащить в столовую.</MCW_Backstory_Mecha_Adult.description>
+
+  <MCW_Backstory_Prism_Child.title>Разведчица в руинах</MCW_Backstory_Prism_Child.title>
+  <MCW_Backstory_Prism_Child.titleShort>Разведчица</MCW_Backstory_Prism_Child.titleShort>
+  <MCW_Backstory_Prism_Child.description>Люли была одной из трёх минчо, которых Циньсинь пробудила первыми. Холодная и немногословная, у входа в опасные руины она просила подруг подождать. К возвращению она уже знала все слепые углы и окна, через которые можно выбраться в случае беды.</MCW_Backstory_Prism_Child.description>
+
+  <MCW_Backstory_Prism_Adult.title>Основательница Пути стекла</MCW_Backstory_Prism_Adult.title>
+  <MCW_Backstory_Prism_Adult.titleShort>Мечница</MCW_Backstory_Prism_Adult.titleShort>
+  <MCW_Backstory_Prism_Adult.description>Люли проложила Путь стекла и возглавила авангард Альянса. Мечом она работала быстро и точно. Если кто-то отставал, она молча возвращалась и прикрывала ему спину до самого укрытия.\n\nУже много лет она уничтожает заставы «Сладкого льда». Следы уцелевших солдат одного гарнизона ведут её к следующему.</MCW_Backstory_Prism_Adult.description>
+
+  <MCW_Backstory_Linglon_Child.title>Душа компании</MCW_Backstory_Linglon_Child.title>
+  <MCW_Backstory_Linglon_Child.titleShort>Затейница</MCW_Backstory_Linglon_Child.titleShort>
+  <MCW_Backstory_Linglon_Child.description>Линлун была одной из трёх минчо, которых Циньсинь пробудила первыми. Она собирала забавные истории и давала названия новым вкусам. Однажды в бегах у них остался лишь котелок жидкой похлёбки. Линлун торжественно объявила, что на ужин подадут снег, томлённый в талой воде. Засмеялись все.\n\nОна с детства чутко улавливала пси-резонанс и первой замечала, кто вот-вот падёт духом.</MCW_Backstory_Linglon_Child.description>
+
+  <MCW_Backstory_Linglon_Adult.title>Посланница Пути звона</MCW_Backstory_Linglon_Adult.title>
+  <MCW_Backstory_Linglon_Adult.titleShort>Посланница</MCW_Backstory_Linglon_Adult.titleShort>
+  <MCW_Backstory_Linglon_Adult.description>Над головой Линлун парят шесть полупрозрачных сахарных бусин. Она возглавляет Путь звона, ведает пси-делами и внешними связями Альянса. Обожает устраивать дегустации и каждый день гонит Цяньцзи обедать.\n\nНа переговорах именно она первой подмечает оговорку собеседника. Чем острее момент, тем спокойнее она с улыбкой задаёт самый неудобный вопрос.</MCW_Backstory_Linglon_Adult.description>
+</LanguageData>

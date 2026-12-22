@@ -44,7 +44,7 @@
   <!-- EN: Switch to {0} -->
   <MinchoCandyWars.ChiefCommand.Switch>切换为 {0}</MinchoCandyWars.ChiefCommand.Switch>
   <!-- EN: Switch Qinxintang's current candy ornament. Newly switched-in candy abilities enter their normal cooldown. -->
-  <MinchoCandyWars.ChiefCommand.SwitchDesc>更换沁心糖的糖饰，切换后新糖饰的技能会进入正常冷却。</MinchoCandyWars.ChiefCommand.SwitchDesc>
+  <MinchoCandyWars.ChiefCommand.SwitchDesc>更换沁心糖的糖饰。未使用的技能可立即释放，已释放的技能保留各自的剩余冷却时间。</MinchoCandyWars.ChiefCommand.SwitchDesc>
 
   <!-- 赠送 -->
   <!-- EN: Gift -->

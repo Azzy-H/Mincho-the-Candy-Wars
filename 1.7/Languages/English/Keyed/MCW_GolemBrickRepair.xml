@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.Bricks.Title>Mint chocolate bricks</MCW.Bricks.Title>
+  <MCW.Bricks.Tip>Target stock: {0} bricks. Drag the marker to set the target. Colonists and hauling mechs bring bricks up to this amount. Set it to zero to stop deliveries.\n\nOne brick repairs up to 35 HP across wounds every 0.5 s. Once wounds are closed, 10 bricks restore one missing part every 1.5 s. Both intervals double while drafted.</MCW.Bricks.Tip>
+  <MCW.Bricks.Toggle>Auto-repair with bricks</MCW.Bricks.Toggle>
+  <MCW.Bricks.ToggleDesc>Use stored mint chocolate bricks to repair wounds and replace missing parts. Turning this off leaves the delivery target unchanged.</MCW.Bricks.ToggleDesc>
+  <MCW.Bricks.Unload>Unload bricks</MCW.Bricks.Unload>
+  <MCW.Bricks.UnloadDesc>Drop all mint chocolate bricks here and set the delivery target to zero.</MCW.Bricks.UnloadDesc>
+  <MCW.Bricks.Inspect>Mint chocolate bricks: {0} / {1}. Auto-repair: {2}</MCW.Bricks.Inspect>
+  <MCW.Bricks.On>on</MCW.Bricks.On>
+  <MCW.Bricks.Off>off</MCW.Bricks.Off>
+  <MCW.Bricks.NoBricks>No accessible mint chocolate bricks.</MCW.Bricks.NoBricks>
+</LanguageData>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MCW.Bricks.Title>ミントチョコレンガ</MCW.Bricks.Title>
+  <MCW.Bricks.Tip>目標は{0}個です。目印をドラッグして調整すると、入植者と運搬メカが目標まで補充します。0にすると運搬を停止します。\n\n0.5秒ごとに1個を使い、複数の傷を合計で最大35 HP修復します。傷が治ると1.5秒ごとに10個を使い、欠損部位を1つ再生します。徴兵中はどちらの間隔も2倍になります。</MCW.Bricks.Tip>
+  <MCW.Bricks.Toggle>レンガで自動修復</MCW.Bricks.Toggle>
+  <MCW.Bricks.ToggleDesc>蓄えたミントチョコレンガを使って傷を修復し、欠損部位を再生します。オフにしても補充目標は変わりません。</MCW.Bricks.ToggleDesc>
+  <MCW.Bricks.Unload>レンガを降ろす</MCW.Bricks.Unload>
+  <MCW.Bricks.UnloadDesc>すべてのミントチョコレンガを足元に降ろし、補充目標を0にします。</MCW.Bricks.UnloadDesc>
+  <MCW.Bricks.Inspect>ミントチョコレンガ：{0} / {1}　自動修復：{2}</MCW.Bricks.Inspect>
+  <MCW.Bricks.On>オン</MCW.Bricks.On>
+  <MCW.Bricks.Off>オフ</MCW.Bricks.Off>
+  <MCW.Bricks.NoBricks>運べるミントチョコレンガがありません。</MCW.Bricks.NoBricks>
+</LanguageData>

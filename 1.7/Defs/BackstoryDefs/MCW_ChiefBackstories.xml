@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <BackstoryDef>
+    <defName>MCW_Backstory_Qinxintang_Child</defName>
+    <slot>Childhood</slot>
+    <title>Mincho prodigy</title>
+    <titleShort>Prodigy</titleShort>
+    <description>In 5430 the planet's archotech took an interest in the Mincho. How much thinking could they do with those little jelly cores? Very little, it turned out. One night it quietly rewired a young Mincho's core in her sleep.\n\nQinxin woke up curious. She crossed the grasslands and ice sheets, visited slime and mushroom colonies, and finally reached the human cities. One afternoon in a library taught her calculus. In six months she'd pieced together the whole of human knowledge.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Qinxintang_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Founder of the Candy Jar</title>
+    <titleShort>Founder</titleShort>
+    <description>With her friends' help, Qinxin secured three archotech capsules and devised a way to wake other Mincho by bridging their cores with nanites. Amberon, Linglon and Liuli woke first.\n\nSweet Ice launched the Great Recall in 5432. In 5435 the four founded the Five-Colored Candy Jar, also known as the Mincho Alliance. In 5436 they established five paths of candy ornamentation. Qinxin exposed what went on at Sweet Ice farms. The company kept Mincho as living ice cream machines.\n\nIn 5453 she led a breakout from headquarters and retreated to the northern ice cap. There she developed the technology that let her lead a counteroffensive and cut the company's last link to the outside world.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Amberon_Child</defName>
+    <slot>Childhood</slot>
+    <title>Windward walker</title>
+    <titleShort>Windbreak</titleShort>
+    <description>Amberon was one of the first three Mincho Qinxin awakened. On the trail through the wilds and the ruins she always walked on the outside of the group. Her friends thought she liked the view. Then the wind changed, and so did Amberon's place in line.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Amberon_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Pioneer of the Guardian Path</title>
+    <titleShort>Guardian</titleShort>
+    <description>A founding member of the Alliance, Amberon pioneered the Guardian Path. She fused her amber candy shield with her own ice cream and took her place at the front.\n\nWhen a friend offered to relieve her, she used to spread her shield a little wider. These days she sometimes takes half a step to the side, leaving room for a second shield.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Nectar_Child</defName>
+    <slot>Childhood</slot>
+    <title>Mint apothecary</title>
+    <titleShort>Apothecary</titleShort>
+    <description>Long before the Alliance, people came from miles around for Manna's soothing mint salve. She had a gentle touch. Even if the patient had just taken a shot at her, she'd ask if it hurt.\n\nShe and the husband she loved had a quiet life then. In the evening she'd put away the jars and they'd sit out front, taking their time over supper.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Nectar_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Pioneer of the Manna Path</title>
+    <titleShort>Medic</titleShort>
+    <description>Manna founded the Manna Path and took charge of medical care in the Alliance. She sat up with those too shaken to sleep. A refugee arriving at her door could count on a made bed and a hot meal.\n\nShe went from cot to cot reminding everyone to eat and rest. By the time the last patient fell asleep, her own breakfast was still on the sill.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Mecha_Child</defName>
+    <slot>Childhood</slot>
+    <title>Bench full of sketches</title>
+    <titleShort>Tinkerer</titleShort>
+    <description>Qianji was a sapient Mincho with a passion for gears, circuits and beta nanosculpting fluid. Sketches covered every inch of her bench, even the spot under her mug. The names she gave her inventions were so long and awkward that she often had to tape two sheets together to fit the title.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Mecha_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Ice cap engineer</title>
+    <titleShort>Engineer</titleShort>
+    <description>In 5453 the Alliance needed a way off the ice. As head of the Machine Path, Qianji led the workshop that developed the defensive turrets, mech armor and Mincho golems that made the breakout possible.\n\nOnce the workshop lights came on, mealtimes ceased to exist. Someone had to go in, take the wrench out of her hand and haul her off to supper.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Prism_Child</defName>
+    <slot>Childhood</slot>
+    <title>Ruin scout</title>
+    <titleShort>Scout</titleShort>
+    <description>Liuli was one of the first three Mincho Qinxin awakened. Aloof and taciturn, she'd ask her companions to wait outside a dangerous ruin. By the time she came back, she knew every blind corner and which windows they could climb out of in a hurry.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Prism_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Pioneer of the Prism Path</title>
+    <titleShort>Swordfighter</titleShort>
+    <description>Liuli founded the Prism Path and led the Alliance vanguard. She was quick with a blade and sparing with promises. If someone fell behind, she'd double back and guard their rear all the way home.\n\nFor years she's been clearing Sweet Ice outposts, tracking the remnants of one garrison to the next.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Linglon_Child</defName>
+    <slot>Childhood</slot>
+    <title>Camp jester</title>
+    <titleShort>Jester</titleShort>
+    <description>Linglon was one of the first three Mincho Qinxin awakened. She collected stories and insisted on naming every new flavor. Once, on the run with only a pot of thin soup left, she announced a supper of snow stewed in snowmelt. Everyone laughed.\n\nEven then she was sensitive to psychic resonance. She always knew who needed a laugh most.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+
+  <BackstoryDef>
+    <defName>MCW_Backstory_Linglon_Adult</defName>
+    <slot>Adulthood</slot>
+    <title>Envoy of the Linglon Path</title>
+    <titleShort>Envoy</titleShort>
+    <description>Six translucent candy beads hover over Linglon's head. She leads the Linglon Path and handles psychic affairs and foreign relations for the Alliance. She loves hosting tastings and makes time to drag Qianji out for meals.\n\nAt the negotiating table she's the first to catch a slip. Even with everything at stake, she can smile and quietly ask the one question nobody wants to answer.</description>
+    <spawnCategories>
+      <li>MCW_ChiefUnique</li>
+    </spawnCategories>
+    <shuffleable>false</shuffleable>
+    <skillGains />
+  </BackstoryDef>
+</Defs>

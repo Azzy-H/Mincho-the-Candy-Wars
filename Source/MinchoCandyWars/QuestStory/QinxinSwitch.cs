@@ -12,12 +12,16 @@ using Verse;
 
 namespace MinchoCandyWars.QuestStory;
 
-// Only the actual invited leader gets free ornament switches. Switched-in abilities enter normal cooldown.
+// Only the actual invited leader gets free ornament switches.
 [HarmonyPatch(typeof(CompMinchoCore), nameof(CompMinchoCore.CompGetGizmosExtra))]
 static class QinxinSwitch
 {
     static readonly string[] Candies = ["MechaCandy", "NectarCandy", "AmberonCandy", "PrismCandy", "LinglonCandy"];
     static readonly string[] Items = ["MCW_MechaCandyChangeItem", "MCW_NectarCandyChangeItem", "MCW_AmberonCandyChangeItem", "MCW_PrismCandyChangeItem", "MCW_LinglonCandyChangeItem"];
+
+    static bool IsCasting(Pawn pawn) =>
+        pawn.stances?.curStance is Stance_Warmup ||
+        pawn.abilities?.AllAbilitiesForReading.Any(a => a.Casting) == true;
 
     static bool CanSwitch(CompMinchoCore core)
     {
@@ -25,9 +29,9 @@ static class QinxinSwitch
         var pawn = core.pawn;
         if (pawn.Dead || pawn.Destroyed || !core.Active || !core.ShowAbilityGizmos) return false;
         if (pawn.Faction != Faction.OfPlayer) return false;
-        if (Hediff_MechBoost.HostFor(pawn) != null) return false;
         var story = Story.Current;
-        return story?.Chiefs != null && story.Chiefs.ElementAtOrDefault(0) == pawn;
+        return story?.Chiefs != null && story.Chiefs.ElementAtOrDefault(0) == pawn &&
+            !IsCasting(pawn) && Hediff_MechBoost.HostFor(pawn) == null;
     }
 
     static IEnumerable<Gizmo> Postfix(IEnumerable<Gizmo> __result, CompMinchoCore __instance)
