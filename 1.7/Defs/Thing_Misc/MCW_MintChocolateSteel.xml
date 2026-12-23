@@ -40,6 +40,8 @@
         <Flammability>0.6</Flammability>
       </statFactors>
     </stuffProps>
+
+    <tradeability>All</tradeability>
   </ThingDef>
   <RecipeDef>
     <defName>MCW_MakeMintChocolateSteel</defName>

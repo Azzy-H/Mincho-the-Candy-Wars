@@ -37,6 +37,11 @@
     <thingCategories>
       <li>Manufactured</li>
     </thingCategories>
+
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>MCW_CandyOrnament</li>
+    </tradeTags>
   </ThingDef>
   <!-- ===== 甘露糖解锁物品 ===== -->
   <ThingDef ParentName="ResourceBase">
@@ -72,6 +77,11 @@
     <thingCategories>
       <li>Manufactured</li>
     </thingCategories>
+
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>MCW_CandyOrnament</li>
+    </tradeTags>
   </ThingDef>
   <!-- ===== 琥珀糖解锁物品 ===== -->
   <ThingDef ParentName="ResourceBase">
@@ -114,6 +124,11 @@
       <texPath>Things/Item/Amberon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
+
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>MCW_CandyOrnament</li>
+    </tradeTags>
   </ThingDef>
   <!-- ===== 琉璃糖解锁物品 ===== -->
   <ThingDef ParentName="ResourceBase">
@@ -149,6 +164,11 @@
     <thingCategories>
       <li>Manufactured</li>
     </thingCategories>
+
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>MCW_CandyOrnament</li>
+    </tradeTags>
   </ThingDef>
   <!-- ===== 玲珑糖解锁物品 ===== -->
   <ThingDef ParentName="ResourceBase">
@@ -184,6 +204,11 @@
     <thingCategories>
       <li>Manufactured</li>
     </thingCategories>
+
+    <tradeability>All</tradeability>
+    <tradeTags>
+      <li>MCW_CandyOrnament</li>
+    </tradeTags>
   </ThingDef>
   <!-- ===================== 制作配方 ===================== -->
   <RecipeDef>

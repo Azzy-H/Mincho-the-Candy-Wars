@@ -126,6 +126,8 @@
     <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
     <allowedArchonexusCount>80</allowedArchonexusCount>
     <possessionCount>200</possessionCount>
+
+    <tradeability>All</tradeability>
   </ThingDef>
   <ThingDef ParentName="ResourceBase">
     <defName>MCW_Alpha_NanoShapingFluid</defName>
@@ -154,5 +156,7 @@
     <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
     <allowedArchonexusCount>80</allowedArchonexusCount>
     <possessionCount>200</possessionCount>
+
+    <tradeability>All</tradeability>
   </ThingDef>
 </Defs>

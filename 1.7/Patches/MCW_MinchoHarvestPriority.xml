@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 将珉巧本体自采冰淇淋（烹饪组）优先级从 80 提升至 110，排在灶台做饭（100）与屠宰（90）之上，避免满槽后被长期做菜清单压住停产。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/Mincho_HPF.HPFWorkGiverDef[defName="ExtractMincho_IceCreamMincho_ThingDef_Self"]/priorityInType</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/Mincho_HPF.HPFWorkGiverDef[defName="ExtractMincho_IceCreamMincho_ThingDef_Self"]/priorityInType</xpath>
+      <value>
+        <priorityInType>110</priorityInType>
+      </value>
+    </match>
+  </Operation>
+</Patch>
