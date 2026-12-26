@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MeleeDamageFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeDamageFactor"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeDamageFactor"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MeleeCooldownFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeCooldownFactor"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeCooldownFactor"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MeleeHitChance"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeHitChance"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeHitChance"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MeleeDodgeChance"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeDodgeChance"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeDodgeChance"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="RangedCooldownFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="RangedCooldownFactor"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="RangedCooldownFactor"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="AimingDelayFactor"]/parts</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="AimingDelayFactor"]/parts</xpath>
+      <value><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="AimingDelayFactor"]</xpath>
+      <value><parts><li Class="MinchoCandyWars.Abilities.MechaCandy.StatPart_MechBoostPilotSkill" /></parts></value>
+    </nomatch>
+  </Operation>
+
+  <!-- Only supply the visibility override when no other mod has assigned a worker. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="MeleeCooldownFactor" and not(workerClass)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/StatDef[defName="MeleeCooldownFactor"]</xpath>
+      <value><workerClass>MinchoCandyWars.Abilities.MechaCandy.StatWorker_MechBoostMeleeCooldown</workerClass></value>
+    </match>
+  </Operation>
+</Patch>

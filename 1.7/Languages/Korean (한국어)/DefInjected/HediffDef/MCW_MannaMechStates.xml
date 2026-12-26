@@ -8,6 +8,6 @@
   <MCW_MannaHeart.label>만나의 마음</MCW_MannaHeart.label>
   <MCW_MannaHeart.description>만나의 온화한 기운이 정착지에 평온을 가져다줍니다.</MCW_MannaHeart.description>
   <MCW_MechBoost.label>기계체 증폭</MCW_MechBoost.label>
-  <MCW_MechBoost.description>첸지가 내부에서 조종을 돕고 이 기계체를 강화합니다.</MCW_MechBoost.description>
+  <MCW_MechBoost.description>첸지가 안에서 기계체를 조종합니다. 조종사의 격투 레벨이 높을수록 근접전에 강해지고 사격 레벨이 높을수록 더 빠르고 정확하게 쏩니다.</MCW_MechBoost.description>
   <MCW_MannaConnection.stages.1.label>활성화</MCW_MannaConnection.stages.1.label>
 </LanguageData>

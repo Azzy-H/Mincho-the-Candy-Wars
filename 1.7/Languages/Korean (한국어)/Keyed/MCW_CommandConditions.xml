@@ -6,4 +6,10 @@
   <MCW_StellarisEventGizmo_CooldownRemaining>남은 재사용 대기 시간: {HOURS}시간</MCW_StellarisEventGizmo_CooldownRemaining>
   <MinchoCandyWars.MechBoostExitLabel>메카노이드에서 내리기</MinchoCandyWars.MechBoostExitLabel>
   <MinchoCandyWars.MechBoostExitDesc>메카노이드에서 내려 자신의 몸을 다시 조종합니다.</MinchoCandyWars.MechBoostExitDesc>
+  <MinchoCandyWars.MechBoostSkill>조종사 {0} ({1} {2}레벨) {3}</MinchoCandyWars.MechBoostSkill>
+  <MinchoCandyWars.MechBoostPilot>조종사 {0}의 추가 효과</MinchoCandyWars.MechBoostPilot>
+  <MinchoCandyWars.MechBoostDisabled>{0} 사용 불가</MinchoCandyWars.MechBoostDisabled>
+  <MinchoCandyWars.MechBoostZero>{0} 0레벨 · 추가 효과 없음</MinchoCandyWars.MechBoostZero>
+  <MinchoCandyWars.MechBoostMelee>격투 {0}레벨 · 근접 피해량 {1}, 재사용 대기시간 {2}, 명중과 회피 각각 +{3}점</MinchoCandyWars.MechBoostMelee>
+  <MinchoCandyWars.MechBoostShooting>사격 {0}레벨 · 정확도 +{3}점, 재사용 대기시간 {1}, 조준 시간 {2}</MinchoCandyWars.MechBoostShooting>
 </LanguageData>

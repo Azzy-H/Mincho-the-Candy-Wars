@@ -32,6 +32,18 @@ public class Hediff_MechBoost : Hediff, IThingHolder
 {
     ThingOwner<Thing> occupants = null!;
     public Pawn? Pilot => occupants?.OfType<Pawn>().FirstOrDefault();
+    public override string TipStringExtra
+    {
+        get
+        {
+            string chassis = base.TipStringExtra;
+            if (Pilot is not { Dead: false, skills: not null } pilot) return chassis;
+
+            string bonuses = StatPart_MechBoostPilotSkill.PilotTip(pilot);
+            return chassis.NullOrEmpty() ? bonuses : chassis.TrimEnd() + "\n\n" + bonuses;
+        }
+    }
+
     public static Pawn? HostFor(Pawn pilot) =>
         pilot.ParentHolder is Hediff_MechBoost boost && boost.pawn is { Dead: false, Downed: false } host && host.MapHeld != null
             ? host : null;

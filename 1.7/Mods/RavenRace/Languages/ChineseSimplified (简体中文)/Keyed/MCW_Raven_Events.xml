@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Raven.Cooling.Entry>查看扶桑发来的“绝密冷却订单”</MinchoCandyWars.Raven.Cooling.Entry>
+  <MinchoCandyWars.Raven.Cooling.Title>“绝密”极寒冷却补给</MinchoCandyWars.Raven.Cooling.Title>
+  <MinchoCandyWars.Raven.Cooling.Body>通讯台跳出一条由扶桑加密频道转接过来的急件，落款盖着暗金色的三足鸟火漆印。
+
+扶桑联络官（电台变声）：「金乌在上。我方浴日中枢与高热管路正值满负荷运转，急需采购一批高纯度低温冷却媒介。扶桑档案早年便收录过珉巧一族自带极寒凝霜的特性，贵方盟友所制的甜品冷却曲线最为稳定，请速备齐 {0}。此事涉及汤谷工业机密，切勿外传。」
+
+通讯刚掐断，旁边的沁心糖就噗嗤笑出了声，双手叉腰探进画面。
+
+沁心糖：「工业冷却剂？要薄荷冰淇淋就算了，工业管路还喝可可巧克力奶茶呀！我赌两块曲奇，肯定是扶桑那群黑羽毛躲在铸造炉后面热坏了，又拉不下脸直接来买冷饮。怎么样，接不接这笔『绝密大单』？人家给的谢礼听着可大方啦！（一次性彩蛋委托，不增加终局进度）」</MinchoCandyWars.Raven.Cooling.Body>
+  <MinchoCandyWars.Raven.Cooling.ItemFormat>{0} ×{1}</MinchoCandyWars.Raven.Cooling.ItemFormat>
+  <MinchoCandyWars.Raven.Cooling.OptionA>扶桑高阶素材箱（暗羽钢 / 日冕钢等原料 + 纪念球）</MinchoCandyWars.Raven.Cooling.OptionA>
+  <MinchoCandyWars.Raven.Cooling.OptionB>黑金锻造的珉巧婚礼骑士礼甲（极佳以上品质 + 纪念球）</MinchoCandyWars.Raven.Cooling.OptionB>
+  <MinchoCandyWars.Raven.Cooling.Later>先缓一缓，等备齐甜品再说</MinchoCandyWars.Raven.Cooling.Later>
+  <MinchoCandyWars.Raven.Cooling.Confirm>扶桑电台再次亮起，背景里隐约能听见有人撕开冰淇淋杯盖的脆响。
+
+扶桑联络官：「这批『低温媒介』备齐了吗？只要现货入舱，大司命批下的回礼连同给前阵子那座冰淇淋山的小赔礼会立刻一并空投下去。」
+
+交付清单：{0}
+交付殖民地：{1}
+选定谢礼：{2}
+
+确认后将直接从该殖民地扣除上述物资，并空投对应谢礼（一次性彩蛋，不增加终局进度）。</MinchoCandyWars.Raven.Cooling.Confirm>
+  <MinchoCandyWars.Raven.Cooling.NeedStock>离扶桑的“冷却剂”清单还差一点：{0}。放心，凑够之前不会扣走你的存货。</MinchoCandyWars.Raven.Cooling.NeedStock>
+  <MinchoCandyWars.Raven.Cooling.NoDropSite>当前殖民地找不到安全、露天且已探索的空投落点，请清理空地后再试。</MinchoCandyWars.Raven.Cooling.NoDropSite>
+  <MinchoCandyWars.Raven.Cooling.RewardUnavailable>该谢礼方案当前无法生成合法物品，请改选另一套谢礼或稍后再试。</MinchoCandyWars.Raven.Cooling.RewardUnavailable>
+  <MinchoCandyWars.Raven.Cooling.Reply.Title>扶桑来信：保密谢礼已空投</MinchoCandyWars.Raven.Cooling.Reply.Title>
+  <MinchoCandyWars.Raven.Cooling.Reply.A>一箱包着哑光黑防震布的扶桑军工礼箱顺着空投舱稳稳落在了空地，里面码着沉甸甸的高阶黑金素材，箱角还塞了一只包得严严实实的玻璃雪景球。
+
+附信只有短短几行工整小字：
+「冷却剂非常顶用，奶茶甜度也刚刚好。这批原拨给铸造炉的暗羽钢与日冕钢备料，拿去补强你们的防线和工坊正合适。附赠的小摆件算作前阵子几名探员压坏冰淇淋山北坡的赔礼。下次要是出新口味，记得还按这条密道发货。」</MinchoCandyWars.Raven.Cooling.Reply.A>
+  <MinchoCandyWars.Raven.Cooling.Reply.AFallback>一箱包着哑光黑防震布的扶桑军工礼箱顺着空投舱稳稳落在了空地，里面码着沉甸甸的高阶工业备料，箱角还塞了一只包得严严实实的玻璃雪景球。
+
+附信只有短短几行工整小字：
+「冷却剂非常顶用，奶茶甜度也刚刚好。铸造炉备料刚巧调空，先拿这批顶用军工建材顶上，补强你们的防线和工坊正合适。附赠的小摆件算作前阵子几名探员压坏冰淇淋山北坡的赔礼。下次要是出新口味，记得还按这条密道发货。」</MinchoCandyWars.Raven.Cooling.Reply.AFallback>
+  <MinchoCandyWars.Raven.Cooling.Reply.B1>空投舱打开时，一套泛着黑金光泽的精致骑士礼甲静静躺在丝绒垫上，裙甲边缘压出了细腻暗纹，微弱金辉像刚蜕下的折翼金羽般流转，旁边还放着一只装满薄荷糖霜的小雪景球。
+
+附信上的字迹带着几分得意：
+「别误会，我们没打算改行做礼服裁缝。前阵子几名休假探员在你们的冰淇淋山滑雪，把北坡压出了两道深沟，按理该正经赔份大礼。薄暮制作台的老师傅恰好翻到珉巧族的婚礼骑士甲图纸，看中了这套裙甲的收腰弧度，手痒拿自家珍贵的 {0} 试锻了一件，结果越打越顺手，直接按礼装规格抛光装盒了。
+
+就当是雪道赔偿，也算两族搭伙吃冰的友谊见证。另附一句提醒，暗羽钢系金属容易吸光发热，千万别穿着它再去冰淇淋山滑雪。」</MinchoCandyWars.Raven.Cooling.Reply.B1>
+  <MinchoCandyWars.Raven.Cooling.Reply.B2>空投舱打开时，一套做工考究的精致骑士礼甲静静躺在丝绒垫上，裙甲边缘压出了细腻暗纹与扶桑风格的黑金饰边，旁边还放着一只装满薄荷糖霜的小雪景球。
+
+附信上的字迹带着几分得意：
+「别误会，我们没打算改行做礼服裁缝。前阵子几名休假探员在你们的冰淇淋山滑雪，把北坡压出了两道深沟，按理该正经赔份大礼。薄暮制作台的老师傅恰好翻到珉巧族的婚礼骑士甲图纸，看中了这套裙甲的收腰弧度，手痒拿库里最上乘的金属锻料试打了一件，还顺手镀了圈扶桑纹饰，结果越打越顺手，直接按礼装规格抛光装盒了。
+
+就当是雪道赔偿，也算两族搭伙吃冰的友谊见证。另附一句提醒，礼甲虽然结实，但可别穿着它去冰淇淋山滑雪，磕花了漆面老师傅要心疼的。」</MinchoCandyWars.Raven.Cooling.Reply.B2>
+  <MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>扶桑派系关系 +{0}，珉巧同盟友好度 +{1}。</MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>扶桑对你们的评价早已达到上限，珉巧同盟友好度 +{0}。</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>扶桑行踪隐秘，不走常规外交名册，这份人情改由同盟渠道折算：珉巧同盟友好度 +{0}。</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>
+  <MinchoCandyWars.Raven.Ski.Title>冰淇淋山滑雪目击报告</MinchoCandyWars.Raven.Ski.Title>
+  <MinchoCandyWars.Raven.Ski.Body>清晨起雾时，薄荷冰淇淋山北坡的观测站录下了一段离谱画面。
+
+两名身披暗羽钢轻装、梳着双马尾的黑羽渡鸦悄悄摸上雪坡，脚下绑着不知从哪儿改出来的窄钢板，趁着坡面结霜一路俯冲下来。两对黑羽翅膀在半空一收一展，带起一路薄荷绿的奶油雪雾。
+
+站在坡底清点甜品的珉巧小人手里的勺子当场掉进雪堆。眼看渡鸦快撞上曲奇路标，领头那只急转过猛，一头栽进了松软的奶油堆里。她顶着满头薄荷糖霜和巧克力碎淡定爬起来，顺手把路标旁两片脆皮塞进怀里，振翅溜得无影无踪。
+
+扶桑电台至今保持静默，仿佛什么都没发生过。</MinchoCandyWars.Raven.Ski.Body>
+  <MinchoCandyWars.Raven.Ski.Record>给北坡多浇一层奶油，就当招待邻居</MinchoCandyWars.Raven.Ski.Record>
+  <MinchoCandyWars.Raven.Ski.Archive>向扶桑发一封匿名提醒：「下回滑完记得扫脚印」</MinchoCandyWars.Raven.Ski.Archive>
+  <MinchoCandyWars.Raven.Ski.Toast1>同盟观测员笑着把北坡划成了非正式滑道，顺手立了块「小心奶油坑」的小牌子。</MinchoCandyWars.Raven.Ski.Toast1>
+  <MinchoCandyWars.Raven.Ski.Toast2>扶桑电台安静了三分钟，随后回传了一串极短的杂音，听着很像有人在偷笑。</MinchoCandyWars.Raven.Ski.Toast2>
+</LanguageData>

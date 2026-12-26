@@ -27,5 +27,7 @@
 
     <!-- 玲珑糖「珉巧感染」能力：依赖女巫 mod 的 Mincho_Infection hediff -->
     <li IfModActive="sutsutman.marilyntheminchoworshipperwitchharver">1.7/Mods/MarilyntheMinchoWorshipper</li>
+    <li>1.7/Mods/RavenRace_Persistent</li>
+    <li IfModActive="zuoyao.ravenrace">1.7/Mods/RavenRace</li>
   </v1.7>
 </loadFolders>

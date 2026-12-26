@@ -149,7 +149,7 @@
     <defName>MCW_MechaCandyAbility_MechBoost</defName>
     <abilityClass>MinchoCandyWars.Abilities.MinchoCandyAbility</abilityClass>
     <label>MechBoost</label>
-    <description>Merges the caster into a friendly mechanoid, greatly boosting its performance. Can be exited at will, or ends when the mechanoid goes down or dies.</description>
+    <description>Merge with an allied mechanoid to boost its performance. Higher Melee and Shooting skills improve its close combat and ranged fire. Leave at will, or automatically if the mechanoid goes down or dies.</description>
     <jobDef>CastAbilityOnThingMelee</jobDef>
     <comps>
       <li>
@@ -191,7 +191,7 @@
   <HediffDef>
     <defName>MCW_MechBoost</defName>
     <label>MechBoost</label>
-    <description>MechBoost</description>
+    <description>The pilot boosts this mechanoid from within. Higher Melee and Shooting skills make it more effective in close combat and at range.</description>
     <stages>
       <li>
         <capMods>

@@ -96,10 +96,13 @@ static class ConversationPages
         // 展示未聊过的新话题（每天可聊 5 次）
         if (chatRem > 0)
         {
-            // 优先展示亲密专属话题 + 最多 4 个常规未读话题，避免按钮过多溢出
+            // 联动重温、普通重温、赠礼同时出现时也需预留一格，首屏最多 8 项。
+            bool reserveRavenSlot = Compat.Raven.RavenCompatUtility.IsRavenActive &&
+                (Compat.Raven.RavenDailyChatHook.HasUnreadTopic(role) ||
+                 (readIds.Count > 0 && Gifts.AllianceJoined && Compat.Raven.RavenDailyChatHook.HasTopic(role)));
             var shown = unreadIds.Where(id => scenes[id].MinAffinity >= GalgameChats.IntimateAffinityThreshold)
                 .Concat(unreadIds.Where(id => scenes[id].MinAffinity < GalgameChats.IntimateAffinityThreshold))
-                .Take(4)
+                .Take(reserveRavenSlot ? 3 : 4)
                 .ToList();
 
             foreach (int id in shown)
@@ -111,6 +114,7 @@ static class ConversationPages
         }
 
         AddGiftChoice(role, choices);
+        if (Compat.Raven.RavenCompatUtility.IsRavenActive) Compat.Raven.RavenDailyChatHook.AppendChoice(role, choices);
 
         // 重温已聊话题（不消耗次数，可随时体验其他 Galgame 分支）
         if (readIds.Count > 0)

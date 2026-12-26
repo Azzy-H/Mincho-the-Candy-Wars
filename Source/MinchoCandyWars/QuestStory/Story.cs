@@ -13,6 +13,11 @@ public sealed partial class Story : GameComponent
     public const string A1 = "MCW_Event_QuestA1_AllianceContact";
     public static Story Current => Verse.Current.Game.GetComponent<Story>();
 
+#nullable enable annotations
+    private Compat.Raven.RavenSaveState? ravenState;
+#nullable disable annotations
+    public Compat.Raven.RavenSaveState Raven => ravenState ??= new Compat.Raven.RavenSaveState();
+
     // ──────────────────── 状态（flag 单源）────────────────────
     // 标量与引用状态统一存在 StellarisEventFlagManager 里，随存档持久化；
     // Story 自身不再持有这些字段（Guests / State / 集合类仍保留，见下）。
@@ -95,6 +100,7 @@ public sealed partial class Story : GameComponent
         // 造成跨实例污染（例如角色 Affinity 残留 100）。这里在 LoadingVars 阶段显式重置。
         if (Scribe.mode == LoadSaveMode.LoadingVars)
         {
+            ravenState = null;
             Affinities = new List<int>();
             Guests = new List<Pawn>();
             ChatUsed = new List<int>();
@@ -117,6 +123,15 @@ public sealed partial class Story : GameComponent
         Scribe_Values.Look(ref State.NextContactTick, "nextContactTick", -1);
         Scribe_Collections.Look(ref Guests, "guestPawns", LookMode.Reference);
         if (Scribe.mode == LoadSaveMode.PostLoadInit) Guests ??= new();
+
+        // 保留停用期间的联动进度。存读档不访问会创建空状态的 Raven 属性。
+        bool exposeRaven = Scribe.mode switch
+        {
+            LoadSaveMode.LoadingVars => Scribe.loader.curXmlParent?["mcwRavenV1"] != null,
+            LoadSaveMode.Saving => ravenState != null && !ravenState.IsDefault,
+            _ => ravenState != null
+        };
+        if (exposeRaven) Scribe_Deep.Look(ref ravenState, "mcwRavenV1");
     }
     public override void GameComponentTick()
     {

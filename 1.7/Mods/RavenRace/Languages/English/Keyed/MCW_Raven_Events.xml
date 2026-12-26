@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Raven.Cooling.Entry>View "classified coolant" order from Fusang</MinchoCandyWars.Raven.Cooling.Entry>
+  <MinchoCandyWars.Raven.Cooling.Title>"Top-Secret" Cryogenic Coolant Supply</MinchoCandyWars.Raven.Cooling.Title>
+  <MinchoCandyWars.Raven.Cooling.Body>An encrypted dispatch routed through a Fusang channel flashes across the console, stamped with a dark-gold three-legged bird wax seal.
+
+Fusang Liaison (scrambled radio): "Golden Crow above. Our Sun-Raiser Core and high-heat conduits are running at peak load and urgently require high-purity cryogenic coolant. Fusang archives long ago recorded the Mincho lineage's natural sub-zero frosting traits, and your allies' confections show the steadiest cooling curves. Please prepare {0} at once. This concerns Tanggu industrial secrecy—disclose nothing."
+
+The moment the line clicks shut, Qinxin bursts out laughing and leans into frame with hands on her hips.
+
+Qinxin: "Industrial coolant? Mint ice cream I could almost buy, but industrial pipes drinking cocoa chocolate milk tea?! I'll bet two cookies those black-feathered folks are roasting behind their foundry and are too proud to order cold drinks straight up. So, taking this 'top-secret' order? Sounds like they pay handsomely! (One-time crossover quest; does not advance endgame progress.)"</MinchoCandyWars.Raven.Cooling.Body>
+  <MinchoCandyWars.Raven.Cooling.ItemFormat>{0} x{1}</MinchoCandyWars.Raven.Cooling.ItemFormat>
+  <MinchoCandyWars.Raven.Cooling.OptionA>Fusang high-tier materials crate (Darkfeather / Corona Steel &amp; keepsake)</MinchoCandyWars.Raven.Cooling.OptionA>
+  <MinchoCandyWars.Raven.Cooling.OptionB>Black-gold forged Mincho Wedding Knightly Dress (Excellent+ &amp; keepsake)</MinchoCandyWars.Raven.Cooling.OptionB>
+  <MinchoCandyWars.Raven.Cooling.Later>Hold off until the sweets are ready</MinchoCandyWars.Raven.Cooling.Later>
+  <MinchoCandyWars.Raven.Cooling.Confirm>The Fusang radio blinks back on; in the background, someone distinctly peels open an ice cream lid.
+
+Fusang Liaison: "Is the 'cryogenic medium' ready? Once the cargo is logged, the return gift approved by the High Sovereign—along with a small apology for the ice cream mountain incident—drops immediately."
+
+Required items: {0}
+Delivery colony: {1}
+Selected reward: {2}
+
+Confirming deducts the items from this colony and sends the reward by drop pod (one-time crossover; does not advance endgame progress).</MinchoCandyWars.Raven.Cooling.Confirm>
+  <MinchoCandyWars.Raven.Cooling.NeedStock>Still a bit short for Fusang's "coolant" manifest: {0}. Nothing is taken until you have the full batch.</MinchoCandyWars.Raven.Cooling.NeedStock>
+  <MinchoCandyWars.Raven.Cooling.NoDropSite>No safe, unroofed, explored drop spot is available on this colony map. Clear a landing area and try again.</MinchoCandyWars.Raven.Cooling.NoDropSite>
+  <MinchoCandyWars.Raven.Cooling.RewardUnavailable>The selected reward package cannot currently generate valid items. Pick the other reward option or try again later.</MinchoCandyWars.Raven.Cooling.RewardUnavailable>
+  <MinchoCandyWars.Raven.Cooling.Reply.Title>Letter from Fusang: Confidential Gift Delivered</MinchoCandyWars.Raven.Cooling.Reply.Title>
+  <MinchoCandyWars.Raven.Cooling.Reply.A>A Fusang munitions crate wrapped in matte-black shock cloth touches down cleanly in your yard, packed with weighty black-gold high-tier materials and a carefully cushioned crystal snowglobe tucked in the corner.
+
+Only a few neat lines appear on the enclosed note:
+"The coolant worked wonders, and the milk tea sweetness was spot-on. These Darkfeather and Corona Steel reserves were slated for our foundry—put them to good use reinforcing your defenses and workshops. Consider the little keepsake our apology for a few agents carving ruts into the north slope of the ice cream mountain. Next time a new flavor drops, use the same secret line."</MinchoCandyWars.Raven.Cooling.Reply.A>
+  <MinchoCandyWars.Raven.Cooling.Reply.AFallback>A Fusang munitions crate wrapped in matte-black shock cloth touches down cleanly in your yard, packed with weighty high-tier industrial reserves and a carefully cushioned crystal snowglobe tucked in the corner.
+
+Only a few neat lines appear on the enclosed note:
+"The coolant worked wonders, and the milk tea sweetness was spot-on. Our foundry's specialty stock happened to run dry, so take these top-grade industrial materials to reinforce your defenses and workshops instead. Consider the little keepsake our apology for a few agents carving ruts into the north slope of the ice cream mountain. Next time a new flavor drops, use the same secret line."</MinchoCandyWars.Raven.Cooling.Reply.AFallback>
+  <MinchoCandyWars.Raven.Cooling.Reply.B1>When the drop pod opens, an exquisite black-gold knightly dress gleams atop a velvet cushion. Fine dark scrollwork traces the armored skirt with a faint golden shimmer reminiscent of a newly shed Broken Golden Feather, resting beside a mint-frosted snowglobe.
+
+The note inside carries unmistakable craftsman's pride:
+"Don't get the wrong idea—we aren't switching careers to ceremonial tailoring. A while back, a few off-duty agents skied down your ice cream mountain and gouged two deep ruts into the north slope, which called for a proper settlement. A master smith at our Dusk Workbench happened upon a Mincho wedding knightly dress blueprint, fell for the waist-line armor curve, and got carried away test-forging one from our prized {0}. The hammering felt so good it came out polished and boxed to gala spec.
+
+Take it as slope restitution—and a token of friendship between two peoples sharing cold sweets. Friendly warning: darkfeather alloys soak up sunlight fast, so whatever you do, don't wear it skiing on the ice cream mountain."</MinchoCandyWars.Raven.Cooling.Reply.B1>
+  <MinchoCandyWars.Raven.Cooling.Reply.B2>When the drop pod opens, a finely crafted knightly dress gleams atop a velvet cushion. Delicate dark scrollwork and Fusang black-gold trim trace the armored skirt, resting beside a mint-frosted snowglobe.
+
+The note inside carries unmistakable craftsman's pride:
+"Don't get the wrong idea—we aren't switching careers to ceremonial tailoring. A while back, a few off-duty agents skied down your ice cream mountain and gouged two deep ruts into the north slope, which called for a proper settlement. A master smith at our Dusk Workbench happened upon a Mincho wedding knightly dress blueprint, fell for the waist-line armor curve, and got carried away forging one from our finest metallic stock with Fusang inlays. The hammering felt so good it came out polished and boxed to gala spec.
+
+Take it as slope restitution—and a token of friendship between two peoples sharing cold sweets. Friendly warning: sturdy as it is, please don't wear it skiing on the ice cream mountain—scratching that lacquer would break the smith's heart."</MinchoCandyWars.Raven.Cooling.Reply.B2>
+  <MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>Fusang goodwill +{0}, Mincho Alliance friendship +{1}.</MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>Fusang's regard for you is already at its peak; Mincho Alliance friendship +{0}.</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>Fusang stays off open diplomatic ledgers, so the favor was settled through Alliance channels instead: Mincho Alliance friendship +{0}.</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>
+  <MinchoCandyWars.Raven.Ski.Title>Ice Cream Slope Ski Sighting</MinchoCandyWars.Raven.Ski.Title>
+  <MinchoCandyWars.Raven.Ski.Body>Through the morning mist, the observation post on the north slope of the mint ice cream mountain caught an absurd sight.
+
+Two twin-tailed black-feathered Ravens in light Darkfeather Steel gear crept up the frosted ridge with improvised narrow steel runners strapped to their boots, then rocketed downhill. Two pairs of black wings flared and folded mid-air, kicking up a rooster tail of mint-green cream mist.
+
+A Mincho attendant tallying desserts at the base dropped her spoon straight into the snow. Right before clipping a cookie signpost, the lead Raven banked too sharply and plowed headfirst into a soft cream drift. Crowned in mint frost and chocolate bits, she calmly stood up, tucked two wafer shells from beside the sign under her arm, and flapped out of sight.
+
+Fusang radio has maintained complete silence ever since, as though nothing happened.</MinchoCandyWars.Raven.Ski.Body>
+  <MinchoCandyWars.Raven.Ski.Record>Pour an extra layer of cream on the north slope for our neighbors</MinchoCandyWars.Raven.Ski.Record>
+  <MinchoCandyWars.Raven.Ski.Archive>Send Fusang an anonymous tip: "Sweep your tracks next time"</MinchoCandyWars.Raven.Ski.Archive>
+  <MinchoCandyWars.Raven.Ski.Toast1>The Alliance spotter laughed, marked the north slope an unofficial ski run, and planted a tiny "Watch for Cream Pits" sign.</MinchoCandyWars.Raven.Ski.Toast1>
+  <MinchoCandyWars.Raven.Ski.Toast2>Fusang radio stayed silent for three full minutes, then transmitted a brief burst of static that sounded suspiciously like muffled laughter.</MinchoCandyWars.Raven.Ski.Toast2>
+</LanguageData>

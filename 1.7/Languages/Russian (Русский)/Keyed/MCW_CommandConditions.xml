@@ -6,4 +6,10 @@
   <MCW_StellarisEventGizmo_CooldownRemaining>До окончания перезарядки: {HOURS} ч</MCW_StellarisEventGizmo_CooldownRemaining>
   <MinchoCandyWars.MechBoostExitLabel>Покинуть меха</MinchoCandyWars.MechBoostExitLabel>
   <MinchoCandyWars.MechBoostExitDesc>Выйти из меха и вернуть управление собственным телом.</MinchoCandyWars.MechBoostExitDesc>
+  <MinchoCandyWars.MechBoostSkill>Пилот {0} ({1}, ур. {2})  {3}</MinchoCandyWars.MechBoostSkill>
+  <MinchoCandyWars.MechBoostPilot>Бонусы пилота {0}</MinchoCandyWars.MechBoostPilot>
+  <MinchoCandyWars.MechBoostDisabled>Навык «{0}» недоступен</MinchoCandyWars.MechBoostDisabled>
+  <MinchoCandyWars.MechBoostZero>{0}, ур. 0 — без бонуса</MinchoCandyWars.MechBoostZero>
+  <MinchoCandyWars.MechBoostMelee>Ближний бой, ур. {0} — урон {1}, интервал между ударами {2}, попадание и уклонение по +{3} очк.</MinchoCandyWars.MechBoostMelee>
+  <MinchoCandyWars.MechBoostShooting>Стрельба, ур. {0} — точность +{3} очк., интервал между выстрелами {1}, время прицеливания {2}</MinchoCandyWars.MechBoostShooting>
 </LanguageData>

@@ -6,7 +6,7 @@
   <MCW_MechaCandyAbility_MechHack.label>メカ接続遮断</MCW_MechaCandyAbility_MechHack.label>
   <MCW_MechaCandyAbility_MechHack.description>敵メカノイドの接続を切り、味方のメカニターが制御できるようにします。</MCW_MechaCandyAbility_MechHack.description>
   <MCW_MechaCandyAbility_MechBoost.label>メカ融合</MCW_MechaCandyAbility_MechBoost.label>
-  <MCW_MechaCandyAbility_MechBoost.description>味方のメカノイドに乗り込んで強化し、メカ制御の中心にします。ミンチョゴーレムに乗るとゴーレム跳躍を使えます。</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_MechaCandyAbility_MechBoost.description>味方のメカノイドに乗り込んで強化し、メカ制御の中心にします。操縦者の格闘と射撃のレベルに応じて近接戦と射撃がさらに強化されます。ミンチョゴーレムではゴーレム跳躍が使えます。</MCW_MechaCandyAbility_MechBoost.description>
   <MCW_AmberonCandyAbility_GuardianName.label>守護者の呼び声</MCW_AmberonCandyAbility_GuardianName.label>
   <MCW_AmberonCandyAbility_GuardianName.description>屋根を越えて味方へ跳躍し、着地点の周囲に4時間だけアイスクリームの壁を作ります。味方を担いだままでも使えます。</MCW_AmberonCandyAbility_GuardianName.description>
 </LanguageData>

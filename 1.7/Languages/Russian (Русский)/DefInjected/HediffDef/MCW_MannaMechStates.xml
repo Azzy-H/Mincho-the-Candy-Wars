@@ -8,6 +8,6 @@
   <MCW_MannaHeart.label>Сердце Манны</MCW_MannaHeart.label>
   <MCW_MannaHeart.description>Мягкое присутствие Манны приносит покой всей колонии.</MCW_MannaHeart.description>
   <MCW_MechBoost.label>Усиление механоида</MCW_MechBoost.label>
-  <MCW_MechBoost.description>Цяньцзи управляет механоидом изнутри и усиливает его.</MCW_MechBoost.description>
+  <MCW_MechBoost.description>Цяньцзи управляет механоидом изнутри. Чем выше навыки ближнего боя и стрельбы у пилота, тем лучше мех сражается вблизи и на расстоянии.</MCW_MechBoost.description>
   <MCW_MannaConnection.stages.1.label>активна</MCW_MannaConnection.stages.1.label>
 </LanguageData>

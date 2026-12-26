@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
   <!-- EN: Piloting a friendly mechanoid from the inside. -->
-  <MCW_MechBoost.description>千机糖正在内部协助操控，强化这台机械体。</MCW_MechBoost.description>
+  <MCW_MechBoost.description>千机糖正在操控这台机械体。格斗等级越高，近战越强。射击等级越高，开火越快越准。</MCW_MechBoost.description>
   <!-- EN: MechBoost -->
   <MCW_MechBoost.label>机械增幅</MCW_MechBoost.label>
 </LanguageData>

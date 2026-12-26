@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MinchoCandyWars.StellarisEvent.StellarisEventDef>
+    <defName>MCW_Event_RavenIceCreamSki</defName>
+    <label>Ice Cream Slope Ski Sighting</label>
+    <title>Ice Cream Slope Ski Sighting</title>
+    <desc>Through the morning mist, the observation post on the north slope of the mint ice cream mountain caught an absurd sight.
+
+Two twin-tailed black-feathered Ravens in light Darkfeather Steel gear crept up the frosted ridge with improvised narrow steel runners strapped to their boots, then rocketed downhill. Two pairs of black wings flared and folded mid-air, kicking up a rooster tail of mint-green cream mist.
+
+A Mincho attendant tallying desserts at the base dropped her spoon straight into the snow. Right before clipping a cookie signpost, the lead Raven banked too sharply and plowed headfirst into a soft cream drift. Crowned in mint frost and chocolate bits, she calmly stood up, tucked two wafer shells from beside the sign under her arm, and flapped out of sight.
+
+Fusang radio has maintained complete silence ever since, as though nothing happened.</desc>
+    <isSuperEvent>false</isSuperEvent>
+    <forceChoose>true</forceChoose>
+    <backgroundPath>Events/tile_large_bg</backgroundPath>
+    <pictures>
+      <li><path>Events/Portraits/MCW_Qinxintang_Smile</path></li>
+    </pictures>
+    <options>
+      <li>
+        <label>MinchoCandyWars.Raven.Ski.Record</label>
+        <action>
+          <effects>
+            <li Class="MinchoCandyWars.Compat.Raven.RavenEventAction">
+              <operation>skiRecord</operation>
+            </li>
+          </effects>
+        </action>
+      </li>
+      <li>
+        <label>MinchoCandyWars.Raven.Ski.Archive</label>
+        <action>
+          <effects>
+            <li Class="MinchoCandyWars.Compat.Raven.RavenEventAction">
+              <operation>skiArchive</operation>
+            </li>
+          </effects>
+        </action>
+      </li>
+    </options>
+  </MinchoCandyWars.StellarisEvent.StellarisEventDef>
+
+  <!-- Keep the entry template in sync with MCW_RavenAllianceGreetingPatch.xml.
+       FirstBatch can replace the greeting after the conditional patch runs. -->
+  <MinchoCandyWars.StellarisEvent.StellarisEventDef>
+    <defName>MCW_Event_RavenCoolingTrade</defName>
+    <label>"Top-Secret" Cryogenic Coolant Supply</label>
+    <title>"Top-Secret" Cryogenic Coolant Supply</title>
+    <desc>Fusang has placed a secret order for mint-chocolate ice cream and cocoa chocolate milk tea under the cover of industrial cryogenic coolant.</desc>
+    <isSuperEvent>false</isSuperEvent>
+    <backgroundPath>Events/tile_large_bg</backgroundPath>
+    <pictures>
+      <li><path>Events/Portraits/MCW_Qinxintang_Smile</path></li>
+    </pictures>
+    <options>
+      <li>
+        <label>MinchoCandyWars.Raven.Cooling.Entry</label>
+        <hideWhenDisabled>true</hideWhenDisabled>
+        <triggers>
+          <li Class="MinchoCandyWars.Compat.Raven.RavenEventAvailable">
+            <operation>cooling</operation>
+          </li>
+        </triggers>
+        <action>
+          <effects>
+            <li Class="MinchoCandyWars.Compat.Raven.RavenEventAction">
+              <operation>openCooling</operation>
+            </li>
+          </effects>
+        </action>
+      </li>
+    </options>
+  </MinchoCandyWars.StellarisEvent.StellarisEventDef>
+</Defs>

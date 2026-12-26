@@ -6,7 +6,7 @@
   <!-- EN: EMP bolt -->
   <MCW_MechaCandyAbility_EMPBolt.label>机械瘫痪</MCW_MechaCandyAbility_EMPBolt.label>
   <!-- EN: Merges the caster into a friendly mechanoid, greatly boosting its performance. Can be exited at will, or ends when the mechanoid goes down or dies. -->
-  <MCW_MechaCandyAbility_MechBoost.description>进入友方机械体，强化宿主并以其为机控中心。入驻珉巧魔像后可使用魔像跃击。</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_MechaCandyAbility_MechBoost.description>进入友方机械体，强化宿主并以其为机控中心。驾驶员的格斗和射击等级分别提升宿主的近战和远程作战能力。入驻珉巧魔像后可使用魔像跃击。</MCW_MechaCandyAbility_MechBoost.description>
   <!-- EN: MechBoost -->
   <MCW_MechaCandyAbility_MechBoost.label>机械融合</MCW_MechaCandyAbility_MechBoost.label>
   <!-- EN: Instantly completes the mechanoid currently being formed in a mech gestator. -->

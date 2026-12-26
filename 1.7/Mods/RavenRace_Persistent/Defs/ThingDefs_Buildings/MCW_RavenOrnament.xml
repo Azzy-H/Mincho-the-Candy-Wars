@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>MCW_RavenSkiSnowglobe</defName>
+    <label>Ice cream mountain ski snowglobe</label>
+    <description>A neat little keepsake crafted by Fusang artisans with an obsidian base and clear crystal dome. Inside sits a tiny mint-chocolate ice cream slope with a four-winged miniature Raven speeding downhill on a board. Give it a shake and fine chocolate flakes swirl with mint sugar frost like a sweet little blizzard. Looking at it on a shelf lifts the mood right away.</description>
+    <thingClass>Building</thingClass>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Raven/MCW_RavenSkiSnowglobe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1,1)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>10</pathCost>
+    <fillPercent>0.15</fillPercent>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <tradeability>Sellable</tradeability>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+      <Beauty>12</Beauty>
+      <MarketValue>180</MarketValue>
+      <MaxHitPoints>80</MaxHitPoints>
+      <Mass>2</Mass>
+      <Flammability>0.2</Flammability>
+    </statBases>
+  </ThingDef>
+</Defs>

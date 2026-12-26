@@ -8,6 +8,6 @@
   <MCW_MannaHeart.label>マナの心</MCW_MannaHeart.label>
   <MCW_MannaHeart.description>マナの穏やかな存在がコロニーに安らぎをもたらします。</MCW_MannaHeart.description>
   <MCW_MechBoost.label>メカ増幅</MCW_MechBoost.label>
-  <MCW_MechBoost.description>チェンジーが内部から操縦を補助し、メカノイドを強化します。</MCW_MechBoost.description>
+  <MCW_MechBoost.description>チェンジーが内部から操縦しています。操縦者の格闘レベルが高いほど近接戦に強くなり、射撃レベルが高いほど素早く正確に撃てます。</MCW_MechBoost.description>
   <MCW_MannaConnection.stages.1.label>有効</MCW_MannaConnection.stages.1.label>
 </LanguageData>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Raven.Cooling.Entry>부상에서 온 "극비 냉각제" 주문서 보기</MinchoCandyWars.Raven.Cooling.Entry>
+  <MinchoCandyWars.Raven.Cooling.Title>"극비" 극한 냉각 보급</MinchoCandyWars.Raven.Cooling.Title>
+  <MinchoCandyWars.Raven.Cooling.Body>통신대에 부상 암호 채널을 거쳐 날아든 긴급 전문이 떴습니다. 끝부분에는 검붉은 금빛 삼족오 밀랍 인장이 찍혀 있습니다.
+
+부상 연락관(음성 변조):「금오께서 굽어살피시길. 당측 욕일중추와 고열 배관이 최대 부하로 가동 중이어서 고순도 저온 냉각 매체가 시급하다. 부상 기록에는 오래전부터 민초 일족이 지닌 극한 응상 특성이 등재되어 있으며, 귀 동맹이 만든 디저트가 가장 안정적인 냉각 곡선을 보인다. 조속히 {0} 을(를) 마련해 달라. 탕곡의 산업 기밀이니 외부 유출은 엄금한다.」
+
+통신이 끊기자마자 옆에 있던 친신이 풋 웃음을 터뜨리며 양손을 허리에 짚고 화면 안으로 얼굴을 내밉니다.
+
+친신:「산업용 냉각제? 민트 아이스크림까지는 그렇다 쳐도, 공업 파이프가 코코아 초콜릿 밀크티까지 마신다고?! 쿠키 두 개 걸어도 좋은데, 분명 부상 검은 깃털들이 주조로 뒤에서 더위에 지쳤으면서 차마 시원한 음료 사러 직접 못 온 거야! 어때, 이 '극비 주문' 받아 줄래? 답례는 꽤 푸짐해 보이던데! (일회성 이스터에그 의뢰이며, 최종전 진행도는 오르지 않습니다)」</MinchoCandyWars.Raven.Cooling.Body>
+  <MinchoCandyWars.Raven.Cooling.ItemFormat>{0} ×{1}</MinchoCandyWars.Raven.Cooling.ItemFormat>
+  <MinchoCandyWars.Raven.Cooling.OptionA>부상 고급 소재 상자 (암우강·일면강 등 원료 + 기념 스노우볼)</MinchoCandyWars.Raven.Cooling.OptionA>
+  <MinchoCandyWars.Raven.Cooling.OptionB>흑금 단조 민초 웨딩 나이트 드레스 (뛰어남 이상 품질 + 기념 스노우볼)</MinchoCandyWars.Raven.Cooling.OptionB>
+  <MinchoCandyWars.Raven.Cooling.Later>디저트를 다 준비한 뒤에 하자</MinchoCandyWars.Raven.Cooling.Later>
+  <MinchoCandyWars.Raven.Cooling.Confirm>부상 무전기가 다시 켜집니다. 배경에서 누군가 아이스크림 뚜껑을 따는 경쾌한 소리가 희미하게 들립니다.
+
+부상 연락관:「'저온 매체'는 준비되었는가? 인도가 확인되면 대사명께서 승인하신 답례품과 지난번 아이스크림 산 건에 대한 작은 사과 선물을 함께 투하하겠다.」
+
+납품 목록: {0}
+납품 정착지: {1}
+선택한 답례: {2}
+
+확인하면 해당 정착지에서 물자가 차감되고 수송 포드로 답례품이 도착합니다 (일회성 이스터에그이며 최종전 진행도는 오르지 않습니다).</MinchoCandyWars.Raven.Cooling.Confirm>
+  <MinchoCandyWars.Raven.Cooling.NeedStock>부상의 "냉각제" 목록에 아직 조금 모자랍니다: {0}. 다 모이기 전에는 보유 물자를 가져가지 않습니다.</MinchoCandyWars.Raven.Cooling.NeedStock>
+  <MinchoCandyWars.Raven.Cooling.NoDropSite>이 정착지에서 지붕이 없고 안전하게 탐색된 투하 지점을 찾을 수 없습니다. 빈터를 확보한 뒤 다시 시도해 주세요.</MinchoCandyWars.Raven.Cooling.NoDropSite>
+  <MinchoCandyWars.Raven.Cooling.RewardUnavailable>현재 선택한 답례 구성으로 유효한 아이템을 생성할 수 없습니다. 다른 답례를 선택하거나 잠시 후 다시 시도해 주세요.</MinchoCandyWars.Raven.Cooling.RewardUnavailable>
+  <MinchoCandyWars.Raven.Cooling.Reply.Title>부상의 서신: 비밀 답례품 투하 완료</MinchoCandyWars.Raven.Cooling.Reply.Title>
+  <MinchoCandyWars.Raven.Cooling.Reply.A>무광 검은 완충천으로 감싼 부상 군공 상자가 수송 포드를 타고 공터에 사뿐히 내려앉았습니다. 안에는 묵직한 흑금 고급 소재가 빼곡히 들어 있고, 모서리에는 꼼꼼히 포장된 유리 스노우볼이 하나 끼워져 있습니다.
+
+동봉된 편지에는 단정한 글씨로 짧은 몇 줄만 적혀 있습니다.
+「냉각제 효과가 아주 뛰어났고, 밀크티 당도도 딱 알맞았다. 이 암우강과 일면강 비축분은 본래 주조로에 배정된 물자지만, 그쪽 방어선과 공방을 보강하는 데 쓰기 딱 좋을 것이다. 함께 보낸 장식품은 지난번 요원 몇 명이 아이스크림 산 북쪽 비탈을 밟아 놓은 데 대한 사과 표시다. 신메뉴가 나오면 다음에도 이 비밀 회선으로 보내 달라.」</MinchoCandyWars.Raven.Cooling.Reply.A>
+  <MinchoCandyWars.Raven.Cooling.Reply.AFallback>무광 검은 완충천으로 감싼 부상 군공 상자가 수송 포드를 타고 공터에 사뿐히 내려앉았습니다. 안에는 묵직한 고급 공업 자재가 빼곡히 들어 있고, 모서리에는 꼼꼼히 포장된 유리 스노우볼이 하나 끼워져 있습니다.
+
+동봉된 편지에는 단정한 글씨로 짧은 몇 줄만 적혀 있습니다.
+「냉각제 효과가 아주 뛰어났고, 밀크티 당도도 딱 알맞았다. 주조로 전용 비축분이 마침 동이 나서 대신 최상급 군공 자재를 채워 보냈다. 그쪽 방어선과 공방을 보강하는 데 쓰기 딱 좋을 것이다. 함께 보낸 장식품은 지난번 요원 몇 명이 아이스크림 산 북쪽 비탈을 밟아 놓은 데 대한 사과 표시다. 신메뉴가 나오면 다음에도 이 비밀 회선으로 보내 달라.」</MinchoCandyWars.Raven.Cooling.Reply.AFallback>
+  <MinchoCandyWars.Raven.Cooling.Reply.B1>수송 포드가 열리자, 흑금빛 광택이 은은히 감도는 정교한 기사 예복 갑옷이 벨벳 쿠션 위에 놓여 있습니다. 치마 갑옷 가장자리에는 섬세한 음각 문양이 새겨져 방금 떨어진 부러진 금깃털처럼 은은한 금빛이 흐르고, 옆에는 민트 슈가 파우더가 담긴 작은 스노우볼이 자리하고 있습니다.
+
+함께 온 편지의 필체에는 숨길 수 없는 자부심이 배어 있습니다.
+「오해는 말라, 우리가 예복 재단사로 전업하려는 것은 아니다. 얼마 전 비번이던 요원 몇 명이 그쪽 아이스크림 산에서 스키를 타다가 북쪽 비탈에 깊은 자국을 두 줄이나 냈으니, 도리상 제대로 된 배상을 해야 했다. 마침 박모 작업대의 노장인이 민초족의 웨딩 나이트 드레스 설계도를 발견해 치마 갑옷의 허리 곡선에 반해 버렸고, 귀한 {0} 으로 시험 삼아 한 벌 두드려 보다 손이 풀려 결국 예장 규격까지 광을 내 상자에 담아 버렸다.
+
+슬로프 배상금이자 함께 아이스크림을 나눠 먹은 두 종족의 우정 증표로 받아 두라. 덧붙여 당부하자면, 암우강 계열 금속은 빛을 잘 흡수해 금방 달아오르니 이걸 입고 아이스크림 산에서 스키 타는 일만은 삼가길 바란다.」</MinchoCandyWars.Raven.Cooling.Reply.B1>
+  <MinchoCandyWars.Raven.Cooling.Reply.B2>수송 포드가 열리자, 솜씨 좋게 세공된 정교한 기사 예복 갑옷이 벨벳 쿠션 위에 놓여 있습니다. 치마 갑옷 가장자리에는 섬세한 음각과 부상 특유의 흑금 장식이 둘러져 있고, 옆에는 민트 슈가 파우더가 담긴 작은 스노우볼이 자리하고 있습니다.
+
+함께 온 편지의 필체에는 숨길 수 없는 자부심이 배어 있습니다.
+「오해는 말라, 우리가 예복 재단사로 전업하려는 것은 아니다. 얼마 전 비번이던 요원 몇 명이 그쪽 아이스크림 산에서 스키를 타다가 북쪽 비탈에 깊은 자국을 두 줄이나 냈으니, 도리상 제대로 된 배상을 해야 했다. 마침 박모 작업대의 노장인이 민초족의 웨딩 나이트 드레스 설계도를 발견해 치마 갑옷의 허리 곡선에 반해 버렸고, 창고에서 가장 좋은 금속 단조재로 한 벌 쳐내어 부상 문양까지 얹다 보니 손이 풀려 결국 예장 규격까지 광을 내 상자에 담아 버렸다.
+
+슬로프 배상금이자 함께 아이스크림을 나눠 먹은 두 종족의 우정 증표로 받아 두라. 덧붙여 당부하자면, 튼튼하긴 해도 이걸 입고 아이스크림 산에서 스키를 타지는 말길 바란다. 도장이 긁히면 노장인이 속상해할 테니.」</MinchoCandyWars.Raven.Cooling.Reply.B2>
+  <MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>부상 파벌 우호도 +{0}, 민초 동맹 우호도 +{1}.</MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>부상의 호감도는 이미 최고치에 도달했습니다. 민초 동맹 우호도 +{0}.</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>부상은 공개 외교 명부에 이름을 올리지 않아, 이번 신세는 동맹 경로로 정산되었습니다: 민초 동맹 우호도 +{0}.</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>
+  <MinchoCandyWars.Raven.Ski.Title>아이스크림 산 스키 목격 보고</MinchoCandyWars.Raven.Ski.Title>
+  <MinchoCandyWars.Raven.Ski.Body>이른 아침 안개가 깔릴 무렵, 민트 아이스크림 산 북쪽 비탈 관측소에 기막힌 장면이 포착되었습니다.
+
+암우강 경장비를 걸치고 양갈래 머리를 묶은 검은 깃털 레이븐 두 명이 몰래 눈비탈로 올라가더니, 어디서 개조했는지 모를 좁은 철판을 발에 묶고 서리 내린 비탈을 단숨에 활강했습니다. 두 쌍의 검은 날개가 공중에서 접혔다 펼쳐질 때마다 민트빛 크림 물보라가 길게 흩날렸습니다.
+
+비탈 아래에서 디저트를 세던 민초는 너무 놀라 손에 든 숟가락을 눈더미에 떨어뜨리고 말았습니다. 쿠키 표지판에 부딪힐 뻔한 선두 레이븐이 급하게 방향을 꺾다 푹신한 크림 더미에 머리부터 처박혔습니다. 민트 슈가 파우더와 초콜릿 가루를 뒤집어쓴 채 태연히 일어난 그녀는 표지판 옆 와플 껍질 두 조각을 품에 슬쩍 챙긴 뒤, 날갯짓 한 번으로 흔적도 없이 사라졌습니다.
+
+부상 무전기는 지금까지도 아무 일 없었다는 듯 완벽한 침묵을 지키고 있습니다.</MinchoCandyWars.Raven.Ski.Body>
+  <MinchoCandyWars.Raven.Ski.Record>북쪽 비탈에 크림을 한 겹 더 부어 이웃을 대접한다</MinchoCandyWars.Raven.Ski.Record>
+  <MinchoCandyWars.Raven.Ski.Archive>부상에 익명 쪽지를 보낸다: 「다음엔 타고 발자국 좀 치워요」</MinchoCandyWars.Raven.Ski.Archive>
+  <MinchoCandyWars.Raven.Ski.Toast1>동맹 관측원이 웃으며 북쪽 비탈을 비공식 스키장으로 지정하고, '크림 웅덩이 주의' 작은 팻말을 세웠습니다.</MinchoCandyWars.Raven.Ski.Toast1>
+  <MinchoCandyWars.Raven.Ski.Toast2>부상 무전기가 3분간 침묵하더니, 누군가 몰래 웃음을 참는 듯한 짧은 잡음을 돌려보냈습니다.</MinchoCandyWars.Raven.Ski.Toast2>
+</LanguageData>

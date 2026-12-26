@@ -6,4 +6,10 @@
   <MCW_StellarisEventGizmo_CooldownRemaining>クールダウン残り{HOURS}時間</MCW_StellarisEventGizmo_CooldownRemaining>
   <MinchoCandyWars.MechBoostExitLabel>メカから降りる</MinchoCandyWars.MechBoostExitLabel>
   <MinchoCandyWars.MechBoostExitDesc>メカを降り、自分の身体の操作に戻ります。</MinchoCandyWars.MechBoostExitDesc>
+  <MinchoCandyWars.MechBoostSkill>操縦者 {0}（{1} Lv.{2}） {3}</MinchoCandyWars.MechBoostSkill>
+  <MinchoCandyWars.MechBoostPilot>操縦者 {0} による追加効果</MinchoCandyWars.MechBoostPilot>
+  <MinchoCandyWars.MechBoostDisabled>{0}は使用不可</MinchoCandyWars.MechBoostDisabled>
+  <MinchoCandyWars.MechBoostZero>{0} Lv.0　追加効果なし</MinchoCandyWars.MechBoostZero>
+  <MinchoCandyWars.MechBoostMelee>格闘 Lv.{0}　近接ダメージ {1}、クールダウン {2}、命中と回避に各 +{3} ポイント</MinchoCandyWars.MechBoostMelee>
+  <MinchoCandyWars.MechBoostShooting>射撃 Lv.{0}　精度 +{3} ポイント、クールダウン {1}、照準時間 {2}</MinchoCandyWars.MechBoostShooting>
 </LanguageData>

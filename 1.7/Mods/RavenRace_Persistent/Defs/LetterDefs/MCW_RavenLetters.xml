@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <LetterDef>
+    <defName>MCW_Raven_SkiObservationLetter</defName>
+    <letterClass>MinchoCandyWars.Compat.Raven.RavenSkiObservationLetter</letterClass>
+    <icon>UI/Events/MCW_RavenCollabIcon</icon>
+    <color>(135, 190, 245)</color>
+    <flashColor>(175, 220, 255)</flashColor>
+    <flashInterval>90</flashInterval>
+    <arriveSound>LetterArrive</arriveSound>
+  </LetterDef>
+</Defs>

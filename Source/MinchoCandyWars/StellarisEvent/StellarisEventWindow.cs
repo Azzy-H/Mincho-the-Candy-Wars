@@ -352,7 +352,9 @@ namespace MinchoCandyWars.StellarisEvent
         }
 
         /// <summary>把窗口切换成一页临时对话，选项由回调驱动，不经过事件系统的 reward/after。</summary>
-        public void ShowConversation(string title, string text, string portrait, IEnumerable<(string label, System.Action action)> choices)
+#nullable enable annotations
+        public void ShowConversation(string title, string text, string portrait, IEnumerable<(string label, System.Action action)> choices, string? backgroundPath = null)
+#nullable disable annotations
         {
             pageVersion++;
             pageActions.Clear();
@@ -365,6 +367,8 @@ namespace MinchoCandyWars.StellarisEvent
                 selectedPicture = ContentFinder<Texture2D>.Get(portrait),
                 options = new List<StellarisEventOption>()
             };
+            if (!string.IsNullOrEmpty(backgroundPath))
+                eventDef.backgroundTexture = ContentFinder<Texture2D>.Get(backgroundPath, false);
             foreach (var choice in choices)
             {
                 var option = new StellarisEventOption { label = choice.label };

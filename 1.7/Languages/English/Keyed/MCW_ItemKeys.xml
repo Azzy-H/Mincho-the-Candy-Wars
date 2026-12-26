@@ -29,6 +29,12 @@
   <MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>Workbench acceleration shortens the time this work takes.</MinchoCandyWars.Abilities.WorkbenchAcceleration.StatExplanation>
   <MinchoCandyWars.MechBoostExitLabel>Remove mecha boost</MinchoCandyWars.MechBoostExitLabel>
   <MinchoCandyWars.MechBoostExitDesc>Lets the golem shed the mecha candy modification and return to its original state.</MinchoCandyWars.MechBoostExitDesc>
+  <MinchoCandyWars.MechBoostSkill>Pilot {0} ({1} {2})  {3}</MinchoCandyWars.MechBoostSkill>
+  <MinchoCandyWars.MechBoostPilot>Pilot bonuses from {0}</MinchoCandyWars.MechBoostPilot>
+  <MinchoCandyWars.MechBoostDisabled>{0} disabled</MinchoCandyWars.MechBoostDisabled>
+  <MinchoCandyWars.MechBoostZero>{0} 0 — no bonus</MinchoCandyWars.MechBoostZero>
+  <MinchoCandyWars.MechBoostMelee>Melee {0} — damage {1}, cooldown {2}, hit and dodge +{3} points each</MinchoCandyWars.MechBoostMelee>
+  <MinchoCandyWars.MechBoostShooting>Shooting {0} — accuracy +{3} points, cooldown {1}, aiming time {2}</MinchoCandyWars.MechBoostShooting>
   <MinchoCandyWars.Reason.GolemPilotRequired>A golem pilot is required.</MinchoCandyWars.Reason.GolemPilotRequired>
   <MinchoCandyWars.Reason.AllianceCorpWar>The alliance and the reclamation company are at war.</MinchoCandyWars.Reason.AllianceCorpWar>
   <MinchoCandyWars.Reason.FairyAlreadyProtected>That target is already protected by a fairy.</MinchoCandyWars.Reason.FairyAlreadyProtected>

@@ -6,7 +6,7 @@
   <MCW_MechaCandyAbility_MechHack.label>기계체 연결 차단</MCW_MechaCandyAbility_MechHack.label>
   <MCW_MechaCandyAbility_MechHack.description>적대 기계체의 연결을 끊어 아군 기계술사가 제어할 수 있게 합니다.</MCW_MechaCandyAbility_MechHack.description>
   <MCW_MechaCandyAbility_MechBoost.label>기계체 융합</MCW_MechaCandyAbility_MechBoost.label>
-  <MCW_MechaCandyAbility_MechBoost.description>아군 기계체에 탑승해 강화하고 기계체 제어의 중심으로 삼습니다. 민초 골렘에 탑승하면 골렘 도약을 사용할 수 있습니다.</MCW_MechaCandyAbility_MechBoost.description>
+  <MCW_MechaCandyAbility_MechBoost.description>아군 기계체에 탑승해 강화하고 기계체 제어의 중심으로 삼습니다. 조종사의 격투와 사격 레벨에 따라 근접전과 원거리 전투 능력이 더 높아집니다. 민초 골렘에 탑승하면 골렘 도약을 사용할 수 있습니다.</MCW_MechaCandyAbility_MechBoost.description>
   <MCW_AmberonCandyAbility_GuardianName.label>수호자의 부름</MCW_AmberonCandyAbility_GuardianName.label>
   <MCW_AmberonCandyAbility_GuardianName.description>지붕 아래에서도 아군에게 도약하고 착지점에 4시간 동안 아이스크림 벽을 세웁니다. 아군을 안고도 사용할 수 있습니다.</MCW_AmberonCandyAbility_GuardianName.description>
 </LanguageData>

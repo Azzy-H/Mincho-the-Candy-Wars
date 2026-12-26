@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThoughtDef>
+    <defName>MCW_Raven_MintCoolingMood</defName>
+    <durationDays>0.75</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <label>Embers cooled by mint sweet</label>
+        <description>A whole day's heat trapped under black feathers vanished in one cool, minty bite. So refreshing... this must never make it into a Fusang field report.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+</Defs>

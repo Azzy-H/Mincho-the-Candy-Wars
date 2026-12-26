@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <MinchoCandyWars.Raven.Cooling.Entry>扶桑からの「極秘冷却剤」発注書を見る</MinchoCandyWars.Raven.Cooling.Entry>
+  <MinchoCandyWars.Raven.Cooling.Title>「極秘」極寒冷却材の補給</MinchoCandyWars.Raven.Cooling.Title>
+  <MinchoCandyWars.Raven.Cooling.Body>通信台に扶桑の暗号回線を経由した緊急連絡が届いた。末尾には黒金色の三本足鳥の封蝋が押されている。
+
+扶桑連絡官（音声変調）：「金烏の御前に。当方の浴日中枢および高熱配管が最大負荷で稼働しており、高純度の低温冷却媒体が急遽必要となった。扶桑の記録には古くより、ミンチョ族が極寒凝霜の特性を備える旨が記されている。貴同盟の甘味こそ冷却曲線が最も安定しているため、速やかに {0} を用意されたい。湯谷の工業機密につき口外無用。」
+
+回線が切れた途端、隣にいたチンシンがぷっと吹き出し、両手を腰に当てて画面へ身を乗り出した。
+
+チンシン：「工業用冷却剤？ミントアイスはまだしも、工業パイプがココアチョコミルクティーまで飲むわけないでしょ！クッキー二枚賭けてもいいけど、絶対あの黒羽のみんな、鋳造炉の裏でのぼせて冷たいのが欲しくなったのに、素直に買いに来れなかっただけだよ！どうする、この『極秘オーダー』引き受ける？お礼はけっこう弾んでくれるみたいだよ！（一度限りの特別依頼・終局進行度は増えません）」</MinchoCandyWars.Raven.Cooling.Body>
+  <MinchoCandyWars.Raven.Cooling.ItemFormat>{0} ×{1}</MinchoCandyWars.Raven.Cooling.ItemFormat>
+  <MinchoCandyWars.Raven.Cooling.OptionA>扶桑の上級素材箱（暗羽鋼・日冕鋼など＋記念スノードーム）</MinchoCandyWars.Raven.Cooling.OptionA>
+  <MinchoCandyWars.Raven.Cooling.OptionB>黒金鍛造のミンチョ婚礼騎士ドレス（秀品以上＋記念スノードーム）</MinchoCandyWars.Raven.Cooling.OptionB>
+  <MinchoCandyWars.Raven.Cooling.Later>甘味が揃ってからにする</MinchoCandyWars.Raven.Cooling.Later>
+  <MinchoCandyWars.Raven.Cooling.Confirm>扶桑の無線が再び点灯した。背後からアイスの蓋をめくる軽い音が聞こえる。
+
+扶桑連絡官：「『低温媒体』は揃っただろうか。引き渡しが確認でき次第、大司命承認の返礼品と、先日のアイス山の小さなお詫びをまとめて投下しよう。」
+
+納品リスト：{0}
+納品入植地：{1}
+選択した返礼：{2}
+
+確定すると該当入植地から物資が消費され、輸送ポッドで返礼品が届きます（一度限りの特別依頼・終局進行度は増えません）。</MinchoCandyWars.Raven.Cooling.Confirm>
+  <MinchoCandyWars.Raven.Cooling.NeedStock>扶桑の「冷却剤」リストにはまだ少し足りません：{0}。揃うまで手持ちの物資は消費されません。</MinchoCandyWars.Raven.Cooling.NeedStock>
+  <MinchoCandyWars.Raven.Cooling.NoDropSite>この入植地には屋根がなく安全で探索済みの投下地点が見つかりません。空き地を確保してからお試しください。</MinchoCandyWars.Raven.Cooling.NoDropSite>
+  <MinchoCandyWars.Raven.Cooling.RewardUnavailable>現在この返礼プランでは有効なアイテムを生成できません。もう一方の返礼を選ぶか、後ほどお試しください。</MinchoCandyWars.Raven.Cooling.RewardUnavailable>
+  <MinchoCandyWars.Raven.Cooling.Reply.Title>扶桑からの書簡：極秘返礼を投下済み</MinchoCandyWars.Raven.Cooling.Reply.Title>
+  <MinchoCandyWars.Raven.Cooling.Reply.A>艶消しの黒い緩衝布に包まれた扶桑の軍工クレートが輸送ポッドで入植地の空き地へ静かに降り立った。中にはずっしり重い上級黒金素材が並び、隅には厳重に包まれた小さなガラス製スノードームが添えられている。
+
+同封された書簡には整った小さな字が数行だけ綴られていた。
+「冷却剤は抜群の効き目で、ミルクティーの甘さも絶妙だった。この暗羽鋼と日冕鋼の備蓄はもともと鋳造炉向けのものだが、そちらの防衛や工房の補強に役立ててほしい。添えた置物は、先日うちの探員数名がアイス山北斜面を荒らしたお詫びだ。新作フレーバーが出たら、またこの秘密回線へ連絡を。」</MinchoCandyWars.Raven.Cooling.Reply.A>
+  <MinchoCandyWars.Raven.Cooling.Reply.AFallback>艶消しの黒い緩衝布に包まれた扶桑の軍工クレートが輸送ポッドで入植地の空き地へ静かに降り立った。中にはずっしり重い上級工業資材が並び、隅には厳重に包まれた小さなガラス製スノードームが添えられている。
+
+同封された書簡には整った小さな字が数行だけ綴られていた。
+「冷却剤は抜群の効き目で、ミルクティーの甘さも絶妙だった。鋳造炉の特注備蓄がちょうど底を突いていたため、代わりとなる一級の軍工資材を詰め合わせた。防衛や工房の補強に役立ててほしい。添えた置物は、先日うちの探員数名がアイス山北斜面を荒らしたお詫びだ。新作フレーバーが出たら、またこの秘密回線へ連絡を。」</MinchoCandyWars.Raven.Cooling.Reply.AFallback>
+  <MinchoCandyWars.Raven.Cooling.Reply.B1>輸送ポッドが開くと、黒金色の光沢を湛えた精巧な騎士礼装がビロードの敷物の上に収まっていた。スカート装甲の縁には繊細な陰刻が入り、抜け落ちたばかりの折れ翼の金羽のような淡い金色の輝きが揺らめいている。隣にはミントの粉糖が詰まった小さなスノードームが置かれていた。
+
+同封された手紙の筆致はどこか得意げだった。
+「誤解しないでほしい、礼服の仕立屋に転業するつもりはない。先日、非番の探員数名がそちらのアイス山でスキーをして北斜面に深い溝を二本掘ってしまった以上、筋を通して相応のお詫びをするのが礼儀だ。折しも薄暮作業台の熟練鍛冶がミンチョ族の婚礼騎士ドレスの設計図を見つけ、スカート装甲の美しい曲線に惚れ込んでしまい、秘蔵の {0} で試作するうちに手が乗って、そのまま礼装規格まで磨き上げて箱詰めしてしまった。
+
+コースの賠償、そして一緒にアイスを囲んだ両族の友情の証として受け取ってほしい。追伸だが、暗羽鋼系の金属は光を吸って熱を持ちやすい。くれぐれもこれを着てアイス山へスキーに行かないように。」</MinchoCandyWars.Raven.Cooling.Reply.B1>
+  <MinchoCandyWars.Raven.Cooling.Reply.B2>輸送ポッドが開くと、精巧な仕立ての騎士礼装がビロードの敷物の上に収まっていた。スカート装甲の縁には繊細な陰刻と扶桑風の黒金装飾が施され、隣にはミントの粉糖が詰まった小さなスノードームが置かれていた。
+
+同封された手紙の筆致はどこか得意げだった。
+「誤解しないでほしい、礼服の仕立屋に転業するつもりはない。先日、非番の探員数名がそちらのアイス山でスキーをして北斜面に深い溝を二本掘ってしまった以上、筋を通して相応のお詫びをするのが礼儀だ。折しも薄暮作業台の熟練鍛冶がミンチョ族の婚礼騎士ドレスの設計図を見つけ、スカート装甲の美しい曲線に惚れ込んでしまい、倉庫で一番上等な金属鍛材で打ち上げて扶桑の意匠を添えるうちに手が乗って、そのまま礼装規格まで磨き上げて箱詰めしてしまった。
+
+コースの賠償、そして一緒にアイスを囲んだ両族の友情の証として受け取ってほしい。追伸だが、頑丈とはいえこれを着てアイス山へスキーに行くのは遠慮してほしい。塗装に傷がついたら親方が泣いてしまう。」</MinchoCandyWars.Raven.Cooling.Reply.B2>
+  <MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>扶桑との関係 +{0}、ミンチョ同盟の友好度 +{1}。</MinchoCandyWars.Raven.Cooling.Reply.Diplomacy>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>扶桑からの評価はすでに上限に達しています。ミンチョ同盟の友好度 +{0}。</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyAtCap>
+  <MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>扶桑は表向きの外交名簿に載らないため、この借りは同盟経由で精算されました：ミンチョ同盟の友好度 +{0}。</MinchoCandyWars.Raven.Cooling.Reply.DiplomacyFallback>
+  <MinchoCandyWars.Raven.Ski.Title>アイス山スキー目撃報告</MinchoCandyWars.Raven.Ski.Title>
+  <MinchoCandyWars.Raven.Ski.Body>朝霧の立ち込める中、ミントアイス山北斜面の観測所がとんでもない光景を記録した。
+
+暗羽鋼の軽装にツインテールを揺らした黒羽のレイヴン二人がこっそり雪坡へ忍び寄り、足元にどこかから改造した細身の鉄板を括り付けて、霜の下りた斜面を一気に滑り降りたのだ。二対の黒い翼が空中で広がったり畳まれたりするたび、ミントグリーンのクリーム霧が舞い上がった。
+
+麓で甘味を数えていたミンチョは驚きのあまりスプーンを雪山に落としてしまった。クッキーの道標にぶつかりそうになった先頭の一人が急カーブを切った拍子に、ふわふわのクリームの山へ頭から突っ込む。ミントの粉糖とチョコチップまみれのまま平然と起き上がった彼女は、道標の脇からワッフルの皮を二枚ひょいっと懐にしまい、羽ばたいて跡形もなく飛び去った。
+
+扶桑の無線は今も沈黙を貫き、何事もなかったかのように振る舞っている。</MinchoCandyWars.Raven.Ski.Body>
+  <MinchoCandyWars.Raven.Ski.Record>北斜面にもう一層クリームを足して、ご近所をもてなす</MinchoCandyWars.Raven.Ski.Record>
+  <MinchoCandyWars.Raven.Ski.Archive>扶桑へ匿名メモを送る：「次は滑ったあと足跡を消してね」</MinchoCandyWars.Raven.Ski.Archive>
+  <MinchoCandyWars.Raven.Ski.Toast1>同盟の観測員は笑いながら北斜面を非公式スキーコースに指定し、「クリーム穴に注意」の小さな立て札を立てた。</MinchoCandyWars.Raven.Ski.Toast1>
+  <MinchoCandyWars.Raven.Ski.Toast2>扶桑の無線は三分間沈黙したあと、誰かが忍び笑いをこらえているような短いノイズを返してきた。</MinchoCandyWars.Raven.Ski.Toast2>
+</LanguageData>

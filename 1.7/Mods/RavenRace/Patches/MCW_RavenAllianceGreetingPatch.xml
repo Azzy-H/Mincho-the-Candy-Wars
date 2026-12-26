@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/MinchoCandyWars.StellarisEvent.StellarisEventDef[defName="MCW_Event_AllianceGreeting"]/options</xpath>
+    <value>
+      <li>
+        <label>MinchoCandyWars.Raven.Cooling.Entry</label>
+        <hideWhenDisabled>true</hideWhenDisabled>
+        <triggers>
+          <li Class="MinchoCandyWars.Compat.Raven.RavenEventAvailable">
+            <operation>cooling</operation>
+          </li>
+        </triggers>
+        <action>
+          <effects>
+            <li Class="MinchoCandyWars.Compat.Raven.RavenEventAction">
+              <operation>openCooling</operation>
+            </li>
+          </effects>
+        </action>
+      </li>
+    </value>
+  </Operation>
+</Patch>
