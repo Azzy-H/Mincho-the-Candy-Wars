@@ -114,9 +114,11 @@ public sealed partial class Story
     {
         base.LoadedGame();
         RestoreLegacyFlags();
+        // 必须先解绑，再刷新名字、经历和装备。
+        var released = Invitations.RepairMisboundChiefs(this);
         StoryCampaign.RepairBrokenHospitality(this);
         foreach (var pawn in PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead)
-            Review.NameCompatibility.NormalizePawnName(pawn);
+            if (!released.Contains(pawn)) Review.NameCompatibility.NormalizePawnName(pawn);
         StoryCampaign.RefreshChiefDefaultNames();
         Invitations.SyncExistingChiefs();
         if (State.ActiveQuest < 0 || ActiveIssuer < 0 || ActiveIssuer >= CharacterData.Names.Length) return;

@@ -15,9 +15,11 @@ public static class Invitations
         if (pawn.GetComp<CompMinchoCore>() is not { Active: true } core) return false;
         bool blessed = pawn.health?.hediffSet?.HasHediff(MCW_HediffDefOf.MCW_QinxintangBlessing) == true;
         if (role == 0) return blessed;
-        // GeneratedCandy 也会为随机珉巧分配同款糖饰，最高 4 级。Configure 将领袖的两项等级均设为 5。
+        // 普通珉巧也能练满 5/5。旧版同步可能补写过经历，单凭经历不能认定身份。
         return !blessed && core.MinchoCoreGrade == 5 && core.MinchoBodyGrade == 5
-            && core.CurrentCandyType?.defName == Candy[role];
+            && core.CurrentCandyType?.defName == Candy[role] && HasSupplementaryCore(pawn)
+            && CharacterPersonality.Matches(pawn, role)
+            && (HasChiefBackstories(pawn, role) || HasChiefPassions(pawn, role));
     }
 
     static readonly int[][] Levels = [
@@ -45,6 +47,66 @@ public static class Invitations
         "Mincho_MintchocoPunch"];
     static readonly string[] BackstoryIds = ["Qinxintang", "Amberon", "Nectar", "Mecha", "Prism", "Linglon"];
     const string AmberonWeaponMigrated = "MCW_Story_AmberonWeaponMigrated_CandyCane";
+
+    static bool HasSupplementaryCore(Pawn pawn) =>
+        pawn.health?.hediffSet?.HasHediff(MCW_HediffDefOf.Mincho_SupplementaryCore) == true;
+
+    static bool HasChiefBackstories(Pawn pawn, int role)
+    {
+        string prefix = "MCW_Backstory_" + BackstoryIds[role];
+        return pawn.story?.Childhood?.defName == prefix + "_Child"
+            && pawn.story.Adulthood?.defName == prefix + "_Adult";
+    }
+
+    // 专属经历加入前的旧档仍有 Configure 写入的固定激情。技能等级会随训练改变。
+    static bool HasChiefPassions(Pawn pawn, int role)
+    {
+        if (pawn.skills?.skills is not { } skills) return false;
+        for (int i = 0; i < Skills.Length; i++)
+        {
+            var record = skills.FirstOrDefault(s => s.def?.defName == Skills[i]);
+            if (record == null || record.passion != (Passion)Passions[role][i]) return false;
+        }
+        return true;
+    }
+
+    static bool HasUniqueChiefHair(Pawn pawn, int role) =>
+        role is 1 or 2 or 4 or 5 && pawn.story?.hairDef?.defName == Appearance.HairName(role);
+
+    internal static HashSet<Pawn> RepairMisboundChiefs(Story s)
+    {
+        var released = new HashSet<Pawn>();
+        int? firstId = s.FirstPawnId;
+        for (int role = 1; role < BackstoryIds.Length; role++)
+        {
+            var pawn = s.Chiefs.ElementAtOrDefault(role);
+            if (pawn == null) continue;
+            bool isFirst = pawn.thingIDNumber == firstId;
+            bool hasCore = HasSupplementaryCore(pawn);
+            bool hasTraits = CharacterPersonality.Matches(pawn, role);
+            bool hasPassions = HasChiefPassions(pawn, role);
+            bool hasUniqueHair = HasUniqueChiefHair(pawn, role);
+
+            // 辅助核心可由原版 HAR 手术装给普通珉巧，不能单凭核心一票保留。
+            // 真·领袖只要保留固定三特性、固定 12 项激情，或「辅助核心+专属定制发型」就绝不误解绑；
+            // 旧版读档可能已补写过经历，不能单凭经历或核心保留误绑的普通殖民者。
+            if (isFirst)
+            {
+                if (hasCore && hasTraits && HasChiefBackstories(pawn, role)) continue;
+            }
+            else
+            {
+                if (pawn.health?.hediffSet == null || pawn.story?.traits?.allTraits == null || pawn.skills?.skills == null)
+                    continue;
+                if (hasTraits || hasPassions || (hasCore && hasUniqueHair)) continue;
+            }
+
+            s.ClearChiefSlot(role, manual: false);
+            released.Add(pawn);
+            Log.Message($"[MCW] 已释放误绑的{CharacterData.DisplayName(role)}招募槽位（{pawn.ThingID}）。原小人保留，终局后可重新招募真正的领袖。");
+        }
+        return released;
+    }
 
     internal static void EnsureChiefBackstories(Pawn pawn, int role)
     {
@@ -152,7 +214,8 @@ public static class Invitations
         {
             pawn = PawnGenerator.GeneratePawn(new PawnGenerationRequest(MCW_DefOf.MCW_SmartMincho, Faction.OfPlayer, forceGenerateNewPawn: true, fixedGender: Gender.Female, fixedBiologicalAge: 30, canGeneratePawnRelations: false));
             StoryCampaign.SetChiefDefaultName(pawn, role);
-            Configure(pawn, role); s.Chiefs[role] = pawn; s.ChiefCreated[role] = true;
+            Configure(pawn, role);
+            s.BindChief(role, pawn);
         }
         GiveJoinSupplies(pawn, role);
         if (!pawn.Spawned) PodDelivery.Send([pawn], map);

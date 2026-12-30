@@ -563,21 +563,25 @@ public static class StoryCampaign
         ambiguous = false;
         var s = Story.Current;
         if (s == null || role < 0 || role >= CharacterData.Names.Length) return null;
-        while (s.Chiefs.Count < CharacterData.Names.Length) s.Chiefs.Add(null);
-        while (s.ChiefCreated.Count < CharacterData.Names.Length) s.ChiefCreated.Add(false);
+        s.EnsureChiefSlots();
         if (s.Chiefs[role] != null) return s.Chiefs[role];
+        if (s.ChiefRecoveryBlocked(role)) return null;
 
+        int? firstId = s.FirstPawnId;
+        // 终局前只有自带专属祝福的沁心糖可能已经空投加入。
+        bool allowPlayer = role == 0 || s.Victory;
         string previous = s.chiefDefaultNames.ElementAtOrDefault(role) ?? CharacterData.Names[role];
         string current = CharacterData.DisplayName(role);
         var candidates = PawnsFinder.AllMapsWorldAndTemporary_AliveOrDead
-            .Where(p => NameCompatibility.IsHumanlikeMincho(p) && p.Name?.ToStringShort is string name
+            .Where(p => NameCompatibility.IsHumanlikeMincho(p) && p.thingIDNumber != firstId
+                && (allowPlayer || p.Faction != Faction.OfPlayer) && p.Name?.ToStringShort is string name
                 && (name == previous || name == current || name == CharacterData.Names[role])
                 && Invitations.MatchesChief(p, role) && !s.Chiefs.Contains(p))
             .Take(2).ToList();
         ambiguous = candidates.Count > 1;
         if (candidates.Count != 1) return null;
-        s.ChiefCreated[role] = true;
-        return s.Chiefs[role] = candidates[0];
+        s.BindChief(role, candidates[0]);
+        return candidates[0];
     }
 
     public static bool CanTalk(int role)

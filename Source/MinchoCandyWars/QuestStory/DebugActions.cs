@@ -92,6 +92,30 @@ public static class StoryDebug
             new FloatMenuOption(CharacterData.Names[role], () => { s.OfferIssuer = role; Fire(s.OfferEvent); })).ToList()));
     }
 
+    [DebugAction("珉巧剧情测试", "15 重置同盟领袖招募槽位", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+    static void ResetChiefSlot()
+    {
+        var s = Story.Current;
+        var options = CharacterData.Names.Select((_, role) =>
+        {
+            // 只读存档记录，打开菜单时不能触发旧档回捞。
+            var pawn = s.Chiefs.ElementAtOrDefault(role);
+            bool created = s.ChiefCreated.ElementAtOrDefault(role);
+            string name = CharacterData.DisplayName(role);
+            string state = pawn != null ? $"已绑定 {pawn.LabelShortCap}（{pawn.ThingID}）"
+                : created ? "已创建，引用丢失" : "未绑定";
+            return new FloatMenuOption($"{name}　{state}", pawn == null && !created ? null : () =>
+                Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation(
+                    $"重置{name}的招募槽位？原小人会保留。若已招募真正的领袖，再次招募会产生重复角色。",
+                    () =>
+                    {
+                        s.ClearChiefSlot(role, manual: true);
+                        Messages.Message($"已重置{name}的招募槽位。", MessageTypeDefOf.TaskCompletion, false);
+                    })));
+        }).ToList();
+        Find.WindowStack.Add(new FloatMenu(options));
+    }
+
     static Quest GuestQuest()
     {
         var quest = Find.QuestManager.QuestsListForReading.FirstOrDefault(q => q.id == Story.Current.State.ActiveQuest && q.State == QuestState.Ongoing);

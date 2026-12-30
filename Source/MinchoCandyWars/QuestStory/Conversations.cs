@@ -32,6 +32,33 @@ public sealed partial class Story
     internal List<bool> ChiefCreated = new();
     internal List<string> chiefDefaultNames = new();
     internal List<string> chiefDefaultSurnames = new();
+
+    internal void EnsureChiefSlots()
+    {
+        while (Chiefs.Count < CharacterData.Names.Length) Chiefs.Add(null);
+        while (ChiefCreated.Count < CharacterData.Names.Length) ChiefCreated.Add(false);
+    }
+
+    // 手动重置后即使旧人仍符合指纹，也不能在下次查询或读档时立刻捞回来。
+    static string ResetFlag(int role) => $"MCW_Story_ChiefReset_{role}";
+    internal bool ChiefRecoveryBlocked(int role) => StoryFlags.GetBool(ResetFlag(role));
+
+    internal void ClearChiefSlot(int role, bool manual)
+    {
+        EnsureChiefSlots();
+        Chiefs[role] = null;
+        ChiefCreated[role] = false;
+        if (manual) StoryFlags.SetBool(ResetFlag(role), true);
+    }
+
+    internal void BindChief(int role, Pawn pawn)
+    {
+        EnsureChiefSlots();
+        Chiefs[role] = pawn;
+        ChiefCreated[role] = true;
+        if (ChiefRecoveryBlocked(role)) StoryFlags.SetBool(ResetFlag(role), false);
+    }
+
     void CharactersExpose()
     {
         ChatExpose();

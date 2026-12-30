@@ -25,10 +25,24 @@ public sealed partial class Story : GameComponent
     public StoryState State = new();
     public List<Pawn> Guests = new();
 
+    const string FirstFlag = "MCW_Story_First";
+    const string HuntedFlag = "MCW_QS1_HuntedMincho";
+
     public Pawn First
     {
-        get => StoryFlags.GetPawn("MCW_Story_First");
-        set => StoryFlags.SetPawn("MCW_Story_First", value);
+        get => StoryFlags.GetPawn(FirstFlag);
+        set => StoryFlags.SetPawn(FirstFlag, value);
+    }
+
+    // ResolveThing 只查地图。远行、在舱内或旧档尚未首次 Tick 时仍按存档 ID 排除庇护者。
+    internal int? FirstPawnId => StellarisEventFlagManager.GetFlag(FirstFlag)?.thingID
+        ?? StellarisEventFlagManager.GetFlag(HuntedFlag)?.thingID;
+
+    void RememberFirstIfMissing()
+    {
+        if (StellarisEventFlagManager.GetFlag(FirstFlag) == null
+            && StellarisEventFlagManager.GetTrackedThing(HuntedFlag) is Pawn pawn)
+            First = pawn;
     }
 
     public Quest Series
@@ -150,7 +164,7 @@ public sealed partial class Story : GameComponent
             }
         }
 
-        First ??= StellarisEventFlagManager.GetTrackedThing("MCW_QS1_HuntedMincho") as Pawn;
+        RememberFirstIfMissing();
         if (ArrivalAt >= 0 && (First != null || Find.QuestManager.QuestsListForReading.Any(q => q.root == MCW_DefOf.MCW_QS1_HuntedMincho))) ArrivalAt = -1;
         if (ArrivalAt >= 0 && now >= ArrivalAt)
         {
@@ -158,7 +172,7 @@ public sealed partial class Story : GameComponent
             var map = Find.AnyPlayerHomeMap;
             if (map != null) StoryCampaign.EnsureSeries();
             if (map != null && def.Worker.TryExecute(StorytellerUtility.DefaultParmsNow(def.category, map)))
-            { ArrivalAt = -1; First ??= StellarisEventFlagManager.GetTrackedThing("MCW_QS1_HuntedMincho") as Pawn; }
+            { ArrivalAt = -1; RememberFirstIfMissing(); }
         }
         if (!Appearance103)
         {
